@@ -6,7 +6,7 @@ A design-knowledge base and retrieval code for an AI game-design assistant. The 
 
 | | |
 |---|---|
-| `data/cards/*.json` | **1,025 knowledge cards** in 9 categories (genre, space, theory, uncertainty, prototype, purpose, story, culture, cases) |
+| `data/cards/*.json` | **1,104 knowledge cards** (v3) in 9 categories (genre, space, theory, uncertainty, prototype, purpose, story, culture, cases) |
 | `data/index.json` | all cards + their embeddings (embeddinggemma-300m, 768-d, int8, base64): what dense retrieval searches |
 | `data/facts.json` | **92 fact rules**: engine limits, defaults and genre rules, with structured triggers |
 | `data/references.json` | **the published works** the cards cite or that support them (44, each DOI checked on Crossref, ISBN on Open Library, URL live) |
@@ -14,12 +14,13 @@ A design-knowledge base and retrieval code for an AI game-design assistant. The 
 | `data/graph.json` | card-to-card links (similar, shared tags) |
 | `data/gaps.json` | **knowledge gaps**: 562 needs found in 54 design sessions, graded against the cards (57% covered, 40% partly, 3% none), by topic, venue and phase, and 20 themes of cards to write next |
 | `template/game-template.json` | **game description template**: one shared skeleton for describing a whole game (12 sections, 49 slots), each section mapped to where it lives in a Unity and an Unreal project |
-| `template/fill.mjs` + `results/template/template-fill.json` | the template filled by an AI agent from the 20 design runs (stated / implied / missing, with evidence), and all 1,025 cards sorted into template slots |
+| `template/fill.mjs` + `results/template/template-fill.json` | the template filled by an AI agent from the 20 design runs (stated / implied / missing, with evidence), and all 1,104 cards sorted into template slots |
 | `src/rag.mjs` | dense retrieval with tag boosts (the live baseline) and the prompt block the AI receives |
 | `src/rag2.mjs` | BM25, reciprocal rank fusion, fact routing by rules, graph expansion, and the cascade that combines them |
 | `eval/` | a card-level retrieval test: 36 design steps, 1,295 graded (step, card) pairs, two labellers, `score.mjs` to recompute every number |
 | `pipeline/` | the scripts that built the base (ingest, distil, facts, graph, eval), for reference |
 | `results/RAG-V2-RESULT.md` | the full write-up |
+| **`results/RAG-V3.md`** | **v3 (2 Dec 2026)**: 66 cards corrected against the engine, 69 new cards from pages that were read, provenance for every card, rules with yes / no / unknown, the engine's limits (`data/ENGINE-LIMITS.md`, `src/limits.mjs`), `src/rag3.mjs` |
 | `results/ab/ab-rag-on-off.json` | **end-to-end A/B**: 10 briefs designed with and without the knowledge base (options, prototype decisions and their sources, retrieved cards, build goal), scored blind by 4 AI judges: preferred with 17/20, overall 7.35 vs 6.30, AI-guessed decisions 14% vs 26% |
 
 No dependencies. Node 18+.

@@ -1,0 +1,5085 @@
+{
+ "built": "2026-12-01T11:28:39.039Z",
+ "method": "see knowledge/ingest/provenance.mjs",
+ "count": {
+  "engine": 195,
+  "named": 146,
+  "document": 233,
+  "session": 109,
+  "advice": 421
+ },
+ "audit": {
+  "design_practice": 421,
+  "document": 0,
+  "partly": 21,
+  "advice": 400,
+  "judge1_full": 0,
+  "bad_anchors": [
+   7,
+   0
+  ]
+ },
+ "cards": {
+  "cs-shooting-wish": {
+   "kind": "engine"
+  },
+  "cs-inventory-wish": {
+   "kind": "engine",
+   "checked": true
+  },
+  "cs-npc-dialogue-wish": {
+   "kind": "engine"
+  },
+  "cs-voice-chat-wish": {
+   "kind": "engine"
+  },
+  "cs-crafting-wish": {
+   "kind": "engine"
+  },
+  "cs-joystick-movement-mr": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-running-in-mr": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-reskin-options": {
+   "kind": "engine",
+   "checked": true
+  },
+  "cs-small-room-genres": {
+   "kind": "engine"
+  },
+  "cs-too-many-checkpoints-small": {
+   "kind": "engine"
+  },
+  "cs-hazard-on-spawn": {
+   "kind": "engine"
+  },
+  "cs-dark-theme-daylight": {
+   "kind": "engine"
+  },
+  "cs-scary-young-kids": {
+   "kind": "named",
+   "ref": {
+    "source": "design practice; Yamada-Rice et al. 2017 on children and VR"
+   }
+  },
+  "cs-text-heavy-hud": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-boss-chapter-1": {
+   "kind": "named",
+   "ref": {
+    "source": "design practice; Csikszentmihalyi 1990 Flow"
+   }
+  },
+  "cs-beast-chapter-1": {
+   "kind": "engine"
+  },
+  "cs-guard-beat-fast-mr": {
+   "kind": "engine"
+  },
+  "cs-unsolvable-board": {
+   "kind": "engine"
+  },
+  "cs-storyboard-no-climax": {
+   "kind": "named",
+   "ref": {
+    "source": "design practice; Fullerton, Game Design Workshop"
+   }
+  },
+  "cs-key-art-ui-text": {
+   "kind": "engine"
+  },
+  "cs-route-crowded-corner": {
+   "kind": "engine"
+  },
+  "cs-spectator-tasks": {
+   "kind": "named",
+   "ref": {
+    "source": "Reeves et al. 2005, Designing the spectator experience (CHI)"
+   }
+  },
+  "cs-ignoring-obstacles": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-look-up-while-walking": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-sudden-scares-run": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-void-floor-misuse": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-race-small-room": {
+   "kind": "engine",
+   "checked": true
+  },
+  "cs-pc-venue-questions": {
+   "kind": "engine"
+  },
+  "cs-too-many-questions": {
+   "kind": "named",
+   "ref": {
+    "source": "design practice; Kuhn et al. 2023 CLAM on clarifying questions"
+   }
+  },
+  "cs-time-limit-range": {
+   "kind": "engine",
+   "checked": true
+  },
+  "cs-living-room-family": {
+   "kind": "engine"
+  },
+  "cs-haunted-night-teens": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-kindergarten": {
+   "kind": "named",
+   "ref": {
+    "source": "design practice; Yamada-Rice et al. 2017 on children and VR"
+   }
+  },
+  "cs-seniors-centre": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-pc-gamers": {
+   "kind": "engine"
+  },
+  "cs-fortal-court-race-6": {
+   "kind": "engine"
+  },
+  "cs-rooftop-sunset": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-tiny-room-2x2": {
+   "kind": "engine"
+  },
+  "cs-chess-club": {
+   "kind": "engine"
+  },
+  "cs-rainy-season-indoor": {
+   "kind": "engine"
+  },
+  "cs-vague-fun-game": {
+   "kind": "named",
+   "ref": {
+    "source": "design practice; Kuhn et al. 2023 CLAM on clarifying questions"
+   }
+  },
+  "cs-vague-space-game": {
+   "kind": "engine"
+  },
+  "cs-pc-classroom-lab": {
+   "kind": "engine"
+  },
+  "cs-pc-fantasy-story": {
+   "kind": "engine",
+   "checked": true
+  },
+  "cs-first-time-vr-expo": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-pillar-hall": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cs-couple-date": {
+   "kind": "engine",
+   "checked": true
+  },
+  "cs-fitness-challenge": {
+   "kind": "named",
+   "ref": {
+    "source": "Mueller & Isbister 2014, Movement-based game guidelines (CHI)"
+   }
+  },
+  "cs-car-park-event": {
+   "kind": "engine"
+  },
+  "cu-thai-ghost-tone-scale": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cu-himmapan-overview": {
+   "kind": "engine"
+  },
+  "cu-songkran-no-real-water": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "cu-fit-battle-enemies": {
+   "kind": "engine"
+  },
+  "cu-fit-tactics-boards": {
+   "kind": "engine"
+  },
+  "cu-fit-runner-routes": {
+   "kind": "engine"
+  },
+  "gn-battle-enemy-roles": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-battle-chapter1-grunts-only": {
+   "kind": "engine"
+  },
+  "gn-battle-one-new-thing": {
+   "kind": "named",
+   "ref": {
+    "source": "Csikszentmihalyi 1990, Flow"
+   }
+  },
+  "gn-battle-mr-six-cap": {
+   "kind": "engine"
+  },
+  "gn-battle-pc-nine-cap": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-battle-rain-usage": {
+   "kind": "engine"
+  },
+  "gn-battle-rain-mr-caution": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-battle-boss-fixed": {
+   "kind": "engine"
+  },
+  "gn-battle-boss-wish-pitfall": {
+   "kind": "engine"
+  },
+  "gn-battle-line-as-hint": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-battle-theme-by-mood": {
+   "kind": "engine"
+  },
+  "gn-battle-theme-venue-light": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-battle-gamers-ramp": {
+   "kind": "named",
+   "ref": {
+    "source": "Ryan, Rigby & Przybylski 2006, PENS/SDT"
+   }
+  },
+  "gn-battle-mr-space-min": {
+   "kind": "engine"
+  },
+  "gn-battle-mr-no-running": {
+   "kind": "engine"
+  },
+  "gn-battle-pc-controls": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-battle-what-not-to-promise": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-battle-scoring": {
+   "kind": "engine"
+  },
+  "gn-battle-mr-spectators": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-battle-shield-chapter": {
+   "kind": "engine"
+  },
+  "gn-battle-health-budget": {
+   "kind": "engine"
+  },
+  "gn-tactics-piece-teaches": {
+   "kind": "engine"
+  },
+  "gn-tactics-guard-ramp": {
+   "kind": "engine"
+  },
+  "gn-tactics-guard-kinds-auto": {
+   "kind": "engine"
+  },
+  "gn-tactics-beat-by-audience": {
+   "kind": "named",
+   "ref": {
+    "source": "Csikszentmihalyi 1990, Flow"
+   }
+  },
+  "gn-tactics-mr-beat-floor": {
+   "kind": "engine"
+  },
+  "gn-tactics-mr-square-size": {
+   "kind": "engine"
+  },
+  "gn-tactics-mr-walk-safety": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-tactics-race-leaderboard": {
+   "kind": "engine"
+  },
+  "gn-tactics-tables-scene": {
+   "kind": "engine"
+  },
+  "gn-tactics-cracked-squares": {
+   "kind": "engine"
+  },
+  "gn-tactics-targets-count": {
+   "kind": "engine"
+  },
+  "gn-tactics-king-final": {
+   "kind": "engine"
+  },
+  "gn-tactics-target-piece-stakes": {
+   "kind": "engine"
+  },
+  "gn-tactics-code-places": {
+   "kind": "engine"
+  },
+  "gn-tactics-colour-language": {
+   "kind": "engine"
+  },
+  "gn-tactics-difficulty-knobs": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "gn-tactics-pvp-pitfall": {
+   "kind": "engine"
+  },
+  "gn-tactics-feelings-fit": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "gn-runner-label-arc": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "gn-runner-checkpoints-by-size": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-runner-hazard-placement": {
+   "kind": "engine"
+  },
+  "gn-runner-race-vs-together": {
+   "kind": "engine"
+  },
+  "gn-runner-same-room-race": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-runner-void-floor": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-runner-lighting-by-venue": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-runner-scenery-themes": {
+   "kind": "engine"
+  },
+  "gn-runner-vignettes": {
+   "kind": "engine"
+  },
+  "gn-runner-spawn-portal": {
+   "kind": "engine"
+  },
+  "gn-runner-scoring": {
+   "kind": "engine"
+  },
+  "gn-runner-chase-pitfall": {
+   "kind": "engine"
+  },
+  "gn-runner-collect-pitfall": {
+   "kind": "engine"
+  },
+  "gn-runner-real-obstacles": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "gn-runner-tiny-room": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-runner-pc": {
+   "kind": "engine"
+  },
+  "gn-runner-calm-tour": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "gn-cross-three-genres-one-brief": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "gn-cross-wish-map": {
+   "kind": "engine",
+   "checked": true
+  },
+  "gn-cross-honest-mr-fit": {
+   "kind": "engine"
+  },
+  "gn-cross-no-hybrid": {
+   "kind": "engine"
+  },
+  "gn-tactics-knight-board": {
+   "kind": "engine"
+  },
+  "gn-tactics-bishop-board": {
+   "kind": "engine"
+  },
+  "gn-tactics-rook-board": {
+   "kind": "engine"
+  },
+  "gn-tactics-queen-board": {
+   "kind": "engine"
+  },
+  "gn-tactics-read-guard-squares": {
+   "kind": "engine"
+  },
+  "gn-tactics-solo-time-attack": {
+   "kind": "engine"
+  },
+  "gn-tactics-board-mood-ratio": {
+   "kind": "engine"
+  },
+  "gn-battle-theme-enemy-names": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-ten-minute-phase-escalation": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.9",
+    "own": true
+   }
+  },
+  "th-earned-cooperative-climax": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.9",
+    "own": true
+   }
+  },
+  "th-costly-power-needs-readable-counterplay": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.8",
+    "own": true
+   }
+  },
+  "th-limited-comeback-surge": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.15",
+    "own": true
+   }
+  },
+  "th-casual-mode-remove-systems": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.16",
+    "own": true
+   }
+  },
+  "gn-redirect-territory-shooter-wishes": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-single-visible-frontline": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.11",
+    "own": true
+   }
+  },
+  "th-telegraphed-anti-stalemate-boss": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.10",
+    "own": true
+   }
+  },
+  "th-short-cross-role-power-windows": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.10",
+    "own": true
+   }
+  },
+  "un-redirect-shooter-territory-control": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.5",
+    "own": true
+   }
+  },
+  "th-setup-payoff-combat-window": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.4",
+    "own": true
+   }
+  },
+  "th-make-cooperation-a-visible-two-step": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.6",
+    "own": true
+   }
+  },
+  "th-let-planning-resources-recover-during-deliberation": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.7",
+    "own": true
+   }
+  },
+  "th-guarantee-a-basic-action-inside-a": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.7",
+    "own": true
+   }
+  },
+  "th-express-unit-jobs-through-a-readable": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.7",
+    "own": true
+   }
+  },
+  "gn-build-a-five-minute-battle-toward": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.18",
+    "own": true
+   }
+  },
+  "un-redirect-hero-skill-territory-control-wishes": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.17",
+    "own": true
+   }
+  },
+  "th-opening-rush-territory-burst": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.3",
+    "own": true
+   }
+  },
+  "th-interdependent-team-archetypes": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.2",
+    "own": true
+   }
+  },
+  "un-territory-control-request-alternatives": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.2",
+    "own": true
+   }
+  },
+  "th-costly-boss-gamble": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.12",
+    "own": true
+   }
+  },
+  "th-converging-climax-objective": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.13",
+    "own": true
+   }
+  },
+  "gn-legible-defense-vulnerabilities": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground: MR 3v3 territory control GDD v1.0",
+    "section": "p.14",
+    "own": true
+   }
+  },
+  "un-translate-moba-territory-skills-into-supported": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground casual mode GDD, example 2 (course material)",
+    "section": "p.2",
+    "own": true
+   }
+  },
+  "th-three-second-floor-hazard-telegraph": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal phygital game GDD, example 1 (course material)",
+    "section": "p.6",
+    "own": true
+   }
+  },
+  "pt-two-player-snake-input-proof": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal phygital game GDD, example 1 (course material)",
+    "section": "p.6",
+    "own": true
+   }
+  },
+  "th-use-a-fail-safe-casual-round": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal phygital game GDD, example 1 (course material)",
+    "section": "p.1",
+    "own": true
+   }
+  },
+  "sp-split-private-mr-action-from-public": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal phygital game GDD, example 1 (course material)",
+    "section": "p.1",
+    "own": true
+   }
+  },
+  "gn-replace-territory-control-with-a-visible": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal phygital game GDD, example 1 (course material)",
+    "section": "p.3",
+    "own": true
+   }
+  },
+  "gn-shrink-safe-choices-to-escalate": {
+   "kind": "document",
+   "ref": {
+    "source": "Design assignment: a phygital game for LED floor and projection",
+    "section": "p.4",
+    "own": true
+   }
+  },
+  "gn-translate-hp-victory-into-supported-scoring": {
+   "kind": "engine",
+   "checked": true
+  },
+  "sp-spectator-visible-live-competition": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.3",
+    "own": true
+   }
+  },
+  "th-party-game-seconds-to-understand": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.5",
+    "own": true
+   }
+  },
+  "th-shared-climactic-spectacle": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.4",
+    "own": true
+   }
+  },
+  "th-walk-in-casual-play-needs-instant": {
+   "kind": "document",
+   "ref": {
+    "source": "Design assignment: a phygital game for LED floor and projection",
+    "section": "p.1",
+    "own": true
+   }
+  },
+  "th-telegraph-danger-then-escalate-movement-demands": {
+   "kind": "document",
+   "ref": {
+    "source": "Design assignment: a phygital game for LED floor and projection",
+    "section": "p.3",
+    "own": true
+   }
+  },
+  "sp-size-movement-and-readability-to-the": {
+   "kind": "document",
+   "ref": {
+    "source": "Design assignment: a phygital game for LED floor and projection",
+    "section": "p.2",
+    "own": true
+   }
+  },
+  "cs-lava-escape-contrasts-forgiving-co-op": {
+   "kind": "document",
+   "ref": {
+    "source": "Design assignment: a phygital game for LED floor and projection",
+    "section": "p.3",
+    "own": true
+   }
+  },
+  "pu-play-first-then-choose-a-creative": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.12",
+    "own": true
+   }
+  },
+  "pu-end-a-student-workshop-with-a": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.12",
+    "own": true
+   }
+  },
+  "cs-short-match-complementary-team-roles": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground casual mode GDD, example 2 (course material)",
+    "section": "p.1",
+    "own": true
+   }
+  },
+  "th-autonomous-pressure-keeps-play-moving": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal Battle Ground casual mode GDD, example 2 (course material)",
+    "section": "p.1",
+    "own": true
+   }
+  },
+  "th-ten-second-party-game-onboarding": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.10",
+    "own": true
+   }
+  },
+  "pu-private-hosted-group-sessions": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.7",
+    "own": true
+   }
+  },
+  "sp-social-breaks-between-rounds": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.8",
+    "own": true
+   }
+  },
+  "gn-replace-shooter-request-with-sword-battle": {
+   "kind": "document",
+   "ref": {
+    "source": "FORTAL XR Arena catalogue 2026 (a real MR venue and its games)",
+    "section": "p.6",
+    "own": true
+   }
+  },
+  "th-keep-versus-rounds-short-symmetric-and": {
+   "kind": "document",
+   "ref": {
+    "source": "Territory War: LED floor game GDD",
+    "section": "10. LED Integration (Future) … 11.2 Playable Area",
+    "own": true
+   }
+  },
+  "un-translate-territory-capture-wishes-into-supported": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-reuse-one-core-challenge-across-three": {
+   "kind": "document",
+   "ref": {
+    "source": "Digging Game: phone-controlled party game GDD",
+    "section": "8. Future Features (Optional) … 8.3 Game Modes",
+    "own": true
+   }
+  },
+  "th-prove-the-core-loop-before-adding": {
+   "kind": "document",
+   "ref": {
+    "source": "Digging Game: phone-controlled party game GDD",
+    "section": "9. Development Milestones",
+    "own": true
+   }
+  },
+  "pu-short-duel-rounds-keep-party-crowds": {
+   "kind": "document",
+   "ref": {
+    "source": "Digging Game: phone-controlled party game GDD",
+    "section": "top … 2. Game Concept",
+    "own": true
+   }
+  },
+  "th-make-physical-effort-visibly-drive-progress": {
+   "kind": "document",
+   "ref": {
+    "source": "Digging Game: phone-controlled party game GDD",
+    "section": "top … 2. Game Concept",
+    "own": true
+   }
+  },
+  "th-teach-the-action-before-a-synchronized": {
+   "kind": "document",
+   "ref": {
+    "source": "Digging Game: phone-controlled party game GDD",
+    "section": "4. Game Flow",
+    "own": true
+   }
+  },
+  "un-xr-intake-mode-venue-players": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "0. Intake — ถามให้ครบก่อนเริ่ม (ถ้ายังไม่รู้)",
+    "own": true
+   }
+  },
+  "sp-headset-removal-pause-confirm": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "2. Session + reference space (กฎเหล็ก)",
+    "own": true
+   }
+  },
+  "gn-territory-control-as-checkpoint-race": {
+   "kind": "document",
+   "ref": {
+    "source": "Territory War: LED floor game GDD",
+    "section": "TERRITORY WAR … 1.2 Target Audience",
+    "own": true
+   }
+  },
+  "th-sixty-second-party-round": {
+   "kind": "document",
+   "ref": {
+    "source": "Territory War: LED floor game GDD",
+    "section": "TERRITORY WAR … 1.2 Target Audience",
+    "own": true
+   }
+  },
+  "th-symmetry-for-fair-readable-duels": {
+   "kind": "document",
+   "ref": {
+    "source": "Territory War: LED floor game GDD",
+    "section": "3.1 Grid Layout … 3.2 Grid Specifications",
+    "own": true
+   }
+  },
+  "sp-compose-mr-around-the-visible-real": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "4. MR passthrough — กฎที่ห้ามพลาด",
+    "own": true
+   }
+  },
+  "sp-keep-mr-feedback-clear-without-moving": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "4. MR passthrough — กฎที่ห้ามพลาด",
+    "own": true
+   }
+  },
+  "sp-scale-mr-creatures-against-real-human": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "4. MR passthrough — กฎที่ห้ามพลาด",
+    "own": true
+   }
+  },
+  "th-use-short-race-sets-with-clear": {
+   "kind": "document",
+   "ref": {
+    "source": "Digging Game: phone-controlled party game GDD",
+    "section": "4. Game Flow",
+    "own": true
+   }
+  },
+  "th-separate-personal-progress-from-shared-race": {
+   "kind": "document",
+   "ref": {
+    "source": "Digging Game: phone-controlled party game GDD",
+    "section": "6.1 Game Screen (Computer)",
+    "own": true
+   }
+  },
+  "pt-high-contrast-neon-versus-palette": {
+   "kind": "document",
+   "ref": {
+    "source": "Territory War: LED floor game GDD",
+    "section": "6.2 Color Palette … 7. Controls",
+    "own": true
+   }
+  },
+  "pt-fast-competitive-hud-and-retry-loop": {
+   "kind": "document",
+   "ref": {
+    "source": "Territory War: LED floor game GDD",
+    "section": "7.1 Input Mapping … 8.1 Screen Flow",
+    "own": true
+   }
+  },
+  "gn-redirect-territory-control-wishes": {
+   "kind": "document",
+   "ref": {
+    "source": "Territory War: LED floor game GDD",
+    "section": "7.1 Input Mapping … 8.1 Screen Flow",
+    "own": true
+   }
+  },
+  "sp-mr-attack-telegraph-safety": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "8. ความปลอดภัยผู้เล่นในพื้นที่จริง (สำคัญมากสำหรับ MR)",
+    "own": true
+   }
+  },
+  "gn-xr-worst-case-visual-budget": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "7. Performance บน Quest",
+    "own": true
+   }
+  },
+  "pt-desktop-preview-test-tools": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "9. Desktop preview (ต้องมีทุกโปรเจกต์)",
+    "own": true
+   }
+  },
+  "pt-verify-play-flow-and-headset": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "10. Verify ก่อนบอกภูมิว่าเสร็จ",
+    "own": true
+   }
+  },
+  "un-interview-only-decision-changing-questions": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "0. The process at a glance",
+    "own": true
+   }
+  },
+  "th-three-options-on-explicit-axes": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "0. The process at a glance",
+    "own": true
+   }
+  },
+  "pt-approve-prototype-before-build": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "0. The process at a glance",
+    "own": true
+   }
+  },
+  "th-evaluate-built-game-against-intended-feelings": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "0. The process at a glance",
+    "own": true
+   }
+  },
+  "pt-put-triangle-detail-where-players-see": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "13. เรื่องโมเดล 3D — มาตรฐานทีม: Fortal Model Kit",
+    "own": true
+   }
+  },
+  "pt-prototype-beautiful-heroes-before-promising-them": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "13. เรื่องโมเดล 3D — มาตรฐานทีม: Fortal Model Kit",
+    "own": true
+   }
+  },
+  "th-make-every-strike-produce-local-hit": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "13. เรื่องโมเดล 3D — มาตรฐานทีม: Fortal Model Kit",
+    "own": true
+   }
+  },
+  "pt-hand-over-headset-evidence-not-assumed": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "Output ที่ต้องส่งภูมิทุกครั้ง (ภาษาไทย)",
+    "own": true
+   }
+  },
+  "sp-spectator-display-echoes-player-consequences": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/MirrorPathGlassDecoration.cs",
+    "own": true
+   }
+  },
+  "th-short-rounds-with-breathers": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/BountyHunterGameManager.cs",
+    "own": true
+   }
+  },
+  "th-rarity-score-and-pickup-juice": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/BountyHunterGameManager.cs",
+    "own": true
+   }
+  },
+  "sp-space-pickups-beyond-double-reach": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/BountyHunterGameManager.cs",
+    "own": true
+   }
+  },
+  "pt-consistent-pressable-button-feedback": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/ButtonPressFeedback.cs",
+    "own": true
+   }
+  },
+  "sp-smooth-and-validate-mr-position-tracking": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/_Project/Scripts/UWB/UWBManager.cs",
+    "own": true
+   }
+  },
+  "sp-tracked-player-loss-recovery": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "DEEPSPACE-2TO4-PLAYER-PLAN.md § Minimal architecture and file-by-file edits",
+    "own": true
+   }
+  },
+  "th-complete-game-at-every-player-count": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "DEEPSPACE-2TO4-PLAYER-PLAN.md § Minimal architecture and file-by-file edits",
+    "own": true
+   }
+  },
+  "sp-validate-tracking-separately-from-gameplay": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "DEEPSPACE-2TO4-PLAYER-PLAN.md § Ordered work and independently testable gates",
+    "own": true
+   }
+  },
+  "th-use-an-automatic-ready-to-countdown": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/MirrorPathGameManager.cs",
+    "own": true
+   }
+  },
+  "th-finish-outcome-effects-before-the-judging": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/MirrorPathGameManager.cs",
+    "own": true
+   }
+  },
+  "pt-separate-player-identity-game-state-and": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/MirrorPathGameManager.cs",
+    "own": true
+   }
+  },
+  "gn-keep-mr-sword-combat-grounded-and": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "README.md § เล่นแบบ Mixed Reality บน Quest 3",
+    "own": true
+   }
+  },
+  "gn-boss-second-phase-readable-pressure": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/entities/boss.js",
+    "own": true
+   }
+  },
+  "gn-make-battle-defense-readable-on-the": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "README.md § การควบคุม",
+    "own": true
+   }
+  },
+  "gn-escalate-chapters-before-the-boss": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "README.md § แก้เนื้อหาเกม: `src/config/game.json`",
+    "own": true
+   }
+  },
+  "gn-anchor-mr-sword-combat-to-the": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/xr/mr.js",
+    "own": true
+   }
+  },
+  "gn-make-enemy-roles-readable-through-behavior": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/entities/enemy.js",
+    "own": true
+   }
+  },
+  "gn-pair-combat-stats-with-distinct-silhouettes": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/entities/enemyKinds.js",
+    "own": true
+   }
+  },
+  "gn-start-desktop-melee-movement-at-5": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/entities/player.js",
+    "own": true
+   }
+  },
+  "th-battle-hud-state-hierarchy": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/hud.js",
+    "own": true
+   }
+  },
+  "th-fill-ring-before-area-strike": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/rings.js",
+    "own": true
+   }
+  },
+  "gn-chapter-reward-sustain-tempo": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/scoring.js",
+    "own": true
+   }
+  },
+  "gn-spawn-outside-player-with-grow-in": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/spawning.js",
+    "own": true
+   }
+  },
+  "gn-tune-tactics-boards-with-small-legible": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § เปลี่ยนเนื้อหาเกม / Where to change content",
+    "own": true
+   }
+  },
+  "gn-prove-ordered-routes-and-a-safe": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § เปลี่ยนเนื้อหาเกม / Where to change content",
+    "own": true
+   }
+  },
+  "th-show-present-danger-and-the-next": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § กระดานถูกสร้างและตรวจยังไง / How boards are generated and checked",
+    "own": true
+   }
+  },
+  "sp-fit-mr-chess-movement-to-real": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § เล่นใน Mixed Reality บน Quest 3 / MR on Quest 3",
+    "own": true
+   }
+  },
+  "gn-prove-tactics-boards-solvable": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/board/generate.js",
+    "own": true
+   }
+  },
+  "sp-mr-tactics-board-fit": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § เล่นใน Mixed Reality บน Quest 3 / MR on Quest 3",
+    "own": true
+   }
+  },
+  "gn-pc-tactics-readable-movement": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § Controls (PC)",
+    "own": true
+   }
+  },
+  "gn-build-tactics-around-ordered-captures-and": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § FortalLand · Tactics (Checkmate Run)",
+    "own": true
+   }
+  },
+  "th-prove-generated-puzzle-boards-are-solvable": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § FortalLand · Tactics (Checkmate Run)",
+    "own": true
+   }
+  },
+  "pt-match-each-intro-rule-to-its": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "README.md § เปลี่ยนเนื้อหาเกม / Where to change content",
+    "own": true
+   }
+  },
+  "gn-keep-a-pc-tactics-camera-inspectable": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/core/camera.js",
+    "own": true
+   }
+  },
+  "gn-staggered-battle-chapters": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/chapters.js",
+    "own": true
+   }
+  },
+  "gn-frontal-sword-combat": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/combat.js",
+    "own": true
+   }
+  },
+  "gn-ruined-keep-arena-composition": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/scenes/arena.js",
+    "own": true
+   }
+  },
+  "gn-coordinated-battle-theme-lighting": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/scenes/themes.js",
+    "own": true
+   }
+  },
+  "th-ambient-onlookers-reinforce-tactics": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/entities/sitters.js",
+    "own": true
+   }
+  },
+  "th-make-capture-order-and-recovery-readable": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/entities/boardProps.js",
+    "own": true
+   }
+  },
+  "sp-adapt-board-spectacle-to-the-display": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/entities/hall.js",
+    "own": true
+   }
+  },
+  "gn-telegraph-danger-and-legal-moves-directly": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/systems/marks.js",
+    "own": true
+   }
+  },
+  "gn-rank-progress-before-speed-and-make": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/systems/leaderboard.js",
+    "own": true
+   }
+  },
+  "th-give-each-chess-piece-a-distinct": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/systems/capture.js",
+    "own": true
+   }
+  },
+  "gn-split-tactics-hud-into-planning-urgency": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/systems/hud.js",
+    "own": true
+   }
+  },
+  "gn-give-walking-tactics-a-readable-beat": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/systems/turns.js",
+    "own": true
+   }
+  },
+  "th-make-tactical-danger-queryable-at-a": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/systems/threats.js",
+    "own": true
+   }
+  },
+  "pt-do-not-rely-on-a-screen": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder PC tactics engine (Vite + three.js template)",
+    "section": "src/xr/mr.js",
+    "own": true
+   }
+  },
+  "sp-ask-what-surrounds-the-mr-floor": {
+   "kind": "session"
+  },
+  "th-a-young-first-time-vr-player": {
+   "kind": "session"
+  },
+  "un-confirm-a-concrete-play-brief-before": {
+   "kind": "session"
+  },
+  "un-ask-who-plays-before-shaping-a": {
+   "kind": "session"
+  },
+  "un-use-desired-feelings-to-choose-the": {
+   "kind": "session"
+  },
+  "sp-measure-the-real-floor-and-locate": {
+   "kind": "session"
+  },
+  "cs-make-each-checkpoint-a-bedtime-story": {
+   "kind": "session"
+  },
+  "un-turn-setting-wish-into-theme": {
+   "kind": "session"
+  },
+  "un-audience-feelings-set-family-pace": {
+   "kind": "session"
+  },
+  "sp-confirm-venue-for-mr-lighting": {
+   "kind": "session"
+  },
+  "sp-gentle-first-mr-for-young-child": {
+   "kind": "session"
+  },
+  "st-checkpoint-race-as-story-battle": {
+   "kind": "session"
+  },
+  "gn-turn-taking-tactics-time-trial": {
+   "kind": "session"
+  },
+  "un-ask-audience-before-game-options": {
+   "kind": "session"
+  },
+  "th-target-feelings-guide-design-options": {
+   "kind": "session"
+  },
+  "cs-gentle-family-ghost-market-walk": {
+   "kind": "session"
+  },
+  "un-age-and-vr-novelty-set-the": {
+   "kind": "session"
+  },
+  "th-ask-for-feelings-as-playable-verbs": {
+   "kind": "session"
+  },
+  "sp-seat-family-spectators-outside-the-route": {
+   "kind": "session"
+  },
+  "pu-booth-purpose-before-theme": {
+   "kind": "session"
+  },
+  "cs-ninety-second-booth-with-queue": {
+   "kind": "session"
+  },
+  "un-label-assumptions-and-translate-labels": {
+   "kind": "session"
+  },
+  "cs-recognize-native-chess-fit": {
+   "kind": "session"
+  },
+  "un-compare-platforms-by-whole-group-participation": {
+   "kind": "session"
+  },
+  "sp-keep-queued-mr-rounds-short-and": {
+   "kind": "session"
+  },
+  "un-do-not-invent-hand-catching-to": {
+   "kind": "session"
+  },
+  "pu-turn-two-headsets-into-a-whole": {
+   "kind": "session"
+  },
+  "un-never-invent-the-player-s-room": {
+   "kind": "session"
+  },
+  "sp-make-one-headset-party-queues-part": {
+   "kind": "session"
+  },
+  "st-reserve-the-personal-climax-for-the": {
+   "kind": "session"
+  },
+  "sp-create-mr-scares-without-provoking-a": {
+   "kind": "session"
+  },
+  "pu-choose-the-learning-mechanic-from-the": {
+   "kind": "session"
+  },
+  "sp-design-the-whole-class-rotation-not": {
+   "kind": "session"
+  },
+  "th-let-young-learners-retry-without-losing": {
+   "kind": "session"
+  },
+  "un-do-not-present-invented-prototype-choices": {
+   "kind": "session"
+  },
+  "un-ask-platform-and-feelings-before-detailed": {
+   "kind": "session"
+  },
+  "sp-deliver-a-ghost-chase-without-real": {
+   "kind": "session"
+  },
+  "sp-survey-clear-floor-and-remaining-obstacles": {
+   "kind": "session"
+  },
+  "sp-make-one-headset-queues-socially-competitive": {
+   "kind": "session"
+  },
+  "pu-learning-outcome-drives-route": {
+   "kind": "session"
+  },
+  "sp-headset-limited-class-rotations": {
+   "kind": "session"
+  },
+  "sp-shared-school-gym-layout": {
+   "kind": "session"
+  },
+  "th-first-time-child-mr-comfort": {
+   "kind": "session"
+  },
+  "th-calm-pair-walk-shared-verb": {
+   "kind": "session"
+  },
+  "un-confirm-numbered-choice-label": {
+   "kind": "session"
+  },
+  "sp-spectator-show-visible-body-language": {
+   "kind": "session"
+  },
+  "sp-gentle-first-time-public-mr-defaults": {
+   "kind": "engine",
+   "checked": true
+  },
+  "sp-estimate-an-unmeasured-venue-before-planning": {
+   "kind": "session"
+  },
+  "sp-give-waiting-teammates-a-real-supporting": {
+   "kind": "session"
+  },
+  "sp-use-short-solo-turns-for-a": {
+   "kind": "session"
+  },
+  "pu-fact-check-learning-content-and-its": {
+   "kind": "session"
+  },
+  "un-preserve-requested-interaction": {
+   "kind": "session"
+  },
+  "pu-learning-objective-before-theme": {
+   "kind": "session"
+  },
+  "cs-four-headset-class-rotation": {
+   "kind": "session"
+  },
+  "un-reconcile-speed-and-teamwork": {
+   "kind": "session"
+  },
+  "pu-age-party-size-and-desired-feelings": {
+   "kind": "session"
+  },
+  "th-one-headset-can-still-serve-a": {
+   "kind": "session"
+  },
+  "sp-measure-the-room-then-locate-every": {
+   "kind": "session"
+  },
+  "un-offer-fit-constraints-without-inventing-the": {
+   "kind": "session"
+  },
+  "un-sequence-questions-around-design-decisions": {
+   "kind": "session"
+  },
+  "sp-turn-one-headset-into-a-party": {
+   "kind": "session"
+  },
+  "sp-measure-the-cleared-mr-walking-floor": {
+   "kind": "session"
+  },
+  "sp-classroom-floor-and-spectator-layout": {
+   "kind": "session"
+  },
+  "th-gentle-coop-learning-failure": {
+   "kind": "session"
+  },
+  "pu-single-headset-birthday-race": {
+   "kind": "session"
+  },
+  "un-platform-and-purpose-first": {
+   "kind": "session"
+  },
+  "gn-redirect-shooting-and-talking-mascots": {
+   "kind": "session"
+  },
+  "pu-busy-booth-two-minute-score-loop": {
+   "kind": "session"
+  },
+  "sp-measure-net-clear-booth-floor": {
+   "kind": "session"
+  },
+  "pt-prototype-core-spectacle-and-scoreboard": {
+   "kind": "session"
+  },
+  "un-redirect-shooting-to-supported-action": {
+   "kind": "session"
+  },
+  "un-distinguish-assumptions-from-creator-decisions": {
+   "kind": "session"
+  },
+  "pt-prototype-fantasy-anchor-and-hazard-readability": {
+   "kind": "session"
+  },
+  "sp-mall-booth-fast-turnover-layout": {
+   "kind": "session"
+  },
+  "pu-design-booth-turns-around-queue-flow": {
+   "kind": "session"
+  },
+  "un-stop-interviewing-when-options-are-requested": {
+   "kind": "session"
+  },
+  "sp-build-mr-horror-without-startle-reflexes": {
+   "kind": "session"
+  },
+  "st-replace-talking-npc-wishes-with-story": {
+   "kind": "session"
+  },
+  "sp-map-obstacles-and-audience-sightlines-together": {
+   "kind": "session"
+  },
+  "th-size-each-round-to-the-waiting": {
+   "kind": "session"
+  },
+  "un-choose-platform-before-asking-venue-questions": {
+   "kind": "session"
+  },
+  "un-calibrate-horror-with-audience": {
+   "kind": "session"
+  },
+  "un-redirect-guns-and-character-dialogue": {
+   "kind": "session"
+  },
+  "sp-measure-cleared-living-room-play": {
+   "kind": "session"
+  },
+  "un-for-a-young-child-settle-who": {
+   "kind": "session"
+  },
+  "sp-a-tiny-living-room-forces-the": {
+   "kind": "session"
+  },
+  "un-ask-for-desired-feelings-then-preserve": {
+   "kind": "session"
+  },
+  "th-let-young-children-finish-gracefully": {
+   "kind": "session"
+  },
+  "sp-design-the-booth-for-people-walking": {
+   "kind": "session"
+  },
+  "un-keep-the-creator-s-named-mascot": {
+   "kind": "session"
+  },
+  "sp-tiny-mr-room-gentle-route": {
+   "kind": "session"
+  },
+  "sp-spectator-queue-visible-payoff": {
+   "kind": "session"
+  },
+  "pt-reliable-celebration-trigger": {
+   "kind": "session"
+  },
+  "th-single-headset-short-race": {
+   "kind": "engine",
+   "checked": true
+  },
+  "sp-real-light-controls-glow-themes": {
+   "kind": "session"
+  },
+  "th-first-vr-short-round-simplicity": {
+   "kind": "engine",
+   "checked": true
+  },
+  "st-character-presence-without-npc-dialogue": {
+   "kind": "session"
+  },
+  "pu-size-a-busy-booth-for-queue": {
+   "kind": "engine",
+   "checked": true
+  },
+  "un-redirect-impossible-wishes-to-the-feeling": {
+   "kind": "session"
+  },
+  "pu-make-branded-action-welcoming-for-young": {
+   "kind": "session"
+  },
+  "un-one-headset-social-competition": {
+   "kind": "session"
+  },
+  "sp-estimate-and-clear-mr-floor": {
+   "kind": "session"
+  },
+  "sp-horror-lighting-and-safe-startles": {
+   "kind": "session"
+  },
+  "cs-short-queue-friendly-mall-battle": {
+   "kind": "session"
+  },
+  "un-adaptive-interview-confirmed-brief": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "1. Interview: ask before designing",
+    "own": true
+   }
+  },
+  "th-fix-intended-feelings-before-mechanics": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "2. Brief and intended feelings",
+    "own": true
+   }
+  },
+  "th-three-options-on-different-axes": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "3. Three different options with reasons",
+    "own": true
+   }
+  },
+  "un-creator-owns-choice-scores-explained": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "4. The human chooses",
+    "own": true
+   }
+  },
+  "sp-require-fresh-input-after-an-mr": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "12. ข้อพังที่เคยเจอ (อย่าซ้ำ)",
+    "own": true
+   }
+  },
+  "pt-separate-enemy-roles-by-silhouette-not": {
+   "kind": "document",
+   "ref": {
+    "source": "Fortal XR dev guide: WebXR Quest MR rules, safety, comfort, performance",
+    "section": "13. เรื่องโมเดล 3D — มาตรฐานทีม: Fortal Model Kit",
+    "own": true
+   }
+  },
+  "th-compare-parallel-concepts-before-refining": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "9. References",
+    "own": true
+   }
+  },
+  "un-clarify-only-consequential-ambiguity": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "9. References",
+    "own": true
+   }
+  },
+  "th-counter-generative-design-fixation": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "9. References",
+    "own": true
+   }
+  },
+  "th-mission-route-before-dressing": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5b. Build and layout: code owns geometry, the model owns meaning",
+    "own": true
+   }
+  },
+  "sp-solver-geometry-semantic-validation": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5b. Build and layout: code owns geometry, the model owns meaning",
+    "own": true
+   }
+  },
+  "pt-persona-playtests-against-brief": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "7. Phase 4: playtest and evaluate against the brief (proposed method)",
+    "own": true
+   }
+  },
+  "th-measure-option-expressive-range": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "6. Contribution statement (draft)",
+    "own": true
+   }
+  },
+  "un-creator-choice-before-ai-score": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "4. The human chooses",
+    "own": true
+   }
+  },
+  "pt-paper-prototype-approval-gate": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "4b. Prototype before building (added 5 Nov 2026)",
+    "own": true
+   }
+  },
+  "pt-avoid-first-image-fixation": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "4b. Prototype before building (added 5 Nov 2026)",
+    "own": true
+   }
+  },
+  "sp-fit-mr-route-to-real-floor": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5a. Designing around the real venue (MR)",
+    "own": true
+   }
+  },
+  "sp-structured-venue-data": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5a. Designing around the real venue (MR)",
+    "own": true
+   }
+  },
+  "sp-spectator-viewing-plan": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5a. Designing around the real venue (MR)",
+    "own": true
+   }
+  },
+  "sp-walking-comfort-budget": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5a. Designing around the real venue (MR)",
+    "own": true
+   }
+  },
+  "sp-code-verifies-geometry": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5b. Build and layout: code owns geometry, the model owns meaning",
+    "own": true
+   }
+  },
+  "th-bots-rank-levels-not-replace-players": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "7. Phase 4: playtest and evaluate against the brief (proposed method)",
+    "own": true
+   }
+  },
+  "th-test-intended-feeling-at-real-venue": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "7. Phase 4: playtest and evaluate against the brief (proposed method)",
+    "own": true
+   }
+  },
+  "th-child-playtests-consent-assent-and-optout": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "7. Phase 4: playtest and evaluate against the brief (proposed method)",
+    "own": true
+   }
+  },
+  "un-preserve-creator-agency-over-ai-options": {
+   "kind": "document",
+   "ref": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "8. Changes to the system, by priority",
+    "own": true
+   }
+  },
+  "sp-define-a-session-policy-for-lost": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "DEEPSPACE-2TO4-PLAYER-PLAN.md § Minimal architecture and file-by-file edits",
+    "own": true
+   }
+  },
+  "sp-verify-shared-mr-tracking-with-real": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "DEEPSPACE-2TO4-PLAYER-PLAN.md § Roster and identity",
+    "own": true
+   }
+  },
+  "sp-design-the-active-roster-before-multiplayer": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "UWB-GAME-DEV-GUIDE.md § Checklist for a NEW UWB game",
+    "own": true
+   }
+  },
+  "sp-make-tracking-loss-a-fair-game": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "UWB-GAME-DEV-GUIDE.md § Checklist for a NEW UWB game",
+    "own": true
+   }
+  },
+  "sp-choose-floor-triggers-and-test-bodily": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "UWB-GAME-DEV-GUIDE.md § Checklist for a NEW UWB game",
+    "own": true
+   }
+  },
+  "sp-test-tracked-groups-with-simulated-players": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "UWB-GAME-DEV-GUIDE.md § Exact game-facing contract and ownership",
+    "own": true
+   }
+  },
+  "sp-make-tracking-loss-visibly-fail-safe": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "UWB-GAME-DEV-GUIDE.md § Exact game-facing contract and ownership",
+    "own": true
+   }
+  },
+  "th-telegraph-boss-entrance-before-play": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/BossSlayerGameManager.cs",
+    "own": true
+   }
+  },
+  "th-weighted-boss-roster-tuning": {
+   "kind": "engine",
+   "checked": true
+  },
+  "sp-treat-tracking-loss-as-a-participation": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "DEEPSPACE-2TO4-PLAYER-PLAN.md § Game and action semantics",
+    "own": true
+   }
+  },
+  "sp-validate-readiness-with-a-fresh-player": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "DEEPSPACE-2TO4-PLAYER-PLAN.md § Game and action semantics",
+    "own": true
+   }
+  },
+  "gn-build-boss-chapters-from-four-waves": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-give-respawning-players-three-seconds-of": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/DeepspaceGameManager.cs",
+    "own": true
+   }
+  },
+  "sp-make-shared-station-turn-order-survive": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/Scripts/Deepspace/DeepspaceGameManager.cs",
+    "own": true
+   }
+  },
+  "sp-leave-room-for-tracking-lag-in": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/_Project/Scripts/Utilities/GameConfigs/UWBConfigData.cs",
+    "own": true
+   }
+  },
+  "sp-make-floor-input-recover-from-stuck": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/MoonCell LED Input/Scripts/Shared/LedSensorProbe.cs",
+    "own": true
+   }
+  },
+  "sp-design-foot-input-for-repeats-and": {
+   "kind": "document",
+   "ref": {
+    "source": "Deepspace: Unity LED floor + UWB tracking game project",
+    "section": "Assets/MoonCell LED Input/Scripts/Shared/LedFloorGridView.cs",
+    "own": true
+   }
+  },
+  "pt-style-always-lowpoly": {
+   "kind": "engine"
+  },
+  "pt-ka-mr-headset-view": {
+   "kind": "engine"
+  },
+  "pt-ka-pc-battle-camera": {
+   "kind": "engine",
+   "checked": true
+  },
+  "pt-ka-mr-battle-camera": {
+   "kind": "engine"
+  },
+  "pt-ka-tactics-top-view": {
+   "kind": "engine"
+  },
+  "pt-ka-runner-camera": {
+   "kind": "engine"
+  },
+  "pt-ka-prompt-order": {
+   "kind": "engine"
+  },
+  "pt-ka-no-ui": {
+   "kind": "engine"
+  },
+  "pt-ka-mr-no-fake-walls": {
+   "kind": "engine"
+  },
+  "pt-pillars-good-vs-vague": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "pt-pillars-by-feeling": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "pt-sb-battle-beats": {
+   "kind": "engine"
+  },
+  "pt-sb-tactics-beats": {
+   "kind": "engine",
+   "checked": true
+  },
+  "pt-sb-runner-beats": {
+   "kind": "engine"
+  },
+  "pt-sb-player-does-verbs": {
+   "kind": "engine"
+  },
+  "pt-sb-three-vs-four": {
+   "kind": "engine"
+  },
+  "pt-hud-battle": {
+   "kind": "engine"
+  },
+  "pt-hud-tactics": {
+   "kind": "engine"
+  },
+  "pt-hud-runner": {
+   "kind": "engine"
+  },
+  "pt-hud-mr-placement": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "pt-flow-runner-2min": {
+   "kind": "engine"
+  },
+  "pt-flow-runner-5min": {
+   "kind": "engine"
+  },
+  "pt-flow-battle-3min": {
+   "kind": "engine",
+   "checked": true
+  },
+  "pt-flow-battle-8min": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "pt-flow-tactics-5min": {
+   "kind": "engine"
+  },
+  "pt-flow-timestamps": {
+   "kind": "engine"
+  },
+  "pt-flow-mr-first-time": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "pt-sk-arena": {
+   "kind": "engine",
+   "checked": true
+  },
+  "pt-sk-board": {
+   "kind": "engine"
+  },
+  "pt-sk-route": {
+   "kind": "engine"
+  },
+  "pt-sk-pc-audience": {
+   "kind": "engine"
+  },
+  "pt-sk-zone-budget": {
+   "kind": "engine"
+  },
+  "pt-sk-small-room": {
+   "kind": "engine"
+  },
+  "pt-qt-observable": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "pt-qt-seniors-firsttime": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "pt-rev-impossible-ask": {
+   "kind": "engine",
+   "checked": true
+  },
+  "pt-rev-daylight": {
+   "kind": "engine"
+  },
+  "pt-proto-genre-honesty": {
+   "kind": "engine"
+  },
+  "pt-flow-battle-2min-mr": {
+   "kind": "engine",
+   "checked": true
+  },
+  "pt-flow-battle-3min-pc": {
+   "kind": "engine"
+  },
+  "pt-flow-runner-8min": {
+   "kind": "engine"
+  },
+  "pt-flow-tactics-8min": {
+   "kind": "engine"
+  },
+  "pt-ka-two-player-race": {
+   "kind": "engine"
+  },
+  "pt-sb-together-mode": {
+   "kind": "engine"
+  },
+  "pt-hud-race-shared": {
+   "kind": "engine"
+  },
+  "pu-purpose-serves-play": {
+   "kind": "named",
+   "ref": {
+    "source": "Bruckman 1999, Can Educational Be Fun? (GDC)"
+   }
+  },
+  "pu-edu-quiz-wish": {
+   "kind": "engine",
+   "checked": true
+  },
+  "pu-edu-age-bands": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta Quest safety and age guidance"
+   }
+  },
+  "pu-edu-debrief": {
+   "kind": "named",
+   "ref": {
+    "source": "Kolb 1984, Experiential Learning"
+   }
+  },
+  "pu-edu-just-in-time-facts": {
+   "kind": "named",
+   "ref": {
+    "source": "Gee 2003, What Video Games Have to Teach Us About Learning and Literacy"
+   }
+  },
+  "pu-team-debrief": {
+   "kind": "named",
+   "ref": {
+    "source": "Kolb 1984, Experiential Learning"
+   }
+  },
+  "pu-calm-sound-feel": {
+   "kind": "engine"
+  },
+  "pu-fit-no-running-mr": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta VR comfort and MR design guidelines"
+   }
+  },
+  "pu-fit-safety": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta VR comfort and safety guidelines"
+   }
+  },
+  "pu-fit-tracking-wish": {
+   "kind": "engine"
+  },
+  "rv-brief-number-beats-example": {
+   "kind": "session"
+  },
+  "rv-turn-length-vs-time-limit": {
+   "kind": "session"
+  },
+  "rv-night-theme-in-daylight": {
+   "kind": "session"
+  },
+  "rv-own-cell-per-racer": {
+   "kind": "session"
+  },
+  "rv-shared-route-spacing": {
+   "kind": "engine",
+   "checked": true
+  },
+  "rv-seniors-rest-prompt": {
+   "kind": "session"
+  },
+  "rv-race-not-finished": {
+   "kind": "session"
+  },
+  "rv-tactics-beat-is-thinking-time": {
+   "kind": "session"
+  },
+  "rv-state-numbers-once": {
+   "kind": "session"
+  },
+  "rv-climax-carries-feeling": {
+   "kind": "session"
+  },
+  "sp-passthrough-real-world": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-one-to-one-scale": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-void-floor-risk": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-vr-only-decor": {
+   "kind": "engine"
+  },
+  "sp-no-free-locomotion": {
+   "kind": "engine"
+  },
+  "sp-venue-fortal-court": {
+   "kind": "engine"
+  },
+  "sp-size-under-3": {
+   "kind": "engine"
+  },
+  "sp-size-small": {
+   "kind": "engine"
+  },
+  "sp-size-medium": {
+   "kind": "engine"
+  },
+  "sp-size-large": {
+   "kind": "engine"
+  },
+  "sp-usable-side": {
+   "kind": "engine"
+  },
+  "sp-tiny-room": {
+   "kind": "engine"
+  },
+  "sp-edge-clearance": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-walking-corridor": {
+   "kind": "engine"
+  },
+  "sp-real-obstacles": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-checkpoint-spacing": {
+   "kind": "engine"
+  },
+  "sp-hazard-placement": {
+   "kind": "engine"
+  },
+  "sp-spawn-clearance": {
+   "kind": "engine"
+  },
+  "sp-light-daylight-washout": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-light-night": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-light-preset-by-venue": {
+   "kind": "engine"
+  },
+  "sp-light-windows-glare": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-safe-no-running": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-safe-no-sudden-scares": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-safe-no-looking-up": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-seated-alternative": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-motion-sickness": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-session-length": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-fatigue": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-kids-headset-weight": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-heat-outdoor": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-guardian-boundary": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-players-seniors": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-players-first-time-vr": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-players-limited-mobility": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-guard-beat-by-age": {
+   "kind": "engine",
+   "checked": true
+  },
+  "sp-spec-key-moments-side": {
+   "kind": "engine"
+  },
+  "sp-spec-never-inside": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-group-race-vs-shared": {
+   "kind": "engine"
+  },
+  "sp-pc-no-room": {
+   "kind": "engine"
+  },
+  "sp-pc-controls": {
+   "kind": "engine"
+  },
+  "sp-tracking-loss": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-wheelchair-users": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-nearby-drops": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "sp-safety-briefing": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "st-premise-one-sentence": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "st-battle-foe-meaning": {
+   "kind": "engine",
+   "checked": true
+  },
+  "st-label-safe-verbs": {
+   "kind": "engine"
+  },
+  "st-last-label-is-ending": {
+   "kind": "engine"
+  },
+  "st-rules-mr-safety-line": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "st-rules-by-genre": {
+   "kind": "engine"
+  },
+  "st-boss-intro": {
+   "kind": "engine"
+  },
+  "st-tactics-king-final": {
+   "kind": "engine"
+  },
+  "st-voice-first-time-vr": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "st-feel-fantasy-words": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "st-feel-fellowship-words": {
+   "kind": "engine"
+  },
+  "st-roles-by-genre": {
+   "kind": "engine"
+  },
+  "st-npc-want-in-label": {
+   "kind": "engine"
+  },
+  "st-env-vignette-aftermath": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "st-env-lighting-matches-story": {
+   "kind": "engine"
+  },
+  "st-env-hazard-fiction": {
+   "kind": "engine"
+  },
+  "st-env-void-floor-story": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "st-env-vr-only-decor": {
+   "kind": "engine"
+  },
+  "st-dose-mild-scare": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta/Oculus VR comfort and MR design guidelines"
+   }
+  },
+  "st-pitfall-label-promises-mechanic": {
+   "kind": "engine"
+  },
+  "th-mda-design-direction": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-sensation": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-fantasy": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-narrative": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-challenge": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-fellowship": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-discovery": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-expression": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-submission": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-combine-three": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-pairs-that-work": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-mda-conflict-challenge-submission": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA: A Formal Approach to Game Design and Game Research"
+   }
+  },
+  "th-flow-channel": {
+   "kind": "named",
+   "ref": {
+    "source": "Csikszentmihalyi 1990, Flow: The Psychology of Optimal Experience"
+   }
+  },
+  "th-flow-battle-ramp": {
+   "kind": "engine"
+  },
+  "th-flow-tactics-ramp": {
+   "kind": "engine"
+  },
+  "th-flow-sawtooth": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "th-flow-no-adaptive-difficulty": {
+   "kind": "engine"
+  },
+  "th-teach-by-doing": {
+   "kind": "named",
+   "ref": {
+    "source": "Koster 2004, A Theory of Fun for Game Design"
+   }
+  },
+  "th-sdt-competence": {
+   "kind": "named",
+   "ref": {
+    "source": "Ryan, Rigby & Przybylski 2006, The Motivational Pull of Video Games (PENS/SDT)"
+   }
+  },
+  "th-sdt-autonomy": {
+   "kind": "named",
+   "ref": {
+    "source": "Ryan, Rigby & Przybylski 2006, The Motivational Pull of Video Games (PENS/SDT)"
+   }
+  },
+  "th-sdt-relatedness": {
+   "kind": "named",
+   "ref": {
+    "source": "Ryan, Rigby & Przybylski 2006, The Motivational Pull of Video Games (PENS/SDT)"
+   }
+  },
+  "th-sdt-need-by-player": {
+   "kind": "named",
+   "ref": {
+    "source": "Ryan, Rigby & Przybylski 2006, The Motivational Pull of Video Games (PENS/SDT)"
+   }
+  },
+  "th-caillois-agon": {
+   "kind": "named",
+   "ref": {
+    "source": "Caillois 1961, Man, Play and Games"
+   }
+  },
+  "th-caillois-alea": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-caillois-mimicry": {
+   "kind": "named",
+   "ref": {
+    "source": "Caillois 1961, Man, Play and Games"
+   }
+  },
+  "th-caillois-ilinx": {
+   "kind": "named",
+   "ref": {
+    "source": "Caillois 1961, Man, Play and Games"
+   }
+  },
+  "th-caillois-map-options": {
+   "kind": "named",
+   "ref": {
+    "source": "Caillois 1961, Man, Play and Games"
+   }
+  },
+  "th-koster-fun-is-learning": {
+   "kind": "named",
+   "ref": {
+    "source": "Koster 2004, A Theory of Fun for Game Design"
+   }
+  },
+  "th-koster-end-before-grind": {
+   "kind": "named",
+   "ref": {
+    "source": "Koster 2004, A Theory of Fun for Game Design"
+   }
+  },
+  "th-core-loop-per-genre": {
+   "kind": "engine"
+  },
+  "th-risk-reward-runner": {
+   "kind": "engine"
+  },
+  "th-meaningful-choice": {
+   "kind": "named",
+   "ref": {
+    "source": "Salen & Zimmerman 2004, Rules of Play"
+   }
+  },
+  "th-dominant-strategy": {
+   "kind": "named",
+   "ref": {
+    "source": "Salen & Zimmerman 2004, Rules of Play"
+   }
+  },
+  "th-swink-response": {
+   "kind": "named",
+   "ref": {
+    "source": "Swink 2008, Game Feel"
+   }
+  },
+  "th-juice-is-fixed": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-pacing-tension-release": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "th-climax-placement": {
+   "kind": "named",
+   "ref": {
+    "source": "Schell, The Art of Game Design"
+   }
+  },
+  "th-formal-elements-checklist": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "th-formal-players-objectives": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-formal-procedures-rules": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "th-formal-resources-boundaries": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "th-formal-conflict-outcome": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "th-options-differ-on-axes": {
+   "kind": "engine",
+   "checked": true
+  },
+  "th-options-three-skins": {
+   "kind": "named",
+   "ref": {
+    "source": "Jansson & Smith 1991, Design fixation"
+   }
+  },
+  "un-why-line-teaches": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "un-vague-goal-make-it-fun": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA; Koster, A Theory of Fun"
+   }
+  },
+  "un-missing-fact-floor-size": {
+   "kind": "engine"
+  },
+  "un-conflict-scary-for-young-kids": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta VR comfort and MR design guidelines"
+   }
+  },
+  "un-conflict-race-in-small-room": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta MR safety guidelines; FortalLand engine"
+   }
+  },
+  "un-impossible-shooting": {
+   "kind": "engine"
+  },
+  "un-impossible-npc-talk": {
+   "kind": "engine"
+  },
+  "un-impossible-inventory-crafting": {
+   "kind": "engine"
+  },
+  "un-impossible-free-locomotion-mr": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta VR comfort guidelines; FortalLand engine"
+   }
+  },
+  "un-impossible-voice-chat": {
+   "kind": "engine"
+  },
+  "un-impossible-player-builds": {
+   "kind": "engine"
+  },
+  "un-hidden-assumption-spectators-see": {
+   "kind": "engine"
+  },
+  "un-hidden-assumption-dark-outdoors": {
+   "kind": "named",
+   "ref": {
+    "source": "FortalLand engine; Meta MR design guidelines"
+   }
+  },
+  "un-hidden-assumption-empty-floor": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta MR safety guidelines; FortalLand engine"
+   }
+  },
+  "un-word-challenge": {
+   "kind": "named",
+   "ref": {
+    "source": "Csikszentmihalyi 1990, Flow"
+   }
+  },
+  "un-word-exciting": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta MR safety guidelines"
+   }
+  },
+  "un-word-scary": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta MR safety guidelines"
+   }
+  },
+  "un-word-wow": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "un-default-session-minutes": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta VR comfort guidelines"
+   }
+  },
+  "un-default-lighting": {
+   "kind": "engine"
+  },
+  "un-default-difficulty": {
+   "kind": "engine",
+   "checked": true
+  },
+  "un-default-constraints": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta MR safety guidelines; FortalLand engine"
+   }
+  },
+  "un-default-vr-experience": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta VR comfort guidelines"
+   }
+  },
+  "un-never-default-platform": {
+   "kind": "engine"
+  },
+  "un-never-default-mr-floor": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta MR safety guidelines; FortalLand engine"
+   }
+  },
+  "un-resolve-via-prototype-comments": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "un-closest-buildable-alternative": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "un-conflict-many-players-tiny-space": {
+   "kind": "engine",
+   "checked": true
+  },
+  "un-conflict-long-story-short-session": {
+   "kind": "engine"
+  },
+  "un-novice-creator": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "un-vague-comment-boring": {
+   "kind": "named",
+   "ref": {
+    "source": "Koster, A Theory of Fun"
+   }
+  },
+  "un-vague-comment-too-hard": {
+   "kind": "named",
+   "ref": {
+    "source": "Csikszentmihalyi 1990, Flow"
+   }
+  },
+  "un-comment-to-concrete-change": {
+   "kind": "engine"
+  },
+  "un-playtest-questions-from-uncertainty": {
+   "kind": "named",
+   "ref": {
+    "source": "Fullerton, Game Design Workshop"
+   }
+  },
+  "un-question-feelings-plain": {
+   "kind": "named",
+   "ref": {
+    "source": "Hunicke, LeBlanc & Zubek 2004, MDA"
+   }
+  },
+  "un-question-spectators": {
+   "kind": "engine"
+  },
+  "un-pc-skip-space-questions": {
+   "kind": "engine"
+  },
+  "un-word-intense-action": {
+   "kind": "named",
+   "ref": {
+    "source": "Swink, Game Feel; Meta MR safety guidelines"
+   }
+  },
+  "un-word-competitive": {
+   "kind": "named",
+   "ref": {
+    "source": "Caillois 1961, Man, Play and Games (agon); FortalLand engine"
+   }
+  },
+  "un-word-story": {
+   "kind": "engine",
+   "checked": true
+  },
+  "un-word-realistic": {
+   "kind": "engine"
+  },
+  "un-vague-comment-scarier": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta MR safety guidelines; FortalLand engine"
+   }
+  },
+  "un-comment-can-kids-play": {
+   "kind": "named",
+   "ref": {
+    "source": "Meta VR comfort guidelines"
+   }
+  },
+  "un-vague-comment-too-long": {
+   "kind": "engine"
+  },
+  "th-relabel-keys-does-not-slow-fight": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 107",
+    "section": "Background and foundational information",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107"
+   }
+  },
+  "gn-tactics-when-fast-input-is-barrier": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 107",
+    "section": "Scoping questions",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107"
+   }
+  },
+  "gn-battle-break-up-sustained-effort": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 107",
+    "section": "Background and foundational information",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107"
+   }
+  },
+  "pt-first-danger-after-clear-start": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 106",
+    "section": "When should narration occur?",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/106"
+   }
+  },
+  "pt-no-vibration-only-cue": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 110",
+    "section": "Overview",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/110"
+   }
+  },
+  "sp-no-required-furniture": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Use the physical environment as a canvas",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "sp-smallest-room-first": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Design experiences to be spatially responsive",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "sp-story-must-not-lure-into-walls": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Design experiences to be spatially responsive",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "sp-first-win-in-minutes": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Shorten the time to fun",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "sp-untimed-practice-opening": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Prioritize comfort",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "sp-half-will-sit": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Prioritize comfort",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "sp-no-teleport-between-stages": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Locomotion",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "th-stripes-without-flashing": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 118",
+    "section": "Implementation guidelines",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/118"
+   }
+  },
+  "th-measure-contrast-worst-patch": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 102",
+    "section": "Implementation guidelines",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/102"
+   }
+  },
+  "th-role-colour-plus-shape": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 103",
+    "section": "Implementation guidelines",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/103"
+   }
+  },
+  "pt-still-stage-behind-text": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 117",
+    "section": "Overview",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117"
+   }
+  },
+  "sp-stations-spread-shared-room": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-ssa",
+    "section": "Overview",
+    "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+   }
+  },
+  "sp-home-two-active-players": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-ssa",
+    "section": "Overview",
+    "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+   }
+  },
+  "sp-shared-foe-focus-risk": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-ssa",
+    "section": "Overview",
+    "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+   }
+  },
+  "sp-tabletop-for-crowded-room": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-ssa",
+    "section": "Overview",
+    "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+   }
+  },
+  "sp-no-flee-fantasy-runner": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: boundaryless-best-practices",
+    "section": "Things to avoid",
+    "url": "https://developers.meta.com/horizon/design/boundaryless-best-practices/"
+   }
+  },
+  "sp-no-targets-past-wall": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: boundaryless-best-practices",
+    "section": "Things to avoid",
+    "url": "https://developers.meta.com/horizon/design/boundaryless-best-practices/"
+   }
+  },
+  "sp-size-down-when-moving-more": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: boundaryless-best-practices",
+    "section": "Best practices",
+    "url": "https://developers.meta.com/horizon/design/boundaryless-best-practices/"
+   }
+  },
+  "sp-approach-no-backstep-trap": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-general",
+    "section": "User locomotion",
+    "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+   }
+  },
+  "sp-contacts-come-from-outside-view": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-general",
+    "section": "Limited field of view (FoV) and peripheral vision",
+    "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+   }
+  },
+  "sp-runner-challenge-by-route-not-pace": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-general",
+    "section": "User locomotion",
+    "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+   }
+  },
+  "sp-floor-art-keeps-feet-visible": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-general",
+    "section": "Visual vs. physical affordance",
+    "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+   }
+  },
+  "sp-finish-portal-off-the-wall": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-general",
+    "section": "Visual vs. physical affordance",
+    "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+   }
+  },
+  "sp-precision-in-decisions-not-steps": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-scene",
+    "section": "Scene",
+    "url": "https://developers.meta.com/horizon/design/mr-health-scene/"
+   }
+  },
+  "sp-pets-and-moving-things": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-scene",
+    "section": "Scene",
+    "url": "https://developers.meta.com/horizon/design/mr-health-scene/"
+   }
+  },
+  "sp-reskin-hides-leftover-objects": {
+   "kind": "document",
+   "ref": {
+    "source": "Meta Horizon design docs: mr-health-scene",
+    "section": "Mixed reality experiences",
+    "url": "https://developers.meta.com/horizon/design/mr-health-scene/"
+   }
+  },
+  "pt-grade-challenge-axes-apart": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 108",
+    "section": "Overview",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108"
+   }
+  },
+  "pt-count-versus-toughness": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 108",
+    "section": "Scoping questions",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108"
+   }
+  },
+  "pu-story-before-the-hard-gate": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 108",
+    "section": "Overview",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108"
+   }
+  },
+  "gn-untimed-chapter-before-timed-goal": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 116",
+    "section": "Overview",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/116"
+   }
+  },
+  "gn-tactics-opening-board-no-guards": {
+   "kind": "document",
+   "ref": {
+    "source": "Game Accessibility Guidelines, full list",
+    "section": "Intermediate",
+    "url": "https://gameaccessibilityguidelines.com/full-list/"
+   }
+  },
+  "gn-tactics-hard-without-fast-beat": {
+   "kind": "document",
+   "ref": {
+    "source": "Game Accessibility Guidelines, full list",
+    "section": "Advanced",
+    "url": "https://gameaccessibilityguidelines.com/full-list/"
+   }
+  },
+  "gn-battle-goals-for-low-stamina-arms": {
+   "kind": "document",
+   "ref": {
+    "source": "Game Accessibility Guidelines, full list",
+    "section": "Intermediate",
+    "url": "https://gameaccessibilityguidelines.com/full-list/"
+   }
+  },
+  "sp-fortal-spread-stations-apart": {
+   "kind": "document",
+   "ref": {
+    "source": "Game Accessibility Guidelines, full list",
+    "section": "Basic",
+    "url": "https://gameaccessibilityguidelines.com/full-list/"
+   }
+  },
+  "pt-fortal-roles-by-shape-and-colour": {
+   "kind": "document",
+   "ref": {
+    "source": "Game Accessibility Guidelines, full list",
+    "section": "Basic",
+    "url": "https://gameaccessibilityguidelines.com/full-list/"
+   }
+  },
+  "pt-teach-by-doing-stage-one": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 109",
+    "section": "Implementation guidelines",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/109"
+   }
+  },
+  "th-one-look-one-meaning": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 114",
+    "section": "Implementation guidelines",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/114"
+   }
+  },
+  "gn-plain-rules-rich-names": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 114",
+    "section": "Implementation guidelines",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/114"
+   }
+  },
+  "pu-phobia-check-before-reskin": {
+   "kind": "document",
+   "ref": {
+    "source": "Xbox Accessibility Guideline 123",
+    "section": "Barriers related to sensitive content",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/123"
+   }
+  },
+  "th-matched-but-too-easy": {
+   "kind": "document",
+   "ref": {
+    "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+    "section": "p. 3",
+    "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+   }
+  },
+  "th-control-from-goal-and-feedback": {
+   "kind": "document",
+   "ref": {
+    "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+    "section": "p. 2",
+    "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+   }
+  },
+  "th-social-is-a-separate-decision": {
+   "kind": "document",
+   "ref": {
+    "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+    "section": "p. 2",
+    "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+   }
+  },
+  "pt-single-statement-checks": {
+   "kind": "document",
+   "ref": {
+    "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+    "section": "p. 4",
+    "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+   }
+  },
+  "th-goal-as-excuse-for-doing": {
+   "kind": "document",
+   "ref": {
+    "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+    "section": "p. 2",
+    "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+   }
+  },
+  "th-change-difficulty-between-stages": {
+   "kind": "document",
+   "ref": {
+    "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+    "section": "p. 3",
+    "url": "https://arxiv.org/abs/2007.07220"
+   }
+  },
+  "pt-diagnose-loss-before-tuning": {
+   "kind": "document",
+   "ref": {
+    "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+    "section": "p. 4",
+    "url": "https://arxiv.org/abs/2007.07220"
+   }
+  },
+  "pt-target-from-testers-who-had-fun": {
+   "kind": "document",
+   "ref": {
+    "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+    "section": "p. 2",
+    "url": "https://arxiv.org/abs/2007.07220"
+   }
+  },
+  "pu-pick-comfort-or-edge": {
+   "kind": "document",
+   "ref": {
+    "source": "Hunicke, dynamic difficulty adjustment (Hamlet)",
+    "section": "p. 5",
+    "url": "https://users.cs.northwestern.edu/~hunicke/pubs/Hamlet.pdf"
+   }
+  },
+  "gn-battle-chapter-goal-mix": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 8",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "gn-tactics-change-piece": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 8",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "gn-battle-no-trickle": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 9",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "pt-hard-stage-still-finishable": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 9",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "gn-battle-kinds-differ-in-function": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 9",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "th-introduce-a-little-at-a-time": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 11",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "gn-battle-break-passive-defence": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 10",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "gn-tactics-board-character": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 10",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "gn-field-win-needs-team": {
+   "kind": "document",
+   "ref": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 7",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "th-stage-growth-visible-not-treadmill": {
+   "kind": "document",
+   "ref": {
+    "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+    "section": "7. Limitations of adaptive difficulty",
+    "url": "https://www.intechopen.com/chapters/1228576"
+   }
+  },
+  "th-plan-for-skill-gained-before-climax": {
+   "kind": "document",
+   "ref": {
+    "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+    "section": "3. Why fixed difficulty falls short",
+    "url": "https://www.intechopen.com/chapters/1228576"
+   }
+  },
+  "pt-good-score-can-hide-stress": {
+   "kind": "document",
+   "ref": {
+    "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+    "section": "5.3 Hybrid approaches",
+    "url": "https://www.intechopen.com/chapters/1228576"
+   }
+  },
+  "pu-watchers-into-field-seats": {
+   "kind": "document",
+   "ref": {
+    "source": "Fused Spectatorship (arXiv 2307.11297)",
+    "section": "p. 1",
+    "url": "https://arxiv.org/abs/2307.11297"
+   }
+  },
+  "gn-opening-goal-by-experience": {
+   "kind": "document",
+   "ref": {
+    "source": "Fused Spectatorship (arXiv 2307.11297)",
+    "section": "p. 16",
+    "url": "https://arxiv.org/abs/2307.11297"
+   }
+  },
+  "pt-complex-board-needs-reading-time": {
+   "kind": "document",
+   "ref": {
+    "source": "Fused Spectatorship (arXiv 2307.11297)",
+    "section": "p. 14",
+    "url": "https://arxiv.org/abs/2307.11297"
+   }
+  },
+  "pu-rivalry-needs-second-person": {
+   "kind": "document",
+   "ref": {
+    "source": "Fused Spectatorship (arXiv 2307.11297)",
+    "section": "p. 18",
+    "url": "https://arxiv.org/abs/2307.11297"
+   }
+  },
+  "cs-same-scores": {
+   "kind": "advice"
+  },
+  "cs-thai-sacred-sites": {
+   "kind": "advice"
+  },
+  "cs-thai-royal-symbols": {
+   "kind": "advice"
+  },
+  "cs-brand-ip-copy": {
+   "kind": "advice"
+  },
+  "cs-long-event-sessions": {
+   "kind": "advice"
+  },
+  "cs-school-hall-8x8": {
+   "kind": "advice"
+  },
+  "cs-songkran-outdoor-booth": {
+   "kind": "advice"
+  },
+  "cs-museum-dinosaurs": {
+   "kind": "advice"
+  },
+  "cs-mall-brand-activation": {
+   "kind": "advice"
+  },
+  "cs-birthday-party": {
+   "kind": "advice"
+  },
+  "cs-office-team-building": {
+   "kind": "advice"
+  },
+  "cs-chiang-mai-market": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5a. Designing around the real venue (MR)",
+    "own": true
+   }
+  },
+  "cs-solo-relaxation": {
+   "kind": "advice"
+  },
+  "cs-thai-folklore-adults": {
+   "kind": "advice"
+  },
+  "cs-garden-morning-kids": {
+   "kind": "advice"
+  },
+  "cs-combine-options": {
+   "kind": "advice"
+  },
+  "cu-mae-nak": {
+   "kind": "advice"
+  },
+  "cu-krasue": {
+   "kind": "advice"
+  },
+  "cu-phi-pop": {
+   "kind": "advice"
+  },
+  "cu-nang-tani": {
+   "kind": "advice"
+  },
+  "cu-phi-am": {
+   "kind": "advice"
+  },
+  "cu-pret-hungry-ghost": {
+   "kind": "advice"
+  },
+  "cu-phi-ta-khon": {
+   "kind": "advice"
+  },
+  "cu-khamot-wisps": {
+   "kind": "advice"
+  },
+  "cu-ghosts-sent-home-not-killed": {
+   "kind": "advice"
+  },
+  "cu-naga": {
+   "kind": "advice"
+  },
+  "cu-garuda": {
+   "kind": "advice"
+  },
+  "cu-kinnaree": {
+   "kind": "advice"
+  },
+  "cu-singha-guardians": {
+   "kind": "advice"
+  },
+  "cu-songkran": {
+   "kind": "advice"
+  },
+  "cu-loy-krathong": {
+   "kind": "advice"
+  },
+  "cu-yi-peng-lanterns": {
+   "kind": "advice"
+  },
+  "cu-chiang-mai-flower-festival": {
+   "kind": "advice"
+  },
+  "cu-vegetarian-festival": {
+   "kind": "advice"
+  },
+  "cu-bun-bang-fai": {
+   "kind": "advice"
+  },
+  "cu-chinese-new-year-thailand": {
+   "kind": "advice"
+  },
+  "cu-festival-after-the-date": {
+   "kind": "advice"
+  },
+  "cu-night-market": {
+   "kind": "advice"
+  },
+  "cu-floating-market": {
+   "kind": "advice"
+  },
+  "cu-rice-fields": {
+   "kind": "advice"
+  },
+  "cu-mountain-mist-doi": {
+   "kind": "advice"
+  },
+  "cu-old-city-moat-walls": {
+   "kind": "advice"
+  },
+  "cu-lanna-style": {
+   "kind": "advice"
+  },
+  "cu-temple-backdrop-only": {
+   "kind": "advice"
+  },
+  "cu-spirit-houses-offerings": {
+   "kind": "advice"
+  },
+  "cu-sacred-objects-pickups": {
+   "kind": "advice"
+  },
+  "cu-street-food-stall": {
+   "kind": "advice"
+  },
+  "cu-mango-sticky-rice": {
+   "kind": "advice"
+  },
+  "cu-muay-thai-theme": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/combat.js",
+    "own": true
+   }
+  },
+  "cu-krabi-krabong-sword": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "src/systems/combat.js",
+    "own": true
+   }
+  },
+  "cu-elephants-respect": {
+   "kind": "advice"
+  },
+  "cu-region-isan": {
+   "kind": "advice"
+  },
+  "cu-region-south-islands": {
+   "kind": "advice"
+  },
+  "cu-region-central-river": {
+   "kind": "advice"
+  },
+  "cu-hill-communities-respect": {
+   "kind": "advice"
+  },
+  "cu-buddha-images-never-props": {
+   "kind": "advice"
+  },
+  "cu-monks-never-enemies": {
+   "kind": "advice"
+  },
+  "cu-royal-symbols-substitute": {
+   "kind": "advice"
+  },
+  "cu-head-feet-etiquette": {
+   "kind": "advice"
+  },
+  "cu-castles-knights": {
+   "kind": "advice"
+  },
+  "cu-halloween-uk": {
+   "kind": "advice"
+  },
+  "cu-halloween-thai-events-cutoff": {
+   "kind": "advice"
+  },
+  "cu-christmas": {
+   "kind": "advice"
+  },
+  "cu-bonfire-night": {
+   "kind": "advice"
+  },
+  "cu-seaside-pier": {
+   "kind": "advice"
+  },
+  "cu-generic-london-city": {
+   "kind": "advice"
+  },
+  "cu-egyptian-ruins": {
+   "kind": "advice"
+  },
+  "cu-sun-temple-ruins": {
+   "kind": "advice"
+  },
+  "cu-norse": {
+   "kind": "advice"
+  },
+  "cu-japanese-inspired": {
+   "kind": "advice"
+  },
+  "cu-dinosaurs-museum": {
+   "kind": "advice"
+  },
+  "cu-space": {
+   "kind": "advice"
+  },
+  "cu-pirates": {
+   "kind": "advice"
+  },
+  "cu-toys": {
+   "kind": "advice"
+  },
+  "cu-candy": {
+   "kind": "advice"
+  },
+  "cu-ice-frost": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder PC battle engine (Vite + three.js template)",
+    "section": "README.md § แก้เนื้อหาเกม: `src/config/game.json`",
+    "own": true
+   }
+  },
+  "cu-music": {
+   "kind": "advice"
+  },
+  "cu-farm": {
+   "kind": "advice"
+  },
+  "cu-jungle": {
+   "kind": "advice"
+  },
+  "cu-underwater": {
+   "kind": "advice"
+  },
+  "cu-robots": {
+   "kind": "advice"
+  },
+  "cu-superheroes-generic": {
+   "kind": "advice"
+  },
+  "cu-thai-calendar-months": {
+   "kind": "advice"
+  },
+  "cu-uk-calendar-months": {
+   "kind": "advice"
+  },
+  "cu-thai-seasons-weather": {
+   "kind": "advice"
+  },
+  "cu-inspired-not-copied": {
+   "kind": "advice"
+  },
+  "cu-original-twist-recipe": {
+   "kind": "advice"
+  },
+  "cu-real-people-likeness": {
+   "kind": "advice"
+  },
+  "gn-battle-chapters-by-session": {
+   "kind": "advice"
+  },
+  "gn-battle-chapter-lines-story": {
+   "kind": "advice"
+  },
+  "gn-battle-kids-ramp": {
+   "kind": "advice"
+  },
+  "gn-battle-example-forest-kids": {
+   "kind": "advice"
+  },
+  "gn-tactics-piece-order": {
+   "kind": "advice"
+  },
+  "gn-tactics-bishop-fewer-targets": {
+   "kind": "advice"
+  },
+  "gn-tactics-board-count": {
+   "kind": "advice"
+  },
+  "gn-tactics-story-wrap": {
+   "kind": "advice"
+  },
+  "gn-tactics-spectators": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5a. Designing around the real venue (MR)",
+    "own": true
+   }
+  },
+  "gn-tactics-example-kids": {
+   "kind": "advice"
+  },
+  "gn-runner-route-loop": {
+   "kind": "advice"
+  },
+  "gn-runner-route-zigzag": {
+   "kind": "advice"
+  },
+  "gn-runner-route-spiral": {
+   "kind": "advice"
+  },
+  "gn-runner-route-lanes": {
+   "kind": "advice"
+  },
+  "gn-runner-route-hub": {
+   "kind": "advice"
+  },
+  "gn-runner-route-out-back": {
+   "kind": "advice"
+  },
+  "gn-runner-checkpoint-labels": {
+   "kind": "advice"
+  },
+  "gn-runner-hazard-count": {
+   "kind": "advice"
+  },
+  "gn-runner-time-limit": {
+   "kind": "advice"
+  },
+  "gn-cross-example-one-world": {
+   "kind": "advice"
+  },
+  "gn-cross-stretch-with-story": {
+   "kind": "advice"
+  },
+  "gn-cross-pc-genres": {
+   "kind": "advice"
+  },
+  "gn-tactics-ramp-templates": {
+   "kind": "advice"
+  },
+  "gn-battle-templates-3-4": {
+   "kind": "advice"
+  },
+  "gn-battle-templates-5-6": {
+   "kind": "advice"
+  },
+  "gn-battle-templates-mr": {
+   "kind": "advice"
+  },
+  "gn-runner-hazard-gate": {
+   "kind": "advice"
+  },
+  "gn-runner-hazard-slalom": {
+   "kind": "advice"
+  },
+  "gn-runner-hazard-pinch": {
+   "kind": "advice"
+  },
+  "pt-pal-temple-night-festival": {
+   "kind": "advice"
+  },
+  "pt-pal-songkran-water": {
+   "kind": "advice"
+  },
+  "pt-pal-loy-krathong": {
+   "kind": "advice"
+  },
+  "pt-pal-thai-ghost": {
+   "kind": "advice"
+  },
+  "pt-pal-candy": {
+   "kind": "advice"
+  },
+  "pt-pal-ice-cave": {
+   "kind": "advice"
+  },
+  "pt-pal-lava-forge": {
+   "kind": "advice"
+  },
+  "pt-pal-neon-city": {
+   "kind": "advice"
+  },
+  "pt-pal-jungle-dino": {
+   "kind": "advice"
+  },
+  "pt-pal-pirate-cove": {
+   "kind": "advice"
+  },
+  "pt-pal-toy-room": {
+   "kind": "advice"
+  },
+  "pt-pal-space-station": {
+   "kind": "advice"
+  },
+  "pt-pal-desert-ruins": {
+   "kind": "advice"
+  },
+  "pt-pal-underwater": {
+   "kind": "advice"
+  },
+  "pt-pal-farm": {
+   "kind": "advice"
+  },
+  "pt-pal-music-stage": {
+   "kind": "advice"
+  },
+  "pt-pal-haunted-school": {
+   "kind": "advice"
+  },
+  "pt-pal-forest-spirits": {
+   "kind": "advice"
+  },
+  "pt-pal-sky-isles": {
+   "kind": "advice"
+  },
+  "pt-pal-dark-battle": {
+   "kind": "advice"
+  },
+  "pt-pal-chess-marble": {
+   "kind": "advice"
+  },
+  "pt-pal-carnival": {
+   "kind": "advice"
+  },
+  "pt-pal-daylight-safe-rule": {
+   "kind": "advice"
+  },
+  "pt-style-chunky-toy": {
+   "kind": "advice"
+  },
+  "pt-style-heroic-fantasy": {
+   "kind": "advice"
+  },
+  "pt-style-diorama-tabletop": {
+   "kind": "advice"
+  },
+  "pt-style-spooky-cute": {
+   "kind": "advice"
+  },
+  "pt-style-thai-ornate": {
+   "kind": "advice"
+  },
+  "pt-style-neon-synth": {
+   "kind": "advice"
+  },
+  "pt-style-storybook": {
+   "kind": "advice"
+  },
+  "pt-style-arcade-bold": {
+   "kind": "advice"
+  },
+  "pt-style-frosted-crystal": {
+   "kind": "advice"
+  },
+  "pt-ka-mr-spectator-shot": {
+   "kind": "advice"
+  },
+  "pt-ka-moment-that-sells": {
+   "kind": "advice"
+  },
+  "pt-ka-flux-limits": {
+   "kind": "advice"
+  },
+  "pt-title-rules": {
+   "kind": "advice"
+  },
+  "pt-title-examples": {
+   "kind": "advice"
+  },
+  "pt-logline-formula": {
+   "kind": "advice"
+  },
+  "pt-sb-mr-spectator-beat": {
+   "kind": "advice"
+  },
+  "pt-hud-kids-minimal": {
+   "kind": "advice"
+  },
+  "pt-flow-tactics-2min": {
+   "kind": "advice"
+  },
+  "pt-sk-audience-mr": {
+   "kind": "advice"
+  },
+  "pt-qt-battle": {
+   "kind": "advice"
+  },
+  "pt-qt-tactics": {
+   "kind": "advice"
+  },
+  "pt-qt-runner": {
+   "kind": "advice"
+  },
+  "pt-qt-kids": {
+   "kind": "advice"
+  },
+  "pt-qt-spectators": {
+   "kind": "advice"
+  },
+  "pt-qt-bad-vs-good": {
+   "kind": "advice"
+  },
+  "pt-rev-keep-rest": {
+   "kind": "advice"
+  },
+  "pt-rev-ripple": {
+   "kind": "advice"
+  },
+  "pt-rev-new-picture": {
+   "kind": "advice"
+  },
+  "pt-rev-too-scary": {
+   "kind": "advice"
+  },
+  "pt-proto-consistency": {
+   "kind": "advice"
+  },
+  "pt-pal-classroom-learning": {
+   "kind": "advice"
+  },
+  "pt-pal-office-teambuilding": {
+   "kind": "advice"
+  },
+  "pt-pal-beach-ocean": {
+   "kind": "advice"
+  },
+  "pt-pal-autumn-harvest": {
+   "kind": "advice"
+  },
+  "pt-pal-rainy-season": {
+   "kind": "advice"
+  },
+  "pt-pal-chinese-new-year": {
+   "kind": "advice"
+  },
+  "pt-pal-sports-day": {
+   "kind": "advice"
+  },
+  "pu-ask-purpose": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "2. Brief and intended feelings",
+    "own": true
+   }
+  },
+  "pu-edu-checkpoint-sequence": {
+   "kind": "advice"
+  },
+  "pu-edu-life-cycle": {
+   "kind": "advice"
+  },
+  "pu-edu-thai-history-timeline": {
+   "kind": "advice"
+  },
+  "pu-edu-solar-system": {
+   "kind": "advice"
+  },
+  "pu-edu-geography-journey": {
+   "kind": "advice"
+  },
+  "pu-edu-english-vocab": {
+   "kind": "advice"
+  },
+  "pu-edu-maths-patterns": {
+   "kind": "advice"
+  },
+  "pu-edu-tactics-planning": {
+   "kind": "advice"
+  },
+  "pu-edu-chess-beginners": {
+   "kind": "advice"
+  },
+  "pu-edu-immune-battle": {
+   "kind": "advice"
+  },
+  "pu-edu-metaphor-accuracy": {
+   "kind": "advice"
+  },
+  "pu-edu-misconception-hazards": {
+   "kind": "advice"
+  },
+  "pu-edu-learning-objective": {
+   "kind": "advice"
+  },
+  "pu-edu-curriculum-fit": {
+   "kind": "advice"
+  },
+  "pu-edu-class-rotation": {
+   "kind": "advice"
+  },
+  "pu-edu-science-fair": {
+   "kind": "advice"
+  },
+  "pu-museum-companion": {
+   "kind": "advice"
+  },
+  "pu-heritage-craft-process": {
+   "kind": "advice"
+  },
+  "pu-heritage-legend-framing": {
+   "kind": "advice"
+  },
+  "pu-library-story-walk": {
+   "kind": "advice"
+  },
+  "pu-brand-goal-question": {
+   "kind": "advice"
+  },
+  "pu-brand-throughput-math": {
+   "kind": "advice"
+  },
+  "pu-brand-logo-placement": {
+   "kind": "advice"
+  },
+  "pu-brand-product-not-hazard": {
+   "kind": "advice"
+  },
+  "pu-brand-one-message": {
+   "kind": "advice"
+  },
+  "pu-brand-photo-moment": {
+   "kind": "advice"
+  },
+  "pu-brand-leaderboard-prize": {
+   "kind": "advice"
+  },
+  "pu-brand-queue-design": {
+   "kind": "advice"
+  },
+  "pu-brand-staff-operation": {
+   "kind": "advice"
+  },
+  "pu-brand-privacy": {
+   "kind": "advice"
+  },
+  "pu-team-race-or-together": {
+   "kind": "advice"
+  },
+  "pu-team-relay-total-time": {
+   "kind": "advice"
+  },
+  "pu-team-callouts": {
+   "kind": "advice"
+  },
+  "pu-team-mixed-fitness": {
+   "kind": "advice"
+  },
+  "pu-team-opt-out-roles": {
+   "kind": "advice"
+  },
+  "pu-party-birthday-star": {
+   "kind": "advice"
+  },
+  "pu-family-day-cross-gen": {
+   "kind": "advice"
+  },
+  "pu-family-pc-home": {
+   "kind": "advice"
+  },
+  "pu-calm-no-pressure": {
+   "kind": "advice"
+  },
+  "pu-calm-tour-route": {
+   "kind": "advice"
+  },
+  "pu-calm-no-medical-claims": {
+   "kind": "advice"
+  },
+  "pu-calm-sensory-friendly": {
+   "kind": "advice"
+  },
+  "pu-fit-walking-distance": {
+   "kind": "advice"
+  },
+  "pu-fit-battle-intervals": {
+   "kind": "advice"
+  },
+  "pu-tour-chiang-mai": {
+   "kind": "advice"
+  },
+  "pu-tour-teaser": {
+   "kind": "advice"
+  },
+  "pu-tour-multilingual": {
+   "kind": "advice"
+  },
+  "pu-tour-festival-booth": {
+   "kind": "advice"
+  },
+  "pu-comp-same-course": {
+   "kind": "advice"
+  },
+  "pu-comp-repeatability": {
+   "kind": "advice"
+  },
+  "pu-comp-heats-bracket": {
+   "kind": "advice"
+  },
+  "pu-access-wheelchair": {
+   "kind": "advice"
+  },
+  "pu-access-seated-pc": {
+   "kind": "advice"
+  },
+  "pu-access-low-vision": {
+   "kind": "advice"
+  },
+  "pu-access-simple-language": {
+   "kind": "advice",
+   "part": {
+    "source": "Game Accessibility Guidelines, full list",
+    "section": "Basic",
+    "url": "https://gameaccessibilityguidelines.com/full-list/"
+   }
+  },
+  "pu-access-special-education": {
+   "kind": "advice"
+  },
+  "pu-measure-education": {
+   "kind": "advice"
+  },
+  "pu-measure-brand": {
+   "kind": "advice"
+  },
+  "pu-measure-team": {
+   "kind": "advice"
+  },
+  "pu-measure-calm": {
+   "kind": "advice"
+  },
+  "pu-measure-fitness": {
+   "kind": "advice"
+  },
+  "pu-measure-tourism-museum": {
+   "kind": "advice"
+  },
+  "pu-measure-competition": {
+   "kind": "advice"
+  },
+  "pu-measure-family-access": {
+   "kind": "advice"
+  },
+  "sp-walls-as-world-edge": {
+   "kind": "advice"
+  },
+  "sp-skyline-backdrop": {
+   "kind": "advice"
+  },
+  "sp-crowd-as-audience": {
+   "kind": "advice"
+  },
+  "sp-venue-living-room": {
+   "kind": "advice"
+  },
+  "sp-venue-classroom": {
+   "kind": "advice"
+  },
+  "sp-venue-hall": {
+   "kind": "advice"
+  },
+  "sp-venue-gym": {
+   "kind": "advice"
+  },
+  "sp-venue-garden": {
+   "kind": "advice"
+  },
+  "sp-venue-car-park": {
+   "kind": "advice"
+  },
+  "sp-venue-rooftop": {
+   "kind": "advice"
+  },
+  "sp-venue-mall-atrium": {
+   "kind": "advice"
+  },
+  "sp-venue-event-booth": {
+   "kind": "advice"
+  },
+  "sp-paces-to-metres": {
+   "kind": "advice"
+  },
+  "sp-unknown-size-default": {
+   "kind": "advice"
+  },
+  "sp-size-question-choices": {
+   "kind": "advice"
+  },
+  "sp-light-indoor-steady": {
+   "kind": "advice"
+  },
+  "sp-light-time-of-day": {
+   "kind": "advice"
+  },
+  "sp-hygiene-turnover": {
+   "kind": "advice"
+  },
+  "sp-spotter-for-groups": {
+   "kind": "advice"
+  },
+  "sp-players-kids-6-9": {
+   "kind": "advice"
+  },
+  "sp-players-kids-10-12": {
+   "kind": "advice"
+  },
+  "sp-players-teens": {
+   "kind": "advice"
+  },
+  "sp-players-adults": {
+   "kind": "advice"
+  },
+  "sp-players-families": {
+   "kind": "advice"
+  },
+  "sp-players-gamers": {
+   "kind": "advice"
+  },
+  "sp-players-school-class": {
+   "kind": "advice"
+  },
+  "sp-players-tourists": {
+   "kind": "advice"
+  },
+  "sp-text-amount": {
+   "kind": "advice"
+  },
+  "sp-colour-contrast": {
+   "kind": "advice"
+  },
+  "sp-time-limit-by-player": {
+   "kind": "advice"
+  },
+  "sp-spec-bodies-not-game": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "5a. Designing around the real venue (MR)",
+    "own": true
+   }
+  },
+  "sp-spec-leaderboard-screen": {
+   "kind": "advice"
+  },
+  "sp-spec-cheering-hints": {
+   "kind": "advice"
+  },
+  "sp-spec-queue-entertainment": {
+   "kind": "advice"
+  },
+  "sp-group-player-count": {
+   "kind": "advice"
+  },
+  "sp-group-two-lanes": {
+   "kind": "advice"
+  },
+  "sp-group-turn-taking": {
+   "kind": "advice"
+  },
+  "sp-group-throughput": {
+   "kind": "advice"
+  },
+  "sp-pc-friends-watching": {
+   "kind": "advice"
+  },
+  "sp-pc-no-mr-safety": {
+   "kind": "advice",
+   "part": {
+    "source": "Meta Horizon design docs: boundaryless-best-practices",
+    "section": "Things to avoid",
+    "url": "https://developers.meta.com/horizon/design/boundaryless-best-practices/"
+   }
+  },
+  "sp-venue-noise": {
+   "kind": "advice",
+   "part": {
+    "source": "Game Accessibility Guidelines, full list",
+    "section": "Basic",
+    "url": "https://gameaccessibilityguidelines.com/full-list/"
+   }
+  },
+  "sp-outdoor-rain-wind": {
+   "kind": "advice"
+  },
+  "sp-floor-surfaces": {
+   "kind": "advice"
+  },
+  "sp-kids-with-parents": {
+   "kind": "advice"
+  },
+  "sp-cultural-venues": {
+   "kind": "advice"
+  },
+  "sp-home-pets-doors": {
+   "kind": "advice"
+  },
+  "st-three-act-checkpoints": {
+   "kind": "advice"
+  },
+  "st-quest-chain": {
+   "kind": "advice"
+  },
+  "st-rescue": {
+   "kind": "advice"
+  },
+  "st-escape": {
+   "kind": "advice"
+  },
+  "st-delivery": {
+   "kind": "advice"
+  },
+  "st-collection": {
+   "kind": "advice",
+   "part": {
+    "source": "Xbox Accessibility Guideline 109",
+    "section": "Implementation guidelines",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/109"
+   }
+  },
+  "st-tour": {
+   "kind": "advice"
+  },
+  "st-mystery-reveal": {
+   "kind": "advice"
+  },
+  "st-battle-arc": {
+   "kind": "advice"
+  },
+  "st-tactics-arc": {
+   "kind": "advice"
+  },
+  "st-boss-payoff": {
+   "kind": "advice"
+  },
+  "st-label-length-th-en": {
+   "kind": "advice"
+  },
+  "st-label-verb-first-thai": {
+   "kind": "advice"
+  },
+  "st-label-numbered-progress": {
+   "kind": "advice"
+  },
+  "st-label-good-bad-examples": {
+   "kind": "advice"
+  },
+  "st-label-vary-verbs": {
+   "kind": "advice"
+  },
+  "st-intro-card-shape": {
+   "kind": "advice"
+  },
+  "st-goal-label-agree": {
+   "kind": "advice"
+  },
+  "st-rules-list": {
+   "kind": "advice"
+  },
+  "st-rules-plain-plus-story": {
+   "kind": "advice"
+  },
+  "st-chapter-title-line": {
+   "kind": "advice"
+  },
+  "st-boss-name": {
+   "kind": "advice"
+  },
+  "st-board-story": {
+   "kind": "advice"
+  },
+  "st-tactics-piece-roles": {
+   "kind": "advice"
+  },
+  "st-time-limit-in-story": {
+   "kind": "advice"
+  },
+  "st-thai-spoken-register": {
+   "kind": "advice"
+  },
+  "st-thai-pronouns": {
+   "kind": "advice"
+  },
+  "st-thai-kid-words": {
+   "kind": "advice"
+  },
+  "st-thai-loanwords": {
+   "kind": "advice"
+  },
+  "st-thai-particles": {
+   "kind": "advice"
+  },
+  "st-thai-rhythm-rhyme": {
+   "kind": "advice"
+  },
+  "st-thai-sacred-words": {
+   "kind": "advice"
+  },
+  "st-english-uk": {
+   "kind": "advice"
+  },
+  "st-bilingual-rewrite": {
+   "kind": "advice"
+  },
+  "st-voice-kids": {
+   "kind": "advice"
+  },
+  "st-voice-teens": {
+   "kind": "advice"
+  },
+  "st-voice-families": {
+   "kind": "advice"
+  },
+  "st-voice-adults": {
+   "kind": "advice"
+  },
+  "st-voice-brands": {
+   "kind": "advice"
+  },
+  "st-voice-educators": {
+   "kind": "advice"
+  },
+  "st-feel-submission-words": {
+   "kind": "advice"
+  },
+  "st-feel-discovery-words": {
+   "kind": "advice"
+  },
+  "st-feel-sensation-words": {
+   "kind": "advice"
+  },
+  "st-you-are-framing": {
+   "kind": "advice"
+  },
+  "st-env-landmark-goal": {
+   "kind": "advice"
+  },
+  "st-env-real-room-story": {
+   "kind": "advice"
+  },
+  "st-dose-humor": {
+   "kind": "advice"
+  },
+  "st-dose-wonder": {
+   "kind": "advice"
+  },
+  "st-dose-heroism": {
+   "kind": "advice"
+  },
+  "st-example-runner-en": {
+   "kind": "advice"
+  },
+  "st-example-runner-th": {
+   "kind": "advice"
+  },
+  "st-example-battle": {
+   "kind": "advice"
+  },
+  "st-example-tactics": {
+   "kind": "advice"
+  },
+  "st-example-mr-battle-th": {
+   "kind": "advice"
+  },
+  "st-pitfall-generic-names": {
+   "kind": "advice"
+  },
+  "th-mda-conflict-narrative-race": {
+   "kind": "advice"
+  },
+  "th-mda-conflict-discovery-timer": {
+   "kind": "advice"
+  },
+  "th-flow-runner-ramp": {
+   "kind": "advice",
+   "part": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 8",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "th-onboarding-first-30s": {
+   "kind": "advice",
+   "part": {
+    "source": "Meta Horizon design docs: mr-design-guideline",
+    "section": "Shorten the time to fun",
+    "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+   }
+  },
+  "th-rule-of-threes": {
+   "kind": "advice"
+  },
+  "th-core-loop-one-verb": {
+   "kind": "advice"
+  },
+  "th-core-loop-nested": {
+   "kind": "advice"
+  },
+  "th-risk-reward-tactics": {
+   "kind": "advice"
+  },
+  "th-feedback-fair-failure": {
+   "kind": "advice"
+  },
+  "th-goals-three-horizons": {
+   "kind": "advice"
+  },
+  "th-goal-line": {
+   "kind": "advice"
+  },
+  "th-earned-ending": {
+   "kind": "advice"
+  },
+  "th-options-scoring-honesty": {
+   "kind": "advice"
+  },
+  "th-options-recommend": {
+   "kind": "advice"
+  },
+  "th-options-safe-and-bold": {
+   "kind": "advice"
+  },
+  "th-session-1-min": {
+   "kind": "advice"
+  },
+  "th-session-3-min": {
+   "kind": "advice"
+  },
+  "th-session-5-min": {
+   "kind": "advice"
+  },
+  "th-session-10-min": {
+   "kind": "advice"
+  },
+  "th-replay-time-attack": {
+   "kind": "advice"
+  },
+  "th-replay-varied-stages": {
+   "kind": "advice",
+   "part": {
+    "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+    "section": "p. 10",
+    "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+   }
+  },
+  "un-design-is-reducing-uncertainty": {
+   "kind": "advice"
+  },
+  "un-value-of-information": {
+   "kind": "advice"
+  },
+  "un-question-budget": {
+   "kind": "advice"
+  },
+  "un-one-question-per-turn": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "1. Interview: ask before designing",
+    "own": true
+   }
+  },
+  "un-choices-cover-the-space": {
+   "kind": "advice"
+  },
+  "un-multi-vs-single-select": {
+   "kind": "advice"
+  },
+  "un-never-ask-personal-data": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "1. Interview: ask before designing",
+    "own": true
+   }
+  },
+  "un-stop-condition": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "1. Interview: ask before designing",
+    "own": true
+   }
+  },
+  "un-summary-readback": {
+   "kind": "advice"
+  },
+  "un-missing-fact-group-size": {
+   "kind": "advice"
+  },
+  "un-conflict-relaxing-and-hard": {
+   "kind": "advice"
+  },
+  "un-hidden-assumption-creator-is-player": {
+   "kind": "advice"
+  },
+  "un-word-adventure": {
+   "kind": "advice"
+  },
+  "un-word-cute": {
+   "kind": "advice"
+  },
+  "un-word-epic": {
+   "kind": "advice"
+  },
+  "un-word-easy": {
+   "kind": "advice",
+   "part": {
+    "source": "Xbox Accessibility Guideline 108",
+    "section": "Overview",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108"
+   }
+  },
+  "un-word-like-famous-game": {
+   "kind": "advice"
+  },
+  "un-word-educational": {
+   "kind": "advice"
+  },
+  "un-word-thai-style": {
+   "kind": "advice"
+  },
+  "un-word-together": {
+   "kind": "advice"
+  },
+  "un-default-play-mode": {
+   "kind": "advice"
+  },
+  "un-default-concept-from-feelings": {
+   "kind": "advice"
+  },
+  "un-state-assumption-format": {
+   "kind": "advice"
+  },
+  "un-decision-provenance": {
+   "kind": "advice"
+  },
+  "un-confidence-levels": {
+   "kind": "advice"
+  },
+  "un-inference-from-clue": {
+   "kind": "advice"
+  },
+  "un-surface-assumptions-in-options": {
+   "kind": "advice"
+  },
+  "un-surface-assumptions-in-prototype": {
+   "kind": "advice"
+  },
+  "un-creator-decision-is-final": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "4. The human chooses",
+    "own": true
+   }
+  },
+  "un-change-log-between-versions": {
+   "kind": "advice"
+  },
+  "un-conflict-priority-order": {
+   "kind": "advice"
+  },
+  "un-same-option-three-skins": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "3. Three different options with reasons",
+    "own": true
+   }
+  },
+  "un-conflict-brand-vs-audience": {
+   "kind": "advice"
+  },
+  "un-experienced-creator": {
+   "kind": "advice"
+  },
+  "un-kid-creator": {
+   "kind": "advice"
+  },
+  "un-teacher-creator": {
+   "kind": "advice"
+  },
+  "un-event-organiser-creator": {
+   "kind": "advice"
+  },
+  "un-brand-creator": {
+   "kind": "advice"
+  },
+  "un-cultural-thai-ghosts-for-kids": {
+   "kind": "advice"
+  },
+  "un-cultural-temple-respect": {
+   "kind": "advice"
+  },
+  "un-vague-comment-cooler": {
+   "kind": "advice"
+  },
+  "un-vague-comment-not-wow": {
+   "kind": "advice"
+  },
+  "un-vague-comment-more-thai": {
+   "kind": "advice"
+  },
+  "un-keep-unmentioned": {
+   "kind": "advice"
+  },
+  "un-ask-once-on-ambiguous-comment": {
+   "kind": "advice",
+   "part": {
+    "source": "Land Builder research notes: AI-assisted game design literature",
+    "section": "1. Interview: ask before designing",
+    "own": true
+   }
+  },
+  "un-question-players-age": {
+   "kind": "advice"
+  },
+  "un-question-not-sure-handling": {
+   "kind": "advice"
+  },
+  "un-question-free-text-answer": {
+   "kind": "advice"
+  },
+  "un-question-order-by-dependency": {
+   "kind": "advice"
+  },
+  "un-example-full-vague-brief": {
+   "kind": "advice"
+  },
+  "un-word-for-all-ages": {
+   "kind": "advice"
+  },
+  "un-word-relaxing": {
+   "kind": "advice"
+  },
+  "un-word-ip-reference": {
+   "kind": "advice"
+  },
+  "un-word-unique": {
+   "kind": "advice"
+  },
+  "un-vague-comment-looks-plain": {
+   "kind": "advice"
+  },
+  "un-vague-comment-colours": {
+   "kind": "advice"
+  },
+  "un-vague-comment-confusing": {
+   "kind": "advice"
+  }
+ }
+}

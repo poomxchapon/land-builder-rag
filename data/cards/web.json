@@ -1,0 +1,2936 @@
+[
+ {
+  "id": "th-relabel-keys-does-not-slow-fight",
+  "cat": "theory",
+  "kind": "heuristic",
+  "title": "Cut the rate of demands in a melee chapter, because easier keys will not",
+  "text": "A fight can be blocked by how fast it asks for inputs, even when every key is within easy reach. Some players also use switches worked by the head, arm or leg, and each activation takes longer. This tool cannot add a game-speed setting for players, so decide the pace in the plan: set the battle's one speed value near 0.6 for the whole game and lower the enemy count in early chapters. Keep the fuller chapters for later, so skilled players still get a real test.",
+  "use_when": "A battle brief mentions slow hands, limited mobility, seniors or mixed-ability players",
+  "do": [
+   "Set the battle's single speed near 0.6 and start with few enemies",
+   "Raise one thing at a time between chapters, such as enemy count, enemy kinds or rain, so the source of pressure stays clear"
+  ],
+  "avoid": [
+   "Promising a speed slider or remapping screen",
+   "Planning a different speed for each chapter",
+   "Treating a simple control list as proof that the fight is easy to keep up with"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "seniors",
+    "families",
+    "adults"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 107",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 107",
+   "section": "Background and foundational information",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107"
+  }
+ },
+ {
+  "id": "gn-tactics-when-fast-input-is-barrier",
+  "cat": "genre",
+  "kind": "genre-rule",
+  "title": "Ask about rapid presses before choosing battle over tactics",
+  "text": "Find out early whether the players can manage quick repeated inputs, because that should influence the genre. Battle is melee and can call for rapid reactions, while tactics lets the difficulty come from reading lines, capture order and guards. If fast inputs are a barrier, offer tactics with a 3.5 s guard beat and few guards on the opening boards. Keep the challenge by adding targets, tables or cracked squares, which add things to think about without shortening the guard beat.",
+  "use_when": "The genre is still open and some players have limited dexterity or tire easily",
+  "do": [
+   "Ask in the interview whether anyone struggles with quick or repeated presses",
+   "Offer tactics with a 3.5 s beat and 0 or 1 guard on board 1",
+   "Harden later boards with more targets, tables or cracked squares"
+  ],
+  "avoid": [
+   "Raising tactics difficulty by shortening the guard beat for these players",
+   "Describing tactics as fully untimed when guards are present"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "seniors",
+    "adults",
+    "families"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 107",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 107",
+   "section": "Scoping questions",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107"
+  }
+ },
+ {
+  "id": "gn-battle-break-up-sustained-effort",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "Do not stack long timed battle goals back to back",
+  "text": "Effort that must be sustained causes fatigue, and changing which control is used does not remove the cause. In battle, survive and defend goals run on a clock, so the player cannot end the effort early by playing well. Follow a long timed chapter with a clear or collect chapter, and keep timed goals toward the low end of the 10 to 90 s range for players who tire. This also changes the task from stage to stage.",
+  "use_when": "Planning the chapter order of a battle game for players who fatigue easily or long sessions",
+  "do": [
+   "Place a clear or collect chapter after each survive or defend chapter",
+   "Shorten timed goals when the brief mentions fatigue or pain"
+  ],
+  "avoid": [
+   "Two long timed chapters in a row",
+   "Placing the longest timed goal directly before the boss"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "seniors",
+    "adults",
+    "families"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 107",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 107",
+   "section": "Background and foundational information",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107"
+  }
+ },
+ {
+  "id": "pt-first-danger-after-clear-start",
+  "cat": "prototype",
+  "kind": "pitfall",
+  "title": "Do not let the first hit be the signal that play has begun",
+  "text": "Players who miss the change from loading to play may learn it has started only when something attacks them. The tool cannot add spoken narration, so the closest design answer is a gentle opening stage whose danger is low enough to survive a late start. Use a battle chapter 1 with a few grunts and a clear or collect goal, or a tactics board 1 with no guards. Save bombers, archers and timed goals for a later stage, once the player knows play is live.",
+  "use_when": "Storyboarding the first stage, especially for newcomers or players with low vision",
+  "do": [
+   "Open battle with a few grunts and an untimed goal",
+   "Open tactics with 0 guards on board 1"
+  ],
+  "avoid": [
+   "Survive or defend as the first chapter goal",
+   "Ranged or explosive enemies in the opening chapter",
+   "Promising a spoken start announcement"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [],
+   "players": [
+    "first-time-vr",
+    "kids",
+    "seniors"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 106",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 106",
+   "section": "When should narration occur?",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/106"
+  }
+ },
+ {
+  "id": "pt-no-vibration-only-cue",
+  "cat": "prototype",
+  "kind": "pitfall",
+  "title": "Never write a rule that depends on feeling a vibration",
+  "text": "A PC mouse may not vibrate, and some players turn haptics off because they hurt or distract, while some people with prosthetic hands may not feel them. If a storyboard says the controller buzzes to warn of danger, part of the audience gets no warning. Write each important cue, such as a hit or a hazard touch, as something seen and heard, and treat any vibration as an extra. The plan should still make sense with every mention of vibration deleted.",
+  "use_when": "A brief or storyboard uses a buzz, rumble or pulse to tell the player something, especially on PC",
+  "do": [
+   "Describe each key event with a visible change and a sound",
+   "Reread the storyboard with vibration removed and check that nothing is lost"
+  ],
+  "avoid": [
+   "Find-it-by-feel challenges or secret vibration clues",
+   "Promising a haptic strength slider"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "sensation"
+   ],
+   "players": [
+    "adults",
+    "seniors",
+    "families"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 110",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 110",
+   "section": "Overview",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/110"
+  }
+ },
+ {
+  "id": "sp-no-required-furniture",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "Never let a stage depend on a sofa or table being there",
+  "text": "You cannot control the player's furniture, and some rooms have no sofa, no table or too little floor. Decide that every goal, target and stop works on bare floor, and use furniture only as story flavour. If the brief wants a hero hiding behind the couch, offer virtual blockers instead, such as the tables on a tactics board.",
+  "use_when": "An MR brief asks for gameplay around the player's own furniture or a specific surface",
+  "do": [
+   "Write each stage goal so it is complete on empty floor",
+   "In tactics, use the board's own virtual tables as the cover the brief asks for"
+  ],
+  "avoid": [
+   "A checkpoint or objective that only makes sense on a real sofa or table",
+   "A storyboard that assumes one particular living room"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "fantasy"
+   ],
+   "players": []
+  },
+  "source": "Meta Horizon design docs: mr-design-guideline",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-design-guideline",
+   "section": "Use the physical environment as a canvas",
+   "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+  }
+ },
+ {
+  "id": "sp-smallest-room-first",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "Fix the smallest workable room before drawing the route",
+  "text": "Decide the minimum floor the game needs at the start, then design every stage to work inside it. A route planned for a generous room and trimmed later can lose the clear space needed to move between stops. In a runner, lay out the checkpoints within that minimum first, then add hazards only where the walking lane stays open.",
+  "use_when": "Planning a runner route or any MR game whose rooms will vary in size",
+  "do": [
+   "Ask for the smallest room the game must support",
+   "Place checkpoints before hazards and recheck the clear lane after each hazard"
+  ],
+  "avoid": [
+   "Designing for the largest room and shrinking it at the end",
+   "Using up the walking lane to make a stage harder"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": []
+  },
+  "source": "Meta Horizon design docs: mr-design-guideline",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-design-guideline",
+   "section": "Design experiences to be spatially responsive",
+   "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+  }
+ },
+ {
+  "id": "sp-story-must-not-lure-into-walls",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "Story text must not invite players beyond the real floor",
+  "text": "Virtual content should not suggest an action that the real room makes unsafe. A line such as 'escape through the far wall' can send a player toward a real wall even when every game object is placed correctly. Check story lines and goals as carefully as positions, and point each one at a checkpoint or portal on clear floor.",
+  "use_when": "Writing story beats, goals or portal descriptions for an MR game",
+  "do": [
+   "Read each story line and ask what body movement it encourages",
+   "Name the next checkpoint or portal as the destination"
+  ],
+  "avoid": [
+   "Telling players to chase something behind a wall",
+   "Fiction that suggests climbing or leaning on virtual objects"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "fantasy",
+    "narrative"
+   ],
+   "players": [
+    "kids",
+    "first-time-vr"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-design-guideline",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-design-guideline",
+   "section": "Design experiences to be spatially responsive",
+   "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+  }
+ },
+ {
+  "id": "sp-first-win-in-minutes",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "Give a real achievement within the first few minutes",
+  "text": "Headset sessions tend to be shorter than PC sessions, and the player has already spent effort setting up and wearing the device. Make stage 1 short enough to finish and show progress within the first few minutes, using the same core action the game's pitch promised. Teach inside that stage's story instead of opening with a long scene to watch.",
+  "use_when": "Deciding the length and content of the first board, chapter or route",
+  "do": [
+   "Give stage 1 a small goal, such as 2 tactics targets or collecting 2 things in battle",
+   "Let the opening stage use the action named in the pitch"
+  ],
+  "avoid": [
+   "A long story introduction before the first action",
+   "Holding back the promised core action until a late stage"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [
+    "challenge",
+    "fantasy"
+   ],
+   "players": [
+    "first-time-vr"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-design-guideline",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-design-guideline",
+   "section": "Shorten the time to fun",
+   "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+  }
+ },
+ {
+  "id": "sp-untimed-practice-opening",
+  "cat": "space",
+  "kind": "pattern",
+  "title": "Make the first stage an untimed practice of the core action",
+  "text": "Players need a relaxed chance to practise before a clock or constant threat arrives. The tool cannot add a separate tutorial mode, so let stage 1 do that job: a battle chapter with a clear goal and few grunts, or a tactics board with no guards. Save survive, defend and other timed pressure for later stages, so the contrast also adds variety.",
+  "use_when": "Choosing the goal and threat level of the opening stage",
+  "do": [
+   "Use the clear goal in battle chapter 1 with a few grunts",
+   "Set 0 guards on tactics board 1 for newcomers"
+  ],
+  "avoid": [
+   "Opening with a survive or defend timer",
+   "Introducing the controls and a countdown in the same stage"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "first-time-vr",
+    "seniors",
+    "kids"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-design-guideline",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-design-guideline",
+   "section": "Prioritize comfort",
+   "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+  }
+ },
+ {
+  "id": "sp-half-will-sit",
+  "cat": "space",
+  "kind": "question",
+  "title": "Ask who will sit, because about half of players do",
+  "text": "Expect roughly half of players to play seated and half standing, and some to switch as they tire or get more involved. Ask about this before choosing a genre or promising seated play. A runner needs walking, so it cannot serve a seated player. Tactics suits seated players on PC, where the piece moves instead of the body, but in MR the player can be asked to walk onto a ring to move, so do not promise that MR tactics is seated play.",
+  "use_when": "Choosing a platform and genre when the players' posture or stamina is unknown",
+  "do": [
+   "Ask in the interview whether anyone will play from a chair",
+   "Offer tactics on PC when seated players must be included"
+  ],
+  "avoid": [
+   "Choosing a runner before asking about seated players",
+   "Promising that MR tactics can be played from a chair",
+   "Assuming a player who starts standing will stay standing"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "tactics",
+    "runner"
+   ],
+   "feelings": [],
+   "players": [
+    "seniors",
+    "families",
+    "groups"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-design-guideline",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-design-guideline",
+   "section": "Prioritize comfort",
+   "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+  }
+ },
+ {
+  "id": "sp-no-teleport-between-stages",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "Change the world around the player, never their position",
+  "text": "In passthrough the player cannot be moved to another place, and pretending to do so confuses their sense of location. When a brief asks to be teleported between worlds, keep the player on the same real floor and let the next stage bring a new theme, goal or enemy mix. Describe a runner's final portal as the end of the route, not as a jump to another spot in the room.",
+  "use_when": "An MR brief asks for teleporting, warping or travelling between distant places",
+  "do": [
+   "Describe each stage as the new world arriving in the room",
+   "Use a different goal or enemy mix to make each world feel separate"
+  ],
+  "avoid": [
+   "Portals that claim to relocate the player",
+   "Stage plans that need the player to reappear elsewhere in the room"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "fantasy",
+    "discovery"
+   ],
+   "players": []
+  },
+  "source": "Meta Horizon design docs: mr-design-guideline",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-design-guideline",
+   "section": "Locomotion",
+   "url": "https://developers.meta.com/horizon/design/mr-design-guideline/"
+  }
+ },
+ {
+  "id": "th-stripes-without-flashing",
+  "cat": "theory",
+  "kind": "pitfall",
+  "title": "Bold stripes can be a seizure risk even when nothing blinks",
+  "text": "Alternating high-contrast bands are a trigger in their own right, separate from flashing. The warning level is a contrast difference above 10 percent on a pattern that covers about 20 percent or more of the screen. A striped arena floor or portal wall can fail this even in a calm stage. Keep bold stripes as small accents, and use plain or low-contrast surfaces for large areas.",
+  "use_when": "The theme calls for striped floors, zebra tiles, op art, barcode walls or hypnotic portals",
+  "do": [
+   "Limit bold stripes to small props and markers",
+   "Use two close tones for any large banded surface"
+  ],
+  "avoid": [
+   "Black and white bands across the floor or arena",
+   "Assuming a pattern is safe because it does not move"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "sensation",
+    "fantasy"
+   ],
+   "players": [
+    "kids",
+    "groups"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 118",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 118",
+   "section": "Implementation guidelines",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/118"
+  }
+ },
+ {
+  "id": "th-measure-contrast-worst-patch",
+  "cat": "theory",
+  "kind": "heuristic",
+  "title": "Judge contrast at the worst patch of the background",
+  "text": "On a textured or mixed background, measure contrast where the background is closest to the text, not at its average. Aim for at least 4.5:1 for normal-size text and for visual elements that carry game information, and 3:1 for large ones. Pick the stage palette from that worst patch. If a theme cannot reach the ratio, put a solid plate behind the text or add a border.",
+  "use_when": "Choosing palettes for stages with gradients, textures or mixed light and dark surfaces",
+  "do": [
+   "Find the patch closest in brightness to the text or marker and test there",
+   "Reach 4.5:1 for normal-size key elements and 3:1 for large ones",
+   "Use a solid plate or a border when the theme fails the test"
+  ],
+  "avoid": [
+   "Testing only against the main theme colour",
+   "Text painted into a picture, where its contrast cannot be fixed"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [],
+   "players": [
+    "seniors",
+    "families"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 102",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 102",
+   "section": "Implementation guidelines",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/102"
+  }
+ },
+ {
+  "id": "th-role-colour-plus-shape",
+  "cat": "theory",
+  "kind": "principle",
+  "title": "Every role a colour tells must also be told by a shape, pattern or label",
+  "text": "When colour alone separates friend from foe or safe from harmful, some players cannot see the difference, and red against green is a known problem pair. Cataracts also change colour perception and are more common than colour blindness, so older players are affected too. This tool cannot add a colour settings menu, so the design itself must carry a second sign. Give each role its own shape, icon, pattern or text label and use colour only to reinforce it.",
+  "use_when": "Foe kinds, items, stations, guards and targets, or safe and harmful spots are told apart by colour",
+  "do": [
+   "Give each foe, item or station kind a distinct outline shape or icon",
+   "Read the design in greyscale and check that each role is still clear"
+  ],
+  "avoid": [
+   "Same model in red for harmful and green for safe",
+   "Promising a colour-blind mode the tool cannot build"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "seniors",
+    "families",
+    "groups"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 103",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 103",
+   "section": "Implementation guidelines",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/103"
+  }
+ },
+ {
+  "id": "pt-still-stage-behind-text",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "Keep the backdrop still while the player reads the goal",
+  "text": "Moving scenery behind still text can distract players with attention difficulties and can make some people feel sick. Slow readers may also run out of time if the text changes by itself. The tool cannot offer a switch for background motion, so plan calm scenery wherever a goal line appears. Keep the goal line short enough to read before the action begins, and save large ambient movement for moments with nothing to read.",
+  "use_when": "A stage or phase opens with an instruction or goal line and the theme has animated scenery",
+  "do": [
+   "Choose a still backdrop at the start of each stage",
+   "Write one short goal line per stage",
+   "Place text on an opaque panel if movement behind it cannot be avoided"
+  ],
+  "avoid": [
+   "Scrolling or self-replacing instruction text",
+   "Drifting or swaying scenery directly behind the goal line"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [],
+   "players": [
+    "kids",
+    "seniors",
+    "first-time-vr"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 117",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 117",
+   "section": "Overview",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117"
+  }
+ },
+ {
+  "id": "sp-stations-spread-shared-room",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "Give each co-located player a different station to walk to",
+  "text": "When several people share one physical room, sending them all along one route raises the chance that they bump. In a Fortal field, spread the stations across the x -6.5 to 6.5 and z -3 to 3 area and write phases where different players have work at different stations. Dispersion lowers risk, so a phase where everyone rushes to one station is the weak point to redesign.",
+  "use_when": "A Fortal field design has two or more players physically in the same room",
+  "do": [
+   "Place stations apart inside x -6.5 to 6.5 and z -3 to 3",
+   "Offer work at more than one station in the same phase"
+  ],
+  "avoid": [
+   "A phase that sends every player to a single station",
+   "Stations lined up so that all players walk one shared line"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "families"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-ssa",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-ssa",
+   "section": "Overview",
+   "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+  }
+ },
+ {
+  "id": "sp-home-two-active-players",
+  "cat": "space",
+  "kind": "question",
+  "title": "Ask how many will move together, and cap a living room at two",
+  "text": "A typical home living room does not leave enough room for more than two people to move actively and stay spread out. Ask in the interview whether the venue is a home or a large hall, and how many people will be in it at the same time. The Fortal field accepts 1 to 6 players, but that is an engine limit and not a safe count for a small room. For more people at home, let one or two play each session and take turns.",
+  "use_when": "A brief asks for family or party play in a home",
+  "do": [
+   "Ask for the venue and the number of players at once",
+   "Plan home sessions for one or two moving players",
+   "Keep larger groups for larger activity spaces"
+  ],
+  "avoid": [
+   "Treating the 6 player engine limit as safe in a living room",
+   "Choosing the player count before knowing the room"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "families",
+    "groups"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-ssa",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-ssa",
+   "section": "Overview",
+   "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+  }
+ },
+ {
+  "id": "sp-shared-foe-focus-risk",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "Chasing targets hides teammates more than facing a rival does",
+  "text": "It seems natural that cooperative play is safer than rivalry, but an active game where players chase things in the room carries more contact risk than one where they watch each other. A rival stays in view, while a teammate beside you falls outside the headset's field of view. In a Fortal field, let the hardest phases come from a foe's hit count or the boss, not from a race after scattered foes. Fast arm swings close to another person add to the risk, so keep foes from drawing two players to the same place.",
+  "use_when": "A co-located Fortal field includes foe or boss phases",
+  "do": [
+   "Raise challenge with 2 or 3 hit foes before raising movement speed",
+   "Give players separate areas to fight in"
+  ],
+  "avoid": [
+   "Calling a design safe just because it is cooperative",
+   "Phases that make several players sprint for the same foe"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "challenge",
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "gamers"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-ssa",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-ssa",
+   "section": "Overview",
+   "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+  }
+ },
+ {
+  "id": "sp-tabletop-for-crowded-room",
+  "cat": "space",
+  "kind": "pattern",
+  "title": "Put the challenge on a board when the room is crowded",
+  "text": "Shared play around a seated tabletop is lower risk because people stay still and remain in each other's view, while chasing targets puts moving people outside it. If the room is busy, consider a tactics design and find the difficulty in thinking. Use 3 to 6 boards that vary the piece, guards, tables and cracked squares, with one person at the controls and the group working out the line together. Say openly that this is turn taking around one board, not several pieces moving at once.",
+  "use_when": "A group wants to play together in a small or crowded room and still wants real challenge",
+  "do": [
+   "Offer tactics as one of the options",
+   "Change the player piece or obstacle type between boards",
+   "Pass the controls between boards"
+  ],
+  "avoid": [
+   "Promising simultaneous players on a tactics board",
+   "Forcing an active game into a crowded room"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "challenge",
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "families",
+    "seniors"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-ssa",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-ssa",
+   "section": "Overview",
+   "url": "https://developers.meta.com/horizon/design/mr-health-ssa/"
+  }
+ },
+ {
+  "id": "sp-no-flee-fantasy-runner",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "Replace an escape theme with careful route reading",
+  "text": "A story of being chased tells players to run, dodge or back away, and those movements cause trips and breakage in a real room. The runner can be hard without that pressure, because the skill can be reading a safe line past hazards to the next checkpoint. Frame the player as a surveyor or a quiet thief instead of prey. If the brief asks for an escape, keep the place and the portal but remove the pursuer and the hurry from the storyboard.",
+  "use_when": "An MR runner brief mentions escaping, being chased, or speed",
+  "do": [
+   "Write a story where precise steps are rewarded",
+   "Make later stages harder through hazard placement"
+  ],
+  "avoid": [
+   "A pursuer or collapsing floor in the story",
+   "Text that tells the player to run, dodge or step back"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [
+    "fantasy",
+    "challenge"
+   ],
+   "players": []
+  },
+  "source": "Meta Horizon design docs: boundaryless-best-practices",
+  "ref": {
+   "source": "Meta Horizon design docs: boundaryless-best-practices",
+   "section": "Things to avoid",
+   "url": "https://developers.meta.com/horizon/design/boundaryless-best-practices/"
+  }
+ },
+ {
+  "id": "sp-no-targets-past-wall",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "Do not draw a goal beyond a real wall",
+  "text": "Content shown past a real wall or inside furniture makes the player misjudge depth and how much floor is usable. A distant portal or far landmark is a common theme idea that leads to this. In the MR runner, keep every checkpoint, hazard and the portal within x and z of -1.9 to 1.9 m, which leaves 0.6 m clear at the edges. Suggest a far place through colour and story instead of an object the player would walk toward.",
+  "use_when": "A theme wants a far horizon, a deep corridor or a portal through the wall in MR",
+  "do": [
+   "Check the portal and last checkpoint against the -1.9 to 1.9 m limit",
+   "Convey distance with palette and story text"
+  ],
+  "avoid": [
+   "A goal drawn behind a wall or inside furniture",
+   "Large objects directly in front of a wall the player approaches"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [
+    "fantasy",
+    "discovery"
+   ],
+   "players": []
+  },
+  "source": "Meta Horizon design docs: boundaryless-best-practices",
+  "ref": {
+   "source": "Meta Horizon design docs: boundaryless-best-practices",
+   "section": "Things to avoid",
+   "url": "https://developers.meta.com/horizon/design/boundaryless-best-practices/"
+  }
+ },
+ {
+  "id": "sp-size-down-when-moving-more",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "Trade content for clear view as phases get more active",
+  "text": "The more a player has to move, the less virtual content should cover the real floor and the people in it. Designers usually do the opposite and make the climax both the busiest and the most crowded. In a Fortal field, choose one for each phase: many foes with little walking, or much walking with few things in view. Alternating the two also gives the phases different skills to test.",
+  "use_when": "Planning the order and intensity of 4 to 12 Fortal field phases in MR",
+  "do": [
+   "Label each phase as movement heavy or content heavy",
+   "Use fewer foe and item kinds in movement phases"
+  ],
+  "avoid": [
+   "A finale that peaks in both movement and number of objects",
+   "Large floor decoration in a phase with long walks"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "challenge",
+    "sensation"
+   ],
+   "players": []
+  },
+  "source": "Meta Horizon design docs: boundaryless-best-practices",
+  "ref": {
+   "source": "Meta Horizon design docs: boundaryless-best-practices",
+   "section": "Best practices",
+   "url": "https://developers.meta.com/horizon/design/boundaryless-best-practices/"
+  }
+ },
+ {
+  "id": "sp-approach-no-backstep-trap",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "Plan for the startled step back when foes rush in",
+  "text": "Content that comes straight at a player can trigger a quick dodge or a blind step backward into furniture. In MR battle, treat a fast charging wave as something that moves the player's body as well as a difficulty choice. Raise challenge through mixed enemy kinds and goals before raising enemy speed, and keep the top of the 0.6 to 1.4 range for PC versions.",
+  "use_when": "An MR battle or Fortal field brief asks for rushing enemies or a harder late stage in a real room.",
+  "do": [
+   "Make later chapters harder with shield plus archer mixes or a defend goal",
+   "Keep MR enemy speed in the lower part of 0.6 to 1.4 and spend difficulty on composition",
+   "Say in the plan that clear floor is needed behind the player as well as in front"
+  ],
+  "avoid": [
+   "Stacking a swarm, high speed and a timed goal in one MR chapter",
+   "Using sudden charges as the only source of challenge"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge",
+    "sensation"
+   ],
+   "players": [
+    "first-time-vr",
+    "gamers"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-general",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-general",
+   "section": "User locomotion",
+   "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+  }
+ },
+ {
+  "id": "sp-contacts-come-from-outside-view",
+  "cat": "space",
+  "kind": "principle",
+  "title": "Plan bystander space at the sides, where headset players cannot see",
+  "text": "Most accidental bumps involve things outside the headset's view, and players often move as usual because they do not notice how much vision they lost. Decide where spectators and waiting players stand before choosing the play floor. Plan for the narrowest headset, which can remove more than half of natural vision.",
+  "use_when": "The game runs in a shared room, class, event booth or living room with people waiting or watching.",
+  "do": [
+   "State a spectator spot outside the play floor in the storyboard",
+   "Put the swap between players at a pause between stages",
+   "Reserve the 0.6 m edge in runner as empty space, with no one standing in it"
+  ],
+  "avoid": [
+   "Letting watchers stand beside the walking lane",
+   "Assuming a player will notice someone approaching from the side"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "families",
+    "first-time-vr"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-general",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-general",
+   "section": "Limited field of view (FoV) and peripheral vision",
+   "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+  }
+ },
+ {
+  "id": "sp-runner-challenge-by-route-not-pace",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "Make a room runner hard through route reading, with slow deliberate steps",
+  "text": "In a room-scale game, fast movement makes a narrow view more dangerous, so movement should be slow and aimed at a clear goal. Build runner difficulty from turns and hazard placement that a careful walker must read. Skilled players then get a real test of planning without being pushed to rush through the room.",
+  "use_when": "A brief asks for a fast or competitive MR runner, or for a runner that challenges experienced players.",
+  "do": [
+   "Use 3 to 6 checkpoints 1.2 to 4 m apart and change direction between legs",
+   "Place hazards beside the turns while keeping the 1.2 m lane",
+   "Describe success as clean passes through hazards"
+  ],
+  "avoid": [
+   "Wording that tells players to run, race or sprint",
+   "Making speed the main measure of skill in a real room"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "teens",
+    "kids"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-general",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-general",
+   "section": "User locomotion",
+   "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+  }
+ },
+ {
+  "id": "sp-floor-art-keeps-feet-visible",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "Large floor art hides feet and can feel like a drop",
+  "text": "Virtual pits, pools and floor portals can cover the player's feet and make walking over them feel like falling. In MR, choose themes whose floor reads as solid, and use the standard small hazard circles as the danger. A lava or abyss fantasy can come from colour and story instead of a covered floor.",
+  "use_when": "An MR runner theme involves lava, a chasm, water, sky or a hole in the floor.",
+  "do": [
+   "Keep hazards near 0.45 m radius with bare lane between them",
+   "Describe hazards as flat marks or glowing embers on solid ground",
+   "Leave the 1.2 m walking lane visually empty"
+  ],
+  "avoid": [
+   "A floor skin that looks like open depth",
+   "Filling the space between checkpoints with decoration"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [
+    "sensation",
+    "fantasy"
+   ],
+   "players": [
+    "first-time-vr",
+    "seniors",
+    "kids"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-general",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-general",
+   "section": "Visual vs. physical affordance",
+   "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+  }
+ },
+ {
+  "id": "sp-finish-portal-off-the-wall",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "End the runner at a portal with clear floor behind it",
+  "text": "A portal looks like a place to enter, so players may reach or lean into it even when a real wall is behind it. Plan the last runner leg so the portal stands well inside the floor, with empty space beyond it. Portals at the outer limit invite the player's final, most excited movement toward the wall.",
+  "use_when": "Placing the final checkpoint and portal in an MR runner.",
+  "do": [
+   "Place the portal inward from the 1.9 m coordinate limit",
+   "Keep the edge strip behind the portal empty",
+   "Use a distinct look for the finish so decoration is never mistaken for it"
+  ],
+  "avoid": [
+   "Ending the route at the maximum x or z",
+   "Adding decorative doors or windows on real walls as theme art"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [
+    "discovery",
+    "fantasy"
+   ],
+   "players": []
+  },
+  "source": "Meta Horizon design docs: mr-health-general",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-general",
+   "section": "Visual vs. physical affordance",
+   "url": "https://developers.meta.com/horizon/design/mr-health-general/"
+  }
+ },
+ {
+  "id": "sp-precision-in-decisions-not-steps",
+  "cat": "space",
+  "kind": "principle",
+  "title": "Put precision in decisions when the real room is the board",
+  "text": "Headset room data is not exact enough to support tasks that need finer body precision than walking. When a brief wants a demanding precision game among real furniture, move the precision into thinking. Tactics can ask for exact piece choices and timing, while a runner should keep its generous 1.2 m lane.",
+  "use_when": "A skilled audience wants tight, exact play in MR, or the idea relies on balancing, tiptoeing or squeezing past real objects.",
+  "do": [
+   "Offer tactics with more ordered targets and cracked squares for exactness",
+   "Keep real objects out of the runner route",
+   "Treat furniture as setting and leave it out of the skill test"
+  ],
+  "avoid": [
+   "Balance beam or squeeze-through ideas around real furniture",
+   "Counting on a real object's recorded edge as a fair pass or fail line"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "tactics",
+    "runner"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "adults"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-scene",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-scene",
+   "section": "Scene",
+   "url": "https://developers.meta.com/horizon/design/mr-health-scene/"
+  }
+ },
+ {
+  "id": "sp-pets-and-moving-things",
+  "cat": "space",
+  "kind": "question",
+  "title": "Ask what moves in the room before choosing an MR game",
+  "text": "Room capture records still furniture and cannot mark moving things such as pets or robot vacuums. A floor that was clear at setup can therefore stop being clear during play. Ask about moving things in the interview, and if they cannot be kept out, choose a game with little walking or the PC version.",
+  "use_when": "The brief is for a home, family room or any space where animals or machines share the floor.",
+  "do": [
+   "Ask whether pets or robot cleaners can be shut out during play",
+   "Offer tactics or a PC platform when they cannot",
+   "Add a check for moving things to the start instructions"
+  ],
+  "avoid": [
+   "Designing a real pet into the game as a character or obstacle",
+   "Choosing a walking runner without asking about the floor"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [],
+   "players": [
+    "families",
+    "kids"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-scene",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-scene",
+   "section": "Scene",
+   "url": "https://developers.meta.com/horizon/design/mr-health-scene/"
+  }
+ },
+ {
+  "id": "sp-reskin-hides-leftover-objects",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "A full room makeover hides real objects left in the play area",
+  "text": "When virtual scenery covers the floor, walls or furniture, any real object without a virtual match becomes invisible to the player, and the risk grows with each one left behind. In MR, carry the theme through pieces, enemies, checkpoints and a few small props so the room stays visible. Keep total-transformation fantasies for the PC version.",
+  "use_when": "An MR brief asks to turn the whole room into a forest, spaceship or other world, especially in a cluttered venue.",
+  "do": [
+   "Name a few themed objects that carry the setting",
+   "Keep the real floor and furniture readable",
+   "Offer PC when the fantasy needs a fully replaced world"
+  ],
+  "avoid": [
+   "Promising that every wall and surface will be covered",
+   "Heavy stylizing in a room that cannot be cleared"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "fantasy"
+   ],
+   "players": [
+    "families",
+    "groups"
+   ]
+  },
+  "source": "Meta Horizon design docs: mr-health-scene",
+  "ref": {
+   "source": "Meta Horizon design docs: mr-health-scene",
+   "section": "Mixed reality experiences",
+   "url": "https://developers.meta.com/horizon/design/mr-health-scene/"
+  }
+ },
+ {
+  "id": "pt-grade-challenge-axes-apart",
+  "cat": "prototype",
+  "kind": "pattern",
+  "title": "Give each stage its own kind of demand instead of raising everything together",
+  "text": "Quick physical action and puzzle thinking are separate difficulties, and one player can be strong in one and weak in the other. The tool cannot add separate difficulty sliders, so the closest design move is to let each stage raise one demand and hold the others. In battle, make one chapter about fast fighting (clear) and the next about picking a route (collect). In tactics, add guards for time pressure on one board, then add tables and cracked squares for planning on another without adding guards.",
+  "use_when": "Planning the stage curve for a battle or tactics game, especially for players with mixed strengths",
+  "do": [
+   "Write the one demand each stage raises beside its name",
+   "Alternate fast-action stages with planning stages",
+   "Hold guard count steady on a board that adds tables or cracked squares"
+  ],
+  "avoid": [
+   "Raising speed, enemy count and goal size in the same stage",
+   "Promising separate combat and puzzle difficulty settings"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "families"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 108",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 108",
+   "section": "Overview",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108"
+  }
+ },
+ {
+  "id": "pt-count-versus-toughness",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "Treat foe count and hits per foe as two separate dials",
+  "text": "The number of enemies and the number of hits each one takes can be graded independently, so choose which one makes a stage harder. In a Fortal field game, many one-hit foes make a crowd to manage, while a few foes that need more hits demand sustained attention on each target. Use one stage of each kind before a stage that combines them. Skilled players then meet different problems instead of the same fight made longer.",
+  "use_when": "Setting foes per phase in a Fortal field game when stages feel alike or the late game only adds more foes",
+  "do": [
+   "Make one phase a crowd of one-hit foes",
+   "Make another phase a few foes that take more hits",
+   "Combine both only after each has appeared alone"
+  ],
+  "avoid": [
+   "Raising count and hits together in every phase",
+   "Using longer fights as the only form of difficulty"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "groups"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 108",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 108",
+   "section": "Scoping questions",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108"
+  }
+ },
+ {
+  "id": "pu-story-before-the-hard-gate",
+  "cat": "purpose",
+  "kind": "pitfall",
+  "title": "Do not lock the theme payoff behind the hardest stage",
+  "text": "Some people come for the art or story, and a stage they cannot pass takes away everything after it. The tool has no story mode to offer them. The closest choice is to spread the main theme moments across the early stages and make the ones before the boss gentler. Keep the real challenge for the end, where a stuck player has already seen most of what they came for.",
+  "use_when": "A brief is led by story, art or a message and its players vary widely in skill",
+  "do": [
+   "Put the brief's key image or message in an early stage",
+   "Place the steepest challenge in the last stage",
+   "Use fewer or slower foes in stages that carry the story"
+  ],
+  "avoid": [
+   "Saving the whole message for after the boss",
+   "Promising an easy mode or story mode"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "narrative",
+    "sensation"
+   ],
+   "players": [
+    "families",
+    "kids",
+    "adults"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 108",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 108",
+   "section": "Overview",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/108"
+  }
+ },
+ {
+  "id": "gn-untimed-chapter-before-timed-goal",
+  "cat": "genre",
+  "kind": "pattern",
+  "title": "Teach the action in an untimed chapter before a battle goal uses a clock",
+  "text": "A timed task stacks several jobs: notice the limit, understand it, decide what to do, then physically do it. Young players who cannot read yet may also need an adult to explain the instruction. The tool cannot offer a time extension, so open with a clear chapter that has no clock and teaches moving and hitting. Bring in a timed goal afterwards, so its seconds go to play instead of working out the controls.",
+  "use_when": "A battle plan for children, newcomers or mixed families puts a timed goal in the opening chapter",
+  "do": [
+   "Make the opening chapter a clear goal without a clock",
+   "Introduce the timed goal after the basic action has been used"
+  ],
+  "avoid": [
+   "Opening on a timed goal with unfamiliar controls",
+   "Promising a button that extends the timer"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "kids",
+    "families",
+    "first-time-vr"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 116",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 116",
+   "section": "Overview",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/116"
+  }
+ },
+ {
+  "id": "gn-tactics-opening-board-no-guards",
+  "cat": "genre",
+  "kind": "pattern",
+  "title": "Make tactics board 1 a guard-free rehearsal, then let guards bring the pressure",
+  "text": "Novices benefit from somewhere to practise where nothing can make them fail. The tactics engine has no sandbox mode, so the closest build is a first board with 0 guards, 0 cracked squares and only 2 targets, where the player learns the piece's move and the capture order. Skilled players lose only one short board, because later boards can climb to 4 guards and 6 targets. Decide this at board 1 instead of softening every board.",
+  "use_when": "A tactics brief mixes first-time players, children or older adults with people who want a hard finish",
+  "do": [
+   "Set board 1 to 0 guards, 0 cracked squares and 2 targets",
+   "Add guards from board 2 and raise targets across the remaining boards",
+   "State in the flow that board 1 teaches movement and capture order only"
+  ],
+  "avoid": [
+   "Placing 2 guards on board 1 for a first-time audience",
+   "Promising a separate sandbox or practice menu",
+   "Keeping all boards easy because one group needs a gentle start"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "kids",
+    "seniors",
+    "first-time-vr",
+    "families"
+   ]
+  },
+  "source": "Game Accessibility Guidelines, full list",
+  "ref": {
+   "source": "Game Accessibility Guidelines, full list",
+   "section": "Intermediate",
+   "url": "https://gameaccessibilityguidelines.com/full-list/"
+  }
+ },
+ {
+  "id": "gn-tactics-hard-without-fast-beat",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "For players with slow reactions, make late boards harder by thinking, not by guard beat",
+  "text": "Precise timing should not decide whether someone can finish. The tactics engine cannot pause guards or let a player skip a board, so the closest choice is to hold every guard at 3.5 s, the gentlest beat, and raise difficulty with more targets in order and more tables that block lines. Fewer guards reduces the time pressure further. This keeps a real puzzle for strong planners whose hands are slow.",
+  "use_when": "A tactics game for older adults or players with limited motor speed that should still feel challenging",
+  "do": [
+   "Keep guards at 3.5 s on every board",
+   "Grow targets from 2 toward 6 and tables from 0 toward 4",
+   "Use 0 or 1 guard where the board already has many tables"
+  ],
+  "avoid": [
+   "Speeding guards up as the only difficulty curve",
+   "Writing a guard beat slower than 3.5 s",
+   "Promising a pause or skip option"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "seniors",
+    "adults",
+    "first-time-vr"
+   ]
+  },
+  "source": "Game Accessibility Guidelines, full list",
+  "ref": {
+   "source": "Game Accessibility Guidelines, full list",
+   "section": "Advanced",
+   "url": "https://gameaccessibilityguidelines.com/full-list/"
+  }
+ },
+ {
+  "id": "gn-battle-goals-for-low-stamina-arms",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "Vary battle goals so tiring arms are not asked for repeated swings in every chapter",
+  "text": "Rapid repeated inputs shut out players with weak or tired arms, and melee chapters filled with enemies ask for exactly that. Battle cannot swap melee for another control, so lower the swing count through chapter design: alternate clear chapters with a collect or capture chapter that has few enemies. Keep the dense chapter and the boss as the challenge peaks, with a lighter chapter just before the boss.",
+  "use_when": "A battle brief for children, older adults or anyone likely to tire before the boss",
+  "do": [
+   "Place a collect or capture chapter between clear chapters",
+   "Use few enemies in the recovery chapter, well below the engine cap",
+   "Put the lightest chapter directly before the boss"
+  ],
+  "avoid": [
+   "Making every chapter a clear goal at the enemy cap",
+   "Filling the recovery chapter with swarm enemies",
+   "Promising an easier attack button or auto-attack"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge",
+    "fantasy"
+   ],
+   "players": [
+    "kids",
+    "seniors",
+    "adults"
+   ]
+  },
+  "source": "Game Accessibility Guidelines, full list",
+  "ref": {
+   "source": "Game Accessibility Guidelines, full list",
+   "section": "Intermediate",
+   "url": "https://gameaccessibilityguidelines.com/full-list/"
+  }
+ },
+ {
+  "id": "sp-fortal-spread-stations-apart",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "On a shared Fortal field, use fewer stations and spread them across the full width",
+  "text": "Things players must operate are easier to hit when they are large and have clear room around them. On the Fortal field the designer controls station count and position, so spread them over x -6.5 to 6.5 and z -3 to 3 instead of grouping them near the centre. Clustered stations may draw several players to one spot, where unsteady reaches miss and bodies get close. Treat 6 stations as a ceiling and cut any that the phases do not need.",
+  "use_when": "A Fortal field game where children, older adults and first-timers share the floor with up to 6 players",
+  "do": [
+   "Place stations toward different parts of the x and z range",
+   "Remove stations no phase uses",
+   "Check the gap between each pair from their coordinates"
+  ],
+  "avoid": [
+   "Grouping all stations around the centre",
+   "Filling all 6 station slots by default",
+   "Solving crowding by promising resizable controls"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "families",
+    "kids",
+    "seniors"
+   ]
+  },
+  "source": "Game Accessibility Guidelines, full list",
+  "ref": {
+   "source": "Game Accessibility Guidelines, full list",
+   "section": "Basic",
+   "url": "https://gameaccessibilityguidelines.com/full-list/"
+  }
+ },
+ {
+  "id": "pt-fortal-roles-by-shape-and-colour",
+  "cat": "prototype",
+  "kind": "pattern",
+  "title": "Give each Fortal foe, item and station a silhouette or icon as well as a colour",
+  "text": "If colour is the only thing separating two objects, some players cannot tell them apart. On a shared field with up to 5 foe kinds, 6 item kinds and 6 stations, decide a distinct outline or icon for each kind in the prototype, then add colour as a second cue. The tool cannot offer a palette setting, so the default look has to carry the difference. If two kinds still look alike without colour, merge them or drop one.",
+  "use_when": "A Fortal field design uses several foe, item or station kinds that players must tell apart at a glance",
+  "do": [
+   "Write one shape or icon beside every colour in the plan",
+   "Review the prototype in greyscale",
+   "Merge or remove kinds that look the same in greyscale"
+  ],
+  "avoid": [
+   "Rules that name an object only by its colour",
+   "Same-shape foes that differ only by tint",
+   "Relying on a colour-blind option that does not exist"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "families",
+    "kids",
+    "seniors",
+    "first-time-vr"
+   ]
+  },
+  "source": "Game Accessibility Guidelines, full list",
+  "ref": {
+   "source": "Game Accessibility Guidelines, full list",
+   "section": "Basic",
+   "url": "https://gameaccessibilityguidelines.com/full-list/"
+  }
+ },
+ {
+  "id": "pt-teach-by-doing-stage-one",
+  "cat": "prototype",
+  "kind": "pattern",
+  "title": "Make stage 1 a played lesson, because a controls card teaches nothing",
+  "text": "A static picture of the controls does not count as a tutorial. The tool has no separate tutorial mode, so the closest thing is a first stage where the player performs the core act for real with little pressure. In battle, open with a few grunts and a clear goal. In tactics, open with no guards and 2 targets. Skilled players move through it quickly, and the challenge can rise from stage 2.",
+  "use_when": "Planning the first chapter or board, especially where new players step in without someone to explain",
+  "do": [
+   "Use grunts and a clear goal in battle chapter 1",
+   "Use 0 guards and 2 targets on tactics board 1",
+   "Bring in the first real threat in stage 2"
+  ],
+  "avoid": [
+   "Relying on an intro text screen to explain the moves",
+   "Opening with several enemy kinds at once"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "first-time-vr",
+    "kids",
+    "gamers"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 109",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 109",
+   "section": "Implementation guidelines",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/109"
+  }
+ },
+ {
+  "id": "th-one-look-one-meaning",
+  "cat": "theory",
+  "kind": "heuristic",
+  "title": "Keep one look for one function while the theme changes around it",
+  "text": "If each stage has its own setting, let the scenery change but keep the function cues fixed. A hazard, a checkpoint and an enemy kind should keep the same icon, colour and label in every stage. Players then spend their thinking on the new challenge and do not have to learn again what is dangerous. Pair the colour with an icon or word so the cue does not depend on colour alone.",
+  "use_when": "A brief asks for a different world or theme in each chapter or checkpoint",
+  "do": [
+   "List the fixed cue for each function before styling the stages",
+   "Reuse the same label for the same enemy kind",
+   "Put an icon or word beside each colour cue"
+  ],
+  "avoid": [
+   "Renaming or recolouring the same hazard in each stage",
+   "Using the goal colour as a hazard colour in a later stage"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "runner"
+   ],
+   "feelings": [
+    "sensation",
+    "discovery"
+   ],
+   "players": [
+    "kids",
+    "first-time-vr",
+    "families"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 114",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 114",
+   "section": "Implementation guidelines",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/114"
+  }
+ },
+ {
+  "id": "gn-plain-rules-rich-names",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "Write rules in plain words and save rich language for names and story",
+  "text": "Text a player needs in order to play should ask for no more than seven to nine years of schooling. Story text, proper names and titles are exempt, so a chapter can have an ornate title as long as its goal line is plain. If a goal uses an invented word, explain it in that same line, because the tool has no glossary. Test each rule by deleting the lore words and checking that it still tells the player what to do.",
+  "use_when": "A brief has heavy lore, historical vocabulary or an expert subject such as a museum or science theme",
+  "do": [
+   "Use common verbs in goals and rules",
+   "Explain any invented word in the line that uses it",
+   "Keep ornate words in titles and story text"
+  ],
+  "avoid": [
+   "Goals built on unexplained lore terms",
+   "Promising a glossary or help menu"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "narrative",
+    "fantasy"
+   ],
+   "players": [
+    "kids",
+    "teens",
+    "families",
+    "groups"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 114",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 114",
+   "section": "Implementation guidelines",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/114"
+  }
+ },
+ {
+  "id": "pu-phobia-check-before-reskin",
+  "cat": "purpose",
+  "kind": "pitfall",
+  "title": "Check enemy and setting skins for common phobias before choosing them",
+  "text": "Spiders, snakes, clowns, needles, heights, drowning and clustered holes such as honeycomb are common phobia sources, and meeting one unexpectedly can cause panic, shaking or nausea. The tool cannot add a safe mode or a skip button. The closest thing is to choose a look without these triggers when the theme does not need them, keeping the same enemy kind and difficulty. If the theme does need one, name it plainly in the opening text so players can decide before they start.",
+  "use_when": "Choosing looks for swarm or beast enemies, horror themes, or any game at a public venue where players have not picked the content",
+  "do": [
+   "Ask in the interview whether a phobia source is essential to the theme",
+   "Change the look and keep the enemy kind and count",
+   "Name the specific content in the opening text when it stays"
+  ],
+  "avoid": [
+   "Defaulting swarm to spiders or snakes",
+   "Surprise reveals of a phobia source in a late chapter",
+   "Promising a safe mode or skip option"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "fantasy",
+    "sensation"
+   ],
+   "players": [
+    "kids",
+    "families",
+    "groups",
+    "first-time-vr"
+   ]
+  },
+  "source": "Xbox Accessibility Guideline 123",
+  "ref": {
+   "source": "Xbox Accessibility Guideline 123",
+   "section": "Barriers related to sensitive content",
+   "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/123"
+  }
+ },
+ {
+  "id": "th-matched-but-too-easy",
+  "cat": "theory",
+  "kind": "principle",
+  "title": "A fair match of skill and challenge is not enough if both are low",
+  "text": "Enjoyment needs challenge and perceived skill to match, and both must also rise above a minimum. An easy stage for a beginner can be balanced and still be dull. Keep the first stage gentle as practice, then raise the demand in later stages: add a second enemy kind, a guard whose timing must be read, or hazards that force a planned route. The engines do not adapt to the player, so write this rise into the stage order.",
+  "use_when": "A plan stays easy in every stage to be safe, or the brief names skilled players.",
+  "do": [
+   "Use the first stage for practice and raise the demand after it",
+   "Name the skill each later stage asks for",
+   "Make the last stage need skills practised earlier"
+  ],
+  "avoid": [
+   "Keeping every stage at practice level because it feels balanced",
+   "Promising difficulty that adapts to the player"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "teens",
+    "adults"
+   ]
+  },
+  "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+  "ref": {
+   "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+   "section": "p. 3",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+  }
+ },
+ {
+  "id": "th-control-from-goal-and-feedback",
+  "cat": "theory",
+  "kind": "heuristic",
+  "title": "When a stage feels out of control, check skill, goal and feedback",
+  "text": "A sense of control comes from having enough skill, a clear goal and feedback on progress. If testers say a stage feels unfair, find which of the three is missing before lowering the challenge. A missing skill needs an earlier stage that practises it, an unclear goal needs a single goal line, and missing feedback needs visible progress such as a count of things collected or the next target marked. This keeps the stage demanding while restoring control.",
+  "use_when": "Playtesters call a stage unfair, random or confusing and the first instinct is to make it easier.",
+  "do": [
+   "Ask whether skill, goal or feedback is missing",
+   "Practise the needed skill in an earlier stage",
+   "State one goal and show progress toward it"
+  ],
+  "avoid": [
+   "Removing guards, enemies or hazards before checking the goal and feedback",
+   "Combining an unpractised skill with a new goal in one stage"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "challenge"
+   ],
+   "players": []
+  },
+  "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+  "ref": {
+   "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+   "section": "p. 2",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+  }
+ },
+ {
+  "id": "th-social-is-a-separate-decision",
+  "cat": "theory",
+  "kind": "pitfall",
+  "title": "Absorbing play does not make a game social",
+  "text": "Social interaction is part of player enjoyment but has no counterpart among the elements of flow. A well-tuned solo challenge therefore does not give a group a shared experience by itself. If the brief says together, choose the Fortal field, which supports several players, and give them a common task. If the choice is battle, with a single player at the controls, be honest about it and plan short turns so people in the room can swap between chapters.",
+  "use_when": "A brief asks for family, friends or group play while the chosen design has one player at the controls.",
+  "do": [
+   "Decide group play separately from difficulty",
+   "Offer the Fortal field when people must act together",
+   "Plan handovers between chapters for a battle game"
+  ],
+  "avoid": [
+   "Calling a solo game social because it is engaging",
+   "Promising voice chat or two players in battle"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "families",
+    "groups"
+   ]
+  },
+  "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+  "ref": {
+   "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+   "section": "p. 2",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+  }
+ },
+ {
+  "id": "pt-single-statement-checks",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "Test each stage with one claim per line",
+  "text": "Write prototype checks as plain statements about the game that a tester can agree or disagree with, one claim in each. The line 'the goal and the danger are clear' hides which half failed, so split it into 'I knew which target came next' and 'I saw what sent me back'. Each disagreement then points to one thing to change in the plan. Replace vague words such as 'errors' with the event in this game, such as touching a hazard or being caught by a guard.",
+  "use_when": "Writing playtest questions or a review checklist for a prototype.",
+  "do": [
+   "Put one claim in each statement",
+   "Name the actual event in this game",
+   "Link each statement to a design choice you can change"
+  ],
+  "avoid": [
+   "Joining two qualities with 'and' in one check",
+   "Using abstract terms that a tester could read in several ways"
+  ],
+  "tags": {
+   "phase": [
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [],
+   "players": []
+  },
+  "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+  "ref": {
+   "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+   "section": "p. 4",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+  }
+ },
+ {
+  "id": "th-goal-as-excuse-for-doing",
+  "cat": "theory",
+  "kind": "principle",
+  "title": "Vary what players do, not only what they win",
+  "text": "In flow the doing is the reward, and the goal often serves as a pretext for it. Before writing story prizes, check that the actions in each stage would be worth doing without them. Between battle chapters, change the goal type or enemy mix so the player moves and fights differently. In tactics, change the piece or the mix of guards and tables so the player reads the board differently. A renamed treasure over the same task is not a new stage.",
+  "use_when": "Stages differ only in story or prize, or the plan relies on an ending reward to hold interest.",
+  "do": [
+   "Describe each stage by its main action first",
+   "Change the goal type or enemy mix between battle chapters",
+   "Change the piece or obstacle mix between tactics boards"
+  ],
+  "avoid": [
+   "Repeating one task under new story names",
+   "Relying on a final prize to carry dull stages"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [
+    "challenge",
+    "sensation"
+   ],
+   "players": [
+    "gamers"
+   ]
+  },
+  "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+  "ref": {
+   "source": "GameFlow 2020: 15 Years of a Model of Player Enjoyment",
+   "section": "p. 2",
+   "url": "https://openresearch-repository.anu.edu.au/bitstream/1885/216736/1/OzCHI20_GF2020-1col.pdf"
+  }
+ },
+ {
+  "id": "th-change-difficulty-between-stages",
+  "cat": "theory",
+  "kind": "heuristic",
+  "title": "Put big difficulty changes at stage breaks, small ones inside",
+  "text": "Players accept a change in difficulty more easily when it arrives with a new scene or with something they have not met yet. A sudden, unexplained change in how a known threat behaves is easy to spot and can spoil the experience. This tool cannot adapt to skill while running, so author the steps: make each clear jump at a new chapter, board or phase, and pair it with a visible new element.",
+  "use_when": "Planning how difficulty rises across chapters, boards or Fortal field phases",
+  "do": [
+   "In battle, introduce a new enemy kind at the start of a chapter when the challenge steps up",
+   "In tactics, add a guard or cracked squares on a new board",
+   "Change only a little at each step"
+  ],
+  "avoid": [
+   "Making a familiar enemy kind much faster with no visible reason",
+   "Raising count, speed and enemy kinds all in one step"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": []
+  },
+  "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+  "ref": {
+   "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+   "section": "p. 3",
+   "url": "https://arxiv.org/abs/2007.07220"
+  }
+ },
+ {
+  "id": "pt-diagnose-loss-before-tuning",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "Ask how the player lost health before choosing what to ease",
+  "text": "The way health falls in a playtest points to the right fix. A sudden drop from one enemy means that enemy is the problem, while a sudden drop from a group means there are too many at once. If health drains with no sudden drop, the pressure may be arriving too fast, or an earlier fight may have done the damage. In battle, answer with a different enemy kind, a smaller count, or a lower speed within 0.6 to 1.4.",
+  "use_when": "Testers keep losing the same battle chapter and the team wants to make it easier",
+  "do": [
+   "Watch whether health falls in one drop or a steady drain",
+   "Swap the enemy kind for a single-enemy drop, cut the count for a group drop, lower the speed for a drain",
+   "Check the fights before the losing one as well"
+  ],
+  "avoid": [
+   "Lowering every value at once",
+   "Blaming the last enemy that landed a hit"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": []
+  },
+  "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+  "ref": {
+   "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+   "section": "p. 4",
+   "url": "https://arxiv.org/abs/2007.07220"
+  }
+ },
+ {
+  "id": "pt-target-from-testers-who-had-fun",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "Set the difficulty target from testers who enjoyed it",
+  "text": "A designer's guess at how well a typical player will do is the weakest reference, even with years of experience. Let real players try the game, ask afterwards who had fun, and use those players' results as the expected performance. A flawless player is a poor reference because it does not stand in for a real one. Use the result to set authored values such as enemy counts, guard counts and phase lengths, since the game will not adapt by itself.",
+  "use_when": "Choosing starting counts, speeds or phase lengths for a prototype test",
+  "do": [
+   "Record 3 to 5 measures tied to win and loss, such as failed attempts and time to finish",
+   "Ask each tester whether they had fun, then compare the stage values with the results of those who said yes"
+  ],
+  "avoid": [
+   "Tuning only to the designer's own runs",
+   "Using a perfect run as the target"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "challenge"
+   ],
+   "players": []
+  },
+  "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+  "ref": {
+   "source": "Sepulveda et al. 2020, Exploring Dynamic Difficulty Adjustment in Videogames",
+   "section": "p. 2",
+   "url": "https://arxiv.org/abs/2007.07220"
+  }
+ },
+ {
+  "id": "pu-pick-comfort-or-edge",
+  "cat": "purpose",
+  "kind": "question",
+  "title": "Choose forgiving or edge-of-seat pressure for this audience",
+  "text": "The Hamlet work describes two difficulty policies: one leaves room for mistakes with steady, predictable demand, and one for experienced players has high but uneven demand and scarce help. Ask which one the brief needs. Battle has one speed setting for the whole game, so author the policy mainly into each chapter's enemy counts, enemy kinds, rain and goals; a battle script can also adjust help or add enemies during play. For skilled players, put sharp peaks between lighter chapters and make success feel clearly rewarded, so that high standards still energize them.",
+  "use_when": "The brief names experienced gamers, or leaves unclear how hard the game should be",
+  "do": [
+   "For a forgiving battle, keep enemy counts close from chapter to chapter after an easy start, and introduce harder kinds gradually",
+   "For experienced players, alternate a light chapter with a more crowded one that uses tougher or faster kinds, such as beast (not in the first chapter) or swarm",
+   "State the chosen policy in the decisions"
+  ],
+  "avoid": [
+   "One flat middle setting for every audience",
+   "High pressure with no clear positive feedback"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "adults"
+   ]
+  },
+  "source": "Hunicke, dynamic difficulty adjustment (Hamlet)",
+  "ref": {
+   "source": "Hunicke, dynamic difficulty adjustment (Hamlet)",
+   "section": "p. 5",
+   "url": "https://users.cs.northwestern.edu/~hunicke/pubs/Hamlet.pdf"
+  }
+ },
+ {
+  "id": "gn-battle-chapter-goal-mix",
+  "cat": "genre",
+  "kind": "pattern",
+  "title": "Give neighbouring battle chapters different goals",
+  "text": "Reviews of strategy games favoured campaigns that mix mission objectives and vary in complexity over ones that repeat build up and destroy. In battle, repeating clear in every chapter is the same trap. Choose the goal of each chapter so the player must change behaviour: collect and capture pull them across the arena, defend ties them to a place, survive tests endurance.",
+  "use_when": "A battle plan has clear as the goal of most chapters, or the brief asks for variety",
+  "do": [
+   "Give consecutive chapters different goals from clear, collect, survive, defend, capture",
+   "Follow a demanding chapter with one whose goal is simpler to read",
+   "Write in the flow what the player does differently in each chapter"
+  ],
+  "avoid": [
+   "Using clear in every chapter and changing only the enemy count",
+   "Inventing a goal outside the five battle goals"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge",
+    "discovery"
+   ],
+   "players": [
+    "gamers"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 8",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "gn-tactics-change-piece",
+  "cat": "genre",
+  "kind": "pattern",
+  "title": "Change the player's chess piece to force a new way of thinking",
+  "text": "Making players switch sides during a campaign challenges them to adapt and learn new strategies. In tactics the player piece does this job: a knight jumps where a rook needs open lines and a bishop stays on one colour. Change the piece on some boards so a skilled player cannot solve every board with one habit.",
+  "use_when": "A tactics plan keeps the same piece on every board, or the players already know chess",
+  "do": [
+   "Assign a different piece to at least some later boards",
+   "Say in the storyboard how the new piece changes route planning",
+   "Use fewer guards on the board where an unfamiliar piece appears"
+  ],
+  "avoid": [
+   "Raising difficulty only by adding guards to the same piece",
+   "Changing the piece and raising guards sharply on the same board"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "challenge",
+    "discovery"
+   ],
+   "players": [
+    "gamers",
+    "adults",
+    "solo"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 8",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "gn-battle-no-trickle",
+  "cat": "genre",
+  "kind": "pitfall",
+  "title": "A trickle of easy enemies is not a challenge",
+  "text": "Opponents that arrive in small scattered groups and die easily were treated as a weakness, while good opposition keeps coming without overwhelming the player. In battle, fill a later chapter with a deliberate mix that asks for attention to more than one threat. Reduce speed or count if the mix becomes too much, and keep the combination.",
+  "use_when": "A battle chapter for experienced players holds only a few grunts or looks like filler",
+  "do": [
+   "Combine kinds that create different threats, such as shield in front and archer behind",
+   "Tune a hard mix through enemy speed or count before removing a kind"
+  ],
+  "avoid": [
+   "Late chapters with only a few grunts",
+   "Filling a chapter to the enemy cap at top speed and calling it challenge"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 9",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "pt-hard-stage-still-finishable",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "Check that the hardest stage still leaves a way to finish",
+  "text": "A stage should always be possible to finish, because a player who sees no way forward feels hopeless. The tool cannot offer a difficulty menu, so the closest safeguard is to reduce one pressure on the hardest stage before building. Playtest that stage on its own instead of assuming the ramp is fair.",
+  "use_when": "The last tactics board, battle chapter or runner stretch combines several pressures at once",
+  "do": [
+   "Lower one value first: guard count, enemy speed or number of hazards",
+   "Confirm every runner checkpoint can be reached along the walking lane",
+   "Test the hardest stage with someone who has not seen it"
+  ],
+  "avoid": [
+   "Stacking guards, tables and cracked squares at their maximum together",
+   "Promising a normal and hard setting the tool cannot add"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics",
+    "battle",
+    "runner"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "kids",
+    "families",
+    "first-time-vr"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 9",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "gn-battle-kinds-differ-in-function",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "Pick enemy kinds by the response they demand, not by their look",
+  "text": "Units that do the same job add no strategy, even when they come from different sides. In battle, include an enemy kind only if it asks for a response the others do not, such as closing distance on an archer or keeping clear of a bomber. Two grunt groups with different names or colours are still one challenge.",
+  "use_when": "Choosing the enemy roster for a battle plan or presenting themed enemies as variety",
+  "do": [
+   "Write one line per kind stating how the player must react to it",
+   "Replace a renamed duplicate with a different kind",
+   "Match the theme to the behaviour so the look hints at the threat"
+  ],
+  "avoid": [
+   "Counting reskinned grunts as new enemies",
+   "Adding a kind with no change in the player's behaviour"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge",
+    "fantasy"
+   ],
+   "players": [
+    "gamers"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 9",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "th-introduce-a-little-at-a-time",
+  "cat": "theory",
+  "kind": "principle",
+  "title": "Spread new elements across stages so each stage teaches a little",
+  "text": "Players build skill when a campaign brings in its elements gradually and lets them experiment in context. Make a table of stages against elements and see where each guard, cracked square, enemy kind or hazard first appears. If several debut together, move one to a later stage, which keeps the opening readable and leaves something new for skilled players.",
+  "use_when": "The first stage introduces most of the plan's elements, or later stages only repeat them with bigger numbers",
+  "do": [
+   "Mark the stage where each element first appears",
+   "Let a new element appear in a light stage before combining it with others",
+   "Save at least one new element for a late stage"
+  ],
+  "avoid": [
+   "Showing every enemy kind in the opening chapters",
+   "Explaining new elements only through text instead of a playable stage"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [
+    "challenge",
+    "discovery"
+   ],
+   "players": [
+    "first-time-vr",
+    "kids",
+    "gamers"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 11",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "gn-battle-break-passive-defence",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "Use goals that break a safe defensive habit",
+  "text": "Overly defensive play should be discouraged so players leave their comfort zone. In battle, a player may stand in one safe spot and wait for melee enemies to arrive. Follow a defend or survive chapter with collect or capture, and include archers so that waiting is no longer the best answer.",
+  "use_when": "A battle plan for skilled players leans on defend, survive or slow melee enemies",
+  "do": [
+   "Place collect or capture after a defend or survive chapter",
+   "Add archers where standing still would otherwise be safe",
+   "Watch in playtests whether players stop moving"
+  ],
+  "avoid": [
+   "Several waiting goals in a row",
+   "Forcing movement in a first chapter for newcomers"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 10",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "gn-tactics-board-character",
+  "cat": "genre",
+  "kind": "pattern",
+  "title": "Give each tactics board its own obstacle mix",
+  "text": "Diverse maps provide varied challenges, and varied terrain with choke points supports tactical play. The tactics engine places pieces itself, so a plan cannot draw a choke point, but it can decide what each board emphasises. Make one board about tables blocking lines, another about cracked squares, and another about guard timing.",
+  "use_when": "Tactics boards differ only by slightly more of everything",
+  "do": [
+   "Name the dominant pressure of each board: tables, cracked squares, guards or targets",
+   "Raise that pressure and hold the others low",
+   "Pair table boards with a line-moving piece so the blocks matter"
+  ],
+  "avoid": [
+   "Writing exact positions or a forced route into the plan",
+   "Raising every count together on every board"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "challenge",
+    "discovery"
+   ],
+   "players": [
+    "gamers",
+    "adults"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 10",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "gn-field-win-needs-team",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "In a shared Fortal field, make winning depend on teamwork",
+  "text": "Multiplayer play should support cooperation and require teamwork to win. In a Fortal field, if one strong player can handle every foe and station, the others become spectators. Separate the stations and give some phases simultaneous jobs so players must split up, then check that a smaller group can still finish.",
+  "use_when": "A Fortal field brief expects several players of mixed skill in one room",
+  "do": [
+   "Place stations that matter in the same phase apart from each other",
+   "Design a phase where one player works a station while others face foes",
+   "Playtest with the smallest and largest expected group"
+  ],
+  "avoid": [
+   "Phases one expert can clear alone while others watch",
+   "Offering this for battle, which has only one player at the controls"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship",
+    "challenge"
+   ],
+   "players": [
+    "groups",
+    "families"
+   ]
+  },
+  "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+  "ref": {
+   "source": "Sweetser et al., Revisiting the GameFlow Model with Detailed Heuristics",
+   "section": "p. 7",
+   "url": "https://ojs.aut.ac.nz/journal-of-creative-technologies/article/download/16/14/"
+  }
+ },
+ {
+  "id": "th-stage-growth-visible-not-treadmill",
+  "cat": "theory",
+  "kind": "pitfall",
+  "title": "If every stage gets harder in step with the player, growth becomes invisible",
+  "text": "When challenge rises exactly as fast as skill, players can feel they are standing still because every stage feels equally hard. Keep the rise, but plan one later stage that reuses an earlier setup so the player can feel the improvement. In battle, bring back a chapter 1 enemy kind and goal late in the game at the same speed and count, then follow it with a chapter that adds a new kind. The engines do not adapt to the player, so this contrast must be authored into the stage list.",
+  "use_when": "Planning the difficulty order of 4 or more stages for players who will improve during the session",
+  "do": [
+   "Repeat one early enemy mix or hazard count in a later stage as a yardstick",
+   "Put a clearly harder stage straight after the yardstick stage"
+  ],
+  "avoid": [
+   "Raising speed, count and kinds by the same step in every stage",
+   "Promising that the game adjusts itself to the player"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "runner"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "teens",
+    "solo"
+   ]
+  },
+  "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+  "ref": {
+   "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+   "section": "7. Limitations of adaptive difficulty",
+   "url": "https://www.intechopen.com/chapters/1228576"
+  }
+ },
+ {
+  "id": "th-plan-for-skill-gained-before-climax",
+  "cat": "theory",
+  "kind": "heuristic",
+  "title": "Tune the last stage for the player who has already learned the earlier ones",
+  "text": "A level of challenge that suits the opening can become dull by the climax because players learn patterns and refine their strategy as they go. Set the final stage against the skill they will have by then, not the skill they arrive with. The engines cannot adapt live, so author the step up: in tactics, start with 0 or 1 guards and end with 3 or 4 plus tables; in battle, combine kinds that earlier chapters taught one at a time before the boss.",
+  "use_when": "The finale is planned with nearly the same enemies, guards or speed as the opening stage",
+  "do": [
+   "List what each stage teaches, then make the finale require several of those lessons together",
+   "Raise guards or mixed enemy kinds in the closing stages"
+  ],
+  "avoid": [
+   "Leaving one flat difficulty from first stage to last",
+   "Relying only on story or spectacle to carry the climax"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics",
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "teens",
+    "solo"
+   ]
+  },
+  "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+  "ref": {
+   "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+   "section": "3. Why fixed difficulty falls short",
+   "url": "https://www.intechopen.com/chapters/1228576"
+  }
+ },
+ {
+  "id": "pt-good-score-can-hide-stress",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "In a playtest, read success and strain separately before changing difficulty",
+  "text": "A player can perform well while stressed, or perform badly while calm and switched off, so wins and losses alone point to the wrong fix. After each prototype round, note the result and also ask for stress, fun and perceived difficulty. If they win but feel strained, hold the enemy challenge and relax the time pressure, for example by shortening a survive goal or swapping it for clear. If they lose but seem disengaged, try a small increase in challenge instead of making it easier.",
+  "use_when": "Deciding what to retune after a prototype round based on who won or lost",
+  "do": [
+   "Record the result beside a stress, fun and difficulty rating",
+   "For winning but strained players, change the timed goal before the enemies"
+  ],
+  "avoid": [
+   "Making a stage harder just because the tester won",
+   "Making a stage easier for a tester who is merely bored"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "gamers",
+    "adults",
+    "first-time-vr"
+   ]
+  },
+  "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+  "ref": {
+   "source": "Dynamic Difficulty Adjustment in Games (IntechOpen chapter 1228576)",
+   "section": "5.3 Hybrid approaches",
+   "url": "https://www.intechopen.com/chapters/1228576"
+  }
+ },
+ {
+  "id": "pu-watchers-into-field-seats",
+  "cat": "purpose",
+  "kind": "pitfall",
+  "title": "Watchers who want to act need player seats, not audience powers",
+  "text": "People watching a game often want a part in it that goes past looking and cheering. These engines have no audience input, so a brief that promises crowd voting or spectator control cannot be built. If everyone present should act, choose Fortal field, which seats 1 to 6 players, and state how many people play. If the group is larger than 6, plan separate rounds instead of inventing powers for the people who wait.",
+  "use_when": "A brief says friends, family or a crowd should influence the game while one person plays.",
+  "do": [
+   "Ask how many people are in the room and how many must act",
+   "Choose Fortal field when 2 to 6 people should act together",
+   "Plan separate rounds when more than 6 people want to play"
+  ],
+  "avoid": [
+   "Promising audience votes, cheer meters or spectator controls",
+   "Choosing battle for a group that all wants to play at once, since it has one player at the controls"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "families"
+   ]
+  },
+  "source": "Fused Spectatorship (arXiv 2307.11297)",
+  "ref": {
+   "source": "Fused Spectatorship (arXiv 2307.11297)",
+   "section": "p. 1",
+   "url": "https://arxiv.org/abs/2307.11297"
+  }
+ },
+ {
+  "id": "gn-opening-goal-by-experience",
+  "cat": "genre",
+  "kind": "heuristic",
+  "title": "Pick the opening goal by experience: matching task for newcomers, contest for veterans",
+  "text": "In a small study of unusual body-controlled games, people new to the technology preferred to begin with the cooperative matching game because it asked little thought, while those with experience preferred to begin with a competitive one. As a design translation for battle, open with a small collect goal when players are new, then move to defend or capture. When the brief says players are skilled, skip that warm-up and make chapter 1 a capture or survive fight. The order of chapters does this job because a design cannot add a difficulty menu.",
+  "use_when": "Choosing the goal of chapter 1 in a battle game once you know whether the players are new or experienced.",
+  "do": [
+   "Ask in the interview whether players are new or experienced",
+   "For newcomers open with collect and few grunts, then raise the pressure in later chapters",
+   "For skilled players open with capture or survive"
+  ],
+  "avoid": [
+   "Giving veterans a gathering chapter as a tutorial",
+   "Opening with a timed contest for people on their first session",
+   "Using a beast in chapter 1 to make the opening harder"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "first-time-vr",
+    "gamers"
+   ]
+  },
+  "source": "Fused Spectatorship (arXiv 2307.11297)",
+  "ref": {
+   "source": "Fused Spectatorship (arXiv 2307.11297)",
+   "section": "p. 16",
+   "url": "https://arxiv.org/abs/2307.11297"
+  }
+ },
+ {
+  "id": "pt-complex-board-needs-reading-time",
+  "cat": "prototype",
+  "kind": "heuristic",
+  "title": "Give people time to read a complex result before the next move",
+  "text": "Study participants had 2 s to work out a round's outcome, and some found that too short when the rules were complex; one asked for 2 to 3 s more. In tactics the closest control is the guard beat, so when a board adds guards, tables and cracked squares together, use a slow beat of 3 to 3.5 s. If 3.5 s still feels rushed in the prototype, remove a guard because the beat cannot go slower. On PC, save beats under 3 s for boards whose rules players have already learned.",
+  "use_when": "Setting guard beats on tactics boards that combine several rules, especially when people beside the player try to follow.",
+  "do": [
+   "Use 3 to 3.5 s on the first board that mixes guards, tables and cracked squares",
+   "Remove a guard if players cannot explain why they were caught",
+   "On PC, quicken the beat only on later boards with familiar rules"
+  ],
+  "avoid": [
+   "Adding a new rule and a faster beat on the same board",
+   "Writing an MR guard beat below 3 s",
+   "Writing a beat above 3.5 s to make a board gentler"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": [
+    "first-time-vr",
+    "groups"
+   ]
+  },
+  "source": "Fused Spectatorship (arXiv 2307.11297)",
+  "ref": {
+   "source": "Fused Spectatorship (arXiv 2307.11297)",
+   "section": "p. 14",
+   "url": "https://arxiv.org/abs/2307.11297"
+  }
+ },
+ {
+  "id": "pu-rivalry-needs-second-person",
+  "cat": "purpose",
+  "kind": "pattern",
+  "title": "Create rivalry by having a second person play the same boards",
+  "text": "One study participant felt no competition when alone, yet wanted their side to win once another person shared the game. If the brief wants rivalry from a one-player game, plan a house rule where two people each play the same tactics set while the other watches. The engine does not compare the two runs, so people choose and judge the measure themselves, such as who was caught by guards fewer times. Use this as a social rule around the game and never describe it as a built-in versus mode.",
+  "use_when": "A brief wants friendly competition in one room but the chosen genre is single-player tactics.",
+  "do": [
+   "Keep the set short, such as 3 boards, so the watcher gets a turn soon",
+   "Agree on one simple measure that a watcher can count aloud",
+   "Let both people play the same set before declaring a winner"
+  ],
+  "avoid": [
+   "Promising a scoreboard that compares two players",
+   "Comparing people on different sets",
+   "Expecting solo play to feel competitive without another person"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "feelings": [
+    "fellowship",
+    "challenge"
+   ],
+   "players": [
+    "groups",
+    "families"
+   ]
+  },
+  "source": "Fused Spectatorship (arXiv 2307.11297)",
+  "ref": {
+   "source": "Fused Spectatorship (arXiv 2307.11297)",
+   "section": "p. 18",
+   "url": "https://arxiv.org/abs/2307.11297"
+  }
+ }
+]

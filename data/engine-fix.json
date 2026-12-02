@@ -1,0 +1,2091 @@
+{
+ "built": "2026-12-01T11:28:34.401Z",
+ "fixed": 66,
+ "left": [],
+ "log": [
+  {
+   "id": "cs-inventory-wish",
+   "why": "Wishes like 'pick up keys', 'collect 10 gems' or 'open your bag' need an inventory that no engine has; Promising free-order collecting",
+   "code": "collect: pick up n things.",
+   "old": {
+    "title": "No inventory or collecting items: use ordered checkpoints as the 'collection'",
+    "text": "Wishes like 'pick up keys', 'collect 10 gems' or 'open your bag' need an inventory that no engine has. In a runner, each checkpoint label can be the thing collected ('Find the jade key'), touched in a fixed order, and the score already rewards each one with +100. In tactics, the targets captured in order play the same role.",
+    "do": [
+     "Turn each wanted item into a checkpoint label in story order",
+     "Use the score (+100 per checkpoint) as the collection count",
+     "Use tactics targets as 'treasures to capture in order'"
+    ],
+    "avoid": [
+     "Promising free-order collecting or carrying items between levels",
+     "HUD rows for keys, ammo or bag slots"
+    ]
+   },
+   "new": {
+    "id": "cs-inventory-wish",
+    "title": "Collecting items: a battle collect goal, or ordered checkpoints and targets as the 'collection'",
+    "text": "Wishes like 'pick up keys' or 'collect 10 gems' fit a battle chapter with a collect goal: 2 to 12 things, with shapes that include key and gem, picked up in any order with progress on screen. In a runner, each checkpoint label can be the thing collected ('Find the jade key'), touched in a fixed order, and the score already rewards each one with +100. In tactics, the targets captured in order play the same role.",
+    "use_when": "the brief asks for items, keys, gems, loot, a backpack, power-ups or upgrades",
+    "do": [
+     "In battle, use a collect goal with n, text, color and shape",
+     "In a runner, turn each wanted item into a checkpoint label in story order",
+     "In a runner, use the score (+100 per checkpoint) as the collection count",
+     "Use tactics targets as 'treasures to capture in order'"
+    ],
+    "avoid": [
+     "Promising free-order collecting in a runner or tactics game",
+     "Promising a bag to open or items carried between levels in a runner or tactics game",
+     "HUD rows for keys, ammo or bag slots in a runner or tactics game"
+    ]
+   }
+  },
+  {
+   "id": "cs-reskin-options",
+   "why": "The 3 options must use 3 different genres (battle, tactics, runner)",
+   "code": "this MR space is under 3 m on a side, so only runner fits (battle and tactics need at least 3 x 3 m)",
+   "old": {
+    "title": "Three options that are reskins of one idea",
+    "text": "A pirate course, a jungle course and a space course with the same loop are one game in three skins, and the checks reject them. The 3 options must use 3 different genres (battle, tactics, runner) and any two must differ on at least 2 of the axes aesthetic, loop, social and route. Change the core activity first, then the look.",
+    "do": [
+     "Give each option its own genre and core loop",
+     "Vary social mode (solo, race, together) and route shape across options",
+     "Let the theme follow the brief but the play differ"
+    ],
+    "avoid": [
+     "Same core_loop text in two options",
+     "Only changing theme and lighting between options"
+    ]
+   },
+   "new": {
+    "id": "cs-reskin-options",
+    "title": "Three options that are reskins of one idea",
+    "text": "A pirate course, a jungle course and a space course with the same core loop are one game in three skins, and the checks reject them. On PC and in MR spaces of at least 3 x 3 m the first 3 options must use 3 different genres (battle, tactics, runner). An MR space under 3 m on a side uses only runner, the first options on the Fortal field use mr_game and experience (both present), and the Fortal Lane uses only lane. Everywhere, any two options must differ on at least 2 of the axes aesthetic, loop, social and route. Change the core activity first, then the look.",
+    "use_when": "drafting the 3 options and they share a loop, route or social mode",
+    "do": [
+     "Give each option its own core loop, and its own genre on PC and in MR spaces of at least 3 x 3 m",
+     "Vary social mode (solo, race, together) and route shape across options",
+     "Let the theme follow the brief but the play differ"
+    ],
+    "avoid": [
+     "Same core_loop text in two options",
+     "Only changing theme and lighting between options"
+    ]
+   }
+  },
+  {
+   "id": "cs-long-event-sessions",
+   "why": "Set session_minutes 3-5 and timeLimit around 120-240 s",
+   "code": "so the limit is ${f.sessionS} s (or no limit). Do not take the number from a card",
+   "old": {
+    "title": "Long sessions at events with queues",
+    "text": "At a booth or mall activation a 15-minute game means a queue of 40 minutes for the fifth family and headsets sitting idle during setup. Aim for 3-5 minutes of play per turn, a one-screen intro and a clear finish. Races of 2-6 players at once raise throughput if the floor is large enough.",
+    "do": [
+     "Set session_minutes 3-5 and timeLimit around 120-240 s",
+     "Use a race for many players at once on large floors",
+     "Keep rules to 2-3 lines"
+    ],
+    "avoid": [
+     "10+ minute experiences at a booth",
+     "Multi-chapter battles with long boss fights in a queue setting"
+    ]
+   },
+   "new": {
+    "id": "cs-long-event-sessions",
+    "title": "Long sessions at events with queues",
+    "text": "At a booth or mall activation a 15-minute game means a queue of 40 minutes for the fifth family and headsets sitting idle during setup. Aim for 3-5 minutes of play per turn, a one-screen intro and a clear finish. In a runner the time limit matches that session length or is left out; battle and tactics have no time limit. Races of 2-6 players at once raise throughput if the floor is large enough.",
+    "use_when": "the venue is an event, booth, fair or mall with people waiting",
+    "do": [
+     "Set session_minutes 3-5 and, for a runner only, timeLimit equal to that session (180-300 s, at most 10% off) or null",
+     "Use a race for many players at once on large floors",
+     "Keep rules to 2-3 lines"
+    ],
+    "avoid": [
+     "10+ minute experiences at a booth",
+     "Multi-chapter battles with long boss fights in a queue setting"
+    ]
+   }
+  },
+  {
+   "id": "cs-race-small-room",
+   "why": "Under about 4 x 4 m there is room for 1-2 players only; Shared floor only for 2 players who can see each other",
+   "code": "shared = b.play_mode === 'together', W = fl.w - 2 * SPACE.edge, D = fl.d - 2 * SPACE.edge;",
+   "old": {
+    "title": "Races and many players in small rooms",
+    "text": "Under about 4 x 4 m there is room for 1-2 players only; four people walking the same small floor at once will collide. A 'race' there should be turn-based: each player walks alone and the online race leaderboard compares times. Save simultaneous races of up to 6 for floors over 10 x 10 m.",
+    "do": [
+     "Turn-based time trial with leaderboard",
+     "Others watch and cheer from outside",
+     "Shared floor only for 2 players who can see each other"
+    ],
+    "avoid": [
+     "4 simultaneous players in a living room",
+     "Two lanes in a 3 m wide room"
+    ]
+   },
+   "new": {
+    "id": "cs-race-small-room",
+    "title": "Races and many players in small rooms",
+    "text": "A room of 4 x 4 m or smaller holds 1 walking player at a time: the 0.6 m edges leave at most 2.8 x 2.8 m, while a shared floor needs 6 m² per player and separate cells need 2 x 2 m with 1 m gaps. A 'race' there should be turn-based: each player walks alone and the race leaderboard compares times. Save simultaneous races of up to 6 for floors over 10 x 10 m.",
+    "use_when": "a small room brief asks for a party race or a group game",
+    "do": [
+     "Turn-based time trial with leaderboard",
+     "Others watch and cheer from outside",
+     "One walking player at a time in a room of 4 x 4 m or smaller"
+    ],
+    "avoid": [
+     "4 simultaneous players in a living room",
+     "Two lanes in a 3 m wide room"
+    ]
+   }
+  },
+  {
+   "id": "cs-time-limit-range",
+   "why": "For a calm walk set it from route length",
+   "code": "Math.abs(plan.time_limit_s - f.sessionS) > f.sessionS * .1",
+   "old": {
+    "title": "Time limits outside 30-3600 seconds or written in minutes",
+    "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. For a calm walk set it from route length; for submission or relaxing games use null so no one is rushed.",
+    "do": [
+     "Convert minutes to seconds (3 min = 180)",
+     "Use null for relaxing or kids' games"
+    ],
+    "avoid": [
+     "timeLimit 5 meaning 5 minutes",
+     "A limit so tight only running beats it"
+    ]
+   },
+   "new": {
+    "id": "cs-time-limit-range",
+    "title": "Time limits outside 30-3600 seconds or written in minutes",
+    "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. When the brief gives a session length, a walking course's limit must be within 10% of that length in seconds or be null, so do not set it from route length. For submission or relaxing games use null so no one is rushed.",
+    "use_when": "filling game.timeLimit in the build step",
+    "do": [
+     "Convert the session minutes to seconds (3 min = 180)",
+     "Use null for relaxing or kids' games"
+    ],
+    "avoid": [
+     "timeLimit 5 meaning 5 minutes",
+     "A limit more than 10% off the session length in the brief",
+     "A limit so tight only running beats it"
+    ]
+   }
+  },
+  {
+   "id": "cs-songkran-outdoor-booth",
+   "why": "5 x 5 m floor, 1-2 players; 3-minute turns, timeLimit 150 s",
+   "code": "if (f.sessionS && plan.time_limit_s != null && Math.abs(plan.time_limit_s - f.sessionS) > f.sessionS * .1)",
+   "old": {
+    "title": "Songkran outdoor booth at noon: bright water festival runner",
+    "text": "Brief: 'งานสงกรานต์ บูธกลางแจ้ง อยากได้เกมสนุก ๆ คนต่อคิวเยอะ' (Songkran outdoor booth, lots of people queueing). Decisions: MR outdoors at noon so noon lighting and bright water, flower and festival scenery, no dark or glow themes; 5 x 5 m floor, 1-2 players; 3-minute turns, timeLimit 150 s; 5 checkpoints like 'Pour water for luck', hazards themed as slippery puddles. Avoid temple or Buddha images as props; keep it a festive street. Key moment: the last hazard dodge right in front of the queue.",
+    "do": [
+     "Noon lighting, saturated colours",
+     "Short turns for throughput",
+     "Respectful festive theme"
+    ],
+    "avoid": [
+     "Spooky lighting under the sun",
+     "Real headsets near water splashes without cover"
+    ]
+   },
+   "new": {
+    "id": "cs-songkran-outdoor-booth",
+    "title": "Songkran outdoor booth at noon: bright water festival runner",
+    "text": "Brief: 'งานสงกรานต์ บูธกลางแจ้ง อยากได้เกมสนุก ๆ คนต่อคิวเยอะ' (Songkran outdoor booth, lots of people queueing). Decisions: MR outdoors at noon so noon lighting and bright water, flower and festival scenery, no dark or glow themes; 5 x 5 m floor, 1 racing player at a time (two cells would be 1.4 m wide, under the 2 m minimum); 3-minute turns, timeLimit 180 s or none; 5 checkpoints like 'Pour water for luck', hazards themed as slippery puddles. Avoid temple or Buddha images as props; keep it a festive street. Key moment: the last hazard dodge right in front of the queue.",
+    "use_when": "a Thai festival event outdoors in daylight",
+    "do": [
+     "Noon lighting, saturated colours",
+     "Short turns for throughput",
+     "Respectful festive theme"
+    ],
+    "avoid": [
+     "Spooky lighting under the sun",
+     "Real headsets near water splashes without cover"
+    ]
+   }
+  },
+  {
+   "id": "cs-birthday-party",
+   "why": "lawn 6 x 6 m ... race by turns ... 2 kids at a time; Turns of 2 players",
+   "code": "let max = 0; for (let k = 1; k <= 30; k++) { if (best(k).s >= SPACE.cellMin) max = k; else break; }",
+   "old": {
+    "title": "Birthday party in a garden: treasure walk race by turns",
+    "text": "Brief: 'วันเกิดลูก 8 ขวบ จัดที่สนามหญ้าบ้าน ช่วงบ่าย เพื่อน 10 คน' (8-year-old's birthday, home lawn, afternoon, 10 friends). Decisions: MR outdoors daytime, noon lighting, bright candy or pirate theme; lawn 6 x 6 m with a tree listed as an obstacle and circled by the route; runner with 5 checkpoints as 'treasure' labels, 2 hazards as sticky jam; 2 kids at a time, 3-minute turns, leaderboard. Key moment: blowing-out-candles style finish portal near the cake table.",
+    "do": [
+     "Turns of 2 players, 3 minutes",
+     "Bright daytime theme",
+     "Tree as part of the route"
+    ],
+    "avoid": [
+     "Spooky light outdoors",
+     "10 kids on the floor at once"
+    ]
+   },
+   "new": {
+    "id": "cs-birthday-party",
+    "title": "Birthday party in a garden: treasure walk race by turns",
+    "text": "Brief: an 8-year-old's birthday, home lawn, afternoon, 10 friends. Decisions: MR outdoors daytime, noon lighting, bright candy or pirate theme; lawn 6 x 6 m with a tree listed as an obstacle and circled by the route; runner with 5 checkpoints as 'treasure' labels, 2 hazards as sticky jam; 1 kid at a time, 3-minute turns, leaderboard. Two racers at once would each need a cell of at least 2 x 2 m, and this lawn gives cells only 1.9 m wide, so 2 at a time needs a lawn at least 6.2 m on one side. Key moment: blowing-out-candles style finish portal near the cake table.",
+    "use_when": "a children's birthday party",
+    "do": [
+     "Turns of 1 player, 3 minutes",
+     "Bright daytime theme",
+     "Tree as part of the route"
+    ],
+    "avoid": [
+     "Spooky light outdoors",
+     "10 kids on the floor at once",
+     "2 racers at once on a 6 x 6 m lawn"
+    ]
+   }
+  },
+  {
+   "id": "cs-solo-relaxation",
+   "why": "ice, garden or morning lighting",
+   "code": "export const LIGHTS = ['noon', 'morning', 'evening', 'night', 'spooky', 'neon', 'studio', 'default'];",
+   "old": {
+    "title": "Solo relaxation after work: slow zen walk",
+    "text": "Brief: 'I just want to relax alone at home, 4 x 5 m spare room.' Decisions: MR, solo, submission and sensation; runner loop with 4-5 checkpoints like 'Breathe by the pond', no hazards, timeLimit null; ice, garden or morning lighting; tactics option with a rook and slow 3.5 s beat as a quiet puzzle; battle option clearly marked as the energetic one. 5-10 minutes. Spectators none.",
+    "do": [
+     "No time limit, few or no hazards",
+     "Soft lighting",
+     "Slow tactics as a quiet alternative"
+    ],
+    "avoid": [
+     "Leaderboards and countdowns",
+     "Void floor"
+    ]
+   },
+   "new": {
+    "id": "cs-solo-relaxation",
+    "title": "Solo relaxation after work: slow zen walk",
+    "text": "Brief: 'I just want to relax alone at home, 4 x 5 m spare room.' Decisions: MR, solo, submission and sensation; runner loop with 4-5 checkpoints like 'Breathe by the pond', no hazards, timeLimit null; morning, evening or studio lighting; tactics option with a rook and slow 3.5 s beat as a quiet puzzle; battle option clearly marked as the energetic one. 5-10 minutes. Spectators none.",
+    "use_when": "a single adult wants a calm experience",
+    "do": [
+     "No time limit, few or no hazards",
+     "Soft lighting",
+     "Slow tactics as a quiet alternative"
+    ],
+    "avoid": [
+     "Leaderboards and countdowns",
+     "Void floor"
+    ]
+   }
+  },
+  {
+   "id": "cs-pc-fantasy-story",
+   "why": "battle option in forest theme with 3 short chapters (grunts, then shields, then boss)",
+   "code": "{ t: 'Face ' + BOSS, p: CFG.boss?.intro || '', spawn: [['king', 1]] }]",
+   "old": {
+    "title": "PC story fan: a short fantasy saga across three genres",
+    "text": "Brief: 'I want a fantasy story game on my computer, not too hard.' Decisions: PC, narrative and fantasy; runner option as a story walk with 8 labelled checkpoints in a forest theme; battle option in forest theme with 3 short chapters (grunts, then shields, then boss) and a named original boss; tactics option with a knight crossing a castle board story by story. Easy settings: few enemies per chapter, slow beats. Storyboard climax = boss or last board.",
+    "do": [
+     "Narrative in intro card and labels",
+     "Gentle difficulty ramp",
+     "Original boss name and lore"
+    ],
+    "avoid": [
+     "Dialogue with NPCs",
+     "Hard boss in chapter 1"
+    ]
+   },
+   "new": {
+    "id": "cs-pc-fantasy-story",
+    "title": "PC story fan: a short fantasy saga across three genres",
+    "text": "Brief: 'I want a fantasy story game on my computer, not too hard.' Decisions: PC, narrative and fantasy; runner option as a story walk with 8 labelled checkpoints in a forest theme; battle option in forest theme with 3 short chapters of normal enemies (grunts, then shields, then a mix) using at least two goal types, after which the engine adds the fight with a named original boss as a separate final stage; tactics option with a knight crossing a castle board story by story. Easy settings: few enemies per chapter, slow beats. Storyboard climax = boss or last board.",
+    "use_when": "a PC player who wants story over difficulty",
+    "do": [
+     "Narrative in intro card and labels",
+     "Gentle difficulty ramp",
+     "Original boss name and lore"
+    ],
+    "avoid": [
+     "Dialogue with NPCs",
+     "A beast in chapter 1"
+    ]
+   }
+  },
+  {
+   "id": "cs-couple-date",
+   "why": "MR, 2 players together on a shared floor; Shared floor for 2 (in 4 x 4 m)",
+   "code": "sharedMax = Math.max(0, Math.floor(W * D / SPACE.sharedM2))",
+   "old": {
+    "title": "Two players at home: shared floor date night",
+    "text": "Brief: 'Me and my partner, living room cleared 4 x 4 m.' Decisions: MR, 2 players together on a shared floor (they see each other's avatars and the real room), 4-5 checkpoints on a loop, gentle hazards; evening lighting indoors; battle option where they take turns and compare chapters; tactics option as a team where one walks and one advises from the sofa. 5 minutes per round.",
+    "do": [
+     "Shared floor for 2",
+     "Turn-taking for battle",
+     "One plays, one advises for tactics"
+    ],
+    "avoid": [
+     "Races of 2 at once in 4 x 4 m with crossing routes",
+     "Long sessions without rest"
+    ]
+   },
+   "new": {
+    "id": "cs-couple-date",
+    "title": "Two players at home: turn-taking date night",
+    "text": "Brief: 'Me and my partner, living room cleared 4 x 4 m.' Decisions: MR, 2 players taking turns, because the 2.8 x 2.8 m usable floor holds only 1 walker at 6 m² per player; runner with 4-5 checkpoints on a loop, gentle hazards; evening lighting indoors; battle option where they take turns and compare chapters; tactics option as a team where one walks and one advises from the sofa. If the couple asks to play together, keep their choice and write the warning in that decision's conflict. 5 minutes per round.",
+    "use_when": "a pair of adults at home",
+    "do": [
+     "One walker at a time in 4 x 4 m",
+     "Turn-taking for battle",
+     "One plays, one advises for tactics"
+    ],
+    "avoid": [
+     "Races of 2 at once in 4 x 4 m",
+     "Long sessions without rest"
+    ]
+   }
+  },
+  {
+   "id": "cu-sun-temple-ruins",
+   "why": "with forest lighting and green glows",
+   "code": "export const LIGHTS = ['noon', 'morning', 'evening', 'night', 'spooky', 'neon', 'studio', 'default'];",
+   "old": {
+    "title": "Jungle sun-temple ruins: invent the culture, do not blend real ones",
+    "text": "The catalog's sun set (stepped pyramids, glyph steles, jaguar statues, macaw perches, cenote islands) is inspired by Mesoamerican ruins. Present it as an invented jungle civilisation with its own name, not as \"Aztec\" or \"Maya\", and do not mix it with Egyptian or Thai sacred art in one world. Avoid sacrifice imagery; the hook is lost jungle discovery, so discovery feelings and a winding runner fit best, with forest lighting and green glows.",
+    "do": [
+     "Name the invented civilisation in the story",
+     "Discovery runner with glyph steles as checkpoints",
+     "Pair with jungle and waterfall scenery"
+    ],
+    "avoid": [
+     "Human sacrifice scenes",
+     "Labelling real cultures inaccurately",
+     "Blending three ancient cultures into one"
+    ]
+   },
+   "new": {
+    "id": "cu-sun-temple-ruins",
+    "title": "Jungle sun-temple ruins: invent the culture, do not blend real ones",
+    "text": "The catalog's sun set (stepped pyramids, glyph steles, jaguar statues, macaw perches, cenote islands) is inspired by Mesoamerican ruins. Present it as an invented jungle civilisation with its own name, not as \"Aztec\" or \"Maya\", and do not mix it with Egyptian or Thai sacred art in one world. Avoid sacrifice imagery; the hook is lost jungle discovery, so discovery feelings and a winding runner fit best, with morning or evening lighting and the jungle feel coming from green glows and scenery.",
+    "use_when": "a jungle ruins or \"ancient civilisation\" adventure brief",
+    "do": [
+     "Name the invented civilisation in the story",
+     "Discovery runner with glyph steles as checkpoints",
+     "Pair with jungle and waterfall scenery"
+    ],
+    "avoid": [
+     "Human sacrifice scenes",
+     "Labelling real cultures inaccurately",
+     "Blending three ancient cultures into one"
+    ]
+   }
+  },
+  {
+   "id": "cu-dinosaurs-museum",
+   "why": "Forest or noon lighting",
+   "code": "export const LIGHTS = ['noon', 'morning', 'evening', 'night', 'spooky', 'neon', 'studio', 'default'];",
+   "old": {
+    "title": "Dinosaurs and museums: discovery with a roar",
+    "text": "Dinosaurs are loved by kids in every country and work for museums, schools and malls. The library has dinosaur island creatures and jungle scenery (tree ferns, ginkgo, monkey-puzzle trees, cliffs). A museum client usually wants learning: a runner where each checkpoint is a dinosaur with a one-line fact, finishing at a big skeleton or nest. In battle, a dinosaur can be the beast, but for young kids keep dinosaurs as giants to watch, not chasers.",
+    "do": [
+     "One short fact per checkpoint label",
+     "Big dinosaur as the spectator moment at the finish",
+     "Forest or noon lighting"
+    ],
+    "avoid": [
+     "Film-franchise park logos, gates or jeeps",
+     "Chase scenes that make kids run in MR",
+     "Long text panels"
+    ]
+   },
+   "new": {
+    "id": "cu-dinosaurs-museum",
+    "title": "Dinosaurs and museums: discovery with a roar",
+    "text": "Dinosaurs are loved by kids in every country and work for museums, schools and malls. The library has dinosaur island creatures and jungle scenery (tree ferns, ginkgo, monkey-puzzle trees, cliffs). A museum client usually wants learning: a runner where each checkpoint is a dinosaur with a one-line fact, finishing at a big skeleton or nest. In battle, a dinosaur can be the beast, but for young kids keep dinosaurs as giants to watch, not chasers.",
+    "use_when": "a museum, school, science or dinosaur brief",
+    "do": [
+     "One short fact per checkpoint label",
+     "Big dinosaur as the spectator moment at the finish",
+     "Noon or morning lighting"
+    ],
+    "avoid": [
+     "Film-franchise park logos, gates or jeeps",
+     "Chase scenes that make kids run in MR",
+     "Long text panels"
+    ]
+   }
+  },
+  {
+   "id": "gn-battle-enemy-roles",
+   "why": "The battle engine has exactly three enemy kinds.",
+   "code": "BATTLE_FOES = ['grunt', 'shield', 'swarm', 'archer', 'bomber', 'beast']",
+   "old": {
+    "title": "Each battle enemy kind asks the player a different question",
+    "text": "The battle engine has exactly three enemy kinds. A grunt (3 health, fast) asks \"can you swing in time?\", a shield (5 health, blocks hits from the front) asks \"can you get to its side?\", and a beast (14 health, charges with a red ring at your feet, hits for 2) asks \"can you read the warning and move?\". Design each chapter around which question it asks, not around a body count.",
+    "do": [
+     "Name the question each chapter asks before picking numbers",
+     "Use shields to teach moving around a foe",
+     "Use a beast as the chapter centrepiece, not filler"
+    ],
+    "avoid": [
+     "Inventing other enemy kinds (archers, flyers, mages)",
+     "Treating all three kinds as interchangeable counts"
+    ]
+   },
+   "new": {
+    "id": "gn-battle-enemy-roles",
+    "title": "Each battle enemy kind asks the player a different question",
+    "text": "The battle engine has six chapter enemy kinds, plus the boss that ends the game. A grunt (basic) asks \"can you swing in time?\", a shield (blocks hits from the front) asks \"can you get to its side?\", and a swarm (tiny, fast, one hit) asks \"can you keep up?\". An archer (keeps away and shoots warning rings) asks \"can you close in?\", a bomber (runs in and blows up) asks \"can you deal with it in time?\", and a beast (big, charges) asks \"can you read the warning and move?\". Design each chapter around which question it asks, not around a body count.",
+    "use_when": "choosing the foes list of any battle chapter",
+    "do": [
+     "Name the question each chapter asks before picking numbers",
+     "Use shields to teach moving around a foe",
+     "Use a beast as the centrepiece of a chapter after the first, not filler"
+    ],
+    "avoid": [
+     "Inventing enemy kinds outside the six (such as flyers or mages)",
+     "Treating the six kinds as interchangeable counts"
+    ]
+   }
+  },
+  {
+   "id": "gn-battle-pc-nine-cap",
+   "why": "when the player has learned all three kinds",
+   "code": "BATTLE_FOES = ['grunt', 'shield', 'swarm', 'archer', 'bomber', 'beast']",
+   "old": {
+    "title": "On PC a battle chapter holds at most 9 enemies, and 9 is a peak",
+    "text": "A PC chapter may list up to 3 foe entries, each with 1 to 6 of one kind, with a total of at most 9. Nine is a showpiece for the last chapter before the boss, when the player has learned all three kinds. A typical PC ramp is 3, 5, 3 (with the first beast), 5 with rain, then 7-9.",
+    "do": [
+     "Ramp totals like 3, 5, 3, 5, 8",
+     "Lower the count when a beast or rain joins"
+    ],
+    "avoid": [
+     "Every chapter at 9",
+     "More than 3 foe entries in one chapter"
+    ]
+   },
+   "new": {
+    "id": "gn-battle-pc-nine-cap",
+    "title": "On PC a battle chapter holds at most 9 enemies, and 9 is a peak",
+    "text": "A PC chapter lists 1 to 3 foe entries, each with 1 to 6 of one of the six kinds, with a total of at most 9. Nine is a showpiece for the last chapter before the boss, when the player has learned the kinds this game uses. A good PC ramp is 3, 5, 3 (with the first beast), 5 with rain, then 7-9.",
+    "use_when": "writing battle chapters for platform pc",
+    "do": [
+     "Ramp totals like 3, 5, 3, 5, 8",
+     "Lower the count when a beast or rain joins"
+    ],
+    "avoid": [
+     "Every chapter at 9",
+     "More than 3 foe entries in one chapter",
+     "A beast in the first chapter"
+    ]
+   }
+  },
+  {
+   "id": "gn-battle-line-as-hint",
+   "why": "The line is the only text a player reads at the start of a chapter",
+   "code": "give text, the few words the player reads for this goal (in the creator's language)",
+   "old": {
+    "title": "Let each chapter line carry the hint for its new enemy",
+    "text": "The line is the only text a player reads at the start of a chapter, so it doubles as the tutorial. For shields say to hit from the side, for a beast say to watch its red ring and strike after it charges, for rain say to keep moving. Players then learn the counter inside the story instead of from a rules screen.",
+    "do": [
+     "Shield line: \"hit them from the side\"",
+     "Beast line: \"watch the ring, step out, strike its back\"",
+     "Rain line: \"keep moving\""
+    ],
+    "avoid": [
+     "Pure flavour lines with no hint on a new threat",
+     "Long rule text in the line"
+    ]
+   },
+   "new": {
+    "id": "gn-battle-line-as-hint",
+    "title": "Let each chapter line carry the hint for its new enemy",
+    "text": "At the start of a chapter the player has the chapter title, its line and the short goal text, so the line can double as the tutorial for a new threat while goal.text says what to do. For shields say to hit from the side, for a beast say to watch its red ring and strike after it charges, for rain say to keep moving. Players then learn the counter inside the story instead of from a rules screen.",
+    "use_when": "a chapter introduces a new enemy kind or rain",
+    "do": [
+     "Shield line: \"hit them from the side\"",
+     "Beast line: \"watch the ring, step out, strike its back\"",
+     "Rain line: \"keep moving\""
+    ],
+    "avoid": [
+     "Pure flavour lines with no hint on a new threat",
+     "Long rule text in the line"
+    ]
+   }
+  },
+  {
+   "id": "gn-battle-pc-controls",
+   "why": "Promising magic, bows, blocking, jumping or pickups",
+   "code": "if (type === 'collect') for (let i = 0; i < Math.min(3, G.n); i++) addItem({ tag: '__goal'",
+   "old": {
+    "title": "PC battle: 3-hit combo and a dash are the whole move set",
+    "text": "On PC the player moves with WASD, aims with the mouse, swings a 3-hit sword combo (the third hit deals double damage and reaches further) and dashes with Space or right click, which briefly dodges attacks. That is the full kit. Good PC chapters are about using the dash to leave a red ring and the third hit to finish a shield or beast.",
+    "do": [
+     "Mention the dash in the beast chapter line",
+     "Show the third hit as the big moment in the storyboard"
+    ],
+    "avoid": [
+     "Promising magic, bows, blocking, jumping or pickups",
+     "Weapon upgrades between chapters"
+    ]
+   },
+   "new": {
+    "id": "gn-battle-pc-controls",
+    "title": "PC battle: a 3-hit combo and a dash are the player's whole set of moves",
+    "text": "On PC the player moves with WASD, aims with the mouse, swings a 3-hit sword combo (the third hit deals double damage and reaches further) and dashes with Space or right click, which briefly dodges attacks. Those are all the hero's moves, though a chapter can also have things to pick up, through a collect goal or items the game script places. Good PC chapters are about using the dash to leave a red ring and the third hit to finish a shield or beast.",
+    "use_when": "writing pitch, rules or storyboard for a PC battle",
+    "do": [
+     "Mention the dash in the beast chapter line",
+     "Show the third hit as the big moment in the storyboard"
+    ],
+    "avoid": [
+     "Promising magic, bows, blocking or jumping",
+     "Promising new weapons between chapters"
+    ]
+   }
+  },
+  {
+   "id": "gn-battle-what-not-to-promise",
+   "why": "Battle has no items; three enemy kinds",
+   "code": "BATTLE_GOALS = ['clear', 'collect', 'survive', 'defend', 'capture'], ITEM_SHAPES = ['orb', 'fruit', 'gem', 'crate', 'key', 'heart', 'star']",
+   "old": {
+    "title": "Battle has no items, no co-op and no second weapon",
+    "text": "Creators often add upgrades, potions, a partner hero or a bow to a fight concept. The battle engine is one player, one sword, three enemy kinds, rain rings, one boss, health that refills by 2 after a chapter, and a score. Offer the closest real things: the heal between chapters as \"rest at the campfire\", score as bragging rights, spectators as the cheering party.",
+    "do": [
+     "Reframe the chapter heal as a story rest",
+     "Offer the score for competition between friends taking turns"
+    ],
+    "avoid": [
+     "Promising co-op or online battles",
+     "Promising loot or upgrades"
+    ]
+   },
+   "new": {
+    "id": "gn-battle-what-not-to-promise",
+    "title": "Battle has pickups, but no co-op and no second weapon",
+    "text": "Creators often add upgrades, potions, a partner hero or a bow to a fight concept. The battle engine is one player with one sword, six enemy kinds, rain rings, one boss, health that refills by 2 after a chapter, and a score. It does have items to pick up, through collect goals or the game script, and the script can also heal the hero or boost speed or sword damage for some seconds. For the rest offer the closest real things: the heal between chapters as \"rest at the campfire\", score as bragging rights, spectators as the cheering party.",
+    "use_when": "the creator asks for power-ups, co-op, shooting or inventory in a battle game",
+    "do": [
+     "Build potions and power-ups as script items that heal, speed up or power up the hero",
+     "Reframe the chapter heal as a story rest",
+     "Offer the score for competition between friends taking turns, unless the game is calm"
+    ],
+    "avoid": [
+     "Promising co-op or online battles",
+     "Promising a second weapon or a bow"
+    ]
+   }
+  },
+  {
+   "id": "gn-runner-checkpoints-by-size",
+   "why": "Small spaces (under 4 x 4 m) use 4 to 5 checkpoints; Medium spaces (4 to 10 m) use 5 to 7, 1.8 to 6 m apart",
+   "code": "return side < 5 ? RULES.small : side < 10 ? RULES.medium : RULES.large; }",
+   "old": {
+    "title": "Checkpoint count and spacing follow the room size",
+    "text": "Small spaces (under 4 x 4 m) use 4 to 5 checkpoints 1.2 to 4 m apart, and a very small room (about 2 x 3 m) only 3 to 4. Medium spaces (4 to 10 m) use 5 to 7, 1.8 to 6 m apart. Large spaces (over 10 m) use up to 10, 2.5 to 9 m apart. The layout checker enforces ranges like these, so plan within them.",
+    "do": [
+     "Small: 4-5",
+     "Medium: 5-7",
+     "Large: up to 10"
+    ],
+    "avoid": [
+     "10 checkpoints in a living room",
+     "4 checkpoints spread across the Fortal court"
+    ]
+   },
+   "new": {
+    "id": "gn-runner-checkpoints-by-size",
+    "title": "Checkpoint count and spacing follow the room size",
+    "text": "Size goes by usable side: the shortest side minus the edge margin on both sides (0.6 m each by default). Under 2.5 m usable takes 3 to 4 checkpoints, with spacing that follows the room, and 2.5 m to under 5 m takes 3 to 6, spaced 1.2 to 4 m. From 5 m to under 10 m takes 4 to 8, spaced 1.8 to 6 m, and 10 m or more takes 4 to 10, spaced 2.5 to 9 m. The layout checker enforces these counts, so plan within them.",
+    "use_when": "planning the checkpoint count for an MR runner",
+    "do": [
+     "Under 2.5 m usable: 3-4",
+     "Small (2.5 m to under 5 m usable): 3-6",
+     "Medium (5 m to under 10 m usable): 4-8",
+     "Large (10 m usable or more): 4-10"
+    ],
+    "avoid": [
+     "10 checkpoints in a living room",
+     "4 checkpoints spread across the Fortal court"
+    ]
+   }
+  },
+  {
+   "id": "gn-runner-time-limit",
+   "why": "Set a runner time limit from route length and walking speed.",
+   "code": "if (f.sessionS && plan.time_limit_s != null && Math.abs(plan.time_limit_s - f.sessionS) > f.sessionS * .1)",
+   "old": {
+    "title": "Set a runner time limit from route length and walking speed",
+    "text": "The time limit is optional. Estimate the route length and divide by a walking speed: about 0.5 m/s for first-time headset users, kids or seniors, and about 1 m/s for confident players, then add 50 percent for reading labels and stepping around hazards. For young kids and relaxed tours skip the time limit; the finish time bonus already rewards speed.",
+    "do": [
+     "Compute length / speed x 1.5",
+     "No limit for kids and tours"
+    ],
+    "avoid": [
+     "A tight limit that makes people rush in a headset",
+     "A limit without testing the walk"
+    ]
+   },
+   "new": {
+    "id": "gn-runner-time-limit",
+    "title": "Set a runner time limit from the session length and check it against the walk",
+    "text": "The time limit is optional, and when the brief gives session minutes it must be that session length in seconds (within 10 percent) or null. Estimate the route length and divide by a walking speed: about 0.5 m/s for first-time headset users, kids or seniors, and about 1 m/s for confident players, then add 50 percent for reading labels and stepping around hazards. Use the result to check that the route fits the session, and to set the limit only when the brief gives no session length. For young kids and relaxed tours skip the time limit.",
+    "use_when": "deciding game.timeLimit for a runner",
+    "do": [
+     "Use the brief's session length in seconds, or null",
+     "Compute length / speed x 1.5 to check the route fits, or to set the limit when the brief gives no session length",
+     "No limit for kids and tours"
+    ],
+    "avoid": [
+     "A limit more than 10 percent away from the brief's session length",
+     "A tight limit that makes people rush in a headset",
+     "A limit without testing the walk"
+    ]
+   }
+  },
+  {
+   "id": "gn-runner-tiny-room",
+   "why": "Use 3 to 5 checkpoints",
+   "code": "if (side < 2.5) return { ...RULES.small, cps: [3, 4]",
+   "old": {
+    "title": "Under 3 x 3 m in MR, all three options are runners",
+    "text": "Battle and tactics need at least 3 x 3 m, so a smaller MR room gets three runner options. Each still has to differ on at least 2 of the 4 axes: vary the route (loop vs out-and-back), the loop type (story vs dodge vs tour) and the social mode. Use 3 to 5 checkpoints, small props, and no race.",
+    "do": [
+     "Three runners that differ in route, loop and feeling",
+     "Small props only"
+    ],
+    "avoid": [
+     "A battle or tactics option in a 2 x 3 m room",
+     "Three runners that are skins of one idea"
+    ]
+   },
+   "new": {
+    "id": "gn-runner-tiny-room",
+    "title": "Under 3 x 3 m in MR, all three options are runners",
+    "text": "Battle and tactics need at least 3 x 3 m, so an MR room under 3 m on a side gets three runner options. Each pair still has to differ on at least 2 of the 4 axes (aesthetic, loop, social, route): vary the route (loop vs out-and-back), the loop type (story vs dodge vs tour) and the aesthetic. Use 3 to 4 checkpoints, small props, and no race.",
+    "use_when": "an MR space under 3 m on a side",
+    "do": [
+     "Three runners that differ in route, loop and feeling",
+     "3 to 4 checkpoints",
+     "Small props only"
+    ],
+    "avoid": [
+     "A battle or tactics option in a 2 x 3 m room",
+     "More than 4 checkpoints",
+     "Three runners that are skins of one idea"
+    ]
+   }
+  },
+  {
+   "id": "gn-cross-stretch-with-story",
+   "why": "Stretch a genre with story and theme, never with new mechanics.",
+   "code": "// the game's own rules: a short script the AI writes for one game. It runs in a sandbox and may only use the `game` object.",
+   "old": {
+    "title": "Stretch a genre with story and theme, never with new mechanics",
+    "text": "What can change freely: titles, chapter and board lines, checkpoint labels, boss name and intro, theme, lighting and scenery. What cannot: the verbs. A battle cannot add shooting, a tactics board cannot add doors or keys that unlock, a runner cannot add enemies. Map each wish to the nearest real feature, say so in the option, and name the gap in risks.",
+    "do": [
+     "Map the wish to a real feature (rain as a meteor storm)",
+     "List the gap honestly in risks"
+    ],
+    "avoid": [
+     "Describing a mechanic the engine lacks",
+     "Hiding the gap from the creator"
+    ]
+   },
+   "new": {
+    "id": "gn-cross-stretch-with-story",
+    "title": "Stretch a genre with story and theme, and battle also with its own rules",
+    "text": "What can change freely: titles, chapter and board lines, checkpoint labels, boss name and intro, theme, lighting and scenery, where the genre has them. Battle can also add its own rules through chapter goals (clear, collect, survive, defend, capture) and a script that may only use the game object. What cannot change is the player's verbs: a battle cannot add shooting by the hero, a tactics board cannot add doors or keys that unlock, a runner cannot add enemies. Map each wish to the nearest real feature, say so in the option, and name the gap in risks.",
+    "use_when": "a brief wishes for something none of the genres does directly",
+    "do": [
+     "Map the wish to a real feature (rain as a meteor storm)",
+     "Use a battle goal or script rule when the wish fits one",
+     "List the gap honestly in risks"
+    ],
+    "avoid": [
+     "Describing a mechanic the engine lacks",
+     "Promising new player verbs such as shooting",
+     "Hiding the gap from the creator"
+    ]
+   }
+  },
+  {
+   "id": "gn-cross-wish-map",
+   "why": "a treasure hunt or collecting: runner checkpoints or tactics targets, always in a set order",
+   "code": "if (type === 'collect') for (let i = 0; i < Math.min(3, G.n); i++) addItem({ tag: '__goal', color: G.col, shape: G.shape, mine: true });",
+   "old": {
+    "title": "Common wishes and the real feature that answers each",
+    "text": "Shooting or magic: battle sword swings with a fiery theme; monsters to avoid: runner hazards or battle red rings; a treasure hunt or collecting: runner checkpoints or tactics targets, always in a set order. Sneaking: tactics guards and their red squares; things falling from the sky: battle rain. A giant final enemy: the battle boss with a custom name. Racing friends: runner race or the tactics leaderboard.",
+    "do": [
+     "Answer each wish with a named engine feature",
+     "Offer the genre that fits it best"
+    ],
+    "avoid": [
+     "Saying \"not possible\" without an alternative"
+    ]
+   },
+   "new": {
+    "id": "gn-cross-wish-map",
+    "title": "Common wishes and the real feature that answers each",
+    "text": "Shooting or magic: battle sword swings with a fiery theme; monsters to avoid: runner hazards or battle red rings. A treasure hunt or collecting: runner checkpoints or tactics targets in a set order, or a battle collect goal, where up to three items are out at once and can be picked up in any order. Sneaking: tactics guards and their red squares; things falling from the sky: battle rain. A giant final enemy: the battle boss with a custom name. Racing friends: runner race or the tactics leaderboard.",
+    "use_when": "translating a creator wish into one of the three genres",
+    "do": [
+     "Answer each wish with a named engine feature",
+     "Offer the genre that fits it best"
+    ],
+    "avoid": [
+     "Saying \"not possible\" without an alternative"
+    ]
+   }
+  },
+  {
+   "id": "gn-battle-theme-enemy-names",
+   "why": "bony warriors with glowing eyes, a shield-bearer, and a big beast; AVOID: Names that suggest flying or shooting enemies",
+   "code": "archer: { hp: 2, speed: 2, r: .42, reach: 1.2, wind: .5, dmg: 1, score: 70, h: .95 },",
+   "old": {
+    "title": "Name the enemy kinds to fit the theme (the models stay the same)",
+    "text": "The theme changes the arena colours and light, but enemies keep the same look in every theme: bony warriors with glowing eyes, a shield-bearer, and a big beast. So rename them in chapter titles and lines with names that suit bones. dark: skeleton scouts, the shield wall, the war beast, cursed rain; ice: frost dead, ice-shield knights, the snow beast, hail; lava: ash soldiers, obsidian shields, the magma beast, falling embers. forest: bramble bones, bark shields, the mud boar, acorn storm; desert: tomb guards, sun shields, the sand beast, sandstorm; neon: glitch skeletons, firewall shields, the data beast, code rain.",
+    "do": [
+     "Pick names from the theme row",
+     "Keep names that fit a bony warrior look"
+    ],
+    "avoid": [
+     "Promising enemy models that match the theme (robots, animals, ice golems)",
+     "Names that suggest flying or shooting enemies"
+    ]
+   },
+   "new": {
+    "id": "gn-battle-theme-enemy-names",
+    "title": "Name the enemy kinds to fit the theme (the models stay the same)",
+    "text": "The theme changes the colours and light, but the six enemy kinds keep the same look in every theme: grunt, shield, swarm, archer, bomber and beast. So rename the kinds you use in chapter titles and lines, with names that suit what each one does, and keep shooting names for the archer only. dark: skeleton scouts, the shield wall, the war beast, cursed rain; ice: frost dead, ice-shield knights, the snow beast, hail; lava: ash soldiers, obsidian shields, the magma beast, falling embers. forest: bramble bones, bark shields, the mud boar, acorn storm; desert: tomb guards, sun shields, the sand beast, sandstorm; neon: glitch skeletons, firewall shields, the data beast, code rain.",
+    "use_when": "writing chapter titles and lines for a chosen battle theme",
+    "do": [
+     "Pick names from the theme row for grunt, shield, beast and rain",
+     "Name swarm, archer and bomber in the same style when a chapter uses them"
+    ],
+    "avoid": [
+     "Promising enemy models that match the theme (robots, animals, ice golems)",
+     "Names that suggest flying enemies",
+     "Shooting names for any kind but the archer"
+    ]
+   }
+  },
+  {
+   "id": "gn-redirect-territory-shooter-wishes",
+   "why": "treat territory or faction war as theme and story rather than a simulated mechanic",
+   "code": "BATTLE_GOALS = ['clear', 'collect', 'survive', 'defend', 'capture']",
+   "old": {
+    "title": "Redirect territory-shooter requests to supported contests",
+    "text": "Do not promise painting territory, guns, instant kills, unit summons or team territory control, because none of these engines supports them. For competition, offer an online runner race on separate copies with a live leaderboard, ordered checkpoints worth 100 each and a finish worth 300 plus a time bonus. For direct action, offer battle chapters using sword combos, dodging and a boss, and treat territory or faction war as theme and story rather than a simulated mechanic.",
+    "do": [
+     "Name the unsupported mechanic kindly.",
+     "Offer racing for competition or sword battles for action.",
+     "Preserve the desired fiction through labels and scenery."
+    ],
+    "avoid": [
+     "Promising team painting or shooting.",
+     "Describing cosmetic territory theming as actual control mechanics."
+    ]
+   },
+   "new": {
+    "id": "gn-redirect-territory-shooter-wishes",
+    "title": "Redirect territory-shooter requests to supported contests",
+    "text": "Do not promise painting territory, guns, unit summons or team against team territory control, because none of these three genres supports them. For competition, offer an online runner race on separate copies with a live leaderboard, ordered checkpoints worth 100 each and a finish worth 300 plus a time bonus. For direct action, offer battle chapters using sword combos and a boss. For territory, offer a battle chapter with the capture goal (stand inside a zone until its seconds run out) or the defend goal (protect a core), and treat faction war as theme and story.",
+    "use_when": "The creator asks for a paint war, shooting match, commander units or territorial conquest.",
+    "do": [
+     "Name the unsupported mechanic kindly.",
+     "Offer racing for competition or sword battles for action.",
+     "Offer the battle capture or defend goal for territory wishes.",
+     "Preserve the desired fiction through labels and scenery."
+    ],
+    "avoid": [
+     "Promising team painting or guns.",
+     "Describing capture or defend goals as team against team territory control."
+    ]
+   }
+  },
+  {
+   "id": "gn-translate-hp-victory-into-supported-scoring",
+   "why": "Do not promise HP totals, damage or team elimination: these engines have no general health or combat-result system.",
+   "code": "grunt: { hp: 3, speed: 2.3, r: .45, reach: 1.35, wind: .55, dmg: 1, score: 50, h: 1 }",
+   "old": {
+    "title": "Translate HP victory into supported scoring",
+    "text": "Do not promise HP totals, damage or team elimination: these engines have no general health or combat-result system. Translate 'the side with more HP wins' into supported outcomes: checkpoint +100, hazard -25, finish +300 plus a time bonus, with a leaderboard for races. For MR battle, frame victory as clearing the chapters and defeating the boss rather than comparing team HP.",
+    "do": [],
+    "avoid": []
+   },
+   "new": {
+    "id": "gn-translate-hp-victory-into-supported-scoring",
+    "title": "Translate team HP victory into supported outcomes",
+    "text": "Do not promise team HP totals, HP comparison or team elimination: battle has hero HP, enemy HP and damage, and tactics has 3 hearts, but no engine compares the HP of two sides. Translate 'the side with more HP wins' into supported outcomes: in a runner course, checkpoint +100, hazard -25, finish +300 plus a time bonus, with a leaderboard for races. For MR battle, frame victory as clearing the chapters and defeating the boss rather than comparing team HP.",
+    "use_when": "A creator asks for health-based team win, loss and tie rules",
+    "do": [],
+    "avoid": []
+   }
+  },
+  {
+   "id": "un-translate-territory-capture-wishes-into-supported",
+   "why": "do not promise persistent cell ownership, territory control, power-ups, or combat because those mechanics are not available",
+   "code": "BATTLE_GOALS = ['clear', 'collect', 'survive', 'defend', 'capture']",
+   "old": {
+    "title": "Translate territory capture wishes into supported competition",
+    "text": "When a creator asks to move around and capture territory, do not promise persistent cell ownership, territory control, power-ups, or combat because those mechanics are not available. Offer the closest supported fantasy: a tactics board about capturing targets in order while avoiding guards, or a runner race where players take ordered checkpoints and compare scores on a live leaderboard. Preserve the requested fast, friendly rivalry with short rounds and clear scoring rather than copying the unsupported mechanic.",
+    "do": [
+     "Offer ordered target capture in tactics",
+     "Offer an ordered-checkpoint runner race with a leaderboard",
+     "Keep the competitive round brief and readable"
+    ],
+    "avoid": [
+     "Promising cells that remain owned or change ownership",
+     "Adding power-ups, combat, or remote multiplayer",
+     "Treating mirrored cells as extra scoring cells"
+    ]
+   },
+   "new": {
+    "id": "un-translate-territory-capture-wishes-into-supported",
+    "title": "Translate territory capture wishes into supported competition",
+    "text": "When a creator asks to move around and capture territory, do not promise persistent cell ownership or lasting territory control, because those mechanics are not available. Offer the closest supported fantasy: a battle with sword combat, a capture goal (stand in a zone for a set time) and temporary speed and power boosts through its script, a tactics board about capturing targets while avoiding guards, or a runner race where players take ordered checkpoints and compare scores on a leaderboard. Preserve the requested fast, friendly rivalry with short rounds and clear goals rather than copying the unsupported mechanic.",
+    "use_when": "A creator describes Territory War, Splatoon-like claiming, or another territory-control game",
+    "do": [
+     "Offer a battle chapter with a capture goal",
+     "Offer target capture in tactics",
+     "Offer an ordered-checkpoint runner race with a leaderboard",
+     "Keep the competitive round brief and readable"
+    ],
+    "avoid": [
+     "Promising cells that remain owned or change ownership",
+     "Promising combat or power boosts outside the battle genre, or remote multiplayer",
+     "Treating mirrored cells as extra scoring cells"
+    ]
+   }
+  },
+  {
+   "id": "sp-gentle-first-time-public-mr-defaults",
+   "why": "On a small clear floor such as 4 x 4 m with two players",
+   "code": "sharedMax = Math.max(0, Math.floor(W * D / SPACE.sharedM2))",
+   "old": {
+    "title": "Gentle defaults for first-time public MR",
+    "text": "For first-time headset visitors in a short public session, make the first action obvious and safe before introducing any story detail. On a small clear floor such as 4 x 4 m with two players, favour a simple open route, preserve a 1.2 m clear walking path and 0.6 m edge clearance, and confirm that spectators and furniture are outside it. Skip sudden scares, dizzying void-floor effects, punishing hazards, and score pressure; steady indoor light also keeps gentle colours readable.",
+    "do": [
+     "Start with one reassuring step or checkpoint that teaches touching checkpoints in order.",
+     "Check real obstacles explicitly even when the creator calls the room clear."
+    ],
+    "avoid": [
+     "Using surprise, dizziness, or penalties to create excitement.",
+     "Letting the route overlap the audience standing around the edges."
+    ]
+   },
+   "new": {
+    "id": "sp-gentle-first-time-public-mr-defaults",
+    "title": "Gentle defaults for first-time public MR",
+    "text": "For first-time headset visitors in a short public session, make the first action obvious and safe before introducing any story detail. A small clear floor such as 4 x 4 m holds one player at a time after the 0.6 m edge clearance, so if the creator asks for two, keep their number but record the conflict and suggest taking turns. Favour a simple open route, preserve a 1.2 m clear walking path and the edge clearance, and confirm that spectators and furniture are outside it. Skip sudden scares, dizzying void-floor effects, punishing hazards, and score pressure; steady indoor light also keeps gentle colours readable.",
+    "use_when": "Planning a gentle drop-in MR experience for adults who are mostly new to VR.",
+    "do": [
+     "Start with one reassuring step or checkpoint that teaches touching checkpoints in order.",
+     "Check real obstacles explicitly even when the creator calls the room clear."
+    ],
+    "avoid": [
+     "Using surprise, dizziness, or penalties to create excitement.",
+     "Letting the route overlap the audience standing around the edges."
+    ]
+   }
+  },
+  {
+   "id": "th-single-headset-short-race",
+   "why": "Frame hazards and checkpoints as escaping danger rather than unsupported combat",
+   "code": "battle and tactics need at least 3 x 3 m",
+   "old": {
+    "title": "Turn one headset into a short group race",
+    "text": "One headset does not prevent a social competition: let friends take turns on the same short course and compare times or scores while the others cheer. A four-minute zombie-escape round suits club play because several people can rotate without a long wait. Ask players' ages and whether they play simultaneously or sequentially, since those answers determine space, difficulty and whether a race structure fits.",
+    "do": [
+     "Use sequential attempts with comparable times or scores",
+     "Keep rounds near the requested four minutes",
+     "Frame hazards and checkpoints as escaping danger rather than unsupported combat"
+    ],
+    "avoid": [
+     "Treating one headset as a reason to ignore the waiting group",
+     "Promising simultaneous shared-floor play without enough devices"
+    ]
+   },
+   "new": {
+    "id": "th-single-headset-short-race",
+    "title": "Turn one headset into a short group race",
+    "text": "One headset does not prevent a social competition: let friends take turns on the same short course and compare times or scores while the others cheer. A four-minute zombie-escape round suits club play because several people can rotate without a long wait. In a runner course the zombies are hazards to escape because the runner has no combat; if the group wants to fight them, use the battle genre, which works in MR on at least 3 x 3 m. Ask players' ages and whether they play simultaneously or sequentially, since those answers determine space, difficulty and whether a race structure fits.",
+    "use_when": "A group of friends has one Quest 3 and wants an exciting game with turns and cheering.",
+    "do": [
+     "Use sequential attempts with comparable times or scores",
+     "Keep rounds near the requested four minutes",
+     "In a runner course, frame hazards and checkpoints as escaping danger, and offer the battle genre on at least 3 x 3 m if the group wants to fight"
+    ],
+    "avoid": [
+     "Treating one headset as a reason to ignore the waiting group",
+     "Promising simultaneous shared-floor play without enough devices"
+    ]
+   }
+  },
+  {
+   "id": "th-first-vr-short-round-simplicity",
+   "why": "Start near the low end of the engine's 4 to 10 checkpoints",
+   "code": "small: { size: 'small', cps: [3, 6]",
+   "old": {
+    "title": "Simplify a first VR round before adding content",
+    "text": "For children trying VR for the first time, make the first 4-minute round teach through play: brief instructions, a simple ordered route, few hazards, and checkpoint labels that make the next goal obvious. Start near the low end of the engine's 4 to 10 checkpoints rather than filling the short session with navigation complexity. Avoid intense horror and startling events that could provoke running, especially in a race with teachers and classmates watching.",
+    "do": [
+     "Keep instructions short and demonstrate the goal",
+     "Start near four checkpoints with a simple route and few hazards",
+     "Use wonder and cooperative cheering rather than intense fear"
+    ],
+    "avoid": [
+     "Long tutorials inside an already short round",
+     "Dense hazards or complex routing for first-time players",
+     "Sudden scares that could make children run"
+    ]
+   },
+   "new": {
+    "id": "th-first-vr-short-round-simplicity",
+    "title": "Simplify a first VR round before adding content",
+    "text": "For children trying VR for the first time, make the first 4-minute round teach through play: brief instructions, a simple ordered route, few hazards, and checkpoint labels that make the next goal obvious. Start near the low end of the checkpoint range for the floor size rather than filling the short session with navigation complexity: 3 to 6 on a small floor (3 to 4 on a very small one), 4 to 8 on a medium floor and 4 to 10 on a large one. Avoid intense horror and startling events that could provoke running, especially in a race with teachers and classmates watching.",
+    "use_when": "Planning a short MR session for VR newcomers, especially primary-school groups.",
+    "do": [
+     "Keep instructions short and demonstrate the goal",
+     "Start near three checkpoints on a small floor or four on a medium or large one, with a simple route and few hazards",
+     "Use wonder and cooperative cheering rather than intense fear"
+    ],
+    "avoid": [
+     "Long tutorials inside an already short round",
+     "Dense hazards or complex routing for first-time players",
+     "Sudden scares that could make children run"
+    ]
+   }
+  },
+  {
+   "id": "pu-size-a-busy-booth-for-queue",
+   "why": "A 4 x 4 m MR area with a corner obstruction supports about 1-2 players safely",
+   "code": "let max = 0; for (let k = 1; k <= 30; k++) { if (best(k).s >= SPACE.cellMin) max = k; else break; }",
+   "old": {
+    "title": "Size a busy booth for queue flow, not maximum play",
+    "text": "For a walk-in booth with long queues, choose round length and simultaneous players after measuring only the clear floor, excluding counters and other obstacles. A 4 x 4 m MR area with a corner obstruction supports about 1-2 players safely; solo rounds of roughly 3 minutes maximize throughput, while 5 minutes gives a fuller experience. Show a live leaderboard on a spectator screen so people in the queue can follow scores without entering the play area.",
+    "do": [],
+    "avoid": []
+   },
+   "new": {
+    "id": "pu-size-a-busy-booth-for-queue",
+    "title": "Size a busy booth for queue flow, not maximum play",
+    "text": "For a walk-in booth with long queues, choose round length and simultaneous players after measuring only the clear floor, excluding counters and other obstacles. A 4 x 4 m MR area holds 1 player at a time, because the 2.8 x 2.8 m left after the 0.6 m edges is too small for two 2 x 2 m cells or for two players at 6 m² each, and a corner obstruction leaves even less room. Run solo rounds and let the rest queue: roughly 3 minutes favours throughput, while 5 minutes gives a fuller experience. Show a live leaderboard on a spectator screen so people in the queue can follow scores without entering the play area.",
+    "use_when": "Designing a public MR attraction where session turnover and waiting spectators matter",
+    "do": [],
+    "avoid": []
+   }
+  },
+  {
+   "id": "th-weighted-boss-roster-tuning",
+   "why": "select from a boss roster with weighted randomness so encounters vary",
+   "code": "{ t: 'Face ' + BOSS, p: CFG.boss?.intro || '', spawn: [['king', 1]] }",
+   "old": {
+    "title": "Start boss rosters equal, then tune by feel",
+    "text": "For repeated boss fights, select from a boss roster with weighted randomness so encounters vary without requiring new mechanics. Start with equal weights, test each boss individually, then adjust frequencies only after learning which encounters deserve to appear more or less often; weights alter relative likelihood, not a guaranteed fraction over a few sessions.",
+    "do": [],
+    "avoid": [
+     "Treating a weight as a guaranteed appearance percentage",
+     "Tuning roster frequency before every boss has been tested individually"
+    ]
+   },
+   "new": {
+    "id": "th-weighted-boss-roster-tuning",
+    "title": "Keep one final boss, vary the chapters by feel",
+    "text": "A battle always ends with one boss, the king, for which the plan sets a name and intro, so vary encounters through each chapter's enemy kinds, counts and goals instead of a weighted boss roster. Start with simple, even enemy mixes, test each chapter individually, then adjust kinds and counts only after learning which encounters deserve to appear more or less often.",
+    "use_when": "Choosing how to vary the encounters that lead to the boss in a battle game.",
+    "do": [],
+    "avoid": [
+     "Planning a roster of different bosses or random boss selection",
+     "Tuning the enemy mix before every chapter has been tested individually"
+    ]
+   }
+  },
+  {
+   "id": "gn-build-boss-chapters-from-four-waves",
+   "why": "four enemy waves before each boss; You can remove pauses between waves",
+   "code": "between = 2.2; P.hp = Math.min(P.max, P.hp + 2); score += 200;",
+   "old": {
+    "title": "Build boss chapters from four waves",
+    "text": "For a chaptered action game, start with four enemy waves before each boss; tuning converged on four after trying three, four, and five. You can remove pauses between waves for relentless pressure while retaining a separate stage-transition countdown and a pause after the boss dies, giving intensity a clear beginning and end.",
+    "do": [],
+    "avoid": []
+   },
+   "new": {
+    "id": "gn-build-boss-chapters-from-four-waves",
+    "title": "Build a battle from four chapters and a boss",
+    "text": "For a battle game, start with four chapters before the one final boss; the plan allows 3 to 6. After each cleared chapter the engine gives a fixed pause of 2.2 s and +2 health, and the plan has no setting to remove it. Build relentless pressure inside the chapters, and let the pause give each one a clear beginning and end.",
+    "use_when": "Pacing chapters and the boss in a battle game",
+    "do": [],
+    "avoid": []
+   }
+  },
+  {
+   "id": "pt-ka-pc-battle-camera",
+   "why": "Guns, bows or magic bolts the engine lacks",
+   "code": "BATTLE_FOES = ['grunt', 'shield', 'swarm', 'archer', 'bomber', 'beast']",
+   "old": {
+    "title": "PC battle key art: low third-person behind the hero mid-combo",
+    "text": "Camera 2-3 m behind and slightly above the sword hero, the boss or a beast charging in from the far side, a red warning ring on the ground between them. One clear action pose (sword swing or dash) sells the 3-hit combo and dash in one frame.",
+    "do": [
+     "Describe one hero, one big enemy and at most 3 small grunts in the distance",
+     "Name the theme ground (ice, lava, forest)"
+    ],
+    "avoid": [
+     "Crowds of enemies, FLUX merges them into mush",
+     "Guns, bows or magic bolts the engine lacks"
+    ]
+   },
+   "new": {
+    "id": "pt-ka-pc-battle-camera",
+    "title": "PC battle key art: low third-person behind the hero mid-combo",
+    "text": "Camera 2-3 m behind and slightly above the sword hero, the boss or a beast charging in from the far side, a red warning ring on the ground between them. One clear action pose (a sword swing or a dash) sells the fight in one frame.",
+    "use_when": "key_art.prompt for a PC battle game",
+    "do": [
+     "Describe one hero, one big enemy and at most 3 small grunts in the distance",
+     "Name the scene's ground (castle, orchard, crystal cave)"
+    ],
+    "avoid": [
+     "Crowds of enemies, FLUX merges them into mush",
+     "A gun, bow or magic bolt in the hero's hands: the hero fights only with a sword (an archer enemy may be shown)"
+    ]
+   }
+  },
+  {
+   "id": "pt-sb-tactics-beats",
+   "why": "guards move on a beat of 3 s or slower",
+   "code": "const beatLen = () => mr?.active ? Math.max(3, B.beat) : B.beat;",
+   "old": {
+    "title": "Tactics storyboard: read the board, first capture, beat the guards, last target",
+    "text": "Start: the player sees the board, their piece and 1-2 guards, and plans the first move. Middle: they capture targets in order while counting guard beats. Climax: the last target sits next to an attacked square and must be taken on the right beat. End: the board clears, time goes on the leaderboard.",
+    "do": [
+     "player_does in MR: walk onto a square",
+     "Mention the piece type in every panel"
+    ],
+    "avoid": [
+     "More than 2 guards on board 1 (checked)",
+     "Real-time chasing, guards move on a beat of 3 s or slower"
+    ]
+   },
+   "new": {
+    "id": "pt-sb-tactics-beats",
+    "title": "Tactics storyboard: read the board, first capture, beat the guards, last target",
+    "text": "Start: the player sees the board, their piece and any guards (at most 2 on board 1), and plans the first move. Middle: they capture targets while counting guard beats. Climax: the last target sits next to an attacked square and must be taken on the right beat. End: the board clears, time goes on the leaderboard.",
+    "use_when": "Writing storyboard panels for a tactics game",
+    "do": [
+     "player_does in MR: walk onto a square",
+     "Mention the piece type in every panel"
+    ],
+    "avoid": [
+     "More than 2 guards on board 1 (checked)",
+     "Real-time chasing: guards move on a beat, 3 s or slower in MR and the board's own 1.5 to 3.5 s on PC"
+    ]
+   }
+  },
+  {
+   "id": "pt-flow-battle-3min",
+   "why": "5-10 s breather between chapters",
+   "code": "between = 2.2; P.hp = Math.min(P.max, P.hp + 2); score += 200;",
+   "old": {
+    "title": "Battle flow, 3 minutes, 3 chapters and a boss",
+    "text": "0:00 title and stance tip. 0:10 chapter 1: 3 grunts. 0:50 chapter 2: grunts plus a shield. 1:40 chapter 3: rain rings start. 2:20 boss or beast. 2:50 victory and score.",
+    "do": [
+     "MR: at most 6 enemies per chapter (checked)",
+     "5-10 s breather between chapters"
+    ],
+    "avoid": [
+     "A beast in chapter 1 (checked)"
+    ]
+   },
+   "new": {
+    "id": "pt-flow-battle-3min",
+    "title": "Battle flow, 3 minutes, 3 chapters and a boss",
+    "text": "0:00 title and opening line. 0:10 chapter 1, clear: 3 grunts. 0:50 chapter 2, clear: grunts plus a shield. 1:40 chapter 3, survive: rain rings start. 2:20 the boss, then 2:50 victory and score.",
+    "use_when": "Battle games in MR or PC around 3 minutes",
+    "do": [
+     "MR: at most 6 enemies per chapter (checked)",
+     "Count on the engine's fixed breather between chapters: about 2.2 s and +2 health"
+    ],
+    "avoid": [
+     "A beast in chapter 1 (checked)",
+     "Planning a longer breather, the plan cannot change it"
+    ]
+   }
+  },
+  {
+   "id": "pt-flow-tactics-2min",
+   "why": "2 minutes, 2 boards for events",
+   "code": "lim = { battle: [3, 6], tactics: [3, 6], runner: [3, 10]",
+   "old": {
+    "title": "Tactics flow, 2 minutes, 2 boards for events",
+    "text": "0:00 show the knight move on the floor. 0:15 board 1: 2 targets, 1 guard. 1:00 board 2: 3 targets, 2 guards. 1:50 time on the leaderboard. Short and repeatable for queues at events.",
+    "do": [
+     "Keep the same piece for both boards"
+    ],
+    "avoid": [
+     "New rules in the last board of a short session"
+    ]
+   },
+   "new": {
+    "id": "pt-flow-tactics-2min",
+    "title": "Tactics flow, 2 minutes, 3 small boards for events",
+    "text": "0:00 show the knight move. 0:15 board 1: 2 targets, no guards. 0:45 board 2: 2 targets, 1 guard. 1:15 board 3: 2 targets, 1 guard, then about 1:50 time on the leaderboard. Three boards is the fewest a tactics game can have, so keep them small and repeatable for queues at events.",
+    "use_when": "Event booths with queues, first-time players",
+    "do": [
+     "Keep the same piece for all 3 boards"
+    ],
+    "avoid": [
+     "New rules in the last board of a short session",
+     "Fewer than 3 boards (checked)"
+    ]
+   }
+  },
+  {
+   "id": "pt-sk-arena",
+   "why": "player start in the middle; start at the centre (0.5, 0.5)",
+   "code": "P.pos.set(0, 0, 4); P.vel.set(0, 0, 0); score = 0;",
+   "old": {
+    "title": "Battle sketch: arena with player start in the middle, spawn edges as danger",
+    "text": "Draw a battle as shape \"arena\": start at the centre (0.5, 0.5), danger zones at the edges where enemies walk in (r 0.1-0.15), the boss zone on the far side, and the audience zone outside the edge where people stand.",
+    "do": [
+     "start (0.5,0.5)",
+     "danger at 2-3 edges",
+     "boss at (0.5, 0.15)",
+     "audience at y 0.95"
+    ],
+    "avoid": [
+     "Zones in the centre ring where the player stands"
+    ]
+   },
+   "new": {
+    "id": "pt-sk-arena",
+    "title": "Battle sketch: arena with player start below the centre, spawn edges as danger",
+    "text": "Draw a PC battle as shape \"arena\": start below the centre (about 0.5, 0.7), because the player begins 4 m from the arena origin toward the near side. Put danger zones at the edges where enemies walk in (r 0.1-0.15), the boss zone on the far side, and the audience zone outside the edge where people stand.",
+    "use_when": "sketch for a PC battle game",
+    "do": [
+     "start (0.5,0.7)",
+     "danger at 2-3 edges",
+     "boss at (0.5, 0.15)",
+     "audience at y 0.95"
+    ],
+    "avoid": [
+     "Danger zones on the spot where the player starts"
+    ]
+   }
+  },
+  {
+   "id": "pt-rev-impossible-ask",
+   "why": "\"let them pick up keys\" is a mechanic the engine lacks; keys become checkpoints labelled \"Key 1, Key 2\" in order",
+   "code": "ITEM_SHAPES = ['orb', 'fruit', 'gem', 'crate', 'key', 'heart', 'star']",
+   "old": {
+    "title": "When a comment asks for a mechanic the engine lacks, offer the nearest one",
+    "text": "If the creator asks to \"add shooting\" or \"let them pick up keys\", keep the prototype and swap in the closest buildable thing: shooting becomes the sword or stepping out of rings; keys become checkpoints labelled \"Key 1, Key 2\" in order. Say so kindly in the caption.",
+    "do": [
+     "Name the replacement in the changed panel"
+    ],
+    "avoid": [
+     "Promising the mechanic in the key art",
+     "Ignoring the comment"
+    ]
+   },
+   "new": {
+    "id": "pt-rev-impossible-ask",
+    "title": "When a comment asks for a mechanic the genre lacks, offer the nearest one",
+    "text": "If the creator asks to \"add shooting\" or \"let them pick up keys\", keep the prototype and check what its genre can do. Shooting becomes the sword or stepping out of rings in a battle. Keys can really be picked up in a battle (a collect goal or a script item with shape key); in a runner they become checkpoints labelled \"Key 1, Key 2\" in order. When you swap something, say so kindly in the caption.",
+    "use_when": "Comments requesting mechanics the chosen genre may not support",
+    "do": [
+     "Name the replacement in the changed panel",
+     "Use real key pickups in a battle"
+    ],
+    "avoid": [
+     "Promising a mechanic the genre lacks in the key art",
+     "Ignoring the comment"
+    ]
+   }
+  },
+  {
+   "id": "pt-flow-battle-2min-mr",
+   "why": "MR event version with 2 chapters and a beast; a beast charges in as the finale",
+   "code": "battle: [3, 6], tactics: [3, 6], runner: [3, 10]",
+   "old": {
+    "title": "Battle flow, 2 minutes, MR event version with 2 chapters and a beast",
+    "text": "0:00 look around, sword appears in the right hand. 0:15 chapter 1: 3 slow grunts from one wall. 0:50 chapter 2: grunts from two sides plus rain rings. 1:25 a beast charges in as the finale. 1:50 victory and score. Short enough for queues and for arms that tire fast in MR.",
+    "do": [
+     "At most 6 enemies per chapter in MR (checked)",
+     "Use the beast only after chapter 1 (checked)"
+    ],
+    "avoid": [
+     "A full boss fight squeezed into 2 minutes with 4 chapters"
+    ]
+   },
+   "new": {
+    "id": "pt-flow-battle-2min-mr",
+    "title": "Battle flow, about 2 minutes, MR event version with 3 small chapters and the boss",
+    "text": "0:00 look around, then chapter 1: 2 grunts. 0:30 chapter 2: a few grunts with a different goal, plus rain rings. 1:00 chapter 3: a single beast charges in. 1:25 the boss that the engine always adds after the last chapter, then victory and score. Keep every chapter small, for queues and for arms that tire fast in MR; the times are a target, since a battle has no time limit.",
+    "use_when": "MR battle at events, first-time VR players, sessions of about 2 minutes",
+    "do": [
+     "Use 3 chapters, the fewest a battle allows (checked)",
+     "Use at least two different goal types (checked)",
+     "At most 6 enemies per chapter in MR (checked)",
+     "Use the beast only after chapter 1 (checked)"
+    ],
+    "avoid": [
+     "4 or more chapters plus the boss squeezed into 2 minutes"
+    ]
+   }
+  },
+  {
+   "id": "pu-edu-chess-beginners",
+   "why": "The first board of each piece has no guards, only targets, so the player just learns the move; the second adds one guard",
+   "code": "['piece', 'story', 'targets', 'guards', 'beat']), { minItems: 3, maxItems: 6 })",
+   "old": {
+    "title": "Teaching chess piece moves: one piece per board, simple to complex",
+    "text": "To teach how pieces move, give one piece per board in this order: rook (lines), bishop (diagonals), queen (both), knight (the L, hardest). The first board of each piece has no guards, only targets, so the player just learns the move; the second adds one guard to show attacked squares. In MR the body learns the shape of the move, which beginners often forget on a small board.",
+    "do": [
+     "Name the piece and its move in the goal line",
+     "Save the knight for last"
+    ],
+    "avoid": [
+     "Starting with the knight",
+     "Guards on the very first board of a new piece"
+    ]
+   },
+   "new": {
+    "id": "pu-edu-chess-beginners",
+    "title": "Teaching chess piece moves: one piece per board, simple to complex",
+    "text": "To teach how pieces move, give one piece per board in this order: rook (lines), bishop (diagonals), queen (both), knight (the L, hardest). The first board of each piece has no guards, only targets, so the player just learns the move; a second board adds one guard to show attacked squares. A game has 3 to 6 boards, so teach up to three pieces with two boards each, or give all four pieces one guard-free board and a one-guard second board to at most two of them. In MR the body learns the shape of the move, which beginners often forget on a small board.",
+    "use_when": "a chess club, a school chess intro or parents teaching kids chess",
+    "do": [
+     "Name the piece and its move in the board's story line",
+     "Save the knight for last",
+     "Keep the total at 3 to 6 boards"
+    ],
+    "avoid": [
+     "Starting with the knight",
+     "Guards on the very first board of a new piece",
+     "Two boards each for all four pieces (8 boards do not fit)"
+    ]
+   }
+  },
+  {
+   "id": "pu-edu-immune-battle",
+   "why": "grunts are fast small germs",
+   "code": "swarm: { hp: 1, speed: 3.2, r: .3, reach: 1, wind: .4, dmg: 1, score: 25, h: .6 }",
+   "old": {
+    "title": "Battle as metaphor: germs vs the immune system",
+    "text": "The battle engine can teach a defence story: the player is a white blood cell, grunts are fast small germs, shield enemies are germs with a tough coat that must be hit from the side, the beast is a big infection, and the boss is the final wave. Chapter titles can teach stages ('The cut', 'The alarm', 'The big fight'). In the debrief, the teacher says where the metaphor is not true (cells do not use swords).",
+    "do": [
+     "Name each enemy kind after a real germ type",
+     "Dark or neon theme indoors for an inside-the-body look",
+     "Spell out the limits of the metaphor in the debrief"
+    ],
+    "avoid": [
+     "Gory body imagery for young kids",
+     "Teaching that medicine is a sword (no medical claims)"
+    ]
+   },
+   "new": {
+    "id": "pu-edu-immune-battle",
+    "title": "Battle as metaphor: germs vs the immune system",
+    "text": "The battle engine can teach a defence story: the player is a white blood cell, swarm enemies are small fast germs, grunts are ordinary germs, shield enemies are germs with a tough coat that blocks hits from the front, the beast is a big infection, and the boss is the final fight. Chapter titles can teach stages ('The cut', 'The alarm', 'The big fight'). In the debrief, the teacher says where the metaphor is not true (cells do not use swords).",
+    "use_when": "a health or biology lesson about germs, the body's defence or hygiene",
+    "do": [
+     "Name each enemy kind after a real germ type in the story and chapter lines",
+     "Dark or neon theme indoors for an inside-the-body look",
+     "Spell out the limits of the metaphor in the debrief"
+    ],
+    "avoid": [
+     "Gory body imagery for young kids",
+     "Teaching that medicine is a sword (no medical claims)"
+    ]
+   }
+  },
+  {
+   "id": "pu-edu-quiz-wish",
+   "why": "No engine can show a question and accept an answer; AVOID rules like 'pick the correct gate'",
+   "code": "SCRIPT_EVENTS = ['start', 'chapter', 'tick', 'kill', 'pickup', 'enter', 'leave', 'hurt', 'timer', 'cleared', 'win', 'lose']",
+   "old": {
+    "title": "No quizzes, typed answers or multiple choice in any engine",
+    "text": "Teachers often ask for questions with answers. No engine can show a question and accept an answer, and routes are fixed, so there are no branching 'pick the right door' paths. Offer instead: the correct answer order as checkpoints, wrong ideas as labelled hazards, and the teacher asking questions out loud before and after play. The game is the experience; the quiz happens in the room.",
+    "do": [
+     "Say kindly that the game cannot ask questions",
+     "Turn the answers into the checkpoint order",
+     "Suggest a 2-minute verbal or paper quiz after play"
+    ],
+    "avoid": [
+     "Promising answer buttons, text input or branching routes",
+     "Rules like 'pick the correct gate'"
+    ]
+   },
+   "new": {
+    "id": "pu-edu-quiz-wish",
+    "title": "No typed answers or answer buttons; only a battle script can ask a question",
+    "text": "Teachers often ask for questions with answers. No engine has typed answers or answer buttons, and runner routes are fixed, so there are no branching 'pick the right door' paths there. In a runner, offer instead the correct answer order as checkpoints and wrong ideas as labelled hazards. In a battle, the script can show a question with game.say and take the answer as the zone the player enters or the item they pick up. The teacher can also ask questions out loud before and after play.",
+    "use_when": "the brief mentions quiz, questions, test, answer, exam or choose the right answer",
+    "do": [
+     "Say kindly that the game has no typed answers or answer buttons",
+     "In a runner, turn the answers into the checkpoint order",
+     "In a battle, use script zones or items as the answers",
+     "Suggest a 2-minute verbal or paper quiz after play"
+    ],
+    "avoid": [
+     "Promising answer buttons, text input or branching runner routes",
+     "Runner rules like 'pick the correct gate'"
+    ]
+   }
+  },
+  {
+   "id": "pu-fit-walking-distance",
+   "why": "A 10 x 10 m route with 10 stops 3 m apart is about 30-35 m.",
+   "code": "medium: { size: 'medium', cps: [4, 8], stop: [1.8, 6]",
+   "old": {
+    "title": "Estimate walking distance honestly from the route",
+    "text": "Distance walked is about the sum of the gaps between stops: 7 checkpoints 2.5 m apart plus spawn and portal is roughly 20 m, so a single runner lap is short. A 10 x 10 m route with 10 stops 3 m apart is about 30-35 m. One step is about 0.75 m, so 1,000 steps needs about 750 m, which is many rounds. Frame runner fitness as gentle movement, not a workout.",
+    "do": [
+     "Calculate metres from the sketch",
+     "Offer several rounds if the goal is more distance"
+    ],
+    "avoid": [
+     "Promising step counts or calories",
+     "Claiming a 3-minute walk is exercise"
+    ]
+   },
+   "new": {
+    "id": "pu-fit-walking-distance",
+    "title": "Estimate walking distance honestly from the route",
+    "text": "Distance walked is about the sum of the gaps between stops: 7 checkpoints 2.5 m apart plus spawn and portal is roughly 20 m, so a single runner lap is short. A 10 x 10 m floor has 8.8 m usable and counts as medium, with at most 8 checkpoints, so 8 stops 3 m apart plus spawn and portal is about 27 m. One step is about 0.75 m, so 1,000 steps needs about 750 m, which is many rounds. Frame runner fitness as gentle movement, not a workout.",
+    "use_when": "a fitness or step-goal brief for a runner",
+    "do": [
+     "Calculate metres from the sketch",
+     "Offer several rounds if the goal is more distance"
+    ],
+    "avoid": [
+     "Promising step counts or calories",
+     "Claiming a 3-minute walk is exercise"
+    ]
+   }
+  },
+  {
+   "id": "rv-shared-route-spacing",
+   "why": "start them 2 m apart or a few seconds after each other, and say in the rules that everyone keeps two steps behind the player in front",
+   "code": "export const sharedGap = usable => Math.min(...usable) >= 6 ? 2 : 1.2;",
+   "old": {
+    "title": "A shared route: start players apart and keep 2 m between them",
+    "text": "When several players walk one shared route they bunch up at checkpoints and hazards. Plan about 6 square metres of usable floor per player, start them 2 m apart or a few seconds after each other, and say in the rules that everyone keeps two steps behind the player in front. Make checkpoints wide enough for the group to gather beside the route, not on it.",
+    "do": [
+     "Staggered start",
+     "A rule about distance, in plain words",
+     "Gathering spots beside the route"
+    ],
+    "avoid": [
+     "Four players released at once into a 1.2 m corridor"
+    ]
+   },
+   "new": {
+    "id": "rv-shared-route-spacing",
+    "title": "A shared route: start players one after the other and keep 2 m between them, or 1.2 m on a small floor",
+    "text": "When several players walk one shared route they bunch up at checkpoints and hazards. Plan about 6 square metres of usable floor per player and start them one after the other. Say in the rules that everyone keeps about 2 m (three steps) apart when the shorter usable side is at least 6 m, and about 1.2 m (two steps) on a smaller floor. Make checkpoints wide enough for the group to gather beside the route, not on it.",
+    "use_when": "play_mode is together with 2 or more players on one floor.",
+    "do": [
+     "Staggered start",
+     "A rule about distance that fits the floor, in plain words",
+     "Gathering spots beside the route"
+    ],
+    "avoid": [
+     "Four players released at once into a 1.2 m corridor"
+    ]
+   }
+  },
+  {
+   "id": "sp-players-kids-6-9",
+   "why": "In tactics use slow guards (4 s or more)",
+   "code": "beat: N({ minimum: 1.5, maximum: 3.5 })",
+   "old": {
+    "title": "Kids 6-9: short, bright, forgiving, few words",
+    "text": "Young children read slowly, scare easily and tire fast. Use 2-3 minute plays, 4-6 checkpoints with labels of 2-4 words, few hazards, no time limit or a generous one, bright high-contrast colours and friendly themes (animals, candy, toys). In tactics use slow guards (4 s or more) or a board with one guard.",
+    "do": [
+     "Labels of 2-4 words",
+     "Generous or no time limit",
+     "Bright, friendly themes"
+    ],
+    "avoid": [
+     "Spooky themes",
+     "Long intro text",
+     "Void floor"
+    ]
+   },
+   "new": {
+    "id": "sp-players-kids-6-9",
+    "title": "Kids 6-9: short, bright, forgiving, few words",
+    "text": "Young children read slowly, scare easily and tire fast. Use 2-3 minute plays, 4-6 checkpoints with labels of 2-4 words where the floor size allows, few hazards, bright high-contrast colours and friendly themes (animals, candy, toys). Leave a walking course without a time limit, or give it one that matches the session length in the brief. In tactics use the slowest guards the engine allows (a beat of 3.5 s) or a board with at most one guard.",
+    "use_when": "Players are young children.",
+    "do": [
+     "Labels of 2-4 words",
+     "No time limit, or one that matches the session length",
+     "Bright, friendly themes"
+    ],
+    "avoid": [
+     "Spooky themes",
+     "Long intro text",
+     "Void floor"
+    ]
+   }
+  },
+  {
+   "id": "sp-players-adults",
+   "why": "6-10 minutes across chapters, a time limit that bites; Offer chapters and a tight time limit",
+   "code": "if (['battle', 'tactics', 'mr_game', 'experience'].includes(g) && p.time_limit_s != null)",
+   "old": {
+    "title": "Adults at home or with friends: longer, harder, a bit of nostalgia",
+    "text": "Adults who choose to play (a game night, a team outing, a birthday) are past the novelty and want a real game: 6-10 minutes across chapters, a time limit that bites, a leaderboard among friends. Themes that call back to childhood (pirates, dinosaurs, toys) or local legends land well. They are self-conscious in front of colleagues, so avoid poses or moves that look silly and let the competition be the show.",
+    "do": [
+     "Offer chapters and a tight time limit",
+     "Use nostalgic or local-legend themes"
+    ],
+    "avoid": [
+     "Childish story text",
+     "Moves that make adults look silly in front of colleagues"
+    ]
+   },
+   "new": {
+    "id": "sp-players-adults",
+    "title": "Adults at home or with friends: longer, harder, a bit of nostalgia",
+    "text": "Adults who choose to play (a game night, a team outing, a birthday) are past the novelty and want a real game of 6-10 minutes. Offer battle chapters with a leaderboard among friends (battle has no time limit, its clock counts up), or a walking course with a time limit that matches the session length. Themes that call back to childhood (pirates, dinosaurs, toys) or local legends land well. They are self-conscious in front of colleagues, so avoid poses or moves that look silly and let the competition be the show.",
+    "use_when": "Adult players who have tried VR before or play for a social occasion.",
+    "do": [
+     "Offer battle chapters with a leaderboard, or a walking course with a time limit that matches the session length",
+     "Use nostalgic or local-legend themes"
+    ],
+    "avoid": [
+     "A time limit on a battle or tactics game",
+     "Childish story text",
+     "Moves that make adults look silly in front of colleagues"
+    ]
+   }
+  },
+  {
+   "id": "sp-guard-beat-by-age",
+   "why": "Tactics guard beat by player: 4-5 s for kids; guards move every 3 s or slower",
+   "code": "beat: N({ minimum: 1.5, maximum: 3.5 })",
+   "old": {
+    "title": "Tactics guard beat by player: 4-5 s for kids, 3 s for gamers",
+    "text": "In tactics guards move every 3 s or slower. Walking onto a square in MR takes time, so for kids, seniors and first-timers use 4-5 s per beat and few guards; gamers and teens can handle 3 s. A beat that is too fast turns planning into panic and tempts people to rush.",
+    "do": [
+     "Slow the beat for young or new players",
+     "Use fewer guards on the first board"
+    ],
+    "avoid": [
+     "Beats under 3 s",
+     "Many guards on the first board"
+    ]
+   },
+   "new": {
+    "id": "sp-guard-beat-by-age",
+    "title": "Tactics guard beat in MR by player: 3.5 s for kids, 3 s for gamers",
+    "text": "The tactics beat can be set from 1.5 to 3.5 s, and MR raises any beat under 3 s to 3 s. Walking onto a square in MR takes time, so for kids, seniors and first-timers use 3.5 s per beat and few guards; gamers and teens can handle 3 s. A beat that is too fast turns planning into panic and tempts people to rush.",
+    "use_when": "Designing tactics boards in MR.",
+    "do": [
+     "Set the beat to 3.5 s for young or new players",
+     "Use fewer guards on the first board"
+    ],
+    "avoid": [
+     "Planning an MR board around a beat under 3 s",
+     "More than 2 guards on the first board"
+    ]
+   }
+  },
+  {
+   "id": "sp-time-limit-by-player",
+   "why": "Set time limits from walking speed and player type.",
+   "code": "if (f.sessionS && plan.time_limit_s != null && Math.abs(plan.time_limit_s - f.sessionS) > f.sessionS * .1)",
+   "old": {
+    "title": "Set time limits from walking speed and player type",
+    "text": "Estimate the walk: a brisk adult covers about 1 m per second plus a few seconds at each checkpoint. Give kids and first-timers about double that walking time, adults 1.5 times, gamers 1.2 times. Or leave the limit off and let the time bonus reward speed.",
+    "do": [
+     "Estimate route length, then apply the multiplier",
+     "Leave it null for relaxed or family games"
+    ],
+    "avoid": [
+     "Limits based on running speed"
+    ]
+   },
+   "new": {
+    "id": "sp-time-limit-by-player",
+    "title": "Set a walking course's time limit from the session length, and size the route to the player",
+    "text": "When the brief gives session minutes, a walking course's time limit must be within 10% of that length or left off. Estimate the walk to size the route: a brisk adult covers about 1 m per second plus a few seconds at each checkpoint, and kids and first-timers need about double that walking time, adults 1.5 times, gamers 1.2 times. Use the same estimate to set a limit (30 to 3600 s) only when no session length is given.",
+    "use_when": "Setting timeLimit on a walking course.",
+    "do": [
+     "Match the limit to the session length when the brief gives one",
+     "Estimate route length, then apply the multiplier to size the route",
+     "Leave it null for relaxed or family games"
+    ],
+    "avoid": [
+     "Limits based on running speed",
+     "A limit more than 10% away from the session length"
+    ]
+   }
+  },
+  {
+   "id": "sp-group-player-count",
+   "why": "Divide the floor area by 8 and round down, then cap at 6: a 4 x 5 m floor fits 2, a 7 x 7 m floor fits 6 on paper",
+   "code": "export const SPACE = { edge: .6, gap: 1, cellMin: 2, sharedM2: 6, court: [14, 22] };",
+   "old": {
+    "title": "Cap players at once by area: about 8 square metres each",
+    "text": "When several people share one real floor (a shared-floor game or a simultaneous race), each walking player needs about 6-10 square metres to move without bumping into others. Divide the floor area by 8 and round down, then cap at 6: a 4 x 5 m floor fits 2, a 7 x 7 m floor fits 6 on paper but 4 is safer with hazards to dodge. More people than that means turns, not a bigger group.",
+    "do": [
+     "Divide the floor area by 8 square metres and round down",
+     "Lower the count if the route has many hazards"
+    ],
+    "avoid": [
+     "Filling the floor to the cap with kids who move unpredictably",
+     "Counting floor area that is inside the 0.6 m edge margin"
+    ]
+   },
+   "new": {
+    "id": "sp-group-player-count",
+    "title": "Cap players at once by usable floor: 6 square metres each, or a 2 x 2 m cell each",
+    "text": "When several people share one real floor, take the 0.6 m edge margin off every side first, then count what is left. On a shared route, divide that usable area by 6 square metres and round down; otherwise give each walking player a cell of at least 2 x 2 m with 1 m between cells. A 4 x 5 m floor fits 1, and a 7 x 7 m floor fits 5 sharing a route or 4 in separate cells, and fewer is safer with hazards to dodge. If the creator wants more people than that, keep their number, warn them and suggest turns as the safer choice.",
+    "use_when": "Setting group_size for a shared-floor or simultaneous MR game.",
+    "do": [
+     "Remove the 0.6 m edge, then divide by 6 square metres for a shared route or fit 2 x 2 m cells with 1 m gaps",
+     "Suggest a lower count if the route has many hazards"
+    ],
+    "avoid": [
+     "Filling the floor to the cap with kids who move unpredictably",
+     "Counting floor area that is inside the 0.6 m edge margin"
+    ]
+   }
+  },
+  {
+   "id": "st-battle-foe-meaning",
+   "why": "The engine has three foes; Describing archers or flying foes (not in the engine)",
+   "code": "BATTLE_FOES = ['grunt', 'shield', 'swarm', 'archer', 'bomber', 'beast']",
+   "old": {
+    "title": "Give each enemy kind a story meaning and name it in its chapter line",
+    "text": "The engine has three foes, so the words decide who they are. Grunts are fast and weak: a swarm (imps, ice sprites, sand rats). Shields block from the front: a wall of guards (stone soldiers, palace guards). Beasts are big chargers: the boss's pet (a lava hound, a forest boar). Rain is a sky threat: hail, falling embers, a curse. Mention the main foe in its chapter line (\"Stone guards lock shields at the gate\") so players know what is coming. Re-check after choosing foes: falling danger only when rain is true, a big creature only when a beast is in that chapter.",
+    "do": [
+     "Match the line to the main foe kind in that chapter",
+     "Name rain as weather or a curse when rain is true"
+    ],
+    "avoid": [
+     "Describing archers or flying foes (not in the engine)",
+     "Calling a chapter of grunts \"the giants\""
+    ]
+   },
+   "new": {
+    "id": "st-battle-foe-meaning",
+    "title": "Give each enemy kind a story meaning and name it in its chapter line",
+    "text": "The engine has six chapter foes, so the words decide who they are. Grunts are basic fighters (bandits, foot soldiers), swarms are tiny, fast and fall in one hit (imps, ice sprites, sand rats), and shields block from the front (stone soldiers, palace guards). Archers keep away and shoot warning rings, bombers run in and blow up, and beasts are big chargers (a lava hound, a forest boar), while rain is a sky threat: hail, falling embers, a curse. Mention the main foe in its chapter line (\"Stone guards lock shields at the gate\") so players know what is coming. Re-check after choosing foes: falling danger only when rain is true, archers only when the archer kind is listed, a big creature only when a beast is in that chapter.",
+    "use_when": "writing chapter lines once each chapter's foes are chosen",
+    "do": [
+     "Match the line to the main foe kind in that chapter",
+     "Name rain as weather or a curse when rain is true"
+    ],
+    "avoid": [
+     "Describing a foe whose kind is not in that chapter, such as archers without the archer kind",
+     "Calling a chapter of grunts \"the giants\""
+    ]
+   }
+  },
+  {
+   "id": "st-example-tactics",
+   "why": "Five moonstones sit in the duke's palace",
+   "code": "targets: N({ minimum: 2, maximum: 6 }), guards: N({ minimum: 0, maximum: 4 })",
+   "old": {
+    "title": "Worked tactics text (heist, adults): The Moonstone Job",
+    "text": "Story: \"Five moonstones sit in the duke's palace and his night watch never sleeps. You are the thief who becomes whatever the job needs. Take the stones in order and do not get caught.\" Boards: knight \"Leap the garden hedges and take 2 stones.\"; rook \"Charge down the long hall before the watch turns.\"; bishop \"Slip along the chapel diagonals.\"; queen with king \"The duke himself. Corner him for the last stone.\"",
+    "do": [
+     "A piece role tied to each place",
+     "The king on the last board"
+    ],
+    "avoid": [
+     "Copying this text for a different brief"
+    ]
+   },
+   "new": {
+    "id": "st-example-tactics",
+    "title": "Worked tactics text (heist, adults): The Moonstone Job",
+    "text": "Story: \"Eight moonstones sit in the duke's palace and his night watch never sleeps. You are the thief who becomes whatever the job needs. Take the stones and do not get caught.\" Boards, with 2 targets each: knight \"Leap the garden hedges and take 2 stones.\"; rook \"Charge down the long hall before the watch turns.\"; bishop \"Slip along the chapel diagonals.\"; queen with king \"The duke himself. Finish the job under his nose.\"",
+    "use_when": "a reference shape for tactics board stories (do not copy)",
+    "do": [
+     "A piece role tied to each place",
+     "The king on the last board",
+     "A story total that matches the targets on the boards"
+    ],
+    "avoid": [
+     "Copying this text for a different brief"
+    ]
+   }
+  },
+  {
+   "id": "th-caillois-alea",
+   "why": "Our engines are authored and deterministic, with no random rewards or loot.",
+   "code": "'timer', 'hold', 'next', 'win', 'lose', 'fx', 'rand', 'state', 'vars']",
+   "old": {
+    "title": "Alea (chance) is weak in our engines",
+    "text": "Alea is play where chance decides: dice, loot, random draws. Our engines are authored and deterministic, with no random rewards or loot. If a creator wants luck or surprise, offer surprise through design instead: a reveal around a turn, a new piece each board, a boss with a dramatic intro, or rain chapters that add unpredictability of position. Say honestly that results depend on skill.",
+    "do": [
+     "Offer authored surprises as the closest match",
+     "Explain that outcomes depend on skill"
+    ],
+    "avoid": [
+     "Promising random loot, drops or prize draws in the game"
+    ]
+   },
+   "new": {
+    "id": "th-caillois-alea",
+    "title": "Alea (chance) is limited in our engines",
+    "text": "Alea is play where chance decides: dice, loot, random draws. Our engines leave limited room for it: battle enemy timers use randomness, and a battle script can call game.rand with game.item for random pickups. If a creator wants more luck or surprise, offer it through design: a reveal around a turn, a new piece each board, a boss with a dramatic intro, or rain chapters. Say honestly that skill still decides most of the result.",
+    "use_when": "The brief asks for luck, gacha, random prizes or a lottery feel.",
+    "do": [
+     "Offer authored surprises, or random pickups from a battle script, as the closest match",
+     "Explain that outcomes depend mostly on skill"
+    ],
+    "avoid": [
+     "Promising gacha, prize draws or a game decided by luck"
+    ]
+   }
+  },
+  {
+   "id": "th-risk-reward-tactics",
+   "why": "Cracked squares and tables block paths",
+   "code": "const s = new Set(B.tables.map(([c, r]) => key(c, r))); for (const e of enemies) s.add(key(e.c, e.r));",
+   "old": {
+    "title": "Risk and reward on the tactics board",
+    "text": "In tactics, guards attack squares on a beat. A short route through squares that are safe only between beats rewards timing; a longer route around attacked squares is safe but slower in a time race. Cracked squares and tables block paths and create those trade-offs. Design at least one board where the fastest path needs timing and a slower safe path exists.",
+    "do": [
+     "Give one board a fast risky path and a slow safe path",
+     "Use cracks and tables to shape the two routes"
+    ],
+    "avoid": [
+     "Boards with only one path",
+     "Making the risky path the only path in MR with a fast beat"
+    ]
+   },
+   "new": {
+    "id": "th-risk-reward-tactics",
+    "title": "Risk and reward on the tactics board",
+    "text": "In tactics, guards attack squares on a beat. A short route through squares that are safe only between beats rewards timing; a longer route around attacked squares is safer but slower on the clock. Tables block paths, while cracked squares do not block movement and are marked as dangerous squares to land on, and both create those trade-offs. Design at least one board where the fastest path needs timing and a slower, safer path exists.",
+    "use_when": "Designing boards 2 and later.",
+    "do": [
+     "Give one board a fast risky path and a slow safer path",
+     "Use tables to block a route and cracked squares to make landing on it risky"
+    ],
+    "avoid": [
+     "Boards with only one path",
+     "Making the risky path the only path in MR with a fast beat"
+    ]
+   }
+  },
+  {
+   "id": "th-juice-is-fixed",
+   "why": "the designer cannot add new particles, screen shake or custom sounds through the build plan",
+   "code": "'timer', 'hold', 'next', 'win', 'lose', 'fx', 'rand', 'state', 'vars'",
+   "old": {
+    "title": "Juice comes from the engine, the designer controls staging",
+    "text": "The engines already provide their own hit and pickup effects; the designer cannot add new particles, screen shake or custom sounds through the build plan. The designer's juice levers are staging: lighting preset, hero scenery at key moments, animated rides, the boss intro line, chapter titles, and where the finish sits relative to the audience. Promise polish through those, not through new effects.",
+    "do": [
+     "Use lighting, hero pieces and animated rides for spectacle",
+     "Place key moments where they read best"
+    ],
+    "avoid": [
+     "Promising custom VFX, screen shake or new sound effects in the build plan"
+    ]
+   },
+   "new": {
+    "id": "th-juice-is-fixed",
+    "title": "Most juice comes from the engine, the designer controls staging",
+    "text": "The engines already provide their own hit and pickup effects, and a battle plan's script can also trigger bursts of sparks at chosen moments with game.fx. The other genres rely on the engine's effects and staging. The designer's staging levers depend on the genre: lighting, scenery and where the finish sits relative to the audience on a walking course, or the boss intro line and chapter titles in battle. Promise polish through those, not through effects the plan cannot make.",
+    "use_when": "A creator asks for more effects, explosions or custom feedback.",
+    "do": [
+     "Use lighting and scenery for spectacle, and game.fx at key moments in a battle script",
+     "Place key moments where they read best"
+    ],
+    "avoid": [
+     "Promising custom screen shake or new sound effects in the build plan",
+     "Promising extra script effects outside battle"
+    ]
+   }
+  },
+  {
+   "id": "th-formal-players-objectives",
+   "why": "AVOID: Objectives the engine cannot check (collect 10 coins)",
+   "code": "a collect goal needs n, how many things to pick up (2 to 12)",
+   "old": {
+    "title": "Defaults for players and objectives",
+    "text": "Players: in MR under 4 x 4 m, 1-2 at once; 4-10 m, 1-4; over 10 m, up to 6. Interaction pattern follows play_mode: solo, race (multilateral competition on separate copies) or together (shared floor). Objective by genre: battle is defeat the boss after the chapters, tactics is capture targets in order on each board, runner is reach the portal after all checkpoints. Reframe the objective with story but keep the underlying form.",
+    "do": [
+     "Derive player count from the floor size",
+     "Use the genre's native objective"
+    ],
+    "avoid": [
+     "More simultaneous MR players than the floor supports",
+     "Objectives the engine cannot check (collect 10 coins)"
+    ]
+   },
+   "new": {
+    "id": "th-formal-players-objectives",
+    "title": "Defaults for players and objectives",
+    "text": "Players: in MR with both sides under 4 m, 1 at once; 4-10 m, 1-4; over 10 m, up to 6, and never more than the measured floor holds. Interaction pattern follows play_mode: solo, race (multilateral competition on separate copies) or together (shared floor). Objective by genre: battle is defeat the boss after the chapters, tactics is capture the targets on each board, runner is reach the portal after all checkpoints. Battle chapters can also have their own goal: clear, collect (2 to 12 items), survive, defend or capture. Reframe the objective with story but keep the underlying form.",
+    "use_when": "The brief does not state how many play or what winning is.",
+    "do": [
+     "Derive player count from the floor size",
+     "Use the genre's native objective",
+     "In battle, choose chapter goals from clear, collect, survive, defend and capture"
+    ],
+    "avoid": [
+     "More simultaneous MR players than the floor supports",
+     "Objectives the chosen genre's engine cannot check"
+    ]
+   }
+  },
+  {
+   "id": "th-options-differ-on-axes",
+   "why": "Any two options must differ on at least 2 axes and must use different genres",
+   "code": "on the Fortal Lane every option is \"lane\"",
+   "old": {
+    "title": "Make options differ on at least 2 of 4 axes",
+    "text": "Each option sits on four axes: aesthetic (main MDA feeling), loop (explore, collect, race, story, escape, tour, dodge), social (solo, race, together) and route (loop, spiral, zigzag, lanes, hub, out-and-back). Any two options must differ on at least 2 axes and must use different genres. Choose the axis values first, then write the option, so difference is designed in rather than hoped for.",
+    "do": [
+     "Fill a 3 x 4 grid of axis values before writing",
+     "Vary social mode across options when the brief allows",
+     "Use 3 different genres"
+    ],
+    "avoid": [
+     "Writing options first and fixing axes afterward",
+     "Three options with the same social mode and feeling"
+    ]
+   },
+   "new": {
+    "id": "th-options-differ-on-axes",
+    "title": "Make options differ on at least 2 of 4 axes",
+    "text": "Each option sits on four axes: aesthetic (main MDA feeling), loop (explore, collect, race, story, escape, tour, dodge), social (solo, race, together) and route (loop, spiral, zigzag, lanes, hub, out-and-back). Any two options must differ on at least 2 axes. By default, the 3 options use 3 different genres (battle, tactics, runner) on PC and in normal MR spaces; in an MR space under 3 m on a side all are runner, on the Fortal MR field they mix mr_game and experience, and on the Fortal Lane all are lane. Choose the axis values first, then write the option, so difference is designed in rather than hoped for.",
+    "use_when": "Generating the 3 options.",
+    "do": [
+     "Fill a 3 x 4 grid of axis values before writing",
+     "Vary social mode across options when the brief allows",
+     "Use 3 different genres on PC and in normal MR spaces, and the genres the venue allows elsewhere"
+    ],
+    "avoid": [
+     "Writing options first and fixing axes afterward",
+     "Three options with the same social mode and feeling"
+    ]
+   }
+  },
+  {
+   "id": "un-stop-condition",
+   "why": "The interview is done when platform, concept, players, feelings and, for MR, floor size and indoor or outdoor are known.",
+   "code": "for (const k of pc ? ['concept', 'players'] : ['concept', 'players', 'environment'])",
+   "old": {
+    "title": "Stop asking once platform, concept, players, feelings and the MR floor are decided",
+    "text": "The interview is done when platform, concept, players, feelings and, for MR, floor size and indoor or outdoor are known. Session length, play mode, lighting and constraints may be defaulted. Continuing past this point costs patience and rarely changes the 3 options. A good interview ends in 4-7 questions; at 9 you must stop and default the rest.",
+    "do": [
+     "Check the required fields after each answer",
+     "Default the optional fields and mark them as assumed",
+     "Move to the summary as soon as the required fields are set"
+    ],
+    "avoid": [
+     "Asking about checkpoint names or colours before stopping",
+     "Going to options without the MR floor size"
+    ]
+   },
+   "new": {
+    "id": "un-stop-condition",
+    "title": "Stop asking once platform, concept, players, feelings and the MR space are decided",
+    "text": "The interview is done when platform, concept, players and feelings are known and, for MR, also the environment and the venue, plus floor size and indoor or outdoor when the venue is a measured space. Session length, play mode, lighting and constraints may be defaulted. Continuing past this point costs patience and rarely changes the 3 options. A good interview ends in 4-7 questions; at 9 you must stop asking about optional fields and default them.",
+    "use_when": "After each answer, before writing the next question.",
+    "do": [
+     "Check the required fields after each answer",
+     "Default the optional fields and mark them as assumed",
+     "Move to the summary as soon as the required fields are set"
+    ],
+    "avoid": [
+     "Asking about checkpoint names or colours before stopping",
+     "Going to options without the MR environment and venue, or without the floor size of a measured space"
+    ]
+   }
+  },
+  {
+   "id": "un-conflict-relaxing-and-hard",
+   "why": "the last 2 dense with hazards and a time bonus",
+   "code": "so the goal and rules do not talk about points, bonuses or rankings",
+   "old": {
+    "title": "Relaxing but challenging: shape the session, do not average it",
+    "text": "When a creator picks both submission and challenge, medium difficulty everywhere often satisfies neither. Give a calm opening and a harder ending, or let one of the three options lean each way. In a runner, the first 3 checkpoints can be hazard-free and the last 2 dense with hazards and a time bonus. Ask which feeling should win if only one could.",
+    "do": [
+     "Ask which feeling wins if only one is possible",
+     "Easy start, hard finish",
+     "Let options lean different ways"
+    ],
+    "avoid": [
+     "Making every part medium difficulty",
+     "Dropping one of the two feelings silently"
+    ]
+   },
+   "new": {
+    "id": "un-conflict-relaxing-and-hard",
+    "title": "Relaxing but challenging: shape the session, do not average it",
+    "text": "When a creator picks both submission and challenge, medium difficulty everywhere often satisfies neither. Give a calm opening and a harder ending, or let one of the three options lean each way. In a runner with 5 or more checkpoints, the first 3 can be hazard-free and the last 2 dense with hazards. Because submission makes it a calm game, the goal, rules and HUD must not mention a time bonus, points or rankings. Ask which feeling should win if only one could.",
+    "use_when": "Feelings include both submission and challenge.",
+    "do": [
+     "Ask which feeling wins if only one is possible",
+     "Easy start, hard finish",
+     "Let options lean different ways"
+    ],
+    "avoid": [
+     "Making every part medium difficulty",
+     "Dropping one of the two feelings silently",
+     "A time bonus, points or rankings in the goal, rules or HUD"
+    ]
+   }
+  },
+  {
+   "id": "un-default-play-mode",
+   "why": "2-4 players on an MR floor over 4 x 4 m means together (shared floor)",
+   "code": "sharedMax = Math.max(0, Math.floor(W * D / SPACE.sharedM2))",
+   "old": {
+    "title": "Default play mode follows group size and floor size",
+    "text": "If play mode is unknown: one player means solo; 2-4 players on an MR floor over 4 x 4 m means together (shared floor), or race if challenge was picked with fellowship; any group on a floor under 4 x 4 m means solo turns with a leaderboard. On PC, solo unless friends were mentioned. State the choice so the creator can switch it.",
+    "do": [
+     "Derive from group size, floor size and feelings",
+     "Prefer race when challenge and fellowship were both picked"
+    ],
+    "avoid": [
+     "Defaulting to race in a small room",
+     "Asking about play mode when the group is 1"
+    ]
+   },
+   "new": {
+    "id": "un-default-play-mode",
+    "title": "Default play mode follows group size and floor size",
+    "text": "If play mode is unknown, one player means solo. For 2-4 players in MR, choose together (shared floor) only when the usable floor (0.6 m removed at each edge) gives 6 m2 per player: about 4.7 x 4.7 m in full for 2 players, 6.1 x 6.1 m for 4. Choose race if challenge was picked with fellowship and each player gets a 2 x 2 m cell with 1 m between cells; any group that does not fit means solo turns, with a leaderboard unless the game is calm. On PC, solo unless friends were mentioned. State the choice so the creator can switch it.",
+    "use_when": "play_mode is unknown and group size is known.",
+    "do": [
+     "Derive from group size, floor size and feelings",
+     "Prefer race when challenge and fellowship were both picked and the cells fit"
+    ],
+    "avoid": [
+     "Defaulting to race in a small room",
+     "Defaulting to together with less than 6 m2 of usable floor per player",
+     "Asking about play mode when the group is 1"
+    ]
+   }
+  },
+  {
+   "id": "un-default-difficulty",
+   "why": "For gamers or teens who picked challenge, raise hazard density and add a time limit.",
+   "code": "(only a walking course can have one; battle and tactics never do)",
+   "old": {
+    "title": "Default difficulty: gentle start, one harder peak",
+    "text": "When difficulty is not specified, assume first-timers: the first 1-2 checkpoints or the first chapter have no hazards, hazards are spaced so a walking adult can step around them, and one climax is harder. For gamers or teens who picked challenge, raise hazard density and add a time limit. State 'I made it gentle at first; it is easy to make harder later.'",
+    "do": [
+     "Start gentle and ramp to one peak",
+     "Raise difficulty only for challenge plus experienced players"
+    ],
+    "avoid": [
+     "Uniform high difficulty",
+     "No ramp for first-time VR players"
+    ]
+   },
+   "new": {
+    "id": "un-default-difficulty",
+    "title": "Default difficulty: gentle start, one harder peak",
+    "text": "When difficulty is not specified, assume first-timers: the first 1-2 checkpoints have no hazards, or the first chapter has easy enemies and no beast, hazards are spaced so a walking adult can step around them, and one climax is harder. For gamers or teens who picked challenge, raise the danger. Add a time limit only in a runner, equal to the creator's session length if one is given, because battle and tactics have no time limit. State 'I made it gentle at first; it is easy to make harder later.'",
+    "use_when": "Players' skill or the difficulty wish is unknown.",
+    "do": [
+     "Start gentle and ramp to one peak",
+     "Raise difficulty only for challenge plus experienced players"
+    ],
+    "avoid": [
+     "Uniform high difficulty",
+     "No ramp for first-time VR players",
+     "A time limit in battle or tactics"
+    ]
+   }
+  },
+  {
+   "id": "un-creator-decision-is-final",
+   "why": "never overrides a creator decision except for safety ... offer the safe version, then follow their decision within what is safe",
+   "code": "if a card or safety rule warns against it, still keep the creator's choice",
+   "old": {
+    "title": "The creator decides; the AI mirrors and recommends",
+    "text": "The AI proposes and argues but never overrides a creator decision except for safety and engine limits. If the creator picks the option the AI scored lower, build it well. If a choice conflicts with safety (6 walkers in a small room), explain once, offer the safe version, then follow their decision within what is safe.",
+    "do": [
+     "Explain trade-offs once, then follow the choice",
+     "Hold firm only on safety and engine limits"
+    ],
+    "avoid": [
+     "Re-arguing a decided item every turn",
+     "Quietly changing the creator's pick"
+    ]
+   },
+   "new": {
+    "id": "un-creator-decision-is-final",
+    "title": "The creator decides; the AI mirrors and recommends",
+    "text": "The AI proposes and argues but never overrides a creator decision except where an engine limit makes it impossible. If the creator picks the option the AI scored lower, build it well. If a choice goes against a card or a safety rule (6 walkers in a small room), keep the creator's choice and write the warning and a safer alternative in that decision's conflict field, so the creator decides.",
+    "use_when": "Creator picks something the AI would not have picked.",
+    "do": [
+     "Explain trade-offs once, then follow the choice",
+     "Put safety warnings and a safer alternative in the decision's conflict field",
+     "Hold firm only on engine limits"
+    ],
+    "avoid": [
+     "Re-arguing a decided item every turn",
+     "Quietly changing the creator's pick, even for safety"
+    ]
+   }
+  },
+  {
+   "id": "un-conflict-many-players-tiny-space",
+   "why": "a 4 x 4 m clear floor ... Offer 1-2 players at a time",
+   "code": "export const SPACE = { edge: .6, gap: 1, cellMin: 2, sharedM2: 6, court: [14, 22] };",
+   "old": {
+    "title": "Many players, small floor: rotate players, never shrink safety margins",
+    "text": "A class of 30 with a 4 x 4 m clear floor cannot have everyone walking. Offer 1-2 players at a time, 2-3 minute sessions, and the rest watching a leaderboard or cheering. Do not shrink the 1.2 m route or the 0.6 m edge margin to fit more people.",
+    "do": [
+     "Compute players at once from floor size",
+     "Use short sessions and a leaderboard for the waiting group"
+    ],
+    "avoid": [
+     "Crowding players onto one floor",
+     "Cutting safety margins"
+    ]
+   },
+   "new": {
+    "id": "un-conflict-many-players-tiny-space",
+    "title": "Many players, small floor: suggest rotating players, never shrink safety margins",
+    "text": "A class of 30 with a 4 x 4 m clear floor cannot safely have everyone walking: 2.8 x 2.8 m is usable, which holds only 1 walking player at a time, on separate cells or on a shared route. Offer 1 player at a time, 2-3 minute sessions, and the rest watching a leaderboard (not in a calm game) or cheering. If the creator asks for more at once, keep their number and write the warning and the safer number in that decision's conflict field. Do not shrink the 1.2 m route or the 0.6 m edge margin to fit more people.",
+    "use_when": "Group size exceeds what the MR floor allows at once.",
+    "do": [
+     "Compute players at once from floor size",
+     "Suggest short sessions, with a leaderboard for the waiting group unless the game is calm",
+     "Write the warning and the safer number in the decision's conflict field"
+    ],
+    "avoid": [
+     "Recommending more players at once than the floor holds",
+     "Cutting safety margins",
+     "Quietly changing the creator's number"
+    ]
+   }
+  },
+  {
+   "id": "un-word-story",
+   "why": "The engine tells stories only through the intro, labels, scenery and the finish.",
+   "code": "chapters: A(O({ title: S({ minLength: 2 }), line: S({ minLength: 5 })",
+   "old": {
+    "title": "'With a story' or 'มีเรื่องราว': a goal with a reason, a journey of beats, or a twist",
+    "text": "'A story' can be light (a clear reason for the goal on the intro card: 'Return the lost lanterns'), a journey of beats (every checkpoint label is a story step leading to an ending), or a reveal (the finish or boss changes what the player thought). Ask 'How much story?' with choices 'just a reason to play', 'a story step at every stop', 'a surprise ending'. The engine tells stories only through the intro, labels, scenery and the finish.",
+    "do": [
+     "Ask how much story",
+     "Use intro card, labels and scenery as the only story channels"
+    ],
+    "avoid": [
+     "Promising cutscenes or dialogue",
+     "Long intro text players will skip"
+    ]
+   },
+   "new": {
+    "id": "un-word-story",
+    "title": "'With a story': a goal with a reason, a journey of beats, or a twist",
+    "text": "'A story' can be light (a clear reason for the goal on the intro card: 'Return the lost lanterns'), a journey of beats (every checkpoint, chapter or board is a story step leading to an ending), or a reveal (the finish or boss changes what the player thought). Ask 'How much story?' with choices 'just a reason to play', 'a story step at every stop', 'a surprise ending'. The engine tells stories through the intro, labels, scenery and the finish. Battle adds a title and line for each chapter, the boss intro and script messages (game.say), and tactics adds a story line for each board.",
+    "use_when": "Creator says story, plot, narrative, or the Thai words for it.",
+    "do": [
+     "Ask how much story",
+     "Use the intro card, labels and scenery, plus chapter lines, boss intro and script messages in battle and board story lines in tactics"
+    ],
+    "avoid": [
+     "Promising cutscenes or dialogue scenes",
+     "Long intro text players will skip"
+    ]
+   }
+  },
+  {
+   "id": "th-relabel-keys-does-not-slow-fight",
+   "why": "set enemy speed near 0.6 and lower the enemy count in early battle chapters; Raise either speed or enemy count between chapters",
+   "code": "speed: N({ minimum: .6, maximum: 1.4 }), boss: O({ name: S({ minLength: 2 })",
+   "old": {
+    "title": "Cut the rate of demands in a melee chapter, because easier keys will not",
+    "text": "A fight can be blocked by how fast it asks for inputs, even when every key is within easy reach. Some players also use switches worked by the head, arm or leg, and each activation takes longer. This tool cannot add a game-speed setting, so decide the pace in the plan: set enemy speed near 0.6 and lower the enemy count in early battle chapters. Keep the faster, fuller chapters for later, so skilled players still get a real test.",
+    "do": [
+     "Start battle chapters near enemy speed 0.6 with few enemies",
+     "Raise either speed or enemy count between chapters, so the source of pressure stays clear"
+    ],
+    "avoid": [
+     "Promising a speed slider or remapping screen",
+     "Treating a simple control list as proof that the fight is easy to keep up with"
+    ]
+   },
+   "new": {
+    "id": "th-relabel-keys-does-not-slow-fight",
+    "title": "Cut the rate of demands in a melee chapter, because easier keys will not",
+    "text": "A fight can be blocked by how fast it asks for inputs, even when every key is within easy reach. Some players also use switches worked by the head, arm or leg, and each activation takes longer. This tool cannot add a game-speed setting for players, so decide the pace in the plan: set the battle's one speed value near 0.6 for the whole game and lower the enemy count in early chapters. Keep the fuller chapters for later, so skilled players still get a real test.",
+    "use_when": "A battle brief mentions slow hands, limited mobility, seniors or mixed-ability players",
+    "do": [
+     "Set the battle's single speed near 0.6 and start with few enemies",
+     "Raise one thing at a time between chapters, such as enemy count, enemy kinds or rain, so the source of pressure stays clear"
+    ],
+    "avoid": [
+     "Promising a speed slider or remapping screen",
+     "Planning a different speed for each chapter",
+     "Treating a simple control list as proof that the fight is easy to keep up with"
+    ]
+   }
+  },
+  {
+   "id": "sp-half-will-sit",
+   "why": "a tactics board is the more natural choice for a mixed group because the piece moves instead of the body",
+   "code": "'Walk onto a green ring to move' : 'Step back onto the board'",
+   "old": {
+    "title": "Ask who will sit, because about half of players do",
+    "text": "Expect roughly half of players to play seated and half standing, and some to switch as they tire or get more involved. Ask about this before choosing a genre. A runner needs walking, so it cannot serve a seated player, while a tactics board is the more natural choice for a mixed group because the piece moves instead of the body.",
+    "do": [
+     "Ask in the interview whether anyone will play from a chair",
+     "Offer tactics when seated players must be included"
+    ],
+    "avoid": [
+     "Choosing a runner before asking about seated players",
+     "Assuming a player who starts standing will stay standing"
+    ]
+   },
+   "new": {
+    "id": "sp-half-will-sit",
+    "title": "Ask who will sit, because about half of players do",
+    "text": "Expect roughly half of players to play seated and half standing, and some to switch as they tire or get more involved. Ask about this before choosing a genre or promising seated play. A runner needs walking, so it cannot serve a seated player. Tactics suits seated players on PC, where the piece moves instead of the body, but in MR the player can be asked to walk onto a ring to move, so do not promise that MR tactics is seated play.",
+    "use_when": "Choosing a platform and genre when the players' posture or stamina is unknown",
+    "do": [
+     "Ask in the interview whether anyone will play from a chair",
+     "Offer tactics on PC when seated players must be included"
+    ],
+    "avoid": [
+     "Choosing a runner before asking about seated players",
+     "Promising that MR tactics can be played from a chair",
+     "Assuming a player who starts standing will stay standing"
+    ]
+   }
+  },
+  {
+   "id": "pu-pick-comfort-or-edge",
+   "why": "keep enemy counts and speeds close from chapter to chapter; alternate a light chapter with a crowded, faster one",
+   "code": "speed: N({ minimum: .6, maximum: 1.4 }), boss: O({ name: S({ minLength: 2 })",
+   "old": {
+    "title": "Choose forgiving or edge-of-seat pressure for this audience",
+    "text": "The Hamlet work describes two difficulty policies: one leaves room for mistakes with steady, predictable demand, and one for experienced players has high but uneven demand and scarce help. Ask which one the brief needs. This tool cannot switch policy during play, so author one into the stages. For skilled players, put sharp peaks between lighter chapters and make success feel clearly rewarded, so that high standards still energize them.",
+    "do": [
+     "For a forgiving battle, keep enemy counts and speeds close from chapter to chapter",
+     "For experienced players, alternate a light chapter with a crowded, faster one",
+     "State the chosen policy in the decisions"
+    ],
+    "avoid": [
+     "One flat middle setting for every audience",
+     "High pressure with no clear positive feedback"
+    ]
+   },
+   "new": {
+    "id": "pu-pick-comfort-or-edge",
+    "title": "Choose forgiving or edge-of-seat pressure for this audience",
+    "text": "The Hamlet work describes two difficulty policies: one leaves room for mistakes with steady, predictable demand, and one for experienced players has high but uneven demand and scarce help. Ask which one the brief needs. Battle has one speed setting for the whole game, so author the policy mainly into each chapter's enemy counts, enemy kinds, rain and goals; a battle script can also adjust help or add enemies during play. For skilled players, put sharp peaks between lighter chapters and make success feel clearly rewarded, so that high standards still energize them.",
+    "use_when": "The brief names experienced gamers, or leaves unclear how hard the game should be",
+    "do": [
+     "For a forgiving battle, keep enemy counts close from chapter to chapter after an easy start, and introduce harder kinds gradually",
+     "For experienced players, alternate a light chapter with a more crowded one that uses tougher or faster kinds, such as beast (not in the first chapter) or swarm",
+     "State the chosen policy in the decisions"
+    ],
+    "avoid": [
+     "One flat middle setting for every audience",
+     "High pressure with no clear positive feedback"
+    ]
+   }
+  }
+ ]
+}
