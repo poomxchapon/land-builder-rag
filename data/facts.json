@@ -2041,23 +2041,9 @@
     "prototype",
     "build"
    ],
-   "words": [
-    "race",
-    "racing",
-    "timed",
-    "time limit",
-    "beat the clock",
-    "countdown",
-    "fastest",
-    "speedrun",
-    "lap",
-    "against the clock",
-    "แข่ง",
-    "จับเวลา",
-    "เร็วที่สุด"
-   ],
    "priority": 2,
-   "edited": "by hand, 2 Dec 2026: vector search never sent this card to a timed race (rank 19 at best on 6 steps, dev/rag3/race-card.mjs); raised by ChatGPT in review round 1"
+   "edited": "by hand, 2 Dec 2026: sent when play can end before the player finishes (cutoffState in rag3.mjs), not on race words. Review round 1 made it a rule; round 2 showed race words fire on a stopwatch race and miss a buzzer",
+   "cutoff": true
   }
  ]
 }

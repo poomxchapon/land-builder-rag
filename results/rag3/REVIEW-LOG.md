@@ -10,3 +10,14 @@ Each round: ChatGPT reviews the knowledge base on this branch, Claude checks eve
 | Test on new briefs with real players | Agreed; AI reviewers cannot say whether a shortcut is fun. | Not possible here; the blind test on 20 new briefs is still pending |
 
 Note: `rv-race-not-finished` comes from our own AI design reviews (`session` in provenance.json), not from an outside source.
+
+## Round 2 (2 Dec 2026)
+| Point from ChatGPT | Checked | Done |
+|---|---|---|
+| Match length, turn length and cutoff are different; send the timeout card only when play can end before the finish | **Confirmed.** The round 1 rule fired on race words, so a stopwatch race got it and a buzzer did not. | `cutoffState` in `src/rag3.mjs`: yes (time limit, buzzer, countdown, turns of N seconds, before the clock), no (untimed, stopwatch, no time limit), otherwise unknown. The build step reads the approved plan's `time_limit_s`. Only the creator's words count, never the AI's option titles. Unknown goes to the designer as an open question. |
+| Retrieval priority is not authority | **Confirmed, a real bug:** every card sent by a rule was labelled RULE, so this card from our own reviews looked like an engine rule. | The label now comes only from provenance: RULE (engine), sourced, from our design reviews, advice. The prompt says the brief and the engine limits overrule all cards. |
+| Offline regression test first, neutral option titles | Agreed. | `eval/timing-test.mjs`, 8 tests, no keys: untimed stroll, stopwatch race, buzzer, 60-second turns, session length only, build plan, AI title, label. |
+| Measure the design outcome on fresh briefs, then play one with friends | Agreed. | Still pending: the blind test on 20 new briefs. |
+
+Retrieval test after round 2: precision 0.81, essential recall 0.72 (unchanged).
+Known edge: "a timed treasure race" with no other detail is unknown, not yes, because "timed" alone may mean a stopwatch.
