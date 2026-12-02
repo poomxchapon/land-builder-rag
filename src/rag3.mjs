@@ -40,7 +40,8 @@ export function factState(f, q) {
 }
 export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 4) {
   const all = facts.filter(f => byId.has(f.id)).map(f => ({ f, ...factState(f, q) })), n_ = x => String(x.why || '').split(',').length;
-  const rank = (a, b) => (b.f.priority || 1) - (a.f.priority || 1) || n_(b) - n_(a);
+  // a rule the brief itself triggered (its words, size, children) goes before one that is always on, at the same priority
+  const spec = x => x.why && x.why !== 'always' ? 1 : 0, rank = (a, b) => (b.f.priority || 1) - (a.f.priority || 1) || spec(b) - spec(a) || n_(b) - n_(a);
   // a genre that is not chosen yet is the normal state of the first steps, not a missing fact
   const early = x => x.state === 'unknown' && x.ask.length === 1 && x.ask[0] === 'genre';
   const ap = all.filter(x => x.state === 'applies' || early(x) && (q.phase === 'review' && x.why || q.phase === 'options' && /said "/.test(x.why) && x.f.priority >= 3)).sort(rank);
