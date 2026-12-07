@@ -207,3 +207,16 @@ Claude B read `haiku-rag-seq3.md` (made on 7947ea2). Gone: H2, H6, H7, H11, N1 (
 **Is another round on this designer worth it?** Claude B: "No. Wording has done what it can here." What is left needs building: flow templates without clock times and counts, a check that one attempt fits what the creator said, a plan schema that refuses a range, the catalogue of models, and custom mode with method cards only. The loop stops here.
 
 Checks: rules 55 passed, timing 38, the app's tests 53.
+
+### Round 9 (7 Dec 2026): from the hold-out test, not from a review
+The hold-out test on 12 unseen briefs (`results/rag3/holdout/RESULT.md`: +1.75 overall, 9 of 12 briefs for the base, p = 0.076, not significant) lost three briefs for one reason: the base stated as fact what the interview model had filled in wrongly.
+
+| Cause | Done |
+|---|---|
+| The interview model filled `decision: "method"` for a side wish nobody had asked the creator about, and a plain game became a custom game (two briefs) | A decision counts only with `decision_quote`, the creator's own answer after being told. Without it the wish stays an open question and the game stays an engine game. |
+| "About 18 of them, taking turns one at a time" with `play_mode: "race"` was computed as 18 walkers at once, on a floor cut into 18 cells | The creator's words about turns win over the head count ("N at a time" gives N; "one at a time", "taking turns" give 1). |
+| The designer saw the contradiction, wrote it down, and followed the wrong fact | The facts header says the facts were filled in from the conversation, and where one contradicts what the creator typed, the creator's words win and the designer says so. |
+
+On the three briefs the repaired code now gives one walker and no custom mode. That is a check that the fix does what it says, **not a re-test**: the 12 briefs are used up. Checks: rules 56 passed, timing 38, the app's tests 53.
+
+What the hold-out showed that eight rounds of review could not: in the loop the structured briefs were written with care by the reviewing session. The real interview step is a model, and it makes mistakes the base then repeats with authority. The next test has to include that step as it really runs.

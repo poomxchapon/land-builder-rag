@@ -44,7 +44,7 @@ export function factState(f, q) {
   // cases and fired on 8 of 20 near misses ("find your lost smartphone"), a model with a checked quote got 40 of 40 (Claude review round 1).
   // Once the creator has decided (Claude review round 2, F9), the gate has done its work: "nearest" = they take the nearest buildable thing,
   // "method" = they keep the wish and use the design steps as a method (customMode below). Either way the card stops firing.
-  if (f.gate) { const o = (b.outside || []).find(x => x && x.kind === f.gate && String(x.quote || '').trim()); if (o?.decision === 'nearest' || o?.decision === 'method') return no; if (o) return { state: 'applies', why: `the creator asked for it: "${String(o.quote).trim().slice(0, 120)}"` };
+  if (f.gate) { const o = (b.outside || []).find(x => x && x.kind === f.gate && String(x.quote || '').trim()); if (decided(o)) return no; if (o) return { state: 'applies', why: `the creator asked for it: "${String(o.quote).trim().slice(0, 120)}"` };
     if (f.gate === 'device' && b.platform_asked) return { state: 'applies', why: `the brief's platform is "${b.platform_asked}"` };
     const hit = factMatches({ ...f, platform: [], genre: [], phase: [] }, q, true), w = /^said "([^"]+)"/.exec(hit || '')?.[1]; if (!w) return no;
     const Q = quoteOf(q, w), said = Q.text, by = Q.by;
@@ -117,7 +117,7 @@ export function retrieve3(ix, qvec, q, opts = {}) {
     // Round 5 (F36): "for players with slow reactions, hold every guard at 3.5 s" reached rated chess players, labelled sourced
     if (skilled && !needs && FOR_A_LIMIT.test(`${x.card.title} ${x.card.use_when || ''} ${String(x.card.text).slice(0, 220)}`)) s -= .08;
     // who plays outweighs a place name (F29: a night-market booth for tourists arrived for a 72-year-old on the words "Chiang Mai")
-    const oneDevice = /turn|one at a time|ผลัด|ทีละ/i.test(String(q.brief?.play_mode || '')) && q.brief?.platform === 'pc', keptSocial = (q.brief?.outside || []).some(o => o?.kind === 'social' && o.decision === 'method');
+    const oneDevice = /turn|one at a time|ผลัด|ทีละ/i.test(String(q.brief?.play_mode || '')) && q.brief?.platform === 'pc', keptSocial = (q.brief?.outside || []).some(o => o?.kind === 'social' && decided(o) === 'method');
     if ((oneDevice || keptSocial) && /\brace mode\b|\bonline modes?\b|\bshared floor\b|\blive leaderboard\b|\bleaderboard on a wall\b/i.test(`${x.card.title} ${String(x.card.text).slice(0, 260)}`)) s -= .1;
     const AGE = ['kids', 'teens', 'adults', 'seniors'], G = (q.brief?.player_groups || []).filter(g => AGE.includes(g)), pa = p.filter(v => AGE.includes(v)); if (G.length && pa.length) s += pa.some(v => G.includes(v)) ? .03 : -.06;
     return { ...x, score: s };
@@ -139,8 +139,11 @@ export function retrieve3(ix, qvec, q, opts = {}) {
 
 /** the creator kept a wish the engines cannot build and uses the design steps as a method: nothing later is checked for buildability */
 /** what the creator kept, in their words, for a custom game */
-export const customKept = q => (q?.brief?.outside || []).filter(o => o?.decision === 'method' && o.quote).map(o => String(o.quote).trim().slice(0, 140));
-export const customMode = q => (q?.brief?.outside || []).some(o => o?.decision === 'method');
+export const customKept = q => (q?.brief?.outside || []).filter(o => decided(o) === 'method' && o.quote).map(o => String(o.quote).trim().slice(0, 140));
+// Hold-out test, 7 Dec 2026: the interview model filled decision "method" for wishes nobody had asked the creator about, and two plain games
+// became custom games. A decision counts only with the creator's own answer to the question (decision_quote, two words or more).
+export const decided = o => o?.decision && String(o.decision_quote || '').trim().split(/\s+/).length >= 2 ? o.decision : null;
+export const customMode = q => (q?.brief?.outside || []).some(o => decided(o) === 'method');
 const WORD = { platform: 'the platform', size: 'the real size of the space', light: 'the light and time of day', timing: 'whether play can end before the player finishes', wish: 'what the creator means' };
 /** the prompt block: the cards with what each rests on, then the rules that cannot be settled yet */
 export function knowledgeBlock3(kb, phase, prov = {}, opts = {}) {

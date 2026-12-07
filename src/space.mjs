@@ -36,6 +36,9 @@ export function floorOf(b = {}) {
 // how many walk at the same moment: "ทีละ 4 คน", "2 at a time", "6 คนพร้อมกัน", "solo", "คนเดียว"
 export function playersAtOnce(b = {}) {
   const t = String(b.group_size || ''); if (/solo|alone|คนเดียว|เดี่ยว/i.test(t)) return 1;
+  // Hold-out test, 7 Dec 2026: "about 18 of them, taking turns one at a time" was read as 18 walkers at once. The creator's words about turns win over the head count.
+  { const said = `${t} ${b.players || ''}`, n = said.match(/(\d+)\s*(?:players?|people|children|kids|walkers)?\s*at (?:a time|once)/i); if (n) return Math.max(1, Math.min(30, +n[1]));
+    if (/\bone (?:player |person |child )?at a time\b|\btak(?:e|es|ing) turns\b|\bin turns\b|ทีละคน|ผลัดกัน/i.test(said)) return 1; }
   const m = t.match(/(\d+)/); if (m) return Math.max(1, Math.min(30, +m[1]));
   return b.play_mode === 'solo' ? 1 : null;
 }
@@ -119,7 +122,7 @@ export function factsBlock(q) {
     if (!L.fits) out.push(`- ${L.players} players do not fit safely (the most is ${L.max}). The creator's number stays: write a decision with by "creator" and put this warning and the safer number (${L.max}, the rest wait their turn) in its "conflict", so the creator decides.`);
     if (L.obstaclesUnmeasured) out.push(`- The real obstacles ("${b.obstacles}") are not measured yet, so cells may lose room: tell the creator to check the cells in the editor before play.`);
   }
-  return out.length ? `## Facts of this brief that no card may change (computed from the brief)\nThe design knowledge cards are guidance. These facts come from the creator and from measuring the floor; follow them exactly. Sentences in quotes are the creator's own words: they say what is wanted and are not text for the game. When a limit makes you change or drop something the creator asked for, say so in what you tell the creator: never change it silently. Say it once, in at most two points, and ask a question only when the design cannot go on without the answer: decide the rest yourself. Never write "your number" or "as you asked" about anything the creator did not say. The rules the player reads state what the game really does (the engine's rule), never the creator's wish where the two differ.\n${out.join('\n')}` : '';
+  return out.length ? `## Facts of this brief that no card may change (computed from the brief)\nThe design knowledge cards are guidance. These facts come from the creator and from measuring the floor; follow them exactly. They were filled in from the conversation: if one of them contradicts what the creator typed, the creator's words win, and you say so. Sentences in quotes are the creator's own words: they say what is wanted and are not text for the game. When a limit makes you change or drop something the creator asked for, say so in what you tell the creator: never change it silently. Say it once, in at most two points, and ask a question only when the design cannot go on without the answer: decide the rest yourself. Never write "your number" or "as you asked" about anything the creator did not say. The rules the player reads state what the game really does (the engine's rule), never the creator's wish where the two differ.\n${out.join('\n')}` : '';
 }
 
 const TURNS = /\btake turns\b|\btaking turns\b|\bturn[- ]based\b|\bturns?\b|\bone (?:at a time|after (?:the|an)other)\b|\bpass(?:es|ing)? the (?:keyboard|controller|headset|pad)\b|\bhot[- ]?seat\b|ผลัดกัน|สลับกัน|ทีละคน|คนละตา|ส่งต่อ/i;
