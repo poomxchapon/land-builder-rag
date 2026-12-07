@@ -6,6 +6,8 @@
 
 import { timingFacts } from './timing.mjs';
 
+// the large-space route rules a PC runner uses (the same numbers as RULES.large in schema.mjs, kept here so this file needs no import from it)
+const RULES_LARGE = { cps: [4, 10], stop: [2.5, 9] };
 export const SPACE = { edge: .6, gap: 1, cellMin: 2, sharedM2: 6, court: [14, 22] };
 // gap = clear strip between two players' cells (an arm's reach each side); cellMin = Meta's 2 x 2 m roomscale minimum;
 // sharedM2 = floor per player when everyone walks one shared route. gap and sharedM2 are our assumptions until walk tests.
@@ -91,6 +93,10 @@ export function factsBlock(q) {
   else if (one) out.push(`- One attempt lasts ${len}.${T.cutoff === 'yes' ? ` Play is stopped at that point (the creator: "${T.evidence[0]}").` : ''} If the game has a time limit it is ${f.sessionS} s (only a walking course can have one; battle and tactics never do).`);
   else if (f.sessionS && f.turns) out.push(`- The whole match lasts ${len} and players take turns${f.turnS ? ` of ${f.turnS} s each (the creator's number)` : ''}. These are two different clocks: the match length is the sum of every phase (countdown, turns, handovers, results); a time limit on one run is ${f.turnS ? `${f.turnS} s` : 'the length of one turn'}, never the match length.${f.turnS && f.about ? ` Check that the turns and handovers fit: the creator's two numbers may not add up exactly, and "about" leaves room.` : ''} A card's worked example with another number changes neither.`);
   else if (f.sessionS) out.push(`- One play lasts ${len}. If the game has a time limit it is ${f.sessionS} s (only a walking course can have one; battle and tactics never do). A card's worked example with another number does not change it. Time for handing over the headset is not part of the time limit.`);
+  // Claude review round 4 (F25): three true statements nobody multiplied. The longest PC course is (10 + 1) legs of 9 m = 99 m, about 41 s at 2.4 m/s.
+  // A turn or limit longer than that is usually finished, so "whoever gets furthest at the cutoff" cannot decide.
+  { const PC_RUN_S = Math.round((RULES_LARGE.cps[1] + 1) * RULES_LARGE.stop[1] / 2.4), lim = f.turnS || (T.cutoff === 'yes' ? f.sessionS : null);
+    if (!custom && b.platform === 'pc' && (!genre || genre === 'runner') && T.cutoff === 'yes' && lim && lim > PC_RUN_S) out.push(`- On PC the longest course a runner can have takes about ${PC_RUN_S} s to run cleanly (${RULES_LARGE.cps[1] + 1} legs of at most ${RULES_LARGE.stop[1]} m at 2.4 m/s). A turn of ${lim} s will usually be finished, so the cutoff will not decide who wins. Say this to the creator and offer a turn of at most about ${Math.floor(PC_RUN_S / 5) * 5} s, or decide by the score.`); }
   if (f.daylight && !f.wantsDark) out.push(`- It is played in daylight ("${b.time_of_day}"${f.outdoor ? ', outdoors' : ''}) and the creator did not ask for a dark look: the lighting preset is not night, spooky or neon, even if a card for this theme suggests one.`);
   if (isCalm(b)) out.push('- This is a calm game (the creator asked to relax, or for no pressure). The engine still counts points silently, but nothing the player reads talks about them: no score, points, bonus, ranking or leaderboard in the goal, the rules, the HUD or the story. Say what the player sees and does instead.');
   // one keyboard or one headset passed round: the group size is not the number playing at once (F12: "12 playing at once" for a chess club at one mouse)

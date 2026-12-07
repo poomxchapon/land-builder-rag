@@ -75,6 +75,7 @@ export function factMatches(f, q, strict = false) {
   // an age stated by the creator below a platform's minimum (F23): "from about 8 years old", "ages 6 to 9", "อายุ 8 ขวบ"
   if (f.age_under) { const s = `${b.players || ''} ${b.constraints || ''} ${b.concept || ''}`, ages = [...s.matchAll(/\b(?:ages?|aged|from(?: about)?|as young as|อายุ)\s*(\d{1,2})\b|\b(\d{1,2})\s*(?:-|to|ถึง)\s*\d{1,2}\s*(?:years?|yrs?|ปี|ขวบ)|\b(\d{1,2})[- ]?(?:years?[- ]olds?|yrs?[- ]olds?|years? old|yo\b|ขวบ|ปี)/gi)].map(m => +(m[1] || m[2] || m[3])).filter(n => n >= 2 && n <= 99);
     const ok = ages.length > 0 && Math.min(...ages) < f.age_under; res.push(ok); if (ok) why.push(`players from age ${Math.min(...ages)}`); }
+  if (f.group) { const ok = (b.player_groups || []).includes(f.group) || (f.group === 'first-time-vr' && /first[- ]time|never (?:worn|used|tried)|new to (?:vr|headsets?)|ไม่เคย(?:ใส่|เล่น|ใช้)/i.test(`${b.players || ''} ${b.vr_experience || ''} ${b.constraints || ''}`)); res.push(ok); if (ok) why.push(f.group === 'first-time-vr' ? 'first time in a headset' : `players: ${f.group}`); }
   if (f.missing) { const ok = !(b[f.missing] ?? null); res.push(ok); if (ok) why.push(`${f.missing} unknown`); }
   const trig = res.length && (f.all ? res.every(Boolean) : res.some(Boolean));
   return trig ? why.join(', ') || 'always' : null;

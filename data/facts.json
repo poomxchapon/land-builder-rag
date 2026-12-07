@@ -1,7 +1,7 @@
 {
  "built": "2026-11-13T11:01:28.306Z",
  "method": "engine fact cards (pitfall, default, genre-rule, question); tags give platform/genre/phase; Kimi wrote the triggers, code-checked",
- "n": 103,
+ "n": 105,
  "facts": [
   {
    "id": "cs-shooting-wish",
@@ -398,7 +398,8 @@
    ],
    "always": true,
    "priority": 3,
-   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F22): only the runner has a time limit; the rule was sent to battle and tactics builds too"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F22): only the runner has a time limit; the rule was sent to battle and tactics builds too",
+   "needs_clock": true
   },
   {
    "id": "gn-battle-chapter1-grunts-only",
@@ -1478,7 +1479,11 @@
     "build"
    ],
    "always": true,
-   "priority": 2
+   "priority": 2,
+   "topic": "label-verbs",
+   "keep": [
+    "prototype"
+   ]
   },
   {
    "id": "st-feel-fellowship-words",
@@ -1497,12 +1502,15 @@
    "words": [
     "teamwork",
     "cooperat",
-    "ความสามัคคี"
+    "co-op",
+    "as a team",
+    "work together",
+    "ความสามัคคี",
+    "ร่วมมือ"
    ],
    "priority": 2,
-   "feeling": "fellowship",
    "skip_if_method": true,
-   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F20: \"together\" and \"shared\" are ordinary words; it now fires on the fellowship feeling the creator picked, or on teamwork words, and not in a custom game where the creator kept the wish"
+   "edited": "by hand, 7 Dec 2026 (Claude review rounds 3 and 4): \"together\" was an ordinary word (F20); the fellowship feeling was broader still and fired for rivals and a club (F26). It now fires only on teamwork words in the creator's text, and not in a custom game"
   },
   {
    "id": "st-env-vr-only-decor",
@@ -1541,7 +1549,8 @@
     "build"
    ],
    "always": true,
-   "priority": 2
+   "priority": 2,
+   "topic": "label-verbs"
   },
   {
    "id": "th-flow-battle-ramp",
@@ -2223,7 +2232,9 @@
    ],
    "priority": 3,
    "seniors": true,
-   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
+   "topic": "older-players",
+   "safety": true
   },
   {
    "id": "sp-players-seniors",
@@ -2240,8 +2251,9 @@
    ],
    "priority": 3,
    "seniors": true,
-   "topic": "seniors-general",
-   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is"
+   "topic": "older-players",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
+   "safety": true
   },
   {
    "id": "rv-unsteady-fewer-turns",
@@ -2258,7 +2270,8 @@
    ],
    "priority": 3,
    "seniors": true,
-   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
+   "safety": true
   },
   {
    "id": "sp-quest-minimum-age-10",
@@ -2274,7 +2287,8 @@
    ],
    "priority": 3,
    "age_under": 10,
-   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F23): an age limit of the headset is a fact about the platform; sourced from Meta pages read that day"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F23): an age limit of the headset is a fact about the platform; sourced from Meta pages read that day",
+   "safety": true
   },
   {
    "id": "sp-helper-is-a-spotter-outside-the-route",
@@ -2289,7 +2303,7 @@
     "prototype",
     "build"
    ],
-   "priority": 3,
+   "priority": 4,
    "words": [
     "stand next to",
     "stands next to",
@@ -2309,8 +2323,44 @@
     "พยาบาล",
     "ยืนข้าง"
    ],
-   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F17)"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F17)",
+   "safety": true
+  },
+  {
+   "id": "pt-flow-mr-first-time",
+   "title": "First-time VR players: add 15-20 s of standing still at the start",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "prototype"
+   ],
+   "priority": 3,
+   "group": "first-time-vr",
+   "safety": true,
+   "topic": "first-time",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays"
+  },
+  {
+   "id": "sp-players-first-time-vr",
+   "title": "First-time VR players need a calm first minute",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "build"
+   ],
+   "priority": 3,
+   "group": "first-time-vr",
+   "safety": true,
+   "topic": "first-time",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays"
   }
  ],
- "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807). 7 Dec 2026, Claude review round 3: the designer named three more pairs as saying one thing. battle-chapter1 is grouped (no loss on the 36 steps). The label-verbs pair and the checkpoint-count pair were tried and left alone: grouping them cost essential recall in the same run (0.616 to 0.592 and to 0.582), because the grader counts both cards of each pair as essential."
+ "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807). 7 Dec 2026, Claude review round 3: the designer named three more pairs as saying one thing. battle-chapter1 is grouped (no loss on the 36 steps). The label-verbs pair and the checkpoint-count pair were tried and left alone: grouping them cost essential recall in the same run (0.616 to 0.592 and to 0.582), because the grader counts both cards of each pair as essential. Round 4: the designer showed the label-verbs pair was all-or-nothing at the runner prototype (both cut). The pair is grouped again and one of them keeps a slot at the prototype step, where labels are written."
 }

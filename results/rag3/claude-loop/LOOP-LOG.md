@@ -88,3 +88,31 @@ Not done this round: dropping interview cards whose brief slot is already answer
 Checks: `node eval/rules-test.mjs` 34 passed, `node eval/timing-test.mjs` 38 passed, the app's tests 50 passed. Retrieval on the 36 steps, previous commit against this one in the same run: precision 0.812 to 0.823, essential recall 0.583 to 0.622.
 
 **What Claude B reported across the five games** (its words, shortened): the base clearly improved a design through engine limits on a small floor, the fixed boss, the 3 s beat lesson and the cutoff lesson; three of those four are engine facts or lessons from our own reviews, not literature cards. It added noise in every game through ordinary trigger words, worked examples labelled RULE, and the same message three or four times at the interview. It was silent on scoring when play is cut short, on PC scale, on a helper on the floor and on ages.
+
+### Between rounds: interview cards whose question is already answered
+Claude B's suggestion from round 3. `pipeline/asks.mjs`: two separate model calls looked at the 280 cards that can arrive at the interview and named the brief slot each exists to get asked; 17 cards were named by both (`data/asks.json`). At the interview such a card is left out once every one of its slots is filled (on PC the room slots count as filled). Same run, with and without: precision 0.823 to 0.841, essential recall 0.622 to 0.614.
+
+### Round 4 (8 Dec 2026): all four games re-run on one pinned commit; 8 problems, two caused by round 3's fixes
+Claude B re-ran every step on a clean copy (app commit b2fe915) with the new brief fields and saved `rag-round1.md` for each game. **The loop changed the design in all four games:**
+- **g2:** the new PC runner limits showed that the creator's own rule cannot work. The longest course is 11 legs of 9 m, about 41 s at 2.4 m/s, so a 90 s turn is finished by both players and the horn never decides. Round 0 did not know. Round 1 tells the creator and offers 40 s turns, or the score.
+- **g3:** the route changed from four stops with three sharp turns to three stops in a straight line, and the helper has a stated path outside the lane.
+- **g4:** "do two players get the same boards?" went from an open question to the reason the game suits the club; Claude B also kept one board faster as a test of the 3 s lesson it had doubted.
+- **g5:** a stopped fight posts no score, so the prize is for finished fights only; the boss arrives by 1:00; the age limit is raised in the first answer from a sourced rule.
+
+| Point from Claude B | Checked | Done |
+|---|---|---|
+| F25. Card, limits and fact are each right and nobody multiplies them: no line says a 90 s turn will be finished | **Confirmed.** | The limits state the longest route (99 m) and the longest clean run (about 41 s); the same spacing rule covers the start and portal legs (read from the route check). When a turn or limit on PC is longer than that, the facts block says the cutoff will not decide and offers a turn of about 40 s or the score. |
+| F26. **Caused by the F20 fix:** the fellowship-words rule now fires on the fellowship feeling, in games of rivals and a club, and still pushes the tactics palette card out | **Confirmed.** A feeling is broader than the word it replaced. | The rule fires only on teamwork words in the creator's text. `gn-tactics-colour-language` now arrives in g4's prototype. |
+| F27. Both label cards are cut at the runner prototype, where labels are written: the pair is all-or-nothing | **Confirmed.** This is the evidence asked for in round 3, and it goes against the metric. | The pair is grouped and one keeps a slot at the prototype step. |
+| F28. **Caused by the F16 fix:** three older-player cards take three of four rule slots; the sourced helper card and the route rules are cut | **Confirmed.** | Rules routed by who plays (older or unsteady players, a first time in a headset, the age floor, a helper) have three slots of their own and no longer compete with the route rules. The two general older-player cards share a topic. A rule about time limits is not sent to a game the creator said has none. In g3's build step the helper card and `cs-route-crowded-corner` both arrive. |
+| F29. A night-market case still arrives for a 72-year-old on the words "Chiang Mai" | **Confirmed.** | When the brief names an age band, a card tagged for other age bands only is ranked lower, and a matching one higher. It no longer arrives in g3. |
+| F30. Nothing about a first time in a headset; nothing says whether tactics fits the floor | **Confirmed.** | First-time cards are routed by who plays; the limits give the MR tactics floor minimum. |
+| F31. The only timeline in the block puts the boss at 1:25 while the fact says to end by about 100 s; nothing says how strong the boss is | **Confirmed.** | The battle limits now give health (grunt 3, shield 5, beast 14, the boss 48, the player 10) and what a combo does, read from the engine code; the flow card has a second line for a stopped event with the boss by 1:00. |
+| F32. The battle score rule is cut at build and is not in the limits | **Confirmed.** | The battle limits carry the score rule and "a result is posted only when the game ends". |
+| The grader may count a card essential although the limits block states the same number | Checked: the grader of the 36-step test is shown the brief and the creator's words, not the limits or facts blocks. | **Not fixed, recorded as a second flaw of the metric:** it cannot see that a card repeats the limits, so it rewards redundancy with them. |
+
+More rule room at options and prototype: the rule budget is 5 there (it was 4), tested in one run.
+
+Checks: `node eval/rules-test.mjs` 39 passed, `node eval/timing-test.mjs` 38 passed, the app's tests 51 passed. Retrieval on the 36 steps, previous commit against this one in one run: precision 0.855 and 0.855, essential recall 0.596 to 0.580. The loss comes from grouping the label pair, which the designer's evidence supports and the metric penalises.
+
+State: g1 closed at 3 rounds. g2, g3, g5 at 2 rounds with the design changed in round 1. g4 at 2 rounds, one more re-run before it closes.

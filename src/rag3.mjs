@@ -31,7 +31,8 @@ export function factState(f, q) {
   if (plat && f.platform?.length && !f.platform.includes(plat)) return no;
   if (f.genre?.length && q.option?.genre && !f.genre.includes(q.option.genre)) return no;
   if (!plat && f.platform?.length === 1) ask.push('platform');
-  if (f.skip_if_method && customMode(q)) return no;                                              // the creator kept the wish this card warns against (round 3b)
+  if (f.skip_if_method && customMode(q)) return no;
+  if (f.needs_clock && timingFacts(q).cutoff === 'no') return no;                                // a rule about time limits has nothing to say to a game the creator said has none                                              // the creator kept the wish this card warns against (round 3b)
   // a rule that decides whether a genre fits the floor is needed BEFORE the genre is picked (F24): at the options step it is sent for every genre still possible
   const fitNow = f.fit && f.genre?.length && !q.option?.genre && q.phase === 'options';
   if (f.genre?.length && !q.option?.genre && !fitNow) ask.push('genre');
@@ -65,7 +66,7 @@ export function factState(f, q) {
   const all = [...ask, ...(state === 'unknown' ? missing : [])];
   return all.length ? { state: 'unknown', ask: all, why: why || '' } : { state: 'applies', why: fitNow ? `if the game is a ${f.genre.join(' or ')}: ${why}` : why };
 }
-export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 4) {
+export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : q.phase === 'build' ? 4 : 5) {
   q = knownPlatform(q);
   const all = facts.filter(f => byId.has(f.id)).map(f => ({ f, ...factState(f, q) })), n_ = x => String(x.why || '').split(',').length;
   // a rule the brief itself triggered (its words, size, children) goes before one that is always on, at the same priority
@@ -79,8 +80,11 @@ export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 
   // crowded out: when it does not fit, it gets one extra slot beside the warnings (the search then sends one card fewer).
   const seen = new Set(), uniq = [], dup = [];
   for (const x of ap) { const k = x.f.topic; if (k && seen.has(k)) dup.push(x); else { if (k) seen.add(k); uniq.push(x); } }
-  const top = uniq.slice(0, max), rest = uniq.slice(max), keep = rest.filter(x => x.f.cutoff || x.f.keep).slice(0, 2);   // keep: the step's own method card (the options rule), which a crowd of wish warnings must not push out
-  return { applies: [...top, ...keep].map(x => ({ card: byId.get(x.f.id), why: x.why })), cut: [...rest.filter(x => !keep.includes(x)).map(x => ({ id: x.f.id, priority: x.f.priority })), ...dup.map(x => ({ id: x.f.id, priority: x.f.priority, same_topic: x.f.topic }))],
+  // Claude review round 4 (F28): rules routed by who plays (older or unsteady players, a first time in a headset, an age floor, a helper)
+  // have a small budget of their own (three slots), so three cards about one group cannot push out the rules about the route, and are not pushed out by them.
+  const safe = uniq.filter(x => x.f.safety).slice(0, 3), other = uniq.filter(x => !x.f.safety), keepNow = x => x.f.cutoff || (Array.isArray(x.f.keep) ? x.f.keep.includes(q.phase) : x.f.keep);
+  const top = [...other.slice(0, max), ...safe], rest = [...other.slice(max), ...uniq.filter(x => x.f.safety && !safe.includes(x))], keep = rest.filter(keepNow).slice(0, 2);   // keep: the step's own method card (the options rule), which a crowd of wish warnings must not push out
+  return { applies: [...top, ...keep].map(x => ({ card: byId.get(x.f.id), why: x.why })), safety: safe.length, cut: [...rest.filter(x => !keep.includes(x)).map(x => ({ id: x.f.id, priority: x.f.priority })), ...dup.map(x => ({ id: x.f.id, priority: x.f.priority, same_topic: x.f.topic }))],
     unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre'), ...(x.note ? { note: x.note } : {}), ...(x.f.gate ? { gate: x.f.gate } : {}) })) };
 }
 
@@ -94,16 +98,22 @@ const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] 
 export function retrieve3(ix, qvec, q, opts = {}) {
   q = knownPlatform(q);
   const k = opts.k || K[q.phase] || 6, { list, byId, ids } = opts.facts, F = routeFacts3(list, byId, q, opts.max), skilled = isSkilled(q.brief);
-  const ranked = retrieve(ix, qvec, q, 0, true).filter(x => x.score > 0 && !ids.has(x.card.id) && (!opts.accept || opts.accept(x.card))).map(x => {
+  // Claude review round 3: a card whose only job is to get a brief slot asked ("asks", knowledge/asks.json) has nothing left to say once
+  // every one of its slots is filled. On PC the room slots count as filled: there is no room to ask about.
+  const b0 = q.brief || {}, pc = b0.platform === 'pc', FILLED = { platform: !!b0.platform, feelings: (b0.feelings || []).length > 0, players: !!b0.players, size: pc || (+b0.width_m > 0 && +b0.depth_m > 0), light: pc || !!(b0.time_of_day || b0.environment),
+    play_mode: !!b0.play_mode, session: +b0.session_minutes > 0, concept: !!b0.concept, spectators: pc || !!b0.spectators, obstacles: pc || !!b0.obstacles }, answered = c => opts.asks !== false && q.phase === 'interview' && c.asks?.length && c.asks.every(s => FILLED[s]);
+  const ranked = retrieve(ix, qvec, q, 0, true).filter(x => x.score > 0 && !ids.has(x.card.id) && !answered(x.card) && (!opts.accept || opts.accept(x.card))).map(x => {
     const p = x.card.tags?.players || [];
     let s = x.score + (EVIDENCE[opts.prov?.[x.card.id]?.kind] ?? 0);
     if (skilled && p.some(v => ['kids', 'seniors', 'first-time-vr'].includes(v)) && !p.some(v => ['gamers', 'adults'].includes(v))) s -= .06;
     if (skilled && p.includes('gamers')) s += .03;
+    // who plays outweighs a place name (F29: a night-market booth for tourists arrived for a 72-year-old on the words "Chiang Mai")
+    const AGE = ['kids', 'teens', 'adults', 'seniors'], G = (q.brief?.player_groups || []).filter(g => AGE.includes(g)), pa = p.filter(v => AGE.includes(v)); if (G.length && pa.length) s += pa.some(v => G.includes(v)) ? .03 : -.06;
     return { ...x, score: s };
   }).sort((a, b) => b.score - a.score);
-  const hits = F.applies.map(x => ({ card: x.card, score: 1, via: 'rule: ' + x.why })), per = {}, vecs = [];
+  const hits = F.applies.map(x => ({ card: x.card, score: 1, via: 'rule: ' + x.why })), per = {}, vecs = [], room = k + (F.safety || 0);   // safety rules do not take the searched cards' room
   for (const x of ranked) {
-    if (hits.length >= k) break;
+    if (hits.length >= room) break;
     const v = ix.vecs[x.i]; if ((per[x.card.cat] || 0) >= 3 || vecs.some(u => dot(u, v) > .9)) continue;
     per[x.card.cat] = (per[x.card.cat] || 0) + 1; vecs.push(v); hits.push({ card: x.card, score: x.score, via: 'dense' });
   }

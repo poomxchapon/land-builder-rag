@@ -34,7 +34,7 @@ t('a card from our reviews is not labelled RULE', () => { const s = knowledgeBlo
 t('the open question reaches the prompt with its clue', () => { const r = sent(race('reach the door before the buzzer')), s = knowledgeBlock3({ hits: [], unknown: r.unknown }, 'prototype', {}); assert.match(s, /cannot be settled yet/); assert.match(s, /before the buzzer/); });
 t('r3 F4 with the default budget a crowded brief still gets the confirmed timeout card beside the engine warnings', () => { for (const phase of ['prototype', 'build']) {
   const r = sent({ ...race('a 60-second snack race: collect loot, trade items and talk to an NPC shopkeeper; each turn lasts 60 seconds', { cutoff: 'yes', cutoff_quote: 'each turn lasts 60 seconds' }), phase }), ids = r.applies.map(x => x.card.id);
-  assert.ok(ids.includes(ID), phase + ' ' + ids); assert.ok(ids.includes('cs-inventory-wish') && ids.includes('cs-npc-dialogue-wish'), phase + ' ' + ids); assert.ok(ids.length <= 5); } });
+  assert.ok(ids.includes(ID), phase + ' ' + ids); assert.ok(ids.includes('cs-inventory-wish') && ids.includes('cs-npc-dialogue-wish'), phase + ' ' + ids); assert.ok(ids.length <= 7); } });
 t('r3 F4 two rules about the same wish take one slot', () => { const r = sent(race('talk to an NPC quest giver')), ids = r.applies.map(x => x.card.id); assert.ok(ids.includes('cs-npc-dialogue-wish') && !ids.includes('un-impossible-npc-talk')); assert.ok(r.cut.some(x => x.id === 'un-impossible-npc-talk' && x.same_topic === 'wish-npc')); });
 
 // ---- when sources disagree
