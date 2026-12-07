@@ -170,3 +170,29 @@ Also from 6a, read from the engine code: what a checkpoint does on arrival (show
 Checks: `node eval/rules-test.mjs` 52 passed, `node eval/timing-test.mjs` 38 passed, the app's tests 52 passed. Retrieval on the 36 steps, previous commit against this one in one run: precision 0.855 to 0.847, essential recall 0.537 to 0.539.
 
 Next: the weaker designer runs again on the repaired base, to see which of H1 to H12 come back.
+
+**After 6b, same day.** From Claude B's answers: the facts now multiply ("N s holds at most K turns of T s, before handovers"), and when a genre is picked they print the creator's pitch beside what the player does in that genre, with "if that is not what the creator asked to do, say so in the first line".
+
+### Round 7 (7 Dec 2026): the weaker designer again, on the repaired base
+Claude Haiku designed the five games a second time (`games/<game>/haiku-rag-seq2.md`, made on 7eea187). Claude B read them against H1 to H12.
+
+| | Findings |
+|---|---|
+| **Gone (7)** | H1 (the creator's 90 s is kept; the 40 s turn is an option "and is not the pick"), H3, H4 (rest at the middle stop with the real chair, label "The water was always cool. Rest here if you like."), H5 (three stops 1.4 m apart, as the floor allows), H9 (the ranking is said in all three boxes; mouse input), H10 (the battle is picked: "runner keeps only the walk and drops the fight"), and the main failure of H12 (the custom game now has a real two-player rule: a door opens when both reach their rune). |
+| **Changed shape (4)** | H2: the rules the player reads still say "your distance is your score" while the game scores otherwise. H6: an out-and-back route written beside "does not change direction". H8: the beat is fixed at 3.0 s but the template's skeleton and clock are still copied, and one attempt is 8 minutes where the creator said a few. H11: a boss that arrives at 1:30 and is "finished by about 100 s". Three of the four are one habit: the corrected sentence is written next to the uncorrected plan. |
+| **Still there (1)** | H7: an option with one tactics board where the limit says 3 to 6. |
+| **New, caused by the repairs (3)** | N1: the hard puzzle is now flat. Speed was forbidden and guards were held down by another card, so the last board is no harder than the second; the weaker designer took the prohibition and not what the rule asks for in exchange. N2: a condition copied into the plan and not evaluated ("floor must be 4 x 4 m or more for the beast") on a 3 x 4 m floor. N3: over-explaining to the creator, three questions per step, card ids shown to the creator, and "as you asked" about numbers the creator never gave. |
+
+Done in this round:
+- The facts header: say a change once, in at most two points, ask only when the design cannot go on; never "your number" or "as you asked" about something the creator did not say; the rules the player reads state what the game really does. An assumed length is printed as "NOT said by the creator".
+- One joined fact for what ends a go and what decides the winner: the creator's cutoff and ranking beside the engine's rule for the picked genre.
+- Limits: every listed option must be inside them; "this floor is 3 x 4 m: plan no beast" is evaluated; a boss that arrives at T is down at T + 12 s at the earliest; a portal behind the last stop is a turn of 180 degrees; for a harder tactics game use the top of the ranges on the last board, not a shorter beat.
+- Cards: `rv-unsteady-fewer-turns` (out and back has one full turn, plan it at a stop), `rv-tactics-beat-is-thinking-time` and `pt-grade-challenge-axes-apart` (reach the top of the limits by the last board for experienced players).
+- Custom games: the block says the genre is "custom", not to pick or rule out an engine genre, not to take an engine's score or flow as the design, and that a rule making players depend on each other is allowed.
+
+Not done, and why:
+- **Flow templates still carry their clock times and counts.** Claude B's test (send only the order of events) is the next experiment; and when the brief has an outside stop, only the stopped-event timeline should be sent.
+- **Custom mode.** Claude B's judgement: "When every card is an engine example, a weak reader builds the engine's game and adds the wish as an exception; a strong one ignores most of the cards. Neither is the base helping." It proposes sending a custom game only the method cards and the creator's kept wishes, and testing that against no cards before believing it helps. That is a product decision for Poom.
+- A check that one attempt fits what the creator said ("a few minutes").
+
+Checks: rules 54 passed, timing 38, the app's tests 53.
