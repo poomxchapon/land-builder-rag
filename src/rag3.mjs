@@ -31,6 +31,7 @@ export function factState(f, q) {
   if (plat && f.platform?.length && !f.platform.includes(plat)) return no;
   if (f.genre?.length && q.option?.genre && !f.genre.includes(q.option.genre)) return no;
   if (!plat && f.platform?.length === 1) ask.push('platform');
+  if (f.skilled && !isSkilled(b)) return no;                                                     // a lesson for experienced players, routed by the brief and not left to the search (round 6, H8)
   if (f.skip_if_method && customMode(q)) return no;
   if (f.needs_clock && timingFacts(q).cutoff === 'no') return no;
   // Round 5 (F33): "No hazards, no clock, nothing to win" fired the rule about where to put hazards. The plan's count decides; without a plan, a pitch that says there are none
@@ -116,6 +117,8 @@ export function retrieve3(ix, qvec, q, opts = {}) {
     // Round 5 (F36): "for players with slow reactions, hold every guard at 3.5 s" reached rated chess players, labelled sourced
     if (skilled && !needs && FOR_A_LIMIT.test(`${x.card.title} ${x.card.use_when || ''} ${String(x.card.text).slice(0, 220)}`)) s -= .08;
     // who plays outweighs a place name (F29: a night-market booth for tourists arrived for a 72-year-old on the words "Chiang Mai")
+    const oneDevice = /turn|one at a time|ผลัด|ทีละ/i.test(String(q.brief?.play_mode || '')) && q.brief?.platform === 'pc', keptSocial = (q.brief?.outside || []).some(o => o?.kind === 'social' && o.decision === 'method');
+    if ((oneDevice || keptSocial) && /\brace mode\b|\bonline modes?\b|\bshared floor\b|\blive leaderboard\b|\bleaderboard on a wall\b/i.test(`${x.card.title} ${String(x.card.text).slice(0, 260)}`)) s -= .1;
     const AGE = ['kids', 'teens', 'adults', 'seniors'], G = (q.brief?.player_groups || []).filter(g => AGE.includes(g)), pa = p.filter(v => AGE.includes(v)); if (G.length && pa.length) s += pa.some(v => G.includes(v)) ? .03 : -.06;
     return { ...x, score: s };
   }).sort((a, b) => b.score - a.score);
@@ -135,6 +138,8 @@ export function retrieve3(ix, qvec, q, opts = {}) {
 }
 
 /** the creator kept a wish the engines cannot build and uses the design steps as a method: nothing later is checked for buildability */
+/** what the creator kept, in their words, for a custom game */
+export const customKept = q => (q?.brief?.outside || []).filter(o => o?.decision === 'method' && o.quote).map(o => String(o.quote).trim().slice(0, 140));
 export const customMode = q => (q?.brief?.outside || []).some(o => o?.decision === 'method');
 const WORD = { platform: 'the platform', size: 'the real size of the space', light: 'the light and time of day', timing: 'whether play can end before the player finishes', wish: 'what the creator means' };
 /** the prompt block: the cards with what each rests on, then the rules that cannot be settled yet */
@@ -146,10 +151,11 @@ export function knowledgeBlock3(kb, phase, prov = {}, opts = {}) {
   // Claude review round 3 (F18): a worked example or a flow template that describes the engine is not a rule. Two cards labelled RULE gave opposite
   // guard beats in one block, and the right one had the weaker label. RULE needs engine evidence AND a card that states a rule, not a case.
   const CASE = ['example', 'palette', 'style'], ofEngine = h => /FortalLand engine|engine README|tactics engine|battle engine|runner engine/i.test(h.card.source || '');
-  const tag = h => { const k = prov[h.card.id]?.kind; if (k === 'engine' || (opts.custom && ofEngine(h))) return CASE.includes(h.card.kind) ? 'worked example for another brief' : opts.custom ? 'engine example' : 'RULE';
+  const EX = 'worked example for another brief: take the order of events, never the numbers; the limits and the facts overrule them', skilledNow = opts.skilled ? '; it starts at the easiest setting, which is too easy for these players' : '';
+  const tag = h => { const k = prov[h.card.id]?.kind; if (String(h.via || '').startsWith('flow')) return EX + skilledNow; if (k === 'engine' || (opts.custom && ofEngine(h))) return CASE.includes(h.card.kind) ? EX : opts.custom ? 'engine example' : 'RULE';
     return { document: 'sourced', named: 'sourced', session: 'from our design reviews' }[k] || 'advice'; };
   for (const h of kb.hits) s = s.replace(`\n[${h.card.id}] `, `\n[${h.card.id}] (${tag(h)}) `);
-  if (opts.custom) { s = `This game is outside the engines: the creator kept a wish that cannot be built here and uses the design steps as a method. Nothing below is checked for buildability. Cards marked "engine example" show how the engines do it and are examples, not rules; say for each decision whether a card covered it.\n\n` + s + `\n\nHow to weigh them: "engine example" is how the engines work, not a rule for this game. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief overrules all of them.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`; return unknown ? s + '\n\n' + unknown : s; }
-  s += `\n\nHow to weigh them: RULE is how the engines or the space work, follow it. "worked example for another brief" shows one design that fitted other players: take its shape, never its numbers. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief and the engine limits overrule all of them; the others help decide what the brief leaves open, and only where they fit these players.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`;
+  if (opts.custom) { s = `This game is outside the engines: the creator kept a wish that cannot be built here and uses the design steps as a method.${opts.kept?.length ? ` The design must deliver what the creator kept: ${opts.kept.map(k => `"${k}"`).join('; ')}. Do not replace it with what the engines offer.` : ''} Nothing below is checked for buildability. Cards marked "engine example" show how the engines do it and are examples, not rules; say for each decision whether a card covered it.\n\n` + s + `\n\nHow to weigh them: "engine example" is how the engines work, not a rule for this game. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief overrules all of them.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`; return unknown ? s + '\n\n' + unknown : s; }
+  s += `\n\nHow to weigh them: RULE is how the engines or the space work, follow it. A "worked example for another brief" shows one design that fitted other players: copy nothing from it; where it gives a number, use the limits and the facts. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief and the engine limits overrule all of them; the others help decide what the brief leaves open, and only where they fit these players.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`;
   return unknown ? s + '\n\n' + unknown : s;
 }

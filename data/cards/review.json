@@ -176,7 +176,7 @@
   "cat": "space",
   "kind": "pattern",
   "title": "Older players: build rest into the route as a story stop",
-  "text": "A calm walk for older adults still tires them: the headset is heavy and standing still is harder than walking. Make one or two checkpoints rest stops with a story reason (a tea stall, a bench by the market) where the label invites a pause, place a real chair just outside the area at that point, and let the helper offer a rest there. With no time limit a rest costs nothing. Plans in the review had wide spacing and a seated alternative but no moment that invited a rest.",
+  "text": "A calm walk for older adults still tires them: the headset is heavy and standing still is harder than walking. Make one or two checkpoints rest stops with a story reason (a tea stall, a bench by the market) where the label invites a pause, place a real chair just outside the area at that point, and let the helper offer a rest there. The rest stop is in the middle or late part of the route, not the first stop. A label may say \"sit\" only at the stop that has the real chair beside it: a virtual bench or swing is not a seat, and a label that tells an unsteady player to sit where there is nothing to sit on is dangerous. With no time limit a rest costs nothing. Plans in the review had wide spacing and a seated alternative but no moment that invited a rest.",
   "use_when": "Players are older adults, or anyone who may need to pause during a walking game.",
   "do": [
    "Name a rest stop in the checkpoint labels",
@@ -185,7 +185,9 @@
   ],
   "avoid": [
    "A timer or time bonus that punishes resting",
-   "Rest only before or after the play"
+   "Rest only before or after the play",
+   "A label that says sit, lean or rest at a stop with no real chair",
+   "Making the first stop the rest stop"
   ],
   "tags": {
    "phase": [
@@ -421,7 +423,7 @@
   "cat": "uncertainty",
   "kind": "heuristic",
   "title": "List five or six game shapes, then keep the three that differ most",
-  "text": "Three slots handed out one per genre get filled and the search stops there. Before writing the options, list five or six candidate shapes for this brief, then keep the three that differ most. Inside the engines a shape is a genre with a goal structure (battle: clear, collect, survive, defend or capture; runner: the route shape and whether a clock can end the run; tactics: the order of pieces and what each board adds), a way of playing with others (alone, a race with the live board, turns, a friend who watches and calls hints) and a kind of time (a cutoff, a stopwatch, or none). Any two options kept must differ on at least two of these. Each option names the unclear word in the brief that it settles, and says how. One option breaks the most obvious assumption in the brief. A genre the brief rules out is named in ruled_out with the creator's reason, and its slot goes to a second shape of a genre that fits.",
+  "text": "Three slots handed out one per genre get filled and the search stops there. Before writing the options, list five or six candidate shapes for this brief, then keep the three that differ most. Inside the engines a shape is a genre with a goal structure (battle: clear, collect, survive, defend or capture; runner: the route shape and whether a clock can end the run; tactics: the order of pieces and what each board adds), a way of playing with others (alone, a race with the live board, turns, a friend who watches and calls hints) and a kind of time (a cutoff, a stopwatch, or none). Any two options kept must differ on at least two of these. Each option names the unclear word in the brief that it settles, and says how. One option breaks the most obvious assumption in the brief: it is there to test the assumption, not to be picked. Do not pick it unless the creator's main wish cannot be built; and when the option you pick drops the main thing the creator asked for, say so in the first line of what you tell the creator. Exactly three options. A genre the brief rules out is named in ruled_out with the creator's reason, and its slot goes to a second shape of a genre that fits.",
   "use_when": "Writing the three options, before choosing genres.",
   "do": [
    "List more shapes than you keep",
@@ -431,7 +433,8 @@
   ],
   "avoid": [
    "Filling one slot per genre and stopping",
-   "Offering a genre the brief rules out just to have three"
+   "Offering a genre the brief rules out just to have three",
+   "Picking the option that drops the creator's main wish without saying so"
   ],
   "tags": {
    "phase": [
@@ -550,5 +553,74 @@
    ]
   },
   "source": "Review loop with a second Claude session, 7 Dec 2026 (round 3b)"
+ },
+ {
+  "id": "rv-wish-jump-climb",
+  "cat": "uncertainty",
+  "kind": "pitfall",
+  "title": "Parkour, jumping, climbing: the runner walks. Say so, and say what stands in for it",
+  "text": "In the runner the player walks: there is no jump, no climb, no sprint and no falling, on PC or in mixed reality. A creator who asks for parkour, jumping gaps or climbing imagines exactly those. Do not quietly design a walking course and leave them to find out. Say in the same answer that the player walks, and offer what the engine has in its place: the void floor (a stretch with no ground under the player, which reads as a gap to cross), hazard circles to weave through, a route that rises and turns, and a clock or a rival's score for pressure. Then let the creator decide whether a walking race is still their game.",
+  "use_when": "The creator asks for parkour, jumping, climbing, sprinting or falling.",
+  "do": [
+   "Say that the player walks, in the answer where the wish appears",
+   "Offer the void floor, hazards and the clock in place of jumps",
+   "Let the creator decide"
+  ],
+  "avoid": [
+   "Designing \"gaps\" and \"leaps\" in the labels of a walking course without telling the creator",
+   "Promising a jump button on PC"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options",
+    "prototype"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [],
+   "players": []
+  },
+  "source": "Review loop with a second Claude session, 8 Dec 2026 (round 6): what the designs made without the knowledge base did better"
+ },
+ {
+  "id": "rv-battle-crowd-behind-the-player",
+  "cat": "space",
+  "kind": "pitfall",
+  "title": "A sword battle with people watching: the fight faces away from them",
+  "text": "In a mixed reality battle the player swings a controller at arm's length and steps toward enemies. When people stand around the floor, enemies and the boss must come from the side that has no people, so that every swing and step points away from the crowd; the audience watches the player from behind or from the side and sees the game on a screen. This is the opposite of a walking game, where the key moment is placed on the audience side. Say where the crowd stands, keep them outside the edge strip, and plan a wrist strap. This is a lesson from a design review, not from a test with players.",
+  "use_when": "A mixed reality battle at a booth, event or party where other people stand near the floor.",
+  "do": [
+   "Spawn enemies and the boss on the side without people",
+   "Put the audience behind or beside the player and the game on a screen",
+   "Say where the crowd stands and keep the edge strip clear"
+  ],
+  "avoid": [
+   "Placing the boss on the audience side so the crowd sees the action",
+   "People on three sides of a sword fight"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "feelings": [],
+   "players": [
+    "groups"
+   ]
+  },
+  "source": "Review loop with a second Claude session, 8 Dec 2026 (round 6): what the designs made without the knowledge base did better"
  }
 ]

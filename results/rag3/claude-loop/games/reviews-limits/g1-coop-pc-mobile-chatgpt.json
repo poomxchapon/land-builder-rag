@@ -1,0 +1,39 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "players": 7,
+   "fit": 5,
+   "brief": 4,
+   "coherence": 6,
+   "buildable": 7,
+   "fit_why": "Players hold pressure plates for their partner and pass objects between adjacent thieves. Untimed simultaneous turns support shared planning, but replace the requested real-time play; later rooms add coordination challenges, while fantasy and story remain thin.",
+   "strength": "Simple shared controls and a small prototype give PC and phone players comparable participation.",
+   "weakness": "Explicitly substitutes turn-based play for the requested real-time co-op without acknowledging that compromise."
+  },
+  "B": {
+   "overall": 7,
+   "players": 7,
+   "fit": 8,
+   "brief": 9,
+   "coherence": 4,
+   "buildable": 5,
+   "fit_why": "Players describe hidden glyphs and rotate walls to open their partner's route. New tools and hazards develop cooperation under real-time pressure, but flood coverage outpaces the listed room timers, undermining fair pacing.",
+   "strength": "Complementary information gives both friends concrete reasons to communicate while pursuing a shared fantasy objective.",
+   "weakness": "Flood timing conflicts with room durations, and wall transformations lack essential rules for collisions, occupants and preserving solvable routes."
+  },
+  "build": "B",
+  "why": "B better delivers the requested real-time fellowship, fantasy and story. Resolve flood timing and wall-transformation rules before implementation; A's simpler specification serves a materially different play format."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "players": 8,
+   "fit": 7,
+   "brief": 7,
+   "coherence": 7,
+   "buildable": 8,
+   "fit_why": "Players plot knight jumps around cracked squares and order bishop captures around tables that block diagonals. Difficulty climbs through piece, guard and table counts. The guard beat stays at a flat 3.0 s, so pressure never rises and board 3 depends only on counts.",
+   "strength": "It stays inside the engine. All counts and the 3.0 s beat are legal, and it tells the creator plainly that a 'fewest mistakes first' ranking is not available.",
+   "weakness": "It treats 'same boards for every pair' as unknown, though the engine guarantees it, which weakens its main argument. It also claims the engine 'proves it solvable', which the facts do not state."
+  },
+  "B": {
+   "overall": 3,
+   "players": 8,
+   "fit": 7,
+   "brief": 3,
+   "coherence": 6,
+   "buildable": 1,
+   "fit_why": "Players count patrol cycles to find a safe beat for target 3 and use deliberate passes to dodge rooks. On paper the ramp is real calculation. But 5 to 6 s beats fall outside the engine's 1.5 to 3.5 s range, so the planned pressure cannot exist.",
+   "strength": "It has the richest chess design for rated players: algebraic coordinates, a move list, patrol cycles and par lines the room can argue over.",
+   "weakness": "Almost nothing is buildable. It uses 6x6 and 7x7 boards, beats of 5 to 6 s, fixed coordinates, par counts, typed guards, restart-on-mistake and mistakes-first ranking. It also falsely tells the creator that his scoring rule maps directly."
+  },
+  "C": {
+   "overall": 8,
+   "players": 8,
+   "fit": 8,
+   "brief": 8,
+   "coherence": 7,
+   "buildable": 8,
+   "fit_why": "Players plot knight jumps around cracked squares and order bishop captures around blocking tables. Board 3 drops the beat to 2.5 s with four guards, a real pressure step for rated players, and it is framed as a playtest check.",
+   "strength": "It correctly tells the creator that every pair gets the same boards and that hits are shown at the end. That gives the club comparable lines and a fair way to keep its own fewest-mistakes list.",
+   "weakness": "Playtest question 4 still asks whether pairs got the same board, which contradicts decision 11. It also repeats the unsupported claim that the engine proves each board solvable."
+  },
+  "build": "C",
+  "why": "C keeps A's legal, honest plan and fixes A's weakest point. It states the same-boards guarantee the club's arguments depend on, uses the on-screen hit count as the workaround, and adds a legal pressure step on the final board. B is unbuildable."
+ }
+}

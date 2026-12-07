@@ -1,0 +1,51 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "players": 4,
+   "fit": 7,
+   "brief": 3,
+   "coherence": 2,
+   "buildable": 1,
+   "fit_why": "Players swing at ghosts and time strikes at the Yak's glowing belly, delivering heroic combat. The timed escalation offers pressure, but its guaranteed 90-second finish depends on unsupported mechanics.",
+   "strength": "Concrete crowd precautions include wrist straps, a spectator barrier and swings directed toward the closed side.",
+   "weakness": "Invents invulnerability, scoring, boss behaviour, health and timed transitions; chapter 2 also exceeds the six-enemy cap."
+  },
+  "B": {
+   "overall": 4,
+   "players": 5,
+   "fit": 6,
+   "brief": 4,
+   "coherence": 4,
+   "buildable": 6,
+   "fit_why": "Players strike spirits and collect three chilies before fighting the boss. However, targeting boss arrival at 85 seconds and completion at 105 leaves only 20 seconds for a fight requiring at least 12 seconds of perfect attacks and typically several times longer.",
+   "strength": "Uses legal chapter counts, enemy counts and speeds, accepts the fixed boss and excludes beasts.",
+   "weakness": "Treats interrupted scoring as unknown despite the supplied rule, then tells staff to read a score after removing the headset without ending the game."
+  },
+  "C": {
+   "overall": 6,
+   "players": 6,
+   "fit": 7,
+   "brief": 6,
+   "coherence": 5,
+   "buildable": 7,
+   "fit_why": "Players strike spirits and collect two chilies before attacking the boss. Removing the shield and allowing roughly 40 seconds for the boss improves pacing, although novice completion within two minutes remains unproven and interrupted players receive no score.",
+   "strength": "Explicitly explains the interrupted-run scoring limitation and reduces preliminary combat to leave more time for the fixed boss.",
+   "weakness": "The staff routine still promises a score after interruption, contradicting its own policy; its headset-maker age restriction is unsupported by the supplied facts."
+  },
+  "build": "C",
+  "why": "C is the strongest starting point because it addresses fixed boss durability and the scoring limitation. Before booth use, reconcile the staff routine, validate turnaround and crowd clearance, and remove unsupported claims shared with B, including a guaranteed timed runner fallback and healing on chapter completion."
+ }
+}

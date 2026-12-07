@@ -1,0 +1,57 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The 15 to 20 second opening where the real room shows first and the garden then fades in (no such engine control). The last leg, from the swing to the gate, is 0.80 m, just under the 0.81 m minimum, so the gate moves slightly. Large high-contrast labels are not a stated setting.",
+   "why": "A straight line of 3 stops along x = 0.3 has only one quarter turn, which is the safest route for an unsteady first-time walker. All distances are worked from the coordinates and are correct apart from the 0.80 m gate leg. All five garden memories fit into 3 stops. The design states plainly that the usable floor is smaller than the room and that the garden is stylised, not her real one. The daughter's path is outside the lane and kept clear of scenery. The walk ends next to the real sofa. The only small surprise is the gate opening, but the stops are shaped as gentle moments. The weakness is that there is not much to see."
+  },
+  "B": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Five checkpoints (the engine allows at most 4). The animated surprises: buds opening, the frog, chicks walking out, the swing swaying, longan lowering. The 2 s dwell, the chime every 8 s, the bamboo boundary fence, the 0.5 m checkpoint radius, the petal trail, the custom sounds, and the ending that never closes. Scenery at x = 1.2, outside the usable floor. The tactics option on a 5 x 6 grid misstates the board, which is 6 x 8.",
+   "why": "This is the warmest writing of the three, and the leg distances check out. But its core promise, five stops each with a small animated surprise, is outside what the engine can build. What remains is a 4-stop walk with static objects. The daughter walks on the window side, toward the glare. It treats the whole 3 x 3.5 m room as usable floor and never mentions that the usable area is only 1.8 x 2.3 m. The creator would be promised far more than she would get."
+  },
+  "C": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 8,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The last leg, from the swing to the gate, is 0.52 m, below the 0.81 m minimum. The claim that the sofa is within reach of stop 3 does not hold: stop 3 sits about 0.9 m inside the usable edge, well away from the real sofa.",
+   "why": "It is buildable and honest: the four stops are correctly measured, and the swing sharing a stop with the longan tree is stated. But the zigzag crosses the floor three times with sharp turns, which suits an unsteady 72-year-old less well. The sofa rest at stop 3 is not actually reachable. The daughter stands on the sofa side while the path swings to the window side, so she has to keep moving."
+  },
+  "build": "A",
+  "why": "A is the only design that is fully buildable and also puts the mother's balance first: one straight line, one turn, an ending beside the real sofa, and a clear role for the daughter. B promises impossible surprises and too many stops. C is honest, but its turns are riskier for her."
+ }
+}

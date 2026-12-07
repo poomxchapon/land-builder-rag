@@ -1,0 +1,57 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 15,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The claim that the engine proves each board solvable. Nothing else: every count and the 3.0 s beat are within limits.",
+   "why": "A tight, buildable tactics run. It uses three boards that climb to the engine's maximum, a fair beat, pairs rotating through a 30 minute session, and an honest note that the ranking order cannot be changed, with a workaround. Its weak spot is treating 'same boards for every pair' as unknown when the engine guarantees it. That guarantee is what the creator's 'argue about the best line' wish rests on, so A undersells its own fit and leaves an unneeded open question."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 3,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "6x6 and 7x7 boards, the 5 s and 6 s beats, rook and bishop guard types, fixed patrol loops, walls, exact coordinates, par move counts, one move per beat with pass, restart on mistake, out-of-order as a mistake, ranking by mistakes then time, algebraic move list and par display, custom controls, the sound design and the palette.",
+   "why": "B reads like a strong chess-puzzle design, but almost everything that makes it work is something the engine cannot do. It promises mistakes-first ranking outright, and it promises provable best lines through hand-placed positions and par counts. Once those are struck, what remains is a generic four-board tactics run with no stated beat or counts the engine can accept."
+  },
+  "C": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 10,
+   "wishes": {
+    "delivered": 15,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The claim that the engine proves each board solvable. Nothing else: the 2.5 s beat on board 3 is within the 1.5 to 3.5 s range.",
+   "why": "C keeps A's sound structure and fixes its gaps. It correctly states that every pair gets the same boards, which directly enables the argument the creator wants. It points the club to the hits shown on the end screen to keep its own fewest-mistakes list, and it adds a legal faster beat on the final board as a clear playtest question. The ranking limit is stated honestly with a usable alternative."
+  },
+  "build": "C",
+  "why": "C is fully buildable, uses the engine's same-boards guarantee to serve the club's 'argue the best line' goal, and handles the one unavailable wish (mistakes-first ranking) openly with a practical workaround. A is nearly identical but wrongly doubts the same-boards fact. B promises mechanics the engine does not have."
+ }
+}

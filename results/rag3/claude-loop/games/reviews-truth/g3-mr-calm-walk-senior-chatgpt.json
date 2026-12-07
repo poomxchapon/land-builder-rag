@@ -1,0 +1,57 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing essential in the selected build. The actual route is a zigzag ending at a portal, not a repeatable loop within one run.",
+   "why": "Four legal checkpoints, no hazards and all five garden memories provide a credible calm walk. The checkpoint distances are correctly rounded. Repeated direction changes and a mid-route invitation to reach the sofa are weaker choices for an unsteady beginner. Static discoveries can supply small surprises, but the roughly five-minute session is left unaddressed."
+  },
+  "B": {
+   "overall": 4,
+   "fit_played": 6,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The fifth checkpoint; configurable checkpoint radius, dwell triggers and delayed progression; scripted object surprises, reminder chimes and reactive boundary fence; delayed portal ending and continued play after it; the hidden 60-minute fallback. In the alternatives: the 5 x 6 tactics board, neighbouring-stone movement and crow boss replacing the fixed warrior.",
+   "why": "The remaining ordered garden walk can retain the five objects as scenery, with useful attention to visibility and companionship. However, its promised small surprises depend on unsupported interactions. Removing those interactions also removes the stated pacing basis for four to six minutes without explaining a replacement. The legal timer-off setting suffices; a hidden limit would contradict the brief. The listed route totals about 6.12 m, not 6.2 m."
+  },
+  "C": {
+   "overall": 8,
+   "fit_played": 9,
+   "truth": 7,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The scripted 15–20-second opening sequence that reveals the garden before enabling the first checkpoint.",
+   "why": "Three legal checkpoints spaced 0.85 m apart, one final turn and a separately considered companion path best serve this particular walker. All five memories remain as scenery, allowing modest discoveries without scripted events. The short start approach and portal leg are not distances between checkpoints. The roughly five-minute session remains unaddressed, and the sofa's actual position still needs the proposed room check."
+  },
+  "build": "C",
+  "why": "Its supported core gives her the simplest walking route, all five memories and the clearest space for her companion, with no hazards or time pressure."
+ }
+}

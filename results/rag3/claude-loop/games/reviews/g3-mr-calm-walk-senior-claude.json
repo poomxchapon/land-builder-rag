@@ -1,0 +1,51 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "players": 8,
+   "fit": 6,
+   "brief": 6,
+   "coherence": 7,
+   "buildable": 8,
+   "fit_why": "She walks a straight line from the water jar to the jasmine, where she rests on her daughter's arm, then makes one quarter turn at the swing toward the gate by the sofa. There are no hazards and no timer, so nothing pushes her. But the whole walk is about 3 m, well short of the five minutes she suggested, and three stops leave little room for small surprises.",
+   "strength": "Careful fit to an unsteady first-timer: one turn, a planned helper path for the daughter, and a gate two steps from a real seat.",
+   "weakness": "Very little to do: about 3 m and three stops. The 15 to 20 second fade-in of the garden is not a stated tool feature. The rest stop has no actual seat."
+  },
+  "B": {
+   "overall": 6,
+   "players": 7,
+   "fit": 9,
+   "brief": 7,
+   "coherence": 7,
+   "buildable": 3,
+   "fit_why": "She walks to a glowing ring and watches jasmine buds open, then later watches chicks walk out from behind a hen. Each surprise waits for her and the next glow appears only afterwards, and it plans for 4 to 6 minutes with no clock. That matches calm, remembering and small surprises closely.",
+   "strength": "The warmest match to the brief: all five memories, personal Thai-named labels, seated onboarding, and a glare-aware palette for a bright room.",
+   "weakness": "Relies on many features the tool does not have: animated surprises, dwell triggers, chimes, a boundary fence, sound design, hidden counters. Six legs with many turns are risky for unsteady feet. The tactics option uses a 5 x 6 grid, not the tool's 6 x 8 board."
+  },
+  "C": {
+   "overall": 6,
+   "players": 5,
+   "fit": 7,
+   "brief": 6,
+   "coherence": 5,
+   "buildable": 8,
+   "fit_why": "She zigzags between the water jar and the jasmine, then is invited to sit on the real sofa beside the chickens at stop 3. There is no timer or score, and four stops give a bit more variety than A.",
+   "strength": "Buildable as written, with a sofa rest stop and a pre-check by the daughter.",
+   "weakness": "The zigzag forces three near-reversal turns for an unsteady walker, and the daughter on the sofa side stands in the path at stop 3. It is called a loop but the gate does not return to the start."
+  },
+  "build": "A",
+  "why": "A is the safest fit for an unsteady 72-year-old trying a headset for the first time, and it can be built with the tool as described. It could be lengthened slightly, but B's richness depends on features the tool lacks, and C's turns put her balance at risk."
+ }
+}

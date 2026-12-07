@@ -1,7 +1,7 @@
 {
  "built": "2026-11-13T11:01:28.306Z",
  "method": "engine fact cards (pitfall, default, genre-rule, question); tags give platform/genre/phase; Kimi wrote the triggers, code-checked",
- "n": 105,
+ "n": 108,
  "facts": [
   {
    "id": "cs-shooting-wish",
@@ -2368,6 +2368,90 @@
    "topic": "first-time",
    "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays",
    "safety_group": "first-time"
+  },
+  {
+   "id": "rv-wish-jump-climb",
+   "title": "Parkour, jumping, climbing: the runner walks. Say so, and say what stands in for it",
+   "kind": "pitfall",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "phase": [
+    "interview",
+    "options",
+    "prototype"
+   ],
+   "priority": 3,
+   "words": [
+    "parkour",
+    "jump",
+    "jumps",
+    "leap",
+    "climb",
+    "sprint",
+    "wall run",
+    "double jump",
+    "กระโดด",
+    "ปีน",
+    "พาร์คัวร์"
+   ],
+   "edited": "by hand, 8 Dec 2026 (Claude review round 6): the designer obeyed \"do not assume jumping\" and never told the creator that his parkour race has no jumping"
+  },
+  {
+   "id": "rv-battle-crowd-behind-the-player",
+   "title": "A sword battle with people watching: the fight faces away from them",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "safety": true,
+   "safety_group": "crowd",
+   "words": [
+    "crowd",
+    "audience",
+    "spectator",
+    "watch",
+    "booth",
+    "queue",
+    "party",
+    "mall",
+    "event",
+    "คนดู",
+    "ผู้ชม",
+    "บูธ",
+    "งาน"
+   ],
+   "edited": "by hand, 8 Dec 2026 (Claude review round 6): the spectator card for walking games put the boss on the audience side of a sword fight"
+  },
+  {
+   "id": "rv-tactics-beat-is-thinking-time",
+   "title": "In a planning puzzle, a faster beat adds reflex, not depth",
+   "kind": "pattern",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "always": true,
+   "skilled": true,
+   "priority": 3,
+   "edited": "by hand, 8 Dec 2026 (Claude review round 6, H8): the lesson reached one designer by search and not the other; for experienced players it is now routed by the brief"
   }
  ],
  "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807). 7 Dec 2026, Claude review round 3: the designer named three more pairs as saying one thing. battle-chapter1 is grouped (no loss on the 36 steps). The label-verbs pair and the checkpoint-count pair were tried and left alone: grouping them cost essential recall in the same run (0.616 to 0.592 and to 0.582), because the grader counts both cards of each pair as essential. Round 4: the designer showed the label-verbs pair was all-or-nothing at the runner prototype (both cut). The pair is grouped again and one of them keeps a slot at the prototype step, where labels are written."

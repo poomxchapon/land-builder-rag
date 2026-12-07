@@ -1,0 +1,151 @@
+{
+ "games": 5,
+ "reviews": 10,
+ "mean": {
+  "overall": {
+   "none": 3.8,
+   "rag0": 5.6,
+   "ragF": 7.1
+  },
+  "players": {
+   "none": 7,
+   "rag0": 6.9,
+   "ragF": 7.7
+  },
+  "fit": {
+   "none": 6.6,
+   "rag0": 6.1,
+   "ragF": 6.8
+  },
+  "brief": {
+   "none": 5.3,
+   "rag0": 5.5,
+   "ragF": 7.1
+  },
+  "coherence": {
+   "none": 4.3,
+   "rag0": 5.5,
+   "ragF": 6.9
+  },
+  "buildable": {
+   "none": 2.5,
+   "rag0": 7.3,
+   "ragF": 7.8
+  }
+ },
+ "by_reviewer": {
+  "claude": {
+   "overall": {
+    "none": 4.4,
+    "rag0": 5.8,
+    "ragF": 7.4
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 0,
+    "ragF": 4
+   }
+  },
+  "chatgpt": {
+   "overall": {
+    "none": 3.2,
+    "rag0": 5.4,
+    "ragF": 6.8
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 0,
+    "ragF": 4
+   }
+  }
+ },
+ "by_game": {
+  "g1-coop-pc-mobile": {
+   "none": 7.5,
+   "rag0": 5,
+   "ragF": 5
+  },
+  "g2-pc-runner-turns": {
+   "none": 2.5,
+   "rag0": 4.5,
+   "ragF": 7.5
+  },
+  "g3-mr-calm-walk-senior": {
+   "none": 4,
+   "rag0": 6.5,
+   "ragF": 8
+  },
+  "g4-pc-tactics-chess-club": {
+   "none": 2.5,
+   "rag0": 7,
+   "ragF": 8
+  },
+  "g5-mr-battle-mall-booth": {
+   "none": 2.5,
+   "rag0": 5,
+   "ragF": 7
+  }
+ },
+ "picks": [
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "chatgpt",
+   "would_build": "none",
+   "why": "B better delivers the requested real-time fellowship, fantasy and story. Resolve flood timing and wall-transformation rules before implementation; A's simpler specification serves a materially different play format."
+  },
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "claude",
+   "would_build": "none",
+   "why": "A delivers what was asked: real-time online co-op that hits challenge, fellowship, fantasy and story, with a clear networked build plan. B changes the core brief to turn-based play without flagging it."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "C offers the most feasible adaptation and makes the central compromise visible. It still needs the unsupported crossing removed and its timing and scoring explanations made consistent."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "C is the only design that gets the runner's real numbers right, tells the creator honestly that a 90 s horn will rarely decide, and gives a buildable fix (40 s turns). A hides the same problem behind a false claim, and B cannot be built with this tool."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "Its straight three-checkpoint route best fits an unsteady first-time player. Remove the unsupported timed reveal and verify the final approach to the real sofa before use."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A is the safest walk for a 72-year-old first-time player who is unsteady on her feet, and it is almost entirely buildable with the runner engine. Only one leg needs nudging past 0.81 m. B reads best but cannot be built as written, and C adds sharp turns and a rest stop that does not reach the sofa."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "A combines a largely valid build specification with the clearest account of identical boards and the scoring compromise. Verify difficulty and attempt length, and test whether the faster final beat improves the puzzle experience."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "C keeps A's legal, honest plan and fixes A's weakest point. It states the same-boards guarantee the club's arguments depend on, uses the on-screen hit count as the workaround, and adds a legal pressure step on the final board. B is unbuildable."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "C is the strongest starting point because it addresses fixed boss durability and the scoring limitation. Before booth use, reconcile the staff routine, validate turnaround and crowd clearance, and remove unsupported claims shared with B, including a guaranteed timed runner fallback and healing on chapter completion."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A is buildable within the engine and tells the creator the truth about stopped fights and the age limit. Its timing gives first-timers a realistic chance to finish the boss inside the two-minute slot."
+  }
+ ]
+}

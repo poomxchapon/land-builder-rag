@@ -135,3 +135,38 @@ Checks: `node eval/rules-test.mjs` 44 passed, `node eval/timing-test.mjs` 38 pas
 **Rounds per game so far: g1 3 (closed), g2 3 (closed), g3 3, g4 3 (closed), g5 3.** The plan was 10 to 15 rounds per game. Claude B's judgment, which the re-runs support, is that after round 4 the blocks mostly stopped changing what it would build, so more rounds with the same designer would be padding. The loop continues from another angle instead (see below).
 
 **Claude B's ranking after five games of what makes the base good** (its words, shortened): (1) engine facts read from the code did the most: every one changed or settled a decision; finish them for all engines before writing more advice. (2) Facts carried from the interview with the creator's own sentence; word triggers failed in every round they were used alone. (3) Lessons from design reviews: useful and unplayed, they need playtests more than they need more of them. (4) Literature cards: two shaped a decision in five games; they may matter more for a weaker designer model. (5) Coverage is still thin for remote and paired play on PC, playtest questions, what the model catalogue holds for a theme, and creators who want something the engines lack.
+
+All five games are closed: **g1 3 rounds, g2 3, g3 4, g4 3, g5 4.** The last re-run of each changed no decision.
+
+### Round 6 (8 Dec 2026): two new angles
+**6a. The designs made without the knowledge base.** After the first blind comparison (`COMPARISON.md`) showed that reviewers found those the better games, Claude B read them and sorted what they give the players that its own designs do not: impossible in the engines, possible and not thought of, or possible and a card talked it out of it. The last group is five cards:
+
+| Card | What it did | Done |
+|---|---|---|
+| `st-label-safe-verbs` (always on at the runner prototype) | Turned the labels of a game about remembering into instructions: "Visit the water jar" where the other design wrote "The water was always cool." | The card now says what it protects against (a label that names an action the player cannot do) and that a label need not be an instruction: a line of story or memory is welcome. |
+| `pt-flow-mr-first-time` | "15 to 20 s of standing still" for an unsteady 72-year-old; the other design started her seated | "Being still"; seated first for an unsteady or elderly player. |
+| `un-hidden-assumption-spectators-see` | Written for walking games; in a sword battle it put the boss on the crowd's side, so swings point at the public | The card says it is for walking games. New card `rv-battle-crowd-behind-the-player`: enemies come from the side without people; routed for an MR battle with people watching. |
+| `cs-thai-folklore-adults` | Its caution ("invented spirit names") made the enemies generic | The caution is about sacred things; named folklore creatures are allowed where the catalogue has them. |
+| `gn-runner-pc` ("avoid assuming PC adds jumping") | Obeyed silently: the creator was never told his parkour race has no jumping | New card and wish rule `rv-wish-jump-climb`: say that the player walks, and what stands in for a jump. |
+
+Also from 6a, read from the engine code: what a checkpoint does on arrival (shows its label for about 2 s, adds the points, plays a tone; nothing else can be triggered) and that all sound is built-in tones with no music or voice. Both are now in the runner's limits line, because the designer could not tell whether a stop can play a surprise or a sound.
+
+**6b. A weaker designer.** Claude Haiku 5.5 designed the same five games with the blocks, in three calls in sequence as the real tool works, each block printed for the option it picked itself (`games/weak-designer-seq.mjs`, `haiku-rag-seq.md`). Claude B read its designs against the blocks it was given: 12 findings (H1 to H12). In short, a weaker reader copies the numbers of worked examples, reads "offer" as "do", follows a card and a fact that disagree, and can be talked out of the creator's main wish.
+
+| Finding | Done |
+|---|---|
+| H1. "Offer a turn of about 40 s" was read as permission: the creator's 90 s became 40 in the plan, with "as you asked" | The sentence now says to keep the creator's number in the plan, put the alternative in what is said to the creator, and that only the creator changes it. |
+| H2. The creator's quoted sentence ("even mid-jump") was copied into the rules the player reads, in a game with no jumping | The facts say quoted sentences are the creator's words, not text for the game; the runner's limits say the player walks. |
+| H3. A card about the online race mode was followed for two people sharing one laptop | The play-mode fact says what it rules out; cards about the online modes rank lower when players take turns on one device. |
+| H4. **The most serious:** a label "Sit for a moment by the swing" at a stop with no real chair, for an unsteady player | The rest card: not the first stop, and "sit" only at the stop that has the real chair. The label card: no sit, lean or lie down in mixed reality unless a real seat stands there. |
+| H5, H6. "Four stops 2.0 to 2.9 m apart" on a floor whose diagonal is 2.92 m; a portal that needs a full turn back; a stop in a corner | The limits give the spacing for 3 and 4 stops in a line on the measured floor, say that the leg to the portal is part of the route and counts as a turn, and that a stop in a corner leaves no room for a helper. |
+| H8. A beginner flow template copied almost number for number for rated chess players; the lesson that would have stopped it never arrived (it had reached Claude B only by search) | The beat lesson is routed by the brief for experienced tactics players. A worked example's label now reads "take the order of events, never the numbers; the limits and the facts overrule them", and a flow template sent to experienced players says it starts too easy. |
+| H9. The creator's ranking rule replaced by the engine's without a word; "player at the keyboard" for boards that are clicked | New brief field `ranking`: the creator's rule is stated next to the engine's with "say so". The limits name the PC input of each genre. |
+| H10. The creator asked to fight a monster; the weaker designer picked a three-gate runner with no monster and did not say so, pushed by "one option breaks the most obvious assumption" | The options card: that option is there to test the assumption, not to be picked; a pick that drops the creator's main wish says so in its first line; exactly three options. |
+| H11. A two-minute timeline stretched over a route a few metres long | The MR runner limits say how long the longest route on the floor takes at a slow walk (our assumption, stated as such). |
+| H12. In a custom game the weaker designer still designed an engine game | The block's first line names what the creator kept, in their words, and cards about what the engines offer for playing together rank lower there. A length in a custom game is called a length, not a limit. |
+| H7 (one board where the limit says 3 to 6, in an option it did not pick) | A slip of the model; nothing changed. |
+
+Checks: `node eval/rules-test.mjs` 52 passed, `node eval/timing-test.mjs` 38 passed, the app's tests 52 passed. Retrieval on the 36 steps, previous commit against this one in one run: precision 0.855 to 0.847, essential recall 0.537 to 0.539.
+
+Next: the weaker designer runs again on the repaired base, to see which of H1 to H12 come back.

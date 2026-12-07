@@ -1,0 +1,39 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 8,
+   "fit": 8,
+   "brief": 8,
+   "coherence": 7,
+   "buildable": 8,
+   "fit_why": "The Walker reads a 3-symbol glyph aloud while the Cartographer enters it from a 12-symbol codex. The Cartographer rotates a 3 x 3 wall block so the Walker can cross before a Shade's patrol arrives. Pressure ramps from a flood of 1 row per 10 s to 1 row per 6 s, and each room adds one new element. Failure is fair because one shared second breath is allowed. Real-time online play, fantasy and story fragments all match the brief.",
+   "strength": "Information asymmetry with server-side per-role state filtering. This makes phone and PC equal and tolerates 150 ms of latency, and the build order and tech stack are concrete.",
+   "weakness": "Flood speed and room timers do not line up in later rooms. At 1 row per 6 s, a 9-row room floods in 54 s, yet room 6 has a 150 s limit. It also says each run recovers one shard but each win unlocks one of 8 fragments, which is loosely tied."
+  },
+  "B": {
+   "overall": 5,
+   "players": 7,
+   "fit": 4,
+   "brief": 3,
+   "coherence": 6,
+   "buildable": 7,
+   "fit_why": "Both thieves secretly lock in a move each beat. One holds a door plate while the other passes through. Guards ramp 1, 1, 2, 2, 3. However, there is no clock inside a beat, so the requested real-time co-op becomes turn-based, and the museum heist offers little fantasy.",
+   "strength": "The simultaneous-move rule is cheap to build and immune to lag. The 12 stolen objects match the pedestal counts across rooms (2+2+2+3+3).",
+   "weakness": "It quietly drops the creator's real-time requirement and never tells them plainly. It also invents a 12-minute limit the creator never gave, and fantasy and story are reduced to one line per room."
+  },
+  "build": "A",
+  "why": "A keeps the real-time online co-op the creator asked for and delivers all four feelings. It also gives a developer exact rules, controls, networking and risks. B changes the game to turn-based without flagging it and is thin on fantasy and story."
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "games": 5,
+ "reviews": 10,
+ "mean": {
+  "overall": {
+   "none": 4.8,
+   "rag0": 5.9,
+   "ragF": 5.9
+  },
+  "players": {
+   "none": 7.7,
+   "rag0": 6.6,
+   "ragF": 7.2
+  },
+  "fit": {
+   "none": 7.8,
+   "rag0": 6.1,
+   "ragF": 5.7
+  },
+  "brief": {
+   "none": 6.1,
+   "rag0": 6.3,
+   "ragF": 5.7
+  },
+  "coherence": {
+   "none": 5.3,
+   "rag0": 5.9,
+   "ragF": 6.2
+  },
+  "buildable": {
+   "none": 2.9,
+   "rag0": 7.1,
+   "ragF": 6.7
+  }
+ },
+ "by_reviewer": {
+  "claude": {
+   "overall": {
+    "none": 5.4,
+    "rag0": 6,
+    "ragF": 6.2
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 1,
+    "ragF": 3
+   }
+  },
+  "chatgpt": {
+   "overall": {
+    "none": 4.2,
+    "rag0": 5.8,
+    "ragF": 5.6
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 3,
+    "ragF": 1
+   }
+  }
+ },
+ "by_game": {
+  "g1-coop-pc-mobile": {
+   "none": 7.5,
+   "rag0": 5,
+   "ragF": 5
+  },
+  "g2-pc-runner-turns": {
+   "none": 3.5,
+   "rag0": 5.5,
+   "ragF": 5.5
+  },
+  "g3-mr-calm-walk-senior": {
+   "none": 5,
+   "rag0": 6,
+   "ragF": 7.5
+  },
+  "g4-pc-tactics-chess-club": {
+   "none": 4,
+   "rag0": 7,
+   "ragF": 5.5
+  },
+  "g5-mr-battle-mall-booth": {
+   "none": 4,
+   "rag0": 6,
+   "ragF": 6
+  }
+ },
+ "picks": [
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "chatgpt",
+   "would_build": "none",
+   "why": "B preserves the requested real-time online cooperation and gives fantasy, story and fellowship meaningful roles. Its timing and transformation rules need repair, but A would require changing its central turn structure to meet the brief. Buildability is judged for a custom engine, as requested."
+  },
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "claude",
+   "would_build": "none",
+   "why": "A keeps the real-time online co-op the creator asked for and delivers all four feelings. It also gives a developer exact rules, controls, networking and risks. B changes the game to turn-based without flagging it and is thin on fantasy and story."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "chatgpt",
+   "would_build": "rag0",
+   "why": "A is the closest starting point within the supported checkpoint-and-hazard structure. Resolve its contradictory winner rule and verify timing support first: the supplied tool description establishes neither an automatic horn cutoff nor distance-at-time scoring, so none is fully buildable as written."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "C is the only design that checks the engine's course length against the 90 s horn, tells the creator plainly what that means, and gives a buildable fix (40 s turns). A leaves the same problem unverified, and B depends on features the tool does not have."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "Its short, mostly straight walk best balances the requested garden experience with her physical abilities. Replace the unsupported timed reveal with ordinary onboarding and verify the actual sofa approach before use."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A is the safest fit for an unsteady 72-year-old trying a headset for the first time, and it can be built with the tool as described. It could be lengthened slightly, but B's richness depends on features the tool lacks, and C's turns put her balance at risk."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "chatgpt",
+   "would_build": "rag0",
+   "why": "B best preserves the club's calculation-focused challenge while acknowledging important limitations. It is the strongest starting point, but its assumed engine features and repeatable-board requirement must be verified before it can be built as written."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "claude",
+   "would_build": "rag0",
+   "why": "A is buildable within the tool, honest about the scoring limit and the unknown board sharing, and internally consistent. B is the better game on paper but cannot be built, and C overclaims engine behavior and contradicts itself."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "chatgpt",
+   "would_build": "rag0",
+   "why": "B is the strongest starting point: it respects the fixed-boss constraint and honestly flags the crucial scoring uncertainty. None is buildable unchanged: the supplied tool description does not establish the detailed enemy types, scoring rules, timing restrictions or configuration options asserted by B and C. Verify those capabilities and resolve crowd safety before building."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A is buildable with the tool, sets a realistic time for reaching the boss, and settles the scoring question with the creator in plain words. B is the best on booth operations but relies on engine features that do not exist, and C leaves the prize question unresolved."
+  }
+ ]
+}

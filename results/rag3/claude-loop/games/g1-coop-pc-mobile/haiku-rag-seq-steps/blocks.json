@@ -1,0 +1,155 @@
+{
+ "options": {
+  "base": "43e4153",
+  "cards": [
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "th-mda-fellowship",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-race-vs-together",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-social-is-a-separate-decision",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "un-use-desired-feelings-to-choose-the",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-mda-pairs-that-work",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pt-grade-challenge-axes-apart",
+    "via": "dense",
+    "rests_on": "document"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "43e4153",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: the option text says \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-race-vs-together",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-sb-together-mode",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-ka-two-player-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-mda-fellowship",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-territory-control-as-checkpoint-race",
+    "via": "dense",
+    "rests_on": "document"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ },
+ "build": {
+  "base": "43e4153",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: the option text says \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (plan: time limit 720 s)",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (plan: time limit 720 s)",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-runner-race-vs-together",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-mda-fellowship",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ }
+}

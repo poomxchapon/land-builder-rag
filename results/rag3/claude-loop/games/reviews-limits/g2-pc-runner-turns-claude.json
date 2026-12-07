@@ -1,0 +1,51 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "players": 7,
+   "fit": 6,
+   "brief": 5,
+   "coherence": 4,
+   "buildable": 7,
+   "fit_why": "Players reach neon signs in order and step around hazard circles that send them back. The pressure check fails: the longest PC course of about 99 m takes about 41 s at 2.4 m/s, so a 90 s horn will rarely cut anyone off, and the 'fast, beat each other' race becomes a finish-time race in practice.",
+   "strength": "Honest notes to the creator that 'most signs' replaces 'furthest', and that ten 90 s turns run about 18 minutes, plus a tight, buildable 10-sign plan with a clear three-act hazard ramp.",
+   "weakness": "It claims the course is meant to be too long to finish in 90 s and that speed and distances are unknown, but both are known. The fix of adding hazards cannot stretch a roughly 41 s course to 90 s, so the creator's core horn rule silently fails."
+  },
+  "B": {
+   "overall": 3,
+   "players": 7,
+   "fit": 6,
+   "brief": 6,
+   "coherence": 5,
+   "buildable": 1,
+   "fit_why": "On paper, players sprint, jump gaps and dodge moving hazards, with a ghost marker of the opponent's distance. The pressure check is well aimed: an about 420 to 600 m target on a 640 m course makes the horn decide every round. None of this exists in the tool.",
+   "strength": "It keeps the pitch almost word for word (distance at the horn, best of five, a watcher-friendly HUD) and has strong feedback and onboarding ideas for two daily gamers.",
+   "weakness": "Almost entirely unbuildable: 640 m courses, 32 checkpoints, jump, sprint, falls, moving hazards, metre scoring and ghost markers all exceed the engine. The text is also broken (' of 5.', 'uses course C as', 'runs first in.'), and the battle and tactics options misread those engines."
+  },
+  "C": {
+   "overall": 8,
+   "players": 7,
+   "fit": 7,
+   "brief": 9,
+   "coherence": 8,
+   "buildable": 8,
+   "fit_why": "Players reach ten signs 9 m apart and avoid growing hazard pairs up to the void crossing at sign 6. For the pacing check, it computes the clean run at about 41 s, sees that a 90 s horn will not decide, and offers a 40 s turn so the horn really cuts runs off, as pitched.",
+   "strength": "It tells the creator plainly, with correct numbers, that a 90 s horn is mostly decoration on the longest possible course, offers the 40 s alternative, and adds a tie-break and a playtest question that checks the finish time.",
+   "weakness": "It builds the 90 s default that it itself calls a stopwatch race, and the engine score (hazard -25, time bonus) still replaces 'furthest wins', which may feel off to the players."
+  },
+  "build": "C",
+  "why": "C is the only design that gets the runner's real numbers right, tells the creator honestly that a 90 s horn will rarely decide, and gives a buildable fix (40 s turns). A hides the same problem behind a false claim, and B cannot be built with this tool."
+ }
+}

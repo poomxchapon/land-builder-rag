@@ -1,0 +1,51 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "rag0",
+  "C": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 9,
+   "fit": 8,
+   "brief": 9,
+   "coherence": 8,
+   "buildable": 9,
+   "fit_why": "Players calculate knight routes through ordered targets and navigate blocked bishop diagonals while the room debates alternatives. The final board adds guards and cracked squares, but its 2.5-second beat risks testing hurried execution more than calculation; the playtest explicitly checks this.",
+   "strength": "Correctly uses identical boards for comparing lines and explains the scoring mismatch, with visible hit totals supporting a manual mistakes-first ranking.",
+   "weakness": "Four-to-five-minute attempts are unverified, and six pairs leave little room for handovers or discussion. The claim that the engine proves solvability is also unsupported."
+  },
+  "B": {
+   "overall": 7,
+   "players": 9,
+   "fit": 8,
+   "brief": 7,
+   "coherence": 8,
+   "buildable": 9,
+   "fit_why": "Players plan knight captures around threats and find bishop routes around tables. Holding the beat at 3 seconds lets added obstacles and guards change the challenge without accelerating it, although testing must establish whether that permits meaningful group calculation.",
+   "strength": "Changes movement geometry and board constraints while keeping guard speed constant, giving a cleaner test of puzzle difficulty.",
+   "weakness": "Leaves identical boards unresolved even though the engine guarantees them, weakening its explanation of the central best-line comparison. Attempt duration and the claimed solvability proof are also unsubstantiated."
+  },
+  "C": {
+   "overall": 2,
+   "players": 7,
+   "fit": 4,
+   "brief": 3,
+   "coherence": 3,
+   "buildable": 1,
+   "fit_why": "Players would calculate patrol cycles and choose passes or detours to reach ordered targets, which suits the club conceptually. However, those forced solutions and beat-limited player moves are unsupported, and every proposed 5-to-6-second guard beat exceeds the engine's maximum, invalidating its pacing model.",
+   "strength": "Algebraic coordinates and a visible move history are well-targeted proposals for spectators discussing chess lines.",
+   "weakness": "Requires incompatible board sizes, exact layouts, excessive blockers, custom patrols, unlimited mistake resets and unavailable mistakes-first scoring. It presents that scoring as supported, contradicts its mouse-only claim, and does not substantiate its perfect-run duration."
+  },
+  "build": "A",
+  "why": "A combines a largely valid build specification with the clearest account of identical boards and the scoring compromise. Verify difficulty and attempt length, and test whether the faster final beat improves the puzzle experience."
+ }
+}

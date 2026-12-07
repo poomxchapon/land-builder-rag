@@ -1,0 +1,43 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 9,
+   "wishes": {
+    "delivered": 15,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing. A browser client, a Node WebSocket server and 24 hand-made grid rooms are within reach of a small team.",
+   "why": "Asymmetric real-time online co-op between PC and phone with information split between the roles, so neither device is weaker. It covers challenge (flood timer, shades), fellowship (constant talk), fantasy (ruin, lantern, glyphs) and story (shards unlock fragments). It proposes three themes, and the rules, stages, controls, networking, role-filtered state and risks are concrete and consistent. It does not show the knowledge base being used as a method, and it relies on an outside voice call, though pings and emotes are given as a fallback."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing is infeasible. The simultaneous-turn server and the 6 x 8 boards are easily buildable.",
+   "why": "A clean, small, cross-device co-op puzzle. However, decision 4 turns real-time cooperation into turns, and the design never says this departs from what the creator asked for. Fantasy (a museum heist) and story (an intro card plus one line per room) are thin. It admits one player may end up directing the other. It contradicts itself by planning 5 rooms of 2 to 3 minutes each while worrying that 12 minutes may be too short. Its compact options table is useful."
+  },
+  "build": "A",
+  "why": "A delivers real-time online co-op across PC and phone with strong challenge, fellowship, fantasy and story, and has a credible build plan. B quietly drops real-time play and is thin on fantasy and story."
+ }
+}

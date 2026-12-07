@@ -1,0 +1,51 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "players": 7,
+   "fit": 7,
+   "brief": 8,
+   "coherence": 8,
+   "buildable": 8,
+   "fit_why": "Players swing the chili blade at smoke grunts and step out of red rain rings. The pacing is checked against the clock: a 15 s look-around, the boss arriving by about 1:05, and a 30 to 40 s boss fight worked out from 48 health, all finishing before the staff call at 2:00. Short chapters lead into one boss for the hero moment.",
+   "strength": "It tells the creator plainly that a fight stopped by staff posts no score, and turns that into a booth rule ('Beat the Smoke King to get on the board'). The boss timing is derived from the boss's health and damage rate.",
+   "weakness": "It drops the fireballs and the folklore monster for a generic crowned warrior. It also cites a '4 x 4 m' floor when the booth carpet is 3 x 4 m, and some first-timers will still be cut off at 2:00 with nothing to show."
+  },
+  "B": {
+   "overall": 4,
+   "players": 7,
+   "fit": 8,
+   "brief": 5,
+   "coherence": 7,
+   "buildable": 2,
+   "fit_why": "Players swing a flaming sword at mask ghosts and hit the Yak's glowing belly after each slam warning. Pressure ramps across fixed stages: 20 s of safe ghosts, a 25 s swarm, then a 45 s boss with 8 s slams, and the game ends itself at 90 s.",
+   "strength": "It has the best booth operations thinking: two headsets to keep the queue moving, a centre mat, enemies spawning away from the crowd, a game that ends itself, and big TV readouts.",
+   "weakness": "It invents features the tool does not have: a custom Yak boss, flyers, timed stage changes, a 90 s clock, a custom scoring table and head-height capture. It also keeps 8-year-olds in the headset without flagging the headset maker's age limit."
+  },
+  "C": {
+   "overall": 6,
+   "players": 7,
+   "fit": 6,
+   "brief": 6,
+   "coherence": 6,
+   "buildable": 8,
+   "fit_why": "Players swing the blade at grunts, step out of red rings, and collect 3 chilies. On pacing, the boss arrives at about 1:25, which leaves only about 20 s to fight it before 2:00, so many players will be stopped mid-boss.",
+   "strength": "It gives a concrete, measured reason for leaving out the beast (a 2.8 m warning ring on a fighting area of about 2 x 3 m), and the chapter setup is buildable as written.",
+   "weakness": "It leaves the most important question open: whether a fight stopped by staff posts a score at all, even though the daily prize depends on it. Its boss timing also gives too little time to finish the fight."
+  },
+  "build": "A",
+  "why": "A is buildable with the tool, sets a realistic time for reaching the boss, and settles the scoring question with the creator in plain words. B is the best on booth operations but relies on engine features that do not exist, and C leaves the prize question unresolved."
+ }
+}

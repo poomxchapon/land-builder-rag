@@ -1,0 +1,51 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "players": 7,
+   "fit": 7,
+   "brief": 9,
+   "coherence": 8,
+   "buildable": 9,
+   "fit_why": "Players read guard beats to land a knight, then a bishop, on numbered targets without stopping on red squares, and the room argues the line before the driver clicks. Pressure is fair: a steady 3.0 s beat, with difficulty rising through pieces, tables, cracked squares and 4 guards on board 3. Three boards cannot match the depth rated players expect.",
+   "strength": "It tells the creator plainly that mistakes-first ranking is not available, gives a whiteboard workaround, and flags same-boards-per-pair as an open question to the builder.",
+   "weakness": "Only three engine-generated boards may feel thin to rated chess players, and the shared line to argue about depends on the unresolved same-boards question."
+  },
+  "B": {
+   "overall": 5,
+   "players": 9,
+   "fit": 9,
+   "brief": 6,
+   "coherence": 7,
+   "buildable": 2,
+   "fit_why": "Players play one move or a pass per beat and capture targets in order against deterministic rook and bishop patrols, with algebraic coordinates so the room can shout squares. The pressure checks are concrete: 12-beat cycles, a 5 to 6 s beat, required passes and a par count, which suits calculation-minded players.",
+   "strength": "It has the richest chess texture for this club: algebraic coordinates, a move list, par counts and fixed patrols, so every argument about the best line can be settled.",
+   "weakness": "It invents features the tool lacks: 6x6 to 8x8 boards, hand-placed coordinates, guard piece types, passes, board restarts and mistakes-first ranking. It lists these as assumptions but never tells the creator plainly what cannot be done."
+  },
+  "C": {
+   "overall": 5,
+   "players": 7,
+   "fit": 6,
+   "brief": 5,
+   "coherence": 4,
+   "buildable": 7,
+   "fit_why": "Players capture numbered targets with a knight and a bishop while avoiding red squares, and the room argues each move. The 2.5 s last board adds hurry rather than calculation, which this club may read as cheap difficulty, not real difficulty.",
+   "strength": "It frames the faster board 3 as an explicit playtest experiment instead of quietly assuming it works.",
+   "weakness": "It promises the creator that every pair gets the same boards, an engine fact it cannot know, then asks in playtest whether pairs got the same board. It also claims an end-of-run hit display without support."
+  },
+  "build": "A",
+  "why": "A is buildable within the tool, honest about the scoring limit and the unknown board sharing, and internally consistent. B is the better game on paper but cannot be built, and C overclaims engine behavior and contradicts itself."
+ }
+}

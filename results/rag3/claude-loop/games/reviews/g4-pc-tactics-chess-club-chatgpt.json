@@ -1,0 +1,51 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "rag0",
+  "C": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "players": 8,
+   "fit": 7,
+   "brief": 6,
+   "coherence": 6,
+   "buildable": 4,
+   "fit_why": "Players calculate knight routes through threats and navigate a bishop around tables while spectators debate moves. The final beat drops from 3 to 2.5 seconds, adding execution pressure without establishing deeper calculation; the playtest explicitly checks this.",
+   "strength": "Distinct knight and bishop challenges give the room concrete decisions to debate, with visible threats suited to a projector.",
+   "weakness": "Promises identical boards and an end-of-run hit display without support in the stated tool capabilities; both underpin its proposed competition."
+  },
+  "B": {
+   "overall": 7,
+   "players": 8,
+   "fit": 8,
+   "brief": 8,
+   "coherence": 7,
+   "buildable": 5,
+   "fit_why": "Players plan ordered knight captures and work out bishop routes around blockers. A constant 3-second beat keeps timing pressure steady while spatial constraints change, although testing must establish whether it permits meaningful discussion.",
+   "strength": "Plainly acknowledges the scoring mismatch and treats identical boards as an unresolved requirement rather than a guaranteed feature.",
+   "weakness": "Still assumes unsupported generation, solvability checking, configurable obstacles and scoring features; six 4–5-minute attempts also leave little room for transitions or discussion."
+  },
+  "C": {
+   "overall": 3,
+   "players": 8,
+   "fit": 6,
+   "brief": 5,
+   "coherence": 3,
+   "buildable": 1,
+   "fit_why": "Players calculate capture sequences against patrol cycles and choose passes or detours to avoid attacks. Five-to-six-second beats impose decision pressure despite the emphasis on group calculation, and restarting an entire board can stretch attempts well beyond the perfect-run estimate.",
+   "strength": "Coordinates, patrol-cycle information and a visible move list give spectators specific evidence for debating a line.",
+   "weakness": "Every board violates the tool's fixed 6×8 size, and the design requires unsupported custom patrols, scoring and resets. Its first rook's four-square out-and-back patrol also conflicts with the claimed four-beat cycle."
+  },
+  "build": "B",
+  "why": "B best preserves the club's calculation-focused challenge while acknowledging important limitations. It is the strongest starting point, but its assumed engine features and repeatable-board requirement must be verified before it can be built as written."
+ }
+}

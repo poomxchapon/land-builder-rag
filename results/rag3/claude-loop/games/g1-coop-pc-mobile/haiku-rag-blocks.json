@@ -1,0 +1,112 @@
+{
+ "prototype": {
+  "step": "prototype.json",
+  "base": "43e4153",
+  "cards": [
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "st-feel-fellowship-words",
+    "via": "rule: said \"co-op\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-guard-kinds-auto",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-colour-language",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-grade-challenge-axes-apart",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "gn-turn-taking-tactics-time-trial",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "th-mda-fellowship",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pt-flow-tactics-8min",
+    "via": "flow template nearest to 12 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ },
+ "build": {
+  "step": "build.json",
+  "base": "43e4153",
+  "cards": [
+   {
+    "id": "gn-tactics-guard-ramp",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "st-feel-fellowship-words",
+    "via": "rule: said \"co-op\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-guard-kinds-auto",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-example-tactics",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ }
+}

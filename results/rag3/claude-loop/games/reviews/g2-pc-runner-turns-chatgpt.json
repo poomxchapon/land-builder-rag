@@ -1,0 +1,51 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "players": 7,
+   "fit": 5,
+   "brief": 6,
+   "coherence": 4,
+   "buildable": 5,
+   "fit_why": "Players reach neon checkpoints in order and dodge hazard circles that send them back. Increasing hazard density adds pressure, but few new decisions; the proposed 90-second cutoff depends on an unconfirmed timer and an unverified course duration.",
+   "strength": "Uses the supported runner structure and explicitly acknowledges scoring changes and handover time.",
+   "weakness": "The rules say most signs wins, while the specified score lets hazard penalties reverse that result. Adding hazards cannot guarantee a skilled player will not finish early."
+  },
+  "B": {
+   "overall": 3,
+   "players": 8,
+   "fit": 8,
+   "brief": 5,
+   "coherence": 5,
+   "buildable": 1,
+   "fit_why": "Players jump rooftop gaps and negotiate narrow ledges while avoiding hazards. Increasing gap difficulty and a hard cutoff offer the requested speed and pressure, but these actions and timing features exceed the stated tool.",
+   "strength": "Most directly expresses the desired competitive experience, including distance at the horn and varied execution challenges for experienced players.",
+   "weakness": "Invents essential capabilities: jumping, sprinting, moving hazards, precise distance scoring, timed freezing, opponent markers and match management. Its portal bonus also replaces the requested scoring rule."
+  },
+  "C": {
+   "overall": 4,
+   "players": 6,
+   "fit": 3,
+   "brief": 4,
+   "coherence": 5,
+   "buildable": 5,
+   "fit_why": "Players walk through ordered signs and avoid reset circles. Later hazard clusters increase pressure, but the predicted 50–60-second finishes make the 90-second horn largely irrelevant; the recommended 40-second alternative changes a central requirement.",
+   "strength": "Clearly communicates its scoring substitution and consistently states that highest score wins.",
+   "weakness": "Presents unsupported course limits and travel times as facts, then uses them to justify abandoning the requested race. Its 900-second play estimate also conflicts with its predicted early finishes."
+  },
+  "build": "A",
+  "why": "A is the closest starting point within the supported checkpoint-and-hazard structure. Resolve its contradictory winner rule and verify timing support first: the supplied tool description establishes neither an automatic horn cutoff nor distance-at-time scoring, so none is fully buildable as written."
+ }
+}
