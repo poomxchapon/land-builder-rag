@@ -8,7 +8,7 @@
 import { retrieve, knowledgeBlock } from './rag.mjs';
 import { factMatches } from './rag2.mjs';
 import { floorOf } from './space.mjs';
-import { timingFacts } from './timing.mjs';
+import { timingFacts, timingQuestion } from './timing.mjs';
 
 const PLAT = p => p === 'fortal' || p === 'lane' ? 'mr' : p;
 /** the players are experienced at games, or the creator wants real difficulty (not the same as "has worn a headset") */
@@ -27,8 +27,9 @@ export function factState(f, q) {
   if (f.genre?.length && q.option?.genre && !f.genre.includes(q.option.genre)) return no;
   if (!plat && f.platform?.length === 1) ask.push('platform');
   if (f.genre?.length && !q.option?.genre) ask.push('genre');
-  if (f.cutoff) { const T = timingFacts(q), why = `play can end before the finish (${T.from === 'words' ? 'the creator said "' + T.evidence[0] + '"' : T.evidence[0]})`;
-    return T.cutoff === 'yes' ? (ask.length ? { state: 'unknown', ask, why } : { state: 'applies', why }) : T.cutoff === 'no' ? no : { state: 'unknown', ask: [...ask, 'timing'], why: '' }; }
+  // the timeout rule: a fact only when the cutoff is confirmed; otherwise an open question that carries the clue or the conflict (review round 5)
+  if (f.cutoff) { const T = timingFacts(q), why = `play can end before the finish (${T.from === 'brief' ? 'the creator said "' + T.evidence[0] + '"' : T.evidence.join('; ')})`;
+    return T.cutoff === 'yes' ? (ask.length ? { state: 'unknown', ask, why } : { state: 'applies', why }) : T.cutoff === 'no' ? no : { state: 'unknown', ask: [...ask, 'timing'], why: '', note: timingQuestion(T) }; }
   const sized = f.side_max_m != null || f.side_min_m != null, real = !['pc', 'fortal', 'lane'].includes(b.platform), floor = real ? floorOf(b) : null;
   const lit = f.dark != null, darkKnown = !!(b.time_of_day || b.environment);
   // the conditions the brief can answer, checked by v2's matcher on the measured floor only
@@ -60,7 +61,7 @@ export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 
   for (const x of ap) { const k = x.f.topic; if (k && seen.has(k)) dup.push(x); else { if (k) seen.add(k); uniq.push(x); } }
   const top = uniq.slice(0, max), rest = uniq.slice(max), keep = rest.filter(x => x.f.cutoff).slice(0, 1);
   return { applies: [...top, ...keep].map(x => ({ card: byId.get(x.f.id), why: x.why })), cut: [...rest.filter(x => !keep.includes(x)).map(x => ({ id: x.f.id, priority: x.f.priority })), ...dup.map(x => ({ id: x.f.id, priority: x.f.priority, same_topic: x.f.topic }))],
-    unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre') })) };
+    unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre'), ...(x.note ? { note: x.note } : {}) })) };
 }
 
 // what a card rests on: engine (our code), document (a passage we hold), named (a work named, no passage), session (our own AI design sessions), advice (no source)
@@ -92,7 +93,7 @@ const WORD = { platform: 'the platform', size: 'the real size of the space', lig
 /** the prompt block: the cards with what each rests on, then the rules that cannot be settled yet */
 export function knowledgeBlock3(kb, phase, prov = {}) {
   let s = knowledgeBlock(kb.hits, phase);
-  const unknown = kb.unknown?.length ? `## Rules that cannot be settled yet\nThe brief does not say enough to know whether these apply. Do not treat them as facts: ${phase === 'interview' ? 'ask for what is missing' : 'say what is assumed, or make the choice safe either way'}.\n${kb.unknown.map(x => `- ${x.card.title} (depends on ${x.ask.map(a => WORD[a]).join(' and ')})`).join('\n')}` : '';
+  const unknown = kb.unknown?.length ? `## Rules that cannot be settled yet\nThe brief does not say enough to know whether these apply. Do not treat them as facts: ${phase === 'interview' ? 'ask for what is missing' : 'say what is assumed, or make the choice safe either way'}.\n${kb.unknown.map(x => `- ${x.card.title} (depends on ${x.ask.map(a => WORD[a]).join(' and ')}${x.note ? ': ' + x.note : ''})`).join('\n')}` : '';
   if (!s) return unknown;
   // how a card was found (a rule or a search) says nothing about how much it weighs: that comes from what it rests on (review round 2)
   const tag = h => ({ engine: 'RULE', document: 'sourced', named: 'sourced', session: 'from our design reviews' })[prov[h.card.id]?.kind] || 'advice';

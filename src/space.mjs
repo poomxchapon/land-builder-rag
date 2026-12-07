@@ -106,7 +106,8 @@ export function briefErrors(b, plan = {}, where = '') {
     if (f.turnS && !near(TL, f.turnS)) e.push(`${where}turn cutoff ${TL} s goes against the brief: the creator said a turn lasts ${f.turnS} s. Use ${f.turnS} s`);
     else if (!f.turnS && f.sessionS && TL >= f.sessionS) e.push(`${where}turn cutoff ${TL} s is as long as the whole match (${f.sessionS} s): a turn is shorter than the match`);
   }
-  if (T.cutoff === 'no' && (L != null || TL > 0)) e.push(`${where}the creator said there is no cutoff ("${T.evidence[0]}"), and the plan has a ${L != null ? 'time limit of ' + L : 'turn cutoff of ' + TL} s. Set it to null. If a cutoff is really needed, keep the creator's choice and put the suggestion in a decision's "conflict" so the creator decides`);
+  const ruledOut = T.cutoff === 'no' || (T.cutoff === 'unknown' && T.hint === 'no' && !T.conflict);   // a confirmed no, or words that plainly say so with nothing against them
+  if (ruledOut && (L != null || TL > 0)) e.push(`${where}the creator said there is no cutoff ("${T.evidence[0] || T.clue}"), and the plan has a ${L != null ? 'time limit of ' + L : 'turn cutoff of ' + TL} s. Set it to null. If a cutoff is really needed, keep the creator's choice and put the suggestion in a decision's "conflict" so the creator decides`);
   if (f.daylight && !f.wantsDark && DARK.includes(plan.lighting))
     e.push(`${where}lighting "${plan.lighting}" goes against the brief: it is played in daylight ("${b.time_of_day}") and the creator did not ask for a dark look. Use noon, morning, evening, studio or default`);
   return e;

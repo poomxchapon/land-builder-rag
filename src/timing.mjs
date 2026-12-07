@@ -1,7 +1,7 @@
 // Timing facts of a brief (review rounds 2 and 3). Three different things, kept apart:
 //   match length   how long one whole game or visit lasts (session_minutes, "a five-minute match")
 //   turn length    how long one player's go lasts ("60-second turns", "each player gets 45 seconds")
-//   cutoff         can play end before the player finishes? yes / no / unknown
+//   cutoff         can play end before the player finishes? yes / no / unknown. Only a confirmed answer is yes or no (review round 5)
 // A cutoff is an event that ENDS play (a time limit, a buzzer, a turn that ends on the clock, "at zero the doors lock").
 // A stopwatch that only records, "no time limit" and a countdown that only STARTS play are not cutoffs.
 // Order matters: what the creator ruled out is taken away first, then what only starts play, and only what is left can be a cutoff.
@@ -95,28 +95,60 @@ export function timingOf(text = '') {
   return { cutoff: end.length ? 'yes' : neg.length ? 'no' : 'unknown', evidence: end.length ? end : neg, turnS, exact: EXACT.test(text) };
 }
 
-/** the timing of one design step. The build step trusts the approved plan first: a runner time limit or a hard turn cutoff. A plan
- * with neither still has a cutoff when the creator's own words state one (the turn clock lives outside the runner timer). */
+// A later message can take an earlier one back ("I changed my mind. Each turn lasts 45 seconds"): from the marker on, the new words count (review round 5)
+const REVISE = /\b(?:changed my mind|change of plan|on second thoughts?|actually\b,?|scrap that|forget that|never ?mind that|correction:)|เปลี่ยนใจ|เอาใหม่|ไม่เอาแล้ว|แก้ใหม่/i;
+/** the creator's words as turns in order: the brief first, then a note, then what they typed in the chat */
+export const creatorTurns = q => { const b = q?.brief || {}; return [[b.concept, b.constraints, b.players, b.group_size].filter(Boolean).join(' . '), q?.note, ...(q?.history || []).filter(x => x.who !== 'ai').map(x => x.text)].filter(Boolean).map(String); };
+const flat = s => String(s).toLowerCase().replace(/\s+/g, ' ').trim();
+/** what the patterns make of the creator's words, turn by turn: a later turn that reads differently, or a revision marker, replaces what came before */
+function wordsReading(q) {
+  const turns = creatorTurns(q), all = timingOf(turns.join(' . ')); let cur = null;
+  turns.forEach((t, i) => { const m = t.match(REVISE), r = timingOf(m ? t.slice(m.index) : t); if (r.cutoff !== 'unknown' || r.conflict) { if (m || !cur || cur.cutoff !== r.cutoff) cur = { ...r, i, text: t, revised: !!m || !!(cur && cur.cutoff !== r.cutoff) }; } });
+  // one turn that contradicts itself stays a conflict; turns that disagree are settled by order
+  return cur?.revised ? { ...all, cutoff: cur.cutoff, evidence: cur.evidence, conflict: cur.conflict, last: cur } : { ...all, last: cur };
+}
+
+/**
+ * The timing of one design step (review rounds 3 to 5).
+ *   cutoff    'yes' | 'no' only when it is confirmed: a structured answer in the brief whose quote holds up, or the approved plan in the build step.
+ *             Word patterns alone never decide it (set D: 24 of 60 right on scope): they give `hint` and `clue`, the answer stays 'unknown',
+ *             and the designer gets a pointed question.
+ *   conflict  set when two sources disagree and nothing settles it; an open conflict keeps the answer 'unknown' through routing.
+ */
 export function timingFacts(q = {}) {
-  const b = q.brief || {}, w = timingOf(creatorText(q)), p = q.prototype?.plan, turn = p && (p.turn_limit_s ?? p.turn_seconds);
-  const out = { ...w, matchS: +b.session_minutes > 0 ? Math.round(+b.session_minutes * 60) : null, from: 'words' };
-  // the creator's own answer, taken down by the interview with their words as evidence, overrules the word patterns
-  // Review round 4: a quote being the creator's does not make it support the answer. When the quote itself reads as the opposite
-  // ("There is no time limit" given for cutoff yes), the structured answer is dropped, the creator's words stand, and the conflict is reported.
-  const quoted = b.cutoff_quote ? timingOf(b.cutoff_quote).cutoff : 'unknown', set = b.cutoff === 'yes' || b.cutoff === 'no';
-  // The patterns that read the quote are weak on scope (set D: 24 of 60), so they only win when the whole of the creator's words
-  // reads the same way as the quote; otherwise two readers disagree and the answer is unknown: the designer asks.
-  if (set && quoted === (b.cutoff === 'yes' ? 'no' : 'yes')) { out.conflict = `brief.cutoff is "${b.cutoff}" but its quote says the opposite: "${b.cutoff_quote}"`; if (out.cutoff !== quoted) Object.assign(out, { cutoff: 'unknown', evidence: [b.cutoff_quote] }); }
-  else if (set) Object.assign(out, { cutoff: b.cutoff, evidence: [b.cutoff_quote || `brief: cutoff ${b.cutoff}`], from: 'brief' });
+  const b = q.brief || {}, w = wordsReading(q), p = q.prototype?.plan, turn = p && (p.turn_limit_s ?? p.turn_seconds), turns = creatorTurns(q);
+  // the clue is the creator's whole sentence around the matched words, so the question can be answered without guessing the context
+  const ev = w.evidence?.[0], sentence = ev && turns.join(' . ').split(/(?<=[.!?;])\s+|\s+\.\s+/).find(s => flat(s).includes(flat(ev)));
+  const out = { cutoff: 'unknown', hint: w.cutoff, clue: ev ? String(sentence || ev).trim().replace(/[.;]$/, '').slice(0, 160) : null, evidence: [], turnS: w.turnS, exact: w.exact, matchS: +b.session_minutes > 0 ? Math.round(+b.session_minutes * 60) : null, from: 'patterns' };
+  if (w.conflict) out.conflict = w.conflict;
+  // 1. the structured answer, when its quote holds up
+  const set = b.cutoff === 'yes' || b.cutoff === 'no', opp = b.cutoff === 'yes' ? 'no' : 'yes', quote = String(b.cutoff_quote || '');
+  if (set) {
+    const short = quote && (/[฀-๿]/.test(quote) ? quote.length < 10 : quote.trim().split(/\s+/).length < 4), at = turns.findIndex(t => quote && flat(t).includes(flat(quote)));
+    const later = w.last && at >= 0 && (w.last.i > at || w.last.revised) && w.last.cutoff === opp ? w.last : null;
+    if (short) out.conflict = `brief.cutoff is "${b.cutoff}" but its quote is too short to show what happens to play: "${quote}"`;
+    else if (quote && timingOf(quote).cutoff === opp) out.conflict = `brief.cutoff is "${b.cutoff}" but its quote says the opposite: "${quote}"`;
+    else if (later) { out.conflict = `brief.cutoff is "${b.cutoff}" ("${quote}") but a later message says otherwise: "${later.text.slice(0, 160)}"`; out.superseded = true; }
+    else Object.assign(out, { cutoff: b.cutoff, hint: b.cutoff, evidence: [quote || `brief: cutoff ${b.cutoff}`], from: 'brief', conflict: undefined });
+  }
   // a turn length only counts when the creator did not rule a cutoff out
-  if (b.turn_seconds > 0 && out.cutoff === 'no') out.conflict = out.conflict || `brief.turn_seconds is ${b.turn_seconds} but the creator said there is no cutoff ("${out.evidence[0]}")`;
-  else if (b.turn_seconds > 0) { out.turnS = +b.turn_seconds; if (out.cutoff === 'unknown') Object.assign(out, { cutoff: 'yes', evidence: [`brief: turns of ${b.turn_seconds} s`], from: 'brief' }); }
+  if (b.turn_seconds > 0 && (out.cutoff === 'no' || out.hint === 'no')) out.conflict = out.conflict || `brief.turn_seconds is ${b.turn_seconds} but the creator's words say there is no cutoff ("${out.clue || out.evidence[0]}")`;
+  else if (b.turn_seconds > 0) { out.turnS = +b.turn_seconds; if (out.cutoff === 'unknown' && !out.conflict) Object.assign(out, { cutoff: 'yes', hint: 'yes', evidence: [`brief: turns of ${b.turn_seconds} s`], from: 'brief' }); }
+  if (out.cutoff === 'no') out.turnS = null;
+  // 2. the build step: the approved plan, unless it goes against the creator or the creator's own words are in dispute
   if (q.phase === 'build' && p && ('time_limit_s' in p || turn != null)) {
-    // the creator ruled a cutoff out and the plan adds one: the creator's words stand until they approve the change (review round 4)
-    if (out.cutoff === 'no' && (p.time_limit_s != null || turn > 0)) return { ...out, conflict: `the plan has a ${p.time_limit_s != null ? 'time limit of ' + p.time_limit_s : 'turn cutoff of ' + turn} s, but the creator said there is no cutoff ("${out.evidence[0]}")` };
-    if (p.time_limit_s != null) return { ...out, cutoff: 'yes', evidence: [`plan: time limit ${p.time_limit_s} s`], from: 'plan' };
-    if (turn > 0) return { ...out, cutoff: 'yes', turnS: +turn, evidence: [`plan: turns end at ${turn} s`], from: 'plan' };
-    return out.cutoff === 'yes' ? out : { ...out, cutoff: 'no', evidence: ['plan: no time limit and no turn cutoff'], from: 'plan' };
+    const has = p.time_limit_s != null || turn > 0, what = p.time_limit_s != null ? `time limit ${p.time_limit_s} s` : turn > 0 ? `turns end at ${turn} s` : 'no time limit and no turn cutoff';
+    if (out.cutoff === 'no' && has) return { ...out, conflict: `the plan has a ${p.time_limit_s != null ? 'time limit of ' + p.time_limit_s : 'turn cutoff of ' + turn} s, but the creator said there is no cutoff ("${out.evidence[0]}")` };
+    if (out.cutoff !== 'unknown') return out;
+    if (w.conflict) return out;                                                    // the creator said both: a plan may not settle it silently
+    if (has && out.hint === 'no') return { ...out, conflict: `the plan has ${what}, but the creator's words suggest no cutoff ("${out.clue}")` };
+    if (!has && out.hint === 'yes') return { ...out, conflict: `the plan has ${what}, but the creator's words suggest a cutoff ("${out.clue}")` };
+    // the plan and the creator's latest words agree, or the words are silent: the plan is the answer. A structured answer that a later message replaced is no longer in the way
+    return { ...out, cutoff: has ? 'yes' : 'no', turnS: turn > 0 ? +turn : out.turnS, evidence: [`plan: ${what}`, ...(out.clue ? [`the creator: "${out.clue}"`] : [])], from: 'plan', conflict: undefined, superseded: undefined };
   }
   return out;
 }
+/** the question for the designer when the timing is not settled */
+export const timingQuestion = T => T.conflict ? `two sources disagree: ${T.conflict}. Do not pick one silently: say what is assumed and let the creator decide`
+  : T.hint === 'yes' ? `the creator wrote "${T.clue}": when that happens, can a player who has not finished still finish their run?`
+  : T.hint === 'no' ? `the creator wrote "${T.clue}": is it right that nothing on a clock can end a run early?` : 'the creator did not say whether a clock can end a run before the player finishes';

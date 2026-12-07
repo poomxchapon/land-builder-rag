@@ -51,6 +51,10 @@ ChatGPT showed that a timed phrase was read as a cutoff even when it only decide
 - After set D the patterns are trusted even less: when a structured answer and the patterns disagree about its quote, the patterns win only if the whole of the creator's words reads the same way; otherwise the answer is unknown and the designer asks.
 - So the patterns are the fallback. The first source is now a structured answer in the brief (`cutoff`, `cutoff_quote`, `turn_seconds`), filled by the interview model from the creator's words; code checks that the quote is in what the creator typed. In the build step the approved plan (`time_limit_s`, `turn_limit_s`) goes first.
 
+## After round 5: the patterns no longer decide
+
+Following set D and ChatGPT's round 5 review, `timingFacts` returns `unknown` whenever the only evidence is a pattern match, with the match kept as `hint` and the creator's sentence as `clue` for a pointed question. So the scores on this page describe the **hint**, not what is sent to the designer as a fact. A cutoff is a fact only when the structured answer's quote holds up (the creator's words, long enough to show what happens to play, not reading as the opposite, not replaced by a later message) or, in the build step, when the approved plan says so. `round5-cases.mjs` holds the conflict cases; `../power.mjs` is the sample size calculation for the next blind test.
+
 ## Limits
 
 - The sets were written and labelled by Claude models, and the two models that scored 90 / 90 are Claude models: they share the writer's reading of the definitions. No human labelled the sets.
