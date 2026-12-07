@@ -214,7 +214,8 @@
     "สิ่งกีดขวาง",
     "กับดัก"
    ],
-   "priority": 2
+   "priority": 2,
+   "needs_hazards": true
   },
   {
    "id": "cs-dark-theme-daylight",
@@ -270,8 +271,7 @@
    "title": "Tactics guards moving too fast in MR",
    "kind": "pitfall",
    "platform": [
-    "mr",
-    "pc"
+    "mr"
    ],
    "genre": [
     "tactics"
@@ -280,7 +280,8 @@
     "build"
    ],
    "always": true,
-   "priority": 2
+   "priority": 2,
+   "edited": "by hand, 8 Dec 2026 (Claude review round 5, F35): the card is about mixed reality and was sent to PC builds"
   },
   {
    "id": "cs-unsolvable-board",
@@ -2234,7 +2235,8 @@
    "seniors": true,
    "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
    "topic": "older-players",
-   "safety": true
+   "safety": true,
+   "safety_group": "older"
   },
   {
    "id": "sp-players-seniors",
@@ -2253,7 +2255,8 @@
    "seniors": true,
    "topic": "older-players",
    "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
-   "safety": true
+   "safety": true,
+   "safety_group": "older"
   },
   {
    "id": "rv-unsteady-fewer-turns",
@@ -2268,10 +2271,11 @@
     "prototype",
     "build"
    ],
-   "priority": 3,
+   "priority": 4,
    "seniors": true,
    "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
-   "safety": true
+   "safety": true,
+   "safety_group": "older"
   },
   {
    "id": "sp-quest-minimum-age-10",
@@ -2288,7 +2292,8 @@
    "priority": 3,
    "age_under": 10,
    "edited": "by hand, 7 Dec 2026 (Claude review round 3, F23): an age limit of the headset is a fact about the platform; sourced from Meta pages read that day",
-   "safety": true
+   "safety": true,
+   "safety_group": "age"
   },
   {
    "id": "sp-helper-is-a-spotter-outside-the-route",
@@ -2324,7 +2329,8 @@
     "ยืนข้าง"
    ],
    "edited": "by hand, 7 Dec 2026 (Claude review round 3, F17)",
-   "safety": true
+   "safety": true,
+   "safety_group": "helper"
   },
   {
    "id": "pt-flow-mr-first-time",
@@ -2341,7 +2347,8 @@
    "group": "first-time-vr",
    "safety": true,
    "topic": "first-time",
-   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays",
+   "safety_group": "first-time"
   },
   {
    "id": "sp-players-first-time-vr",
@@ -2359,7 +2366,8 @@
    "group": "first-time-vr",
    "safety": true,
    "topic": "first-time",
-   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays",
+   "safety_group": "first-time"
   }
  ],
  "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807). 7 Dec 2026, Claude review round 3: the designer named three more pairs as saying one thing. battle-chapter1 is grouped (no loss on the 36 steps). The label-verbs pair and the checkpoint-count pair were tried and left alone: grouping them cost essential recall in the same run (0.616 to 0.592 and to 0.582), because the grader counts both cards of each pair as essential. Round 4: the designer showed the label-verbs pair was all-or-nothing at the runner prototype (both cut). The pair is grouped again and one of them keeps a slot at the prototype step, where labels are written."

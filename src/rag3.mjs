@@ -32,7 +32,9 @@ export function factState(f, q) {
   if (f.genre?.length && q.option?.genre && !f.genre.includes(q.option.genre)) return no;
   if (!plat && f.platform?.length === 1) ask.push('platform');
   if (f.skip_if_method && customMode(q)) return no;
-  if (f.needs_clock && timingFacts(q).cutoff === 'no') return no;                                // a rule about time limits has nothing to say to a game the creator said has none                                              // the creator kept the wish this card warns against (round 3b)
+  if (f.needs_clock && timingFacts(q).cutoff === 'no') return no;
+  // Round 5 (F33): "No hazards, no clock, nothing to win" fired the rule about where to put hazards. The plan's count decides; without a plan, a pitch that says there are none
+  if (f.needs_hazards && (q.prototype?.plan?.hazards === 0 || /\b(?:no|without(?: any)?|zero)\s+(?:hazards?|obstacles?|traps?|red circles?)\b|ไม่มี(?:อันตราย|สิ่งกีดขวาง|กับดัก)/i.test(`${q.option?.pitch || ''} ${q.brief?.constraints || ''} ${q.brief?.concept || ''}`))) return no;                                // a rule about time limits has nothing to say to a game the creator said has none                                              // the creator kept the wish this card warns against (round 3b)
   // a rule that decides whether a genre fits the floor is needed BEFORE the genre is picked (F24): at the options step it is sent for every genre still possible
   const fitNow = f.fit && f.genre?.length && !q.option?.genre && q.phase === 'options';
   if (f.genre?.length && !q.option?.genre && !fitNow) ask.push('genre');
@@ -81,8 +83,10 @@ export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 
   const seen = new Set(), uniq = [], dup = [];
   for (const x of ap) { const k = x.f.topic; if (k && seen.has(k)) dup.push(x); else { if (k) seen.add(k); uniq.push(x); } }
   // Claude review round 4 (F28): rules routed by who plays (older or unsteady players, a first time in a headset, an age floor, a helper)
-  // have a small budget of their own (three slots), so three cards about one group cannot push out the rules about the route, and are not pushed out by them.
-  const safe = uniq.filter(x => x.f.safety).slice(0, 3), other = uniq.filter(x => !x.f.safety), keepNow = x => x.f.cutoff || (Array.isArray(x.f.keep) ? x.f.keep.includes(q.phase) : x.f.keep);
+  // have a small budget of their own (four slots), so three cards about one group cannot push out the rules about the route, and are not pushed out by them.
+  // Round 5 (F34): the slots are filled one per group first (older or unsteady, first time, helper, age floor), then a second card from any group:
+  // three cards about older players had taken all three slots, so a 72-year-old on her first time in a headset got no first-time card.
+  const S0 = uniq.filter(x => x.f.safety), firsts = S0.filter((x, i) => S0.findIndex(y => (y.f.safety_group || y.f.id) === (x.f.safety_group || x.f.id)) === i), safe = [...firsts, ...S0.filter(x => !firsts.includes(x))].slice(0, 4), other = uniq.filter(x => !x.f.safety), keepNow = x => x.f.cutoff || (Array.isArray(x.f.keep) ? x.f.keep.includes(q.phase) : x.f.keep);
   const top = [...other.slice(0, max), ...safe], rest = [...other.slice(max), ...uniq.filter(x => x.f.safety && !safe.includes(x))], keep = rest.filter(keepNow).slice(0, 2);   // keep: the step's own method card (the options rule), which a crowd of wish warnings must not push out
   return { applies: [...top, ...keep].map(x => ({ card: byId.get(x.f.id), why: x.why })), safety: safe.length, cut: [...rest.filter(x => !keep.includes(x)).map(x => ({ id: x.f.id, priority: x.f.priority })), ...dup.map(x => ({ id: x.f.id, priority: x.f.priority, same_topic: x.f.topic }))],
     unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre'), ...(x.note ? { note: x.note } : {}), ...(x.f.gate ? { gate: x.f.gate } : {}) })) };
@@ -102,11 +106,15 @@ export function retrieve3(ix, qvec, q, opts = {}) {
   // every one of its slots is filled. On PC the room slots count as filled: there is no room to ask about.
   const b0 = q.brief || {}, pc = b0.platform === 'pc', FILLED = { platform: !!b0.platform, feelings: (b0.feelings || []).length > 0, players: !!b0.players, size: pc || (+b0.width_m > 0 && +b0.depth_m > 0), light: pc || !!(b0.time_of_day || b0.environment),
     play_mode: !!b0.play_mode, session: +b0.session_minutes > 0, concept: !!b0.concept, spectators: pc || !!b0.spectators, obstacles: pc || !!b0.obstacles }, answered = c => opts.asks !== false && q.phase === 'interview' && c.asks?.length && c.asks.every(s => FILLED[s]);
+  const FOR_A_LIMIT = /\bslow(?:er)? reactions?\b|\blow vision\b|\bcolou?r[- ]?blind|\bone[- ]handed\b|\blimited mobility\b|\bmotor (?:difficult|impair)|\bcannot (?:stand|walk)\b|\bseated players?\b|\bwheelchair/i,
+    needs = /\bslow (?:hands|reactions?)\b|\blow vision\b|\bcolou?r[- ]?blind|\bwheelchair|\bseated\b|\bdisab|\baccessib|\blimited mobility\b|\bunsteady\b|ช้า|สายตา|วีลแชร์/i.test(`${b0.players || ''} ${b0.constraints || ''} ${b0.concept || ''}`) || (b0.player_groups || []).some(g => g === 'seniors' || g === 'unsteady');
   const ranked = retrieve(ix, qvec, q, 0, true).filter(x => x.score > 0 && !ids.has(x.card.id) && !answered(x.card) && (!opts.accept || opts.accept(x.card))).map(x => {
     const p = x.card.tags?.players || [];
     let s = x.score + (EVIDENCE[opts.prov?.[x.card.id]?.kind] ?? 0);
     if (skilled && p.some(v => ['kids', 'seniors', 'first-time-vr'].includes(v)) && !p.some(v => ['gamers', 'adults'].includes(v))) s -= .06;
     if (skilled && p.includes('gamers')) s += .03;
+    // Round 5 (F36): "for players with slow reactions, hold every guard at 3.5 s" reached rated chess players, labelled sourced
+    if (skilled && !needs && FOR_A_LIMIT.test(`${x.card.title} ${x.card.use_when || ''} ${String(x.card.text).slice(0, 220)}`)) s -= .08;
     // who plays outweighs a place name (F29: a night-market booth for tourists arrived for a 72-year-old on the words "Chiang Mai")
     const AGE = ['kids', 'teens', 'adults', 'seniors'], G = (q.brief?.player_groups || []).filter(g => AGE.includes(g)), pa = p.filter(v => AGE.includes(v)); if (G.length && pa.length) s += pa.some(v => G.includes(v)) ? .03 : -.06;
     return { ...x, score: s };
@@ -117,6 +125,12 @@ export function retrieve3(ix, qvec, q, opts = {}) {
     const v = ix.vecs[x.i]; if ((per[x.card.cat] || 0) >= 3 || vecs.some(u => dot(u, v) > .9)) continue;
     per[x.card.cat] = (per[x.card.cat] || 0) + 1; vecs.push(v); hits.push({ card: x.card, score: x.score, via: 'dense' });
   }
+  // Round 5 (F37): the only timeline for a two-minute MR battle ranked 7th behind cases that matched the theme, and was lost when rules took more room.
+  // At the prototype step the flow template of the chosen genre and platform whose length is nearest to one go is sent as a worked example; it takes no searched card's place.
+  const g = q.option?.genre, plat = PLAT(q.brief?.platform), oneGo = (timingFacts(q).turnS || (q.brief?.session_is === 'event' ? 0 : +q.brief?.session_minutes * 60 || 0)) / 60;
+  if (q.phase === 'prototype' && g && oneGo > 0 && !customMode(q)) { const flows = ix.cards.map(c => ({ c, m: /^pt-flow-[a-z]+-(\d+)min/.exec(c.id) })).filter(x => x.m && (x.c.tags?.genre || []).includes(g) && (!plat || (x.c.tags?.platform || []).includes(plat)));
+    const best = flows.sort((a, b) => Math.abs(+a.m[1] - oneGo) - Math.abs(+b.m[1] - oneGo) || (a.c.tags.platform || []).length - (b.c.tags.platform || []).length)[0];
+    if (best && !hits.some(h => h.card.id === best.c.id)) hits.push({ card: best.c, score: 1, via: `flow template nearest to ${+oneGo.toFixed(1)} min` }); }
   return { hits, unknown: F.unknown, cut: F.cut };
 }
 
