@@ -8,7 +8,7 @@
 import { retrieve, knowledgeBlock } from './rag.mjs';
 import { factMatches } from './rag2.mjs';
 import { floorOf } from './space.mjs';
-import { timingFacts, timingQuestion, creatorTurns } from './timing.mjs';
+import { timingFacts, timingQuestion, quoteOf } from './timing.mjs';
 
 const PLAT = p => p === 'fortal' || p === 'lane' ? 'mr' : p;
 // Claude review round 1 (F4): a platform the engines do not build ("mobile") was taken as a real platform that matched nothing: no rule,
@@ -35,12 +35,14 @@ export function factState(f, q) {
   // A scope gate (a device or a kind of playing together the engines lack) is a fact only when the interview wrote it down with the
   // creator's words (brief.outside). A trigger word alone only raises a question: on 20 unseen pairs the words caught 11 of 20 real
   // cases and fired on 8 of 20 near misses ("find your lost smartphone"), a model with a checked quote got 40 of 40 (Claude review round 1).
-  if (f.gate) { const o = (b.outside || []).find(x => x && x.kind === f.gate && String(x.quote || '').trim()); if (o) return { state: 'applies', why: `the creator asked for it: "${String(o.quote).trim().slice(0, 120)}"` };
+  // Once the creator has decided (Claude review round 2, F9), the gate has done its work: "nearest" = they take the nearest buildable thing,
+  // "method" = they keep the wish and use the design steps as a method (customMode below). Either way the card stops firing.
+  if (f.gate) { const o = (b.outside || []).find(x => x && x.kind === f.gate && String(x.quote || '').trim()); if (o?.decision === 'nearest' || o?.decision === 'method') return no; if (o) return { state: 'applies', why: `the creator asked for it: "${String(o.quote).trim().slice(0, 120)}"` };
     if (f.gate === 'device' && b.platform_asked) return { state: 'applies', why: `the brief's platform is "${b.platform_asked}"` };
     const hit = factMatches({ ...f, platform: [], genre: [], phase: [] }, q, true), w = /^said "([^"]+)"/.exec(hit || '')?.[1]; if (!w) return no;
-    const low = s => String(s).toLowerCase(), s = creatorTurns(q).join(' . ').split(/(?<=[.!?;])\s+|\s+\.\s+/).find(x => low(x).includes(low(w))) || w, said = String(s).trim().replace(/[.;]$/, '').slice(0, 160);
-    return { state: 'unknown', ask: ['wish'], why: '', note: f.gate === 'device' ? `the creator wrote "${said}": is that the device the game should be played on, or is it part of the story, or used by someone watching or afterwards?`
-      : `the creator wrote "${said}": which kind of playing together do they mean: each on their own copy with a leaderboard, taking turns, a friend who watches and calls hints, or tasks and roles that need two players at once (which cannot be built)?` }; }
+    const Q = quoteOf(q, w), said = Q.text, by = Q.by;
+    return { state: 'unknown', ask: ['wish'], why: '', note: f.gate === 'device' ? `${by} "${said}": is that the device the game should be played on, or is it part of the story, or used by someone watching or afterwards?`
+      : `${by} "${said}": which kind of playing together do they mean: each on their own copy with a leaderboard, taking turns, a friend who watches and calls hints, or tasks and roles that need two players at once (which cannot be built)?` }; }
   // the timeout rule: a fact only when the cutoff is confirmed; otherwise an open question that carries the clue or the conflict (review round 5)
   if (f.cutoff) { const T = timingFacts(q), why = `play can end before the finish (${T.from === 'brief' ? 'the creator said "' + T.evidence[0] + '"' : T.evidence.join('; ')})`;
     return T.cutoff === 'yes' ? (ask.length ? { state: 'unknown', ask, why } : { state: 'applies', why }) : T.cutoff === 'no' ? no : { state: 'unknown', ask: [...ask, 'timing'], why: '', note: timingQuestion(T) }; }
@@ -105,15 +107,18 @@ export function retrieve3(ix, qvec, q, opts = {}) {
   return { hits, unknown: F.unknown, cut: F.cut };
 }
 
+/** the creator kept a wish the engines cannot build and uses the design steps as a method: nothing later is checked for buildability */
+export const customMode = q => (q?.brief?.outside || []).some(o => o?.decision === 'method');
 const WORD = { platform: 'the platform', size: 'the real size of the space', light: 'the light and time of day', timing: 'whether play can end before the player finishes', wish: 'what the creator means' };
 /** the prompt block: the cards with what each rests on, then the rules that cannot be settled yet */
-export function knowledgeBlock3(kb, phase, prov = {}) {
+export function knowledgeBlock3(kb, phase, prov = {}, opts = {}) {
   let s = knowledgeBlock(kb.hits, phase);
   const unknown = kb.unknown?.length ? `## Rules that cannot be settled yet\nThe brief does not say enough to know whether these apply. Do not treat them as facts: ${phase === 'interview' ? 'ask for what is missing' : 'say what is assumed, or make the choice safe either way'}.\n${kb.unknown.map(x => `- ${x.card.title} (depends on ${x.ask.map(a => WORD[a]).join(' and ')}${x.note ? ': ' + x.note : ''})${x.gate ? ' If that is what they want: ' + x.card.text : ''}`).join('\n')}` : '';
   if (!s) return unknown;
   // how a card was found (a rule or a search) says nothing about how much it weighs: that comes from what it rests on (review round 2)
-  const tag = h => ({ engine: 'RULE', document: 'sourced', named: 'sourced', session: 'from our design reviews' })[prov[h.card.id]?.kind] || 'advice';
+  const tag = h => ({ engine: opts.custom ? 'engine example' : 'RULE', document: 'sourced', named: 'sourced', session: 'from our design reviews' })[prov[h.card.id]?.kind] || 'advice';
   for (const h of kb.hits) s = s.replace(`\n[${h.card.id}] `, `\n[${h.card.id}] (${tag(h)}) `);
+  if (opts.custom) { s = `This game is outside the engines: the creator kept a wish that cannot be built here and uses the design steps as a method. Nothing below is checked for buildability. Cards marked "engine example" show how the engines do it and are examples, not rules; say for each decision whether a card covered it.\n\n` + s + `\n\nHow to weigh them: "engine example" is how the engines work, not a rule for this game. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief overrules all of them.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`; return unknown ? s + '\n\n' + unknown : s; }
   s += `\n\nHow to weigh them: RULE is how the engines or the space work, follow it. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief and the engine limits overrule all of them; the others help decide what the brief leaves open, and only where they fit these players.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`;
   return unknown ? s + '\n\n' + unknown : s;
 }

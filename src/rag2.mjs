@@ -41,8 +41,12 @@ const briefText = q => { const b = q.brief || {}, o = q.option || {};
 // Review with a second Claude session, round 1 (F2): "key" fired inside "keyboard", and an AI option titled "Two Keys" fired a creator's wish rule.
 // strict (v3): Latin trigger words match as whole words with the usual endings (keys, collecting), Thai by substring (no spaces);
 // the creator's words and the option's own text are read apart, and an option's title, being a name, never triggers anything.
-const said = q => { const b = q.brief || {}; return [b.concept, b.players, b.group_size, b.vr_experience, b.environment, b.obstacles, b.time_of_day, b.constraints, b.spectators, q.note, q.comments,
-  ...(q.history || []).filter(t => t.who !== 'ai').map(t => t.text)].filter(Boolean).join(' \n ').toLowerCase(); };
+// Claude review round 2 (F8): a creator who picks an option nearly always names it ("Go with Two Keys"), which brought the AI's title back in
+// as the creator's words. The titles of the offered options are taken out of the text before any trigger word is matched.
+const said = q => { const b = q.brief || {}; let t = [b.concept, b.players, b.group_size, b.vr_experience, b.environment, b.obstacles, b.time_of_day, b.constraints, b.spectators, q.note, q.comments,
+  ...(q.history || []).filter(t => t.who !== 'ai').map(t => t.text)].filter(Boolean).join(' \n ').toLowerCase();
+  for (const name of [q.option?.title, ...(q.options || []).map(o => o?.title)].filter(x => x && String(x).trim().length > 2)) t = t.split(String(name).toLowerCase()).join(' ');
+  return t; };
 const optionSays = q => [q.option?.pitch, q.option?.theme].filter(Boolean).join(' \n ').toLowerCase();
 const WRE = new Map(), wordRe = x => { let r = WRE.get(x); if (!r) { const e = x.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), last = e.slice(-1);
   const stem = /e$/.test(e) ? `${e.slice(0, -1)}(?:e|es|ed|ing|er|ers)` : `${e}(?:${last})?(?:s|es|ed|ing|er|ers|ion|ions)?`; WRE.set(x, r = new RegExp(`(?:^|[^a-z0-9])${stem}(?![a-z0-9])`)); } return r; };

@@ -1,7 +1,7 @@
 {
  "built": "2026-11-13T11:01:28.306Z",
  "method": "engine fact cards (pitfall, default, genre-rule, question); tags give platform/genre/phase; Kimi wrote the triggers, code-checked",
- "n": 95,
+ "n": 96,
  "facts": [
   {
    "id": "cs-shooting-wish",
@@ -2027,11 +2027,18 @@
    ],
    "words": [
     "realistic",
-    "real",
     "lifelike",
-    "สมจริง"
+    "สมจริง",
+    "photoreal",
+    "photorealistic",
+    "looks real",
+    "look real",
+    "feel real",
+    "feels real",
+    "true to life"
    ],
-   "priority": 2
+   "priority": 2,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 2, F7): the bare word \"real\" fired on \"in real time\"; removed"
   },
   {
    "id": "rv-race-not-finished",
@@ -2144,6 +2151,23 @@
    ],
    "edited": "by hand, 7 Dec 2026 (Claude review round 1, F4): a platform the engines do not build got no rule and no question",
    "gate": "device"
+  },
+  {
+   "id": "rv-options-list-more-than-you-keep",
+   "title": "List five or six game shapes, then keep the three that differ most",
+   "kind": "heuristic",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "phase": [
+    "options"
+   ],
+   "always": true,
+   "priority": 2,
+   "topic": "options-differ",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 2): always on at the options step"
   }
  ],
  "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807)."

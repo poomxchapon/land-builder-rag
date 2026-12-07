@@ -1,6 +1,6 @@
 // Offline test of rule routing (review loop with a second Claude session). No keys, no network.  node eval/rules-test.mjs
 import fs from 'node:fs'; import assert from 'node:assert/strict';
-import { routeFacts3, isSkilled, knownPlatform } from '../src/rag3.mjs'; import { factMatches, wordHit } from '../src/rag2.mjs'; import { loadIndex, retrieve } from '../src/rag.mjs';
+import { routeFacts3, isSkilled, knownPlatform, customMode, knowledgeBlock3 } from '../src/rag3.mjs'; import { factMatches, wordHit } from '../src/rag2.mjs'; import { loadIndex, retrieve } from '../src/rag.mjs';
 const J = f => JSON.parse(fs.readFileSync(new URL(f, import.meta.url))), facts = J('../data/facts.json').facts, by = new Map(facts.map(f => [f.id, f])), ix = loadIndex(J('../data/index.json'));
 const R = q => routeFacts3(facts, by, q), ids = r => r.applies.map(x => x.card.id), why = (r, id) => r.applies.find(x => x.card.id === id)?.why, zero = new Float32Array(ix.vecs[0].length);
 let n = 0; const t = (name, fn) => { fn(); n++; console.log('ok', name); };
@@ -28,4 +28,21 @@ t('F5 a card that only holds on the Fortal field never reaches a PC or home MR b
   for (const id of ['th-make-cooperation-a-visible-two-step', 'th-short-cross-role-power-windows']) { assert.ok(!elig({ platform: 'pc' }).has(id), id); assert.ok(!elig({ platform: 'mr' }).has(id), id); assert.ok(!elig({}).has(id), id); assert.ok(elig({ platform: 'fortal' }).has(id), id); } });
 t('F6 "gamers" reads as skilled; new or casual players do not; the structured answer goes first', () => { for (const p of ['two adult gamers', 'gamers who play every day', 'adults who play a lot of games', 'experienced gamers']) assert.equal(isSkilled({ players: p }), true, p);
   for (const p of ['new gamers', 'not experienced', 'casual players', 'two friends']) assert.equal(isSkilled({ players: p }), false, p); assert.equal(isSkilled({ players: 'two friends', skill: 'experienced' }), true); assert.equal(isSkilled({ players: 'gamers', skill: 'beginner' }), false); });
+
+// ---- round 2
+const g1 = { platform: 'pc', concept: 'an online co-op game two friends play together on PC and mobile phone, working toward one goal', players: 'two adult friends who play games' }, hist = [{ who: 'creator', text: 'I want to design a game that can play in PC and Mobile with my friend.' }, { who: 'creator', text: 'Online co-op: we are in different places and work together toward one goal in real time.' }];
+t('answer 1d: a question quotes the creator\'s own message, not the brief the interviewer wrote', () => { const r = R({ phase: 'interview', brief: g1, history: hist }); for (const u of r.unknown.filter(x => x.gate)) { const m = /the creator wrote "([^"]+)"/.exec(u.note); assert.ok(m, u.note); assert.ok(hist.some(h => h.text.includes(m[1])), m[1]); }
+  assert.match(asked(R({ phase: 'interview', brief: g1 }), 'rv-wish-play-together').note, /^the brief says "/); });
+t('F7 "in real time" is not a wish for a realistic look; "look realistic" is', () => { assert.ok(!ids(R({ phase: 'interview', brief: g1, history: hist })).includes('un-word-realistic')); assert.ok(ids(R({ phase: 'interview', brief: { platform: 'pc', concept: 'I want it to look realistic' } })).includes('un-word-realistic')); });
+const two = (text) => ({ phase: 'prototype', brief: { platform: 'pc', concept: 'two thieves cross guarded rooms' }, option: { genre: 'tactics', title: 'Two Keys', pitch: 'both pick a move in secret each beat' }, history: [{ who: 'creator', text }] });
+t('F8 naming the chosen option is not a wish: "Go with Two Keys." fires nothing, "... and I want them to collect keys" does', () => { assert.ok(!ids(R(two('Go with Two Keys.'))).includes('cs-inventory-wish')); assert.ok(ids(R(two('Go with Two Keys, and I want them to collect keys'))).includes('cs-inventory-wish')); });
+const out = d => [{ kind: 'social', quote: 'work together toward one goal in real time', decision: d }, { kind: 'device', quote: 'play in PC and Mobile', decision: d }];
+t('F9 once the creator has decided, the gate stops; "method" makes the block say the game is outside the engines and drops RULE', () => { for (const d of ['nearest', 'method']) { const r = R({ phase: 'interview', brief: { ...g1, outside: out(d) }, history: hist }); assert.ok(!ids(r).some(i => i.startsWith('rv-wish') || i.startsWith('rv-platform')) && !r.unknown.some(u => u.gate), d); }
+  assert.ok(customMode({ brief: { outside: out('method') } })); assert.ok(!customMode({ brief: { outside: out('nearest') } })); assert.ok(!customMode({ brief: { outside: out(undefined) } }));
+  const hits = [{ card: { id: 'cs-inventory-wish', title: 't', text: 'x' }, via: 'rule: x' }], prov = { 'cs-inventory-wish': { kind: 'engine' } }, c = knowledgeBlock3({ hits, unknown: [] }, 'prototype', prov, { custom: true }), e = knowledgeBlock3({ hits, unknown: [] }, 'prototype', prov);
+  assert.match(c, /outside the engines/); assert.doesNotMatch(c, /\(RULE\)/); assert.match(c, /\(engine example\)/); assert.match(e, /\(RULE\)/); });
+t('F10 no card that a PC or home MR brief can receive tells the creator to choose the Fortal field', () => { const pc = retrieve(ix, zero, { phase: 'options', brief: { platform: 'pc' } }, 0, true).filter(x => x.score >= 0).map(x => x.card), mr = retrieve(ix, zero, { phase: 'options', brief: { platform: 'mr' } }, 0, true).filter(x => x.score >= 0).map(x => x.card);
+  for (const c of [...pc, ...mr]) assert.doesNotMatch([c.text, ...(c.do || [])].join(' '), /choose (?:the )?Fortal field/i, c.id);
+  for (const id of ['gn-field-win-needs-team', 'pu-watchers-into-field-seats', 'pt-fortal-roles-by-shape-and-colour']) assert.ok(!pc.some(c => c.id === id) && !mr.some(c => c.id === id), id); });
+t('answer 2: the options step gets the "list more shapes than you keep" rule', () => assert.ok(ids(R({ phase: 'options', brief: { platform: 'pc', concept: 'a calm puzzle' } })).includes('rv-options-list-more-than-you-keep')));
 console.log(n, 'passed');

@@ -3,8 +3,10 @@
 // roles, shared tasks or team play is true on the Fortal field and false on PC and in home mixed reality, where one player is at the controls.
 //   node knowledge/ingest/scope-check.mjs            -> knowledge/scope-check.json  (two separate calls must agree before a card is called field-only)
 import fs from 'node:fs'; import { ask, pool } from './provenance.mjs';
-const R = new URL('../', import.meta.url), cards = JSON.parse(fs.readFileSync(new URL('index.json', R), 'utf8')).cards, OUT = new URL('scope-check.json', R);
-const cand = cards.filter(c => !(c.tags?.platform || []).length || /^Fortal Interactive 2026/.test(c.source || '') || (c.tags.platform || []).includes('fortal'));
+const R = new URL('../', import.meta.url), cards = JSON.parse(fs.readFileSync(new URL('index.json', R), 'utf8')).cards, OUT = new URL(process.argv.includes('--field') ? 'scope-check-field.json' : 'scope-check.json', R);
+// --field: the second pass (Claude review round 2, F10): every card that names the Fortal field while tagged for PC or home mixed reality, whatever its source
+const second = process.argv.includes('--field'), names = c => /fortal field|field game|the field/i.test([c.title, c.text, c.use_when, ...(c.do || []), ...(c.avoid || [])].join(' '));
+const cand = second ? cards.filter(c => names(c) && !(c.tags?.platform || []).includes('fortal')) : cards.filter(c => !(c.tags?.platform || []).length || /^Fortal Interactive 2026/.test(c.source || '') || (c.tags.platform || []).includes('fortal'));
 const prompt = part => `An AI game-design assistant builds for three places:
 - PC: one player at the keyboard. Genres: a checkpoint course with hazards (runner), a sword battle in chapters with one boss (battle), a chess-piece puzzle with moving guards (tactics).
 - Home mixed reality (Quest): the same genres walked on a real floor. Several people can play their own copy with a leaderboard, walk one shared floor and see each other, or take turns. There are NO tasks that need two players, NO roles per player, NO team scores, NO passing of items, NO player against player.

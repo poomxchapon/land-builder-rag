@@ -100,6 +100,11 @@ const REVISE = /\b(?:changed my mind|change of plan|on second thoughts?|actually
 /** the creator's words as turns in order: the brief first, then a note, then what they typed in the chat */
 export const creatorTurns = q => { const b = q?.brief || {}; return [[b.concept, b.constraints, b.players, b.group_size].filter(Boolean).join(' . '), q?.note, ...(q?.history || []).filter(x => x.who !== 'ai').map(x => x.text)].filter(Boolean).map(String); };
 const flat = s => String(s).toLowerCase().replace(/\s+/g, ' ').trim();
+// The sentence to quote back for a matched word. Claude review round 2: brief.concept is written by the interviewer, so quoting it as
+// "the creator wrote" misquotes the creator. The creator's own messages (and note) are searched first; the brief is the fallback and is named as such.
+export function quoteOf(q, needle) { const b = q?.brief || {}, cut = s => String(s).split(/(?<=[.!?;])\s+|\s+\.\s+/), has = s => flat(s).includes(flat(needle)), tidy = s => String(s).trim().replace(/[.;]$/, '').slice(0, 160);
+  const mine = [q?.note, ...(q?.history || []).filter(x => x.who !== 'ai').map(x => x.text)].filter(Boolean).flatMap(cut).find(has); if (mine) return { text: tidy(mine), by: 'the creator wrote' };
+  const brief = [b.concept, b.constraints, b.players, b.group_size].filter(Boolean).flatMap(cut).find(has); return { text: tidy(brief || needle), by: 'the brief says' }; }
 /** what the patterns make of the creator's words, turn by turn: a later turn that reads differently, or a revision marker, replaces what came before */
 function wordsReading(q) {
   const turns = creatorTurns(q), all = timingOf(turns.join(' . ')); let cur = null;
@@ -118,8 +123,8 @@ function wordsReading(q) {
 export function timingFacts(q = {}) {
   const b = q.brief || {}, w = wordsReading(q), p = q.prototype?.plan, turn = p && (p.turn_limit_s ?? p.turn_seconds), turns = creatorTurns(q);
   // the clue is the creator's whole sentence around the matched words, so the question can be answered without guessing the context
-  const ev = w.evidence?.[0], sentence = ev && turns.join(' . ').split(/(?<=[.!?;])\s+|\s+\.\s+/).find(s => flat(s).includes(flat(ev)));
-  const out = { cutoff: 'unknown', hint: w.cutoff, clue: ev ? String(sentence || ev).trim().replace(/[.;]$/, '').slice(0, 160) : null, evidence: [], turnS: w.turnS, exact: w.exact, matchS: +b.session_minutes > 0 ? Math.round(+b.session_minutes * 60) : null, from: 'patterns' };
+  const ev = w.evidence?.[0], qt = ev ? quoteOf(q, ev) : null;
+  const out = { cutoff: 'unknown', hint: w.cutoff, clue: qt ? qt.text : null, clue_by: qt ? qt.by : null, evidence: [], turnS: w.turnS, exact: w.exact, matchS: +b.session_minutes > 0 ? Math.round(+b.session_minutes * 60) : null, from: 'patterns' };
   if (w.conflict) out.conflict = w.conflict;
   // 1. the structured answer, when its quote holds up
   const set = b.cutoff === 'yes' || b.cutoff === 'no', opp = b.cutoff === 'yes' ? 'no' : 'yes', quote = String(b.cutoff_quote || '');
@@ -150,5 +155,5 @@ export function timingFacts(q = {}) {
 }
 /** the question for the designer when the timing is not settled */
 export const timingQuestion = T => T.conflict ? `two sources disagree: ${T.conflict}. Do not pick one silently: say what is assumed and let the creator decide`
-  : T.hint === 'yes' ? `the creator wrote "${T.clue}": when that happens, can a player who has not finished still finish their run?`
-  : T.hint === 'no' ? `the creator wrote "${T.clue}": is it right that nothing on a clock can end a run early?` : 'the creator did not say whether a clock can end a run before the player finishes';
+  : T.hint === 'yes' ? `${T.clue_by || 'the creator wrote'} "${T.clue}": when that happens, can a player who has not finished still finish their run?`
+  : T.hint === 'no' ? `${T.clue_by || 'the creator wrote'} "${T.clue}": is it right that nothing on a clock can end a run early?` : 'the creator did not say whether a clock can end a run before the player finishes';

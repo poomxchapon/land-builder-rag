@@ -321,7 +321,7 @@
   "cat": "prototype",
   "kind": "heuristic",
   "title": "Give each requested feeling a moment, and the main one the climax",
-  "text": "A design can be safe and specific and still miss the feeling the creator asked for: a discovery game whose climax is a dodge, a together game where nobody needs anybody. For every feeling in the brief name the moment that delivers it and what the player does there. The climax delivers the first feeling on the list. A feeling without a moment is a reason to change the storyboard, not to drop the feeling.",
+  "text": "A design can be safe and specific and still miss the feeling the creator asked for: a discovery game whose climax is a dodge, a together game where friends on the shared floor never watch, call hints, or chase each other's times. For every feeling in the brief name the moment that delivers it and what the player does there. The climax delivers the first feeling on the list. A feeling without a moment is a reason to change the storyboard, not to drop the feeling.",
   "use_when": "Writing the storyboard and choosing the climax.",
   "do": [
    "One named beat per requested feeling",
@@ -356,7 +356,7 @@
   "cat": "uncertainty",
   "kind": "question",
   "title": "Playing with friends: say what \"together\" can mean here, and ask which one",
-  "text": "When a creator asks for co-op, multiplayer, online play or a game \"with my friend\", settle it in the first or second question, because on PC and in home mixed reality only some kinds of playing together exist. Race: every player plays their own copy of the same course and a live leaderboard ranks them, so friends who are not in the same room share the leaderboard and nothing else. Shared floor (mixed reality only): players walk the same story on one real floor and see each other. Turns: friends take turns on the same course or boards and compare results. Watch and call: a friend who watches the screen or the room sees things the player does not and calls hints, which is the one real way for two people to depend on each other here. There are no tasks that need two players, no roles per player, no team score, no passing of items, no player against player and no voice chat. Name the kinds that exist, ask which one the creator means, and say plainly what will not be built.",
+  "text": "When a creator asks for co-op, multiplayer, online play or a game \"with my friend\", settle it in the first or second question, because on PC and in home mixed reality only some kinds of playing together exist. Race: every player plays their own copy of the same course. Friends in different places join one room with a link, and a live board shows each player's rank, score, checkpoints passed and time while they play; they do not see each other in the game. Shared floor (mixed reality only): players walk the same story on one real floor and see each other. Turns: friends take turns on the same course or boards and compare results. Watch and call: a friend who watches the screen or the room sees things the player does not and calls hints, which is the one real way for two people to depend on each other here. For friends who are not in one room this needs a screen share and a call outside the game: the game has neither. There are no tasks that need two players, no roles per player, no team score, no passing of items, no player against player and no voice chat. Name the kinds that exist, ask which one the creator means, and say plainly what will not be built.",
   "use_when": "The creator asks for co-op, multiplayer, online play, a versus game or a game to play with friends.",
   "do": [
    "Ask which kind of playing together the creator means before any other design question",
@@ -415,5 +415,36 @@
    "players": []
   },
   "source": "Review loop with a second Claude session, 7 Dec 2026 (round 1), from the engine's play modes and platforms"
+ },
+ {
+  "id": "rv-options-list-more-than-you-keep",
+  "cat": "uncertainty",
+  "kind": "heuristic",
+  "title": "List five or six game shapes, then keep the three that differ most",
+  "text": "Three slots handed out one per genre get filled and the search stops there. Before writing the options, list five or six candidate shapes for this brief, then keep the three that differ most. Inside the engines a shape is a genre with a goal structure (battle: clear, collect, survive, defend or capture; runner: the route shape and whether a clock can end the run; tactics: the order of pieces and what each board adds), a way of playing with others (alone, a race with the live board, turns, a friend who watches and calls hints) and a kind of time (a cutoff, a stopwatch, or none). Any two options kept must differ on at least two of these. Each option names the unclear word in the brief that it settles, and says how. One option breaks the most obvious assumption in the brief.",
+  "use_when": "Writing the three options, before choosing genres.",
+  "do": [
+   "List more shapes than you keep",
+   "Make any two options differ on at least two of genre, goal structure, way of playing with others, and time",
+   "Say which unclear word of the brief each option settles",
+   "Let one option break the most obvious assumption"
+  ],
+  "avoid": [
+   "Filling one slot per genre and stopping",
+   "Offering a genre the brief rules out just to have three"
+  ],
+  "tags": {
+   "phase": [
+    "options"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [],
+   "players": []
+  },
+  "source": "Review loop with a second Claude session, 7 Dec 2026 (round 2): the rule the designer said it would have wanted at the options step"
  }
 ]
