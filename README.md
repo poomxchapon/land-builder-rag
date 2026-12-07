@@ -6,9 +6,9 @@ A design-knowledge base and retrieval code for an AI game-design assistant. The 
 
 | | |
 |---|---|
-| `data/cards/*.json` | **1,104 knowledge cards** (v3) in 9 categories (genre, space, theory, uncertainty, prototype, purpose, story, culture, cases) |
+| `data/cards/*.json` | **1,106 knowledge cards** (v3) in 9 categories (genre, space, theory, uncertainty, prototype, purpose, story, culture, cases) |
 | `data/index.json` | all cards + their embeddings (embeddinggemma-300m, 768-d, int8, base64): what dense retrieval searches |
-| `data/facts.json` | **93 fact rules**: engine limits, defaults and genre rules, with structured triggers; overlapping rules share a `topic` |
+| `data/facts.json` | **95 fact rules**: engine limits, defaults and genre rules, with structured triggers; overlapping rules share a `topic` |
 | `data/references.json` | **the published works** the cards cite or that support them (44, each DOI checked on Crossref, ISBN on Open Library, URL live) |
 | `data/card-sources.json` + `pipeline/sources.mjs` | **where each card comes from**: provenance (literature, platform guideline, studio document, engine, design sessions, design practice), the works it cites, and for design-practice cards any supporting reading an AI agent matched and a second blind check confirmed |
 | `data/graph.json` | card-to-card links (similar, shared tags) |
@@ -22,6 +22,7 @@ A design-knowledge base and retrieval code for an AI game-design assistant. The 
 | `results/RAG-V2-RESULT.md` | the full write-up |
 | **`results/rag3/blind-test/RESULT.md`** | **three-way blind test (7 Dec 2026)**: 20 new briefs designed with no cards, the old cards and v3, scored blind by Claude and ChatGPT: overall 6.38 / 6.70 / 7.13, not significant (p = 0.06 for v3 against no cards); the 60 designs and 40 reviews are in the folder |
 | `src/timing.mjs`, `eval/timing/`, `eval/timing-test.mjs`, `eval/timing-bench.mjs` | **timing facts**: match length, turn length and whether the clock can end play, with four labelled sets of briefs (312) written without seeing the code, and an offline test (38 checks); word patterns give only a hint, a cutoff is a fact when the creator's quoted answer or the approved plan confirms it, from the review loop with ChatGPT (`results/rag3/REVIEW-LOG.md`) |
+| **`results/rag3/claude-loop/LOOP-LOG.md`** | **review loop with a second Claude session** (from 7 Dec 2026): it designs games with the base and reports faults, each reproduced before it is fixed; the whole conversation is in `CHAT.md`. `eval/rules-test.mjs`, `eval/scope/` |
 | **`results/RAG-V3.md`** | **v3 (2 to 7 Dec 2026)**: 66 cards corrected against the engine, 69 new cards from pages that were read, provenance for every card, rules with yes / no / unknown, the engine's limits (`data/ENGINE-LIMITS.md`, `src/limits.mjs`), `src/rag3.mjs` |
 | `results/ab/ab-rag-on-off.json` | **end-to-end A/B**: 10 briefs designed with and without the knowledge base (options, prototype decisions and their sources, retrieved cards, build goal), scored blind by 4 AI judges: preferred with 17/20, overall 7.35 vs 6.30, AI-guessed decisions 14% vs 26% |
 
@@ -31,7 +32,8 @@ No dependencies. Node 18+.
 
 ```bash
 git clone https://github.com/poomxchapon/land-builder-rag && cd land-builder-rag
-node examples/search.mjs          # fact rules + BM25 for an example design step, no keys needed
+node examples/v3.mjs              # what RAG v3 sends for a design step: rules, open questions, the brief's facts (no keys needed)
+node examples/search.mjs          # v2: fact rules + BM25 for an example design step, no keys needed
 node eval/score.mjs               # recompute the results table from the published labels
 node eval/score.mjs --claude      # the same, with the second labeller
 ```

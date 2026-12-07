@@ -17,7 +17,7 @@ File: one JSON array per category, `knowledge/cards/<category>.json`.
   "avoid": ["short concrete mistakes"],
   "tags": {
     "phase": ["interview", "options", "prototype", "build"],   // where it helps (1-4)
-    "platform": ["mr", "pc"],                                  // or both
+    "platform": ["mr", "pc"],                                  // or both; ["fortal"] = holds only on the Fortal team field (roles, team play), never sent to a PC or home MR brief
     "genre": ["battle", "tactics", "runner"],                  // or [] = any genre
     "feelings": ["sensation","fantasy","narrative","challenge","fellowship","discovery","expression","submission"], // MDA, may be []
     "players": ["kids","teens","adults","families","seniors","first-time-vr","gamers","groups","solo"]           // may be []

@@ -8,12 +8,17 @@
 import { retrieve, knowledgeBlock } from './rag.mjs';
 import { factMatches } from './rag2.mjs';
 import { floorOf } from './space.mjs';
-import { timingFacts, timingQuestion } from './timing.mjs';
+import { timingFacts, timingQuestion, creatorTurns } from './timing.mjs';
 
 const PLAT = p => p === 'fortal' || p === 'lane' ? 'mr' : p;
+// Claude review round 1 (F4): a platform the engines do not build ("mobile") was taken as a real platform that matched nothing: no rule,
+// no question, and almost no card. It is now an unknown platform, and what was asked for is kept in the note so a rule can answer it.
+const KNOWN_PLAT = ['mr', 'pc', 'fortal', 'lane'];
+export const knownPlatform = q => { const p = q?.brief?.platform; return !p || KNOWN_PLAT.includes(p) ? q : { ...q, brief: { ...q.brief, platform: undefined, platform_asked: p }, note: [q.note, `platform asked for: ${p}`].filter(Boolean).join(' . ') }; };
 /** the players are experienced at games, or the creator wants real difficulty (not the same as "has worn a headset") */
-export const isSkilled = (b = {}) => { const t = [b.players, b.constraints, b.concept].filter(Boolean).join(' . ');
-  return /\b(experienced|expert|skilled|veteran|advanced|competitive|regular players?|club (?:chess )?players?|hard but fair|real difficulty|hardcore|speedrun)/i.test(t) && !/\b(not|in|never|less) ?-?(?:very )?experienced|inexperienced|\b(?:un|low[- ])skilled|beginners?\b/i.test(t); };
+// Claude review round 1 (F6): "gamers" alone, the commonest way to say it, was not read. The interview can also state it (brief.skill); the words are the fallback.
+export const isSkilled = (b = {}) => { if (b.skill === 'experienced') return true; if (b.skill === 'beginner') return false; const t = [b.players, b.constraints, b.concept].filter(Boolean).join(' . ');
+  return /\b(experienced|expert|skilled|veteran|advanced|competitive|regular players?|club (?:chess )?players?|hard but fair|real difficulty|hardcore|speedrun|gamers?\b|play(?:s|ing)? (?:a lot|every ?day|daily|all the time|often))|เกมเมอร์|เล่นเกมเก่ง|เล่นเกมบ่อย|เล่นเกมทุกวัน/i.test(t) && !/\b(not|in|never|less) ?-?(?:very )?experienced|inexperienced|\b(?:un|low[- ])skilled|beginners?\b|\bnew (?:to (?:games|gaming)|gamers?)\b|\bnon-?gamers?\b|\bcasual\b|\bfirst[- ]time gamers?\b|มือใหม่|ไม่เคยเล่นเกม/i.test(t); };
 
 // Timing (review rounds 2 and 3): match length, turn length and cutoff are different things, see timing.mjs.
 /** 'yes' | 'no' | 'unknown': can play end before the player finishes? */
@@ -27,6 +32,15 @@ export function factState(f, q) {
   if (f.genre?.length && q.option?.genre && !f.genre.includes(q.option.genre)) return no;
   if (!plat && f.platform?.length === 1) ask.push('platform');
   if (f.genre?.length && !q.option?.genre) ask.push('genre');
+  // A scope gate (a device or a kind of playing together the engines lack) is a fact only when the interview wrote it down with the
+  // creator's words (brief.outside). A trigger word alone only raises a question: on 20 unseen pairs the words caught 11 of 20 real
+  // cases and fired on 8 of 20 near misses ("find your lost smartphone"), a model with a checked quote got 40 of 40 (Claude review round 1).
+  if (f.gate) { const o = (b.outside || []).find(x => x && x.kind === f.gate && String(x.quote || '').trim()); if (o) return { state: 'applies', why: `the creator asked for it: "${String(o.quote).trim().slice(0, 120)}"` };
+    if (f.gate === 'device' && b.platform_asked) return { state: 'applies', why: `the brief's platform is "${b.platform_asked}"` };
+    const hit = factMatches({ ...f, platform: [], genre: [], phase: [] }, q, true), w = /^said "([^"]+)"/.exec(hit || '')?.[1]; if (!w) return no;
+    const low = s => String(s).toLowerCase(), s = creatorTurns(q).join(' . ').split(/(?<=[.!?;])\s+|\s+\.\s+/).find(x => low(x).includes(low(w))) || w, said = String(s).trim().replace(/[.;]$/, '').slice(0, 160);
+    return { state: 'unknown', ask: ['wish'], why: '', note: f.gate === 'device' ? `the creator wrote "${said}": is that the device the game should be played on, or is it part of the story, or used by someone watching or afterwards?`
+      : `the creator wrote "${said}": which kind of playing together do they mean: each on their own copy with a leaderboard, taking turns, a friend who watches and calls hints, or tasks and roles that need two players at once (which cannot be built)?` }; }
   // the timeout rule: a fact only when the cutoff is confirmed; otherwise an open question that carries the clue or the conflict (review round 5)
   if (f.cutoff) { const T = timingFacts(q), why = `play can end before the finish (${T.from === 'brief' ? 'the creator said "' + T.evidence[0] + '"' : T.evidence.join('; ')})`;
     return T.cutoff === 'yes' ? (ask.length ? { state: 'unknown', ask, why } : { state: 'applies', why }) : T.cutoff === 'no' ? no : { state: 'unknown', ask: [...ask, 'timing'], why: '', note: timingQuestion(T) }; }
@@ -36,7 +50,7 @@ export function factState(f, q) {
   const known = { ...f, platform: [], genre: [], phase: [] };
   if (!floor) { delete known.side_max_m; delete known.side_min_m; }
   if (lit && !darkKnown) delete known.dark;
-  const why = factMatches(known, floor ? { ...q, brief: { ...b, width_m: floor.w, depth_m: floor.d } } : { ...q, brief: { ...b, width_m: undefined, depth_m: undefined } });
+  const why = factMatches(known, floor ? { ...q, brief: { ...b, width_m: floor.w, depth_m: floor.d } } : { ...q, brief: { ...b, width_m: undefined, depth_m: undefined } }, true);
   const others = f.always || f.words?.length || f.kids || f.missing || f.outdoor || (lit && darkKnown) || (sized && floor);
   const missing = [...(sized && real && !floor ? ['size'] : []), ...(lit && !darkKnown ? ['light'] : [])];
   let state;
@@ -47,13 +61,14 @@ export function factState(f, q) {
   return all.length ? { state: 'unknown', ask: all, why: why || '' } : { state: 'applies', why };
 }
 export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 4) {
+  q = knownPlatform(q);
   const all = facts.filter(f => byId.has(f.id)).map(f => ({ f, ...factState(f, q) })), n_ = x => String(x.why || '').split(',').length;
   // a rule the brief itself triggered (its words, size, children) goes before one that is always on, at the same priority
   const spec = x => x.why && x.why !== 'always' ? 1 : 0, rank = (a, b) => (b.f.priority || 1) - (a.f.priority || 1) || spec(b) - spec(a) || n_(b) - n_(a);
   // a genre that is not chosen yet is the normal state of the first steps, not a missing fact
   const early = x => x.state === 'unknown' && x.ask.length === 1 && x.ask[0] === 'genre';
   const ap = all.filter(x => x.state === 'applies' || early(x) && (q.phase === 'review' && x.why || q.phase === 'options' && /said "/.test(x.why) && x.f.priority >= 3)).sort(rank);
-  const open = all.filter(x => x.state === 'unknown' && !early(x) && ((x.f.priority || 1) >= 3 || x.f.cutoff)).sort(rank);
+  const gates = all.filter(x => x.state === 'unknown' && x.f.gate), open = [...gates, ...all.filter(x => x.state === 'unknown' && !x.f.gate && !early(x) && ((x.f.priority || 1) >= 3 || x.f.cutoff)).sort(rank)];   // a scope question goes first: it decides what the rest is about
   // Review round 3: several warnings about the same wish ("talk to an NPC" has two) must not use up every slot. One rule per topic
   // is sent; the next of that topic waits in "cut". A rule that rests on a measured fact of this brief (a cutoff) is never
   // crowded out: when it does not fit, it gets one extra slot beside the warnings (the search then sends one card fewer).
@@ -61,7 +76,7 @@ export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 
   for (const x of ap) { const k = x.f.topic; if (k && seen.has(k)) dup.push(x); else { if (k) seen.add(k); uniq.push(x); } }
   const top = uniq.slice(0, max), rest = uniq.slice(max), keep = rest.filter(x => x.f.cutoff).slice(0, 1);
   return { applies: [...top, ...keep].map(x => ({ card: byId.get(x.f.id), why: x.why })), cut: [...rest.filter(x => !keep.includes(x)).map(x => ({ id: x.f.id, priority: x.f.priority })), ...dup.map(x => ({ id: x.f.id, priority: x.f.priority, same_topic: x.f.topic }))],
-    unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre'), ...(x.note ? { note: x.note } : {}) })) };
+    unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre'), ...(x.note ? { note: x.note } : {}), ...(x.f.gate ? { gate: x.f.gate } : {}) })) };
 }
 
 // what a card rests on: engine (our code), document (a passage we hold), named (a work named, no passage), session (our own AI design sessions), advice (no source)
@@ -72,6 +87,7 @@ const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] 
 /** opts: { facts: { list, byId, ids }, prov: { cardId: { kind } }, k, max, accept(card) }
  * @returns { hits: [{ card, score, via }], unknown, cut } */
 export function retrieve3(ix, qvec, q, opts = {}) {
+  q = knownPlatform(q);
   const k = opts.k || K[q.phase] || 6, { list, byId, ids } = opts.facts, F = routeFacts3(list, byId, q, opts.max), skilled = isSkilled(q.brief);
   const ranked = retrieve(ix, qvec, q, 0, true).filter(x => x.score > 0 && !ids.has(x.card.id) && (!opts.accept || opts.accept(x.card))).map(x => {
     const p = x.card.tags?.players || [];
@@ -89,11 +105,11 @@ export function retrieve3(ix, qvec, q, opts = {}) {
   return { hits, unknown: F.unknown, cut: F.cut };
 }
 
-const WORD = { platform: 'the platform', size: 'the real size of the space', light: 'the light and time of day', timing: 'whether play can end before the player finishes' };
+const WORD = { platform: 'the platform', size: 'the real size of the space', light: 'the light and time of day', timing: 'whether play can end before the player finishes', wish: 'what the creator means' };
 /** the prompt block: the cards with what each rests on, then the rules that cannot be settled yet */
 export function knowledgeBlock3(kb, phase, prov = {}) {
   let s = knowledgeBlock(kb.hits, phase);
-  const unknown = kb.unknown?.length ? `## Rules that cannot be settled yet\nThe brief does not say enough to know whether these apply. Do not treat them as facts: ${phase === 'interview' ? 'ask for what is missing' : 'say what is assumed, or make the choice safe either way'}.\n${kb.unknown.map(x => `- ${x.card.title} (depends on ${x.ask.map(a => WORD[a]).join(' and ')}${x.note ? ': ' + x.note : ''})`).join('\n')}` : '';
+  const unknown = kb.unknown?.length ? `## Rules that cannot be settled yet\nThe brief does not say enough to know whether these apply. Do not treat them as facts: ${phase === 'interview' ? 'ask for what is missing' : 'say what is assumed, or make the choice safe either way'}.\n${kb.unknown.map(x => `- ${x.card.title} (depends on ${x.ask.map(a => WORD[a]).join(' and ')}${x.note ? ': ' + x.note : ''})${x.gate ? ' If that is what they want: ' + x.card.text : ''}`).join('\n')}` : '';
   if (!s) return unknown;
   // how a card was found (a rule or a search) says nothing about how much it weighs: that comes from what it rests on (review round 2)
   const tag = h => ({ engine: 'RULE', document: 'sourced', named: 'sourced', session: 'from our design reviews' })[prov[h.card.id]?.kind] || 'advice';

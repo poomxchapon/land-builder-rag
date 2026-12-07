@@ -350,5 +350,70 @@
    "players": []
   },
   "source": "Land Builder design sessions: blind review of 20 design conversations by two AI models, 19 Nov 2026 (birthday and school briefs)"
+ },
+ {
+  "id": "rv-wish-play-together",
+  "cat": "uncertainty",
+  "kind": "question",
+  "title": "Playing with friends: say what \"together\" can mean here, and ask which one",
+  "text": "When a creator asks for co-op, multiplayer, online play or a game \"with my friend\", settle it in the first or second question, because on PC and in home mixed reality only some kinds of playing together exist. Race: every player plays their own copy of the same course and a live leaderboard ranks them, so friends who are not in the same room share the leaderboard and nothing else. Shared floor (mixed reality only): players walk the same story on one real floor and see each other. Turns: friends take turns on the same course or boards and compare results. Watch and call: a friend who watches the screen or the room sees things the player does not and calls hints, which is the one real way for two people to depend on each other here. There are no tasks that need two players, no roles per player, no team score, no passing of items, no player against player and no voice chat. Name the kinds that exist, ask which one the creator means, and say plainly what will not be built.",
+  "use_when": "The creator asks for co-op, multiplayer, online play, a versus game or a game to play with friends.",
+  "do": [
+   "Ask which kind of playing together the creator means before any other design question",
+   "Offer the race with a leaderboard for rivals; turns, or a friend who watches and calls hints, for friends who want to be together",
+   "Say what cannot be built and name the nearest thing that can"
+  ],
+  "avoid": [
+   "Promising shared tasks, roles, team scores, player against player or voice chat on PC or in home mixed reality",
+   "Leaving the answer until the options step"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "feelings": [
+    "fellowship"
+   ],
+   "players": [
+    "groups",
+    "adults",
+    "gamers"
+   ]
+  },
+  "source": "Review loop with a second Claude session, 7 Dec 2026 (round 1), from the engine's play modes and platforms"
+ },
+ {
+  "id": "rv-platform-not-a-target",
+  "cat": "uncertainty",
+  "kind": "pitfall",
+  "title": "Phone, tablet or console: not a target, say so in the first answer",
+  "text": "The assistant builds for Quest mixed reality on a real floor and for PC, plus the Fortal venues. Nothing is designed or tested for a phone, a tablet, a touch screen or a console, and there is no play across different devices. The PC runner and the PC battle are moved with the keyboard, so they cannot be played by touch; the PC tactics boards are played by clicking and have not been tested on a touch screen. When the creator names one of those devices, say so in the first answer instead of designing on: a design for a device that will not be built wastes every later step. Ask whether PC or mixed reality could fit instead. If the creator still wants the other device, say that the design steps can be used as a method but the result cannot be built here, and mark every decision that depends on the device as not covered.",
+  "use_when": "The creator names a phone, tablet, touch screen, console or cross-play between devices.",
+  "do": [
+   "Say in the first answer that this device is not built or tested",
+   "Ask whether PC or mixed reality could fit instead",
+   "If the creator insists, mark what the knowledge base does not cover"
+  ],
+  "avoid": [
+   "Designing touch controls or small-screen layouts as if they could be built",
+   "Staying silent until the options step"
+  ],
+  "tags": {
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "platform": [],
+   "genre": [],
+   "feelings": [],
+   "players": []
+  },
+  "source": "Review loop with a second Claude session, 7 Dec 2026 (round 1), from the engine's play modes and platforms"
  }
 ]
