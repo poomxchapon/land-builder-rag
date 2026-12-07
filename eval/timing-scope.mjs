@@ -6,5 +6,5 @@ const score = fn => { const g = Object.fromEntries(set.map(x => [x.id, fn(x.text
   const pairOk = pairs.filter(p => set.filter(x => x.pair === p).every(x => g[x.id] === x.label));
   return { correct: ok.length, n: set.length, pairs_both_right: pairOk.length, pairs: pairs.length, wrong_certain: set.filter(x => g[x.id] !== x.label && g[x.id] !== 'unknown').length, wrong_unknown: set.filter(x => g[x.id] === 'unknown').length,
     by_kind: Object.fromEntries(Object.entries(KIND).map(([k, n]) => [n, ok.filter(x => x.kind == k).length + '/' + set.filter(x => x.kind == k).length])), wrong: set.filter(x => g[x.id] !== x.label).map(x => ({ id: x.id, want: x.label, got: g[x.id] })) }; };
-const out = { round3: score(r3), round4: score(timingOf) }; fs.writeFileSync(new URL('./timing/score-d-rerun.json', import.meta.url), JSON.stringify(out, null, 1));
+const out = { round3: score(r3), round4: score(timingOf) };   // saved at the time in timing/score-d-unseen.json
 for (const [k, r] of Object.entries(out)) console.log(k, `${r.correct}/${r.n} briefs, ${r.pairs_both_right}/${r.pairs} pairs, wrong and certain ${r.wrong_certain}, unknown ${r.wrong_unknown}`, JSON.stringify(r.by_kind));
