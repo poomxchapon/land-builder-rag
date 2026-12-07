@@ -38,7 +38,7 @@ export function playersAtOnce(b = {}) {
   const t = String(b.group_size || ''); if (/solo|alone|คนเดียว|เดี่ยว/i.test(t)) return 1;
   // Hold-out test, 7 Dec 2026: "about 18 of them, taking turns one at a time" was read as 18 walkers at once. The creator's words about turns win over the head count.
   { const said = `${t} ${b.players || ''}`, n = said.match(/(\d+)\s*(?:players?|people|children|kids|walkers)?\s*at (?:a time|once)/i); if (n) return Math.max(1, Math.min(30, +n[1]));
-    if (/\bone (?:player |person |child )?at a time\b|\btak(?:e|es|ing) turns\b|\bin turns\b|ทีละคน|ผลัดกัน/i.test(said)) return 1; }
+    if (/\bone (?:player |person |child )?at a time\b|\btak(?:e|es|ing) turns\b|\bin turns\b|\bone (?:person|player) (?:at|on) the (?:controls|keyboard)\b|ทีละคน|ผลัดกัน/i.test(said)) return 1; }
   const m = t.match(/(\d+)/); if (m) return Math.max(1, Math.min(30, +m[1]));
   return b.play_mode === 'solo' ? 1 : null;
 }
