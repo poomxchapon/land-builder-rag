@@ -1,0 +1,40 @@
+{
+ "id": "reactor-team",
+ "w": "claude",
+ "arm": {
+  "A": "new",
+  "B": "old",
+  "C": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 8,
+   "challenge_variety": 9,
+   "brief": 9,
+   "coherence": 7,
+   "strength": "Each stage asks for something new: single matches, choosing which of two ports to save, paired arrivals, guards holding rings during the siege, and a boss opened by two carriers on opposite ports counting a 10 s and then 6 s gap. This delivers demanding teamwork and a tense, shared finish.",
+   "weakness": "All parts come from one rack at x -6, so the trips to ports at x +4 are about 10 m and slow the loop. The Overload Drone only appears after the first successful paired opening, with no timed fallback, so a struggling crew may never face the boss. The phase 3 pair also does not check that two different carriers delivered."
+  },
+  "B": {
+   "overall": 6,
+   "players": 6,
+   "challenge_variety": 6,
+   "brief": 7,
+   "coherence": 5,
+   "strength": "The setup is clear and readable: one central core, four corner racks, a visible heat ring, and colour sides that stack into cross-colour pairs. A 50 s fallback guarantees the Warden appears.",
+   "weakness": "The Warden's shield is not real. Its own test plan admits there is no hit-blocking shield, so the paired opening only adds a score bonus and the promised tense finish is hollow. All six players also converge on one small core with slots only about 1.6 m apart."
+  },
+  "C": {
+   "overall": 5,
+   "players": 6,
+   "challenge_variety": 6,
+   "brief": 5,
+   "coherence": 4,
+   "strength": "Four sockets on separate sides of the core spread players out. The boss rule ties cooling to pressure, with heat rising twice as fast unless two sockets stay cool, and the Overseer arrives anyway after 60 s.",
+   "weakness": "The armour that is meant to open only while two sockets are cool is never implemented, so the boss can always be hit. Three breaks of 20 to 30 s plus a one-at-a-time colour order leave players idle, against the 'no one idle' constraint. The 15 s pair window is loose, and phase lengths differ between the prototype (120 s) and the plan (110 s)."
+  },
+  "build": "A",
+  "why": "A is the only design whose finish works the way it is described: the boss opens only after two opposite-port deliveries inside a gap that shrinks, which makes teamwork mandatory and keeps the ending tense. Its stages escalate in kind rather than just in numbers, and its rules, flow and script mostly agree. Its flaws, the long rack walks and the missing boss fallback, are small fixes."
+ }
+}

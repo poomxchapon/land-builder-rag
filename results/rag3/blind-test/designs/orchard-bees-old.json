@@ -1,0 +1,663 @@
+{
+ "id": "orchard-bees",
+ "set": "tactics",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 37.98,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14758,
+    "output": 3731,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "cs-pc-classroom-lab",
+    "pu-edu-maths-patterns",
+    "pu-edu-chess-beginners",
+    "th-target-feelings-guide-design-options",
+    "pu-edu-age-bands",
+    "pt-flow-tactics-8min",
+    "gn-build-tactics-around-ordered-captures-and",
+    "gn-tactics-pvp-pitfall"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 38.147,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16099,
+    "output": 3880,
+    "thinking": 0
+   },
+   "rag": [
+    "pt-flow-tactics-8min",
+    "gn-turn-taking-tactics-time-trial",
+    "gn-build-tactics-around-ordered-captures-and",
+    "gn-tactics-colour-language",
+    "pt-sb-tactics-beats",
+    "st-tactics-piece-roles",
+    "pt-flow-tactics-5min",
+    "pu-edu-maths-patterns",
+    "st-tactics-arc"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 20.417,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17508,
+    "output": 2209,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-build-tactics-around-ordered-captures-and",
+    "pu-edu-maths-patterns",
+    "gn-tactics-piece-order",
+    "gn-tactics-colour-language",
+    "st-tactics-piece-roles",
+    "pt-flow-tactics-8min"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Beekeeper's Board",
+    "pitch": "You are the beekeeper, and each garden lets you move like one chess piece. Visit the numbered flowers in order, and plan each stop so you never rest where a wasp can reach.",
+    "core_loop": "Look at the board, work out where your piece can go, take the next numbered flower, and stop only on safe squares.",
+    "mechanics": "6 boards of 6 x 8 squares, two per piece: rook, then bishop, then queen (both moves together). The first board of each piece has 2 or 3 flowers and no wasps. The second has 3 or 4 flowers and one slow wasp guard moving on a beat of 3 s or slower. Flowers are the ordered targets, and a few tables act as hedges blocking lines on the later boards. There is no time limit: a clock only counts up, for a best time to beat. The knight is left out to keep it gentle. Code proves every board can be solved.",
+    "feelings": [
+     "discovery",
+     "challenge"
+    ],
+    "feelings_how": "Discovery comes from trying each new piece on a wasp-free board; challenge comes from planning around one wasp on the next board.",
+    "environment_fit": "Played on one computer with no real space needed. The whole board can be read at a glance, so the child can stop and think.",
+    "players_fit": "Children aged 8 to 10 meet one piece at a time, with at most 4 flowers and one slow wasp on a board.",
+    "theme": "A sunny flower garden told through story lines; the board and guards keep the game's own look",
+    "lighting": "noon",
+    "route": "Straight lines, then diagonals, then both, zigzagging from flower to flower across each board",
+    "risks": [
+     "The wasps and flowers live in the story and labels: the engine's guards and targets keep their own look, so children may not see real wasps.",
+     "Queen boards go a step beyond the rook and bishop usually suggested for ages 8 to 10, so they need a playtest; more rook and bishop boards could replace them."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No audience is planned. A parent or teacher passing by can see the whole board and ask which square the child will choose next.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Short boards with a new move every two, but thoughtful rather than exciting.",
+     "mr_fit": "The brief is for PC, so this rates screen fit: the board reads clearly, but makes no use of a real space.",
+     "players_fit": "One piece at a time with a wasp-free first board matches the brief's teaching and gentleness.",
+     "buildability": "Real piece moves, ordered targets and beat guards are exactly what this engine makes."
+    },
+    "confidence": "high",
+    "genre": "tactics",
+    "why": "The brief asks for a chess-piece puzzle that teaches moves, and this is the only genre that enforces real piece moves. Giving each piece a calm board first and a guarded board second supports both discovery and challenge. Six boards of about 80 seconds each fill the 8 minutes.",
+    "sources": [
+     "pu-edu-chess-beginners",
+     "pu-edu-age-bands",
+     "pu-edu-maths-patterns",
+     "gn-build-tactics-around-ordered-captures-and",
+     "pt-flow-tactics-8min"
+    ]
+   },
+   {
+    "title": "The Three Garden Paths",
+    "pitch": "Stroll through a blooming garden with three paths: one straight, one diagonal, one mixing both. Follow each piece's trail from flower to flower and walk around the wasp nests.",
+    "core_loop": "Read the flower's clue, spot the next flower along the path's pattern, and walk there around the wasp circles.",
+    "mechanics": "A walking course with WASD and 7 checkpoints in order: 2 flowers on the rook path, 2 on the bishop path, 2 on the queen path, and the hive at the center, followed by the finish portal. 2 hazards are wasp circles, one on the bishop path and one on the queen path; touching one returns you to the last flower. Short labels name the piece and hint at its line, such as 'Rook: look straight ahead'. No time limit.",
+    "feelings": [
+     "discovery",
+     "challenge"
+    ],
+    "feelings_how": "Discovery comes from exploring three differently shaped paths; light challenge comes from spotting the next flower and passing two wasp circles.",
+    "environment_fit": "Played on a computer with keyboard walking, so the garden can spread out around a central hive without any real floor limiting it.",
+    "players_fit": "Children aged 8 to 10 read short labels, walk at their own pace and see one piece's shape at a time.",
+    "theme": "A low-poly flower garden with trees, hedges and a central hive corner",
+    "lighting": "morning",
+    "route": "A hub with three spokes: straight rook path, diagonal bishop path and mixed queen path, returning to the hive",
+    "risks": [
+     "The engine does not enforce piece moves: a child can walk anywhere, so it shows the shapes but does not test them.",
+     "It may take less than 8 minutes, and the wasp circles stay still rather than patrol."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "explore",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No audience is planned. An adult nearby can watch the screen and ask the child to describe the path's shape.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Pleasant to explore, but there is little to solve.",
+     "mr_fit": "For PC, this rates screen fit: WASD walking works, but the path shapes are harder to see from the ground.",
+     "players_fit": "Very gentle with short labels, but weaker at teaching the moves.",
+     "buildability": "Checkpoints, two hazards and garden scenery are standard, though the path shapes need careful layout."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This option puts discovery first and is the softest way into the piece shapes. It keeps one piece per path and uses 7 short-labelled stops, which suits the age. It gives up real chess rules, so it fits best if exploring matters more than puzzle solving.",
+    "sources": [
+     "pu-edu-age-bands",
+     "pu-edu-chess-beginners",
+     "th-target-feelings-guide-design-options"
+    ]
+   },
+   {
+    "title": "Pollen Round",
+    "pitch": "The wasps are cross and the hive needs pollen. Dash through a daylight orchard, stopping at glowing spots laid out like each piece's move, and shoo the wasps away.",
+    "core_loop": "Pick up pollen, carry it to the glowing spots in a rook or bishop pattern, and step out of the warning rings.",
+    "mechanics": "Third-person action with a sword and dash: 3 chapters, then a boss. Chapter 1 (collect): pick up pollen and carry it to spots in a straight rook line. Chapter 2 (capture): stand in spots along a bishop's diagonal while a few small foes come. Chapter 3 (defend): protect the hive core, with spots in both directions like a queen. The boss is the wasp queen in name and story. Only basic and tiny foes appear, in small numbers. Spots and carrying are the game's own script. No time limit.",
+    "feelings": [
+     "challenge",
+     "discovery"
+    ],
+    "feelings_how": "Challenge comes from dodging rings while carrying pollen; discovery comes from a new spot pattern and goal in each chapter.",
+    "environment_fit": "Played on a computer with keyboard and mouse: a bright orchard by day keeps rings and spots easy to read.",
+    "players_fit": "Suits children aged 8 to 10 who like action, with few foes and one piece pattern per chapter.",
+    "theme": "Forest theme in the orchard scene, by day",
+    "lighting": "noon",
+    "route": "Loops around the central hive, from spot to spot and back",
+    "risks": [
+     "Sword action pulls against the gentle wish, and foes keep their own look instead of looking like wasps.",
+     "The patterns only suggest piece moves; children can walk freely, so it teaches chess least of the three."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No audience is planned. Anyone near the screen can see the rings and glowing spots and follow the action.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Action, carrying and a boss give lively variety.",
+     "mr_fit": "For PC, this rates screen fit: sword and dash suit mouse and keyboard, but ask for quick control.",
+     "players_fit": "Fighting is less gentle than the brief asks and hides the lesson.",
+     "buildability": "Goals and foes are standard, but the patterned spots and carrying need their own script."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "This is for a child who would rather move than puzzle, with one piece's pattern in each chapter. It serves challenge through dodging and carrying. It is the furthest from the brief's gentle chess lesson, so it is here as a real contrast.",
+    "sources": [
+     "pu-edu-chess-beginners",
+     "th-target-feelings-guide-design-options"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Beekeeper's Board is the only option that enforces real piece moves, and it teaches them one at a time with a wasp-free first board for each piece."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Beekeeper's Board",
+  "logline": "You are a beekeeper whose gardens each teach you to move like one chess piece: visit the numbered flowers in order and plan every stop so you never rest where a wasp can reach.",
+  "pillars": [
+   "One piece at a time: a calm garden to learn it, then a garden with one wasp to use it",
+   "Stop and think: nothing chases you and no timer runs out",
+   "Colours explain the rules: green to move, orange to visit, red to avoid"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, a clean giant chess board seen from above",
+   "mood": "Sunny, calm and curious",
+   "prompt_style": "Stylized low-poly 3D, flat shaded, clean giant chess board, bright noon light, calm and friendly mood",
+   "palette": [
+    "#f4c542",
+    "#6fbf5f",
+    "#f28c38",
+    "#d9483b",
+    "#fff4d6",
+    "#5a4632"
+   ],
+   "palette_names": [
+    "Honey yellow",
+    "Move green",
+    "Flower orange",
+    "Danger red",
+    "Cream",
+    "Hive brown"
+   ]
+  },
+  "key_art": {
+   "caption": "The last flower: the queen waits for the red squares to move on before she glides in.",
+   "prompt": "High three-quarter camera view on a computer screen of a giant 6 by 8 chess board in stylized low-poly 3D, flat shaded. A large friendly queen chess piece, the player, stands on one square, with soft green rings on the squares she can move to in straight and diagonal lines. One glowing orange target piece waits near the far edge. One dark guard chess piece stands nearby, with a few red squares around its line of attack and some light orange squares beside them. Two low tables block some lines. Bright noon light, calm and cheerful mood, plain background, no text, no logos."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Straight garden rows",
+    "caption": "Boards 1 and 2, the rook. \"Walk the straight garden rows.\" Board 1 has 2 flowers and no wasp. Board 2 has 3 flowers and the first slow wasp.",
+    "player_does": "Tries the rook, sees the green rings run in straight lines, and clicks squares to visit the flowers in number order."
+   },
+   {
+    "beat": "middle",
+    "title": "Slanting paths",
+    "caption": "Boards 3 and 4, the bishop. \"The garden paths slant here, so you slant too.\" Board 3 has 2 flowers and no wasp. Board 4 has 3 flowers, one wasp and one hedge, which is a table.",
+    "player_does": "Discovers that the bishop moves only on slants, then plans each stop with the bishop away from the red squares."
+   },
+   {
+    "beat": "climax",
+    "title": "The last flower",
+    "caption": "Boards 5 and 6, the queen. Board 5 has 3 flowers and no wasp. On board 6, flower 4 lies beside the wasp's red squares, with two hedges blocking lines.",
+    "player_does": "Uses the queen's straight and slanting moves, reads the light orange warning, and takes flower 4 when its square is safe."
+   },
+   {
+    "beat": "end",
+    "title": "The gardens are in bloom",
+    "caption": "The queen visits the last flower, all six gardens are complete, and the clock shows a time to beat.",
+    "player_does": "Sees the final time and chooses whether to play again with the rook, bishop and queen."
+   }
+  ],
+  "hud": [
+   "Board number, 1 to 6",
+   "The next flower's number",
+   "The piece you are and its story line",
+   "Green rings, red squares and light orange warning squares on the board",
+   "A clock that counts up"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Rules card in colours: green is where you can move, orange is the next flower, red is danger, light orange is danger next."
+   },
+   {
+    "t": "0:20",
+    "what": "Board 1, rook: 2 flowers, no wasp."
+   },
+   {
+    "t": "1:20",
+    "what": "Board 2, rook: 3 flowers, one slow wasp."
+   },
+   {
+    "t": "2:35",
+    "what": "Board 3, bishop: 2 flowers, no wasp."
+   },
+   {
+    "t": "3:35",
+    "what": "Board 4, bishop: 3 flowers, one slow wasp, one hedge."
+   },
+   {
+    "t": "5:00",
+    "what": "Board 5, queen: 3 flowers, no wasp."
+   },
+   {
+    "t": "6:10",
+    "what": "Board 6, queen: 4 flowers, one slow wasp, two hedges. The last flower lies beside the red squares."
+   },
+   {
+    "t": "7:40",
+    "what": "Closing line and final time. The session ends at about 8:00."
+   }
+  ],
+  "sketch": {
+   "shape": "board",
+   "path": [
+    [
+     0.08,
+     0.94
+    ],
+    [
+     0.08,
+     0.44
+    ],
+    [
+     0.58,
+     0.06
+    ],
+    [
+     0.58,
+     0.69
+    ],
+    [
+     0.92,
+     0.44
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Queen starts (board 6)",
+     "x": 0.08,
+     "y": 0.94,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Flower 1",
+     "x": 0.08,
+     "y": 0.44,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Flower 2",
+     "x": 0.58,
+     "y": 0.06,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Flower 3",
+     "x": 0.58,
+     "y": 0.69,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Flower 4, the last",
+     "x": 0.92,
+     "y": 0.44,
+     "r": 0.06,
+     "kind": "goal"
+    },
+    {
+     "name": "Wasp guard",
+     "x": 0.75,
+     "y": 0.19,
+     "r": 0.08,
+     "kind": "danger"
+    }
+   ]
+  },
+  "test_questions": [
+   "After board 1, can an 8-year-old show how the rook moves without help?",
+   "Do children notice the light orange squares before the wasp moves?",
+   "Do children aged 8 to 10 understand that the queen combines the two earlier pieces, or is she a step too far?",
+   "Do children finish six boards in about 8 minutes without feeling hurried?"
+  ],
+  "decisions": [
+   {
+    "what": "Kind of game",
+    "choice": "A chess-piece puzzle: the beekeeper visits numbered flowers while wasp guards patrol",
+    "by": "creator",
+    "quote": "a chess-piece puzzle where a beekeeper visits flowers while wasps patrol"
+   },
+   {
+    "what": "How pieces are taught",
+    "choice": "Rook, then bishop, then queen, with only one piece on each board",
+    "by": "creator",
+    "quote": "teach one piece at a time",
+    "conflict": "The queen goes a step beyond the rook and bishop usually suggested for ages 8 to 10. A safer choice is to replace boards 5 and 6 with more rook and bishop boards. Keep the queen?"
+   },
+   {
+    "what": "Boards and pieces",
+    "choice": "6 boards, two per piece, with no knight",
+    "by": "option"
+   },
+   {
+    "what": "Number of wasps",
+    "choice": "None on boards 1, 3 and 5. One on boards 2, 4 and 6, so never more than 1 at a time",
+    "by": "option"
+   },
+   {
+    "what": "Number of flowers",
+    "choice": "2, 3, 2, 3, 3 and 4, never more than 4 on a board",
+    "by": "card",
+    "card": "pu-edu-maths-patterns"
+   },
+   {
+    "what": "How the rules are explained",
+    "choice": "By colour, with no chess notation",
+    "by": "card",
+    "card": "gn-tactics-colour-language"
+   },
+   {
+    "what": "Climax moment",
+    "choice": "The last flower on board 6 lies beside the wasp's red squares",
+    "by": "card",
+    "card": "pt-sb-tactics-beats"
+   },
+   {
+    "what": "Wasp pace, hedges and cracked squares",
+    "choice": "The wasp moves every 4 s. One table on board 4 and two on board 6 act as hedges. No cracked squares",
+    "by": "default"
+   },
+   {
+    "what": "What the pieces look like",
+    "choice": "The beekeeper, flowers and wasps live in the story and labels. The player, targets and guards are built in the game's own look, with no custom models, and the honey palette guides this picture only",
+    "by": "engine"
+   },
+   {
+    "what": "Clock and safe stops",
+    "choice": "The clock only counts up and cannot end the game. Real piece moves are enforced, flowers go in order, and you must not finish a move on a square a wasp attacks",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 1,
+   "time_limit_s": null,
+   "lighting": "noon",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "discovery",
+    "beat": "start",
+    "how": "On a calm board with no wasp, the child tries the rook and finds out where the green rings lead."
+   },
+   {
+    "feeling": "discovery",
+    "beat": "middle",
+    "how": "The bishop's slanting moves are a new surprise, met first on a wasp-free board."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The child plans the queen's route, reads the warning squares and takes the last flower when it is safe."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Beekeeper's Board",
+  "description": "A gentle chess-piece puzzle in six gardens: learn the rook, the bishop and the queen, visit the numbered flowers in order and rest only where the wasp cannot reach.",
+  "game": {
+   "title": "The Beekeeper's Board",
+   "goal": "Visit every numbered flower in order, in all six gardens, and never finish a move on a red square.",
+   "story": "You are the beekeeper, and your gardens are coming into bloom. Each garden teaches you to move like one chess piece: first the rook, then the bishop, then the queen. Every new piece starts in a calm garden, then a garden with one slow wasp. Take your time, think, and help all six gardens bloom.",
+   "rules": [
+    "Green rings show where you can move. Click one to go there.",
+    "Orange numbered pieces are the flowers. Visit them in number order.",
+    "Red squares are danger: the wasp can reach them. Never finish a move there.",
+    "Light orange squares will be danger after the wasp's next move.",
+    "Tables are hedges. They block your way, so look for a path around them.",
+    "The clock only counts up, so there is no time limit. Stop and think."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Walk the straight garden rows. You are the rook today: forward, back or sideways, as far as the path is clear.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The rows are still straight, rook, but a slow wasp is about. Watch the red squares and choose a safe place to stop.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The garden paths slant here, so you slant too. You are the bishop, and no wasp is near: try it out.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "Slant between the flowers, bishop. One slow wasp is out and a hedge is in the garden, so plan each stop.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "Straight rows and slanting paths together! You are the queen, and this calm garden is yours to explore.",
+     "targets": 3,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The last garden, queen: four flowers, two hedges and one slow wasp. Take the last flower when its square is safe, and all six gardens bloom.",
+     "targets": 4,
+     "guards": 1,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "The honey palette guided the prototype picture only. The built game keeps the engine's own board, player, target and guard looks; the beekeeper, flowers, wasp and hedges live in the story and rules.",
+  "followed": [
+   {
+    "what": "Kind of game",
+    "how": "A tactics game: the beekeeper visits numbered flowers in order while a wasp guard patrols boards 2, 4 and 6."
+   },
+   {
+    "what": "How pieces are taught",
+    "how": "Rook on boards 1 and 2, bishop on 3 and 4, queen on 5 and 6, one piece per board. The queen is kept as approved; it still needs a playtest with ages 8 to 10."
+   },
+   {
+    "what": "Boards and pieces",
+    "how": "6 boards, two per piece, with no knight."
+   },
+   {
+    "what": "Number of wasps",
+    "how": "Guards are 0, 1, 0, 1, 0, 1, so each new piece starts calm and there is never more than one wasp."
+   },
+   {
+    "what": "Number of flowers",
+    "how": "Targets are 2, 3, 2, 3, 3 and 4, never more than 4."
+   },
+   {
+    "what": "How the rules are explained",
+    "how": "The rules name green, orange, red and light orange, with no chess notation."
+   },
+   {
+    "what": "Climax moment",
+    "how": "Partly: board 6 has 4 flowers, one wasp and two hedges, and its story line points to the last flower. Code places the pieces, so a last flower beside the red squares cannot be guaranteed."
+   },
+   {
+    "what": "Wasp pace, hedges and cracked squares",
+    "how": "Changed: the wasp moves every 3.5 s instead of the approved 4 s, because 3.5 s is the slowest the engine allows. Tables are 1 on board 4 and 2 on board 6, and there are no cracked squares."
+   },
+   {
+    "what": "What the pieces look like",
+    "how": "No custom models or palette: the beekeeper, flowers, wasps and hedges appear only in the story lines and rules."
+   },
+   {
+    "what": "Clock and safe stops",
+    "how": "The rules say the clock only counts up, flowers go in order, and you never finish a move on a red square."
+   }
+  ],
+  "sources": [
+   {
+    "field": "number of boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook x2, bishop x2, queen x2",
+    "by": "prototype"
+   },
+   {
+    "field": "targets",
+    "value": "2, 3, 2, 3, 3, 4",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "0, 1, 0, 1, 0, 1",
+    "by": "prototype"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "tables 0, 0, 0, 1, 0, 2; cracks 0",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s, engine maximum (prototype asked 4 s)",
+    "by": "engine"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn on every board",
+    "by": "default"
+   },
+   {
+    "field": "king",
+    "value": "none, the last target is a flower",
+    "by": "default"
+   },
+   {
+    "field": "rules wording",
+    "value": "explained by colour",
+    "by": "card",
+    "card": "gn-tactics-colour-language"
+   },
+   {
+    "field": "story lines",
+    "value": "each names its piece and how it moves",
+    "by": "card",
+    "card": "st-tactics-piece-roles"
+   }
+  ]
+ },
+ "tries": 1
+}

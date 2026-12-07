@@ -1,0 +1,599 @@
+{
+ "id": "ward-balloon",
+ "set": "mr",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 48.306,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15374,
+    "output": 4839,
+    "thinking": 0
+   },
+   "rag": [
+    "pu-fit-tracking-wish",
+    "un-hidden-assumption-spectators-see",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "sp-gentle-first-mr-for-young-child",
+    "sp-use-short-solo-turns-for-a",
+    "cs-kindergarten",
+    "th-first-time-child-mr-comfort",
+    "cs-gentle-family-ghost-market-walk"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 40.453,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16906,
+    "output": 4101,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-key-art-ui-text",
+    "st-label-safe-verbs",
+    "st-pitfall-label-promises-mechanic",
+    "cs-make-each-checkpoint-a-bedtime-story",
+    "cs-kindergarten",
+    "un-example-full-vague-brief",
+    "pu-single-headset-birthday-race",
+    "th-a-young-first-time-vr-player",
+    "pt-style-storybook"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 90.699,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.layout_brief: (1.46, 0.93) is closer than 0.6 m to the edge. Every stop, hazard and portal stays within x -1.15 to 1.15 and z -1.4 to 1.4; move it inside"
+    ]
+   ],
+   "usage": {
+    "input": 39095,
+    "output": 10563,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-too-many-checkpoints-small",
+    "cs-time-limit-range",
+    "gn-runner-checkpoints-by-size",
+    "cs-route-crowded-corner",
+    "cs-kindergarten",
+    "cs-birthday-party"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Four Skies Before Teatime",
+    "pitch": "You are the pilot of a small hot air balloon trip, and the playroom floor is your map of the world. Stroll past four countries, stop to look at each one for as long as you like, and land back where you took off.",
+    "core_loop": "Walk a few short steps to the next country, stop, look around and find its small surprise, then fly on.",
+    "mechanics": "Walking course with 4 checkpoints in order: 'Paris: the tall tower', 'Egypt: the pyramids', 'China: the Great Wall', 'Peru: the mountain city', then a landing portal. No hazards, no time limit and nothing that chases. From a start at (0, 1.2), the stops are about (-0.9, 0.5), (-0.6, -0.9), (0.7, -0.9) and (0.9, 0.5), with the portal back at (0, 1.2). The legs are about 1.1, 1.4, 1.3, 1.4 and 1.1 m, roughly 6.4 m in all. Small balloons and landmark models stand outside the 1.2 m lane. The engine adds a time bonus to the score, so the story card says there is no hurry.",
+    "feelings": [
+     "fantasy",
+     "discovery"
+    ],
+    "feelings_how": "The story card and map floor make you the pilot (fantasy), and each stop is a new country with a small detail to spot (discovery).",
+    "environment_fit": "The loop fits inside the 2.3 x 2.8 m left after the 0.6 m safe edge of the 3.5 x 4 m floor. The real walls become the far edge of the map, and the default light agrees with the even playroom light. No void floor, so there is no feeling of falling. It assumes the bed is outside the 3.5 x 4 m.",
+    "players_fit": "Children of 10 to 13 new to VR get one clear thing to do at a time. They can pause at any stop or take the headset off without failing anything, and the whole walk is about 6.4 m.",
+    "theme": "A bright, friendly world map: pastel balloons, small low-poly landmarks and soft clouds near the floor",
+    "lighting": "default",
+    "route": "A short loop that ends where it began, so the nurse and the seat stay close",
+    "risks": [
+     "With nothing to fail, a 13-year-old may find it simple: the small details at each stop must reward looking closely.",
+     "If the bed takes up part of the 3.5 x 4 m, the loop must be measured again before building."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "tour",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "The nurse walks beside the child, and parents can watch from beyond the edge of the floor. They see slow walking, pauses and pointing, but not the countries, so the child can tell them what they see. The landing is back at the start, where parents can clap softly.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Full of wonder, but little challenge for the oldest children.",
+     "mr_fit": "Real short steps on a measured loop, in light that matches the room.",
+     "players_fit": "About 6.4 m of walking, no hazards, no timer, and stopping costs nothing.",
+     "buildability": "4 stops, all legs between 1.1 and 1.5 m, using the standard walking course."
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "The brief asks for a trip around the world, short steps and nothing sudden, and a walking course with no hazards does exactly that. Ending at the start lets the child finish near help. Leaving out the timer lets each child set the pace within the 3-minute turn.",
+    "sources": [
+     "th-first-time-child-mr-comfort",
+     "sp-light-preset-by-venue",
+     "sp-use-short-solo-turns-for-a",
+     "un-hidden-assumption-spectators-see"
+    ]
+   },
+   {
+    "title": "The Wind Map",
+    "pitch": "Every wind blows its own way. You are a balloon on a map of squares, and you work out which wind carries you to the next place on your journey.",
+    "core_loop": "Look at the board, choose a square your piece can reach, step onto it, and reach the targets in order.",
+    "mechanics": "Chess-piece board with 3 boards and 2 targets on each, reached in order. Board 1 is a rook (straight winds), board 2 a bishop (slanting winds), and board 3 a queen (both winds) with 1 table blocking a line. No guards and no cracked squares, so nothing moves by itself. The clock only counts up and there is no time limit. The engine places the pieces, and the balloon and countries live in the story lines, because the pieces keep their own look.",
+    "feelings": [
+     "discovery",
+     "fantasy"
+    ],
+    "feelings_how": "Each board reveals a new way to travel (discovery), and the story lines make you the balloon crossing sea, desert and mountains (fantasy).",
+    "environment_fit": "The 6 x 8 board fits the 2.3 x 2.8 m safe area with squares of about 0.35 m, so many moves are short steps. The even indoor light keeps the squares readable, and the bed stays beyond the board if it is outside the 3.5 x 4 m.",
+    "players_fit": "Suits children of 10 to 13 who like to think. They can stand still and plan for as long as they want, and tiredness costs them nothing.",
+    "theme": "A calm board, with sea, desert and mountain told in one story line per board",
+    "lighting": "default",
+    "route": "Short zig-zags of straight and slanting steps across the board",
+    "risks": [
+     "Squares of about 0.35 m are small for a child and a nurse side by side: the nurse may need to stand at the board's edge.",
+     "A rook or queen can cross the whole board, so some moves take several steps, and the balloon is only in the story."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "explore",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "The nurse and parents see the child think, point and step from square to square. They cannot see the board, but they can cheer after each move and ask the child to explain the plan.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Three boards, each with a new way to move, give older children something to solve.",
+     "mr_fit": "The board fits the floor, but its squares are only about 0.35 m.",
+     "players_fit": "Nothing hurries them, though first-time players must learn the chess moves.",
+     "buildability": "Standard boards without guards, but the exact positions cannot be planned."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "A puzzle gives children of 10 to 13 a real decision while the body rests, because standing still is part of play. With no guards, nothing sudden can happen. It gives up some of the balloon picture to gain a thinking challenge.",
+    "sources": [
+     "th-first-time-child-mr-comfort",
+     "un-default-lighting",
+     "un-hidden-assumption-spectators-see"
+    ]
+   },
+   {
+    "title": "Lanterns for the Balloon",
+    "pitch": "Your balloon needs light to fly home. Gather glowing lanterns in three lands, brush aside one slow little storm imp at a time, and face the Grumpy Cloud at the end.",
+    "core_loop": "Step to a lantern, collect it, tap away a slow imp or step out of its ring, then return to the middle.",
+    "mechanics": "Sword-action game with 3 chapters and then the boss. Chapter 1: collect 2 lanterns. Chapter 2: collect 3, with 1 basic enemy. Chapter 3: stand in a landing zone to capture it, with 1 basic enemy. Enemy speed is 0.6, the slowest, with no archers, bombers, beasts or falling rings. Enemies keep their own look, and the boss ('Grumpy Cloud' in name only) always comes at the end. There is no time limit: the nurse ends the turn at about 3 minutes, even if the boss is still there.",
+    "feelings": [
+     "fantasy"
+    ],
+    "feelings_how": "The child is the balloon's protector, lighting the way home, so the adventure has a hero.",
+    "environment_fit": "The child mostly stays near the middle of the 3.5 x 4 m floor and reaches out in short steps. Daylight and the forest theme keep it bright. It avoids the bed side only if the bed is outside the measured floor.",
+    "players_fit": "Gives older, more energetic children some action, but a child who tires quickly needs the nurse to judge whether it suits them today.",
+    "theme": "Forest theme in the orchard scene by day",
+    "lighting": "default",
+    "route": "Out from the middle and back, in short spokes",
+    "risks": [
+     "Enemies, red rings and a boss go against 'nothing sudden', even at the slowest setting: use it only if the nurse agrees.",
+     "Swinging the controller is tiring, and the nurse beside the child must stay out of reach of the arm."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "collect",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Parents watch from beyond the floor's edge and see small steps and gentle swings. They cannot see the enemies, but they can cheer. The nurse stands a full arm's length behind the child's free side.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "More active, but slowed down so far that the action is light.",
+     "mr_fit": "Fits the floor in short steps, but swinging beside a nurse is tight.",
+     "players_fit": "Swinging and a boss suit children who tire quickly poorly.",
+     "buildability": "Uses standard parts, but the boss cannot be removed and may overrun 3 minutes."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "It is here so you can compare a more active kind of game with the calm ones. Everything adjustable is at its gentlest, but the boss and warning rings belong to this kind of game. That is why its scores are lower.",
+    "sources": [
+     "th-first-time-child-mr-comfort",
+     "sp-light-preset-by-venue",
+     "pu-fit-tracking-wish"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Four Skies Before Teatime fits best: it is the balloon trip you described, with about 6.4 m of short steps, nothing sudden and a child who can stop at any moment."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Four Skies Before Teatime",
+  "logline": "You are the pilot of a small hot air balloon trip: stroll across a map of the world, stop in four countries to spot a small detail in each, and land back where you took off, with no hurry.",
+  "pillars": [
+   "You are the pilot: the playroom floor is your map of the world",
+   "Every stop rewards a close look in a different way",
+   "Short steps, nothing sudden, and stopping costs nothing"
+  ],
+  "art": {
+   "style": "Storybook low-poly 3D, flat shaded, with pastel balloons and small landmarks",
+   "mood": "Calm, bright and full of gentle wonder",
+   "prompt_style": "storybook low-poly, flat shaded, soft pastel colours, gentle even daylight, calm cozy mood",
+   "palette": [
+    "#BFE3F2",
+    "#F7B7A3",
+    "#F6DE9C",
+    "#A9D3B0",
+    "#C9B8E0",
+    "#FFF8EC"
+   ],
+   "palette_names": [
+    "Sky blue",
+    "Balloon coral",
+    "Desert sand",
+    "Mountain green",
+    "Evening lilac",
+    "Cloud cream"
+   ]
+  },
+  "key_art": {
+   "caption": "At the last stop, the pilot turns round and sees the whole trip laid out on the playroom floor.",
+   "prompt": "First-person eye-level view through a mixed-reality headset, standing still in a real hospital playroom with its pale walls and even indoor light clearly visible. Only the floor has changed, into a soft pastel world map. Near the edges of the floor stand small low-poly landmarks: a tall iron tower with a tiny boat at its foot, sandy pyramids with a little camel, a stretch of stone wall with watchtowers, and green mountain terraces with two llamas. Small pastel hot air balloons and soft clouds rest low near the floor, with a wide clear walking lane between them. Storybook low-poly, flat shaded, soft pastel colours, calm mood. No text, logos or interface."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Pilot, your map is ready",
+    "caption": "The intro card says the balloon trip is yours to pilot and there is no hurry. The playroom is still there, but its floor is now a pastel map of the world with small balloons resting around it.",
+    "player_does": "Stands at the start beside the nurse, looks around, then takes a few short steps towards Paris."
+   },
+   {
+    "beat": "middle",
+    "title": "Three countries, three ways to look",
+    "caption": "In Paris a tiny boat waits at the foot of the tall tower. In Egypt a little camel is half hidden behind a pyramid. In China there are watchtowers to count along the Great Wall.",
+    "player_does": "Walks about 1.1 to 1.4 m to each stop, stands still, and looks low, then behind, then along, for as long as they like."
+   },
+   {
+    "beat": "climax",
+    "title": "The whole world behind you",
+    "caption": "At Peru's mountain city the pilot finds two llamas on the green terraces, then turns slowly to see all the countries of the trip around the room.",
+    "player_does": "Walks about 1.4 m to Peru, stands still, finds the llamas, then turns gently to look back over the trip."
+   },
+   {
+    "beat": "end",
+    "title": "Home before teatime",
+    "caption": "The landing portal is at the same place where the trip began, close to the nurse, the parents and a seat.",
+    "player_does": "Walks about 1.1 m to the portal, finishes the trip and tells the parents what they saw."
+   }
+  ],
+  "hud": [
+   "The label of the next stop",
+   "Stops visited, out of 4",
+   "Score, with no countdown shown"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "The headset is already on. The child reads the short intro card and looks around at the map."
+   },
+   {
+    "t": "0:25",
+    "what": "Short steps to Paris (about 1.1 m): look low for the tiny boat."
+   },
+   {
+    "t": "0:55",
+    "what": "On to Egypt (about 1.4 m): lean a little to see the camel behind the pyramid."
+   },
+   {
+    "t": "1:25",
+    "what": "On to China (1.3 m): stand still and count the watchtowers along the wall."
+   },
+   {
+    "t": "1:55",
+    "what": "On to Peru (about 1.4 m): find the two llamas, then turn slowly to see the whole trip."
+   },
+   {
+    "t": "2:35",
+    "what": "Short steps to the landing portal (about 1.1 m), back at the start."
+   },
+   {
+    "t": "3:00",
+    "what": "The trip is over and the nurse helps take the headset off. A child may stop earlier at any moment; these times are a guide, not a limit."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.243,
+     0.625
+    ],
+    [
+     0.329,
+     0.275
+    ],
+    [
+     0.7,
+     0.275
+    ],
+    [
+     0.757,
+     0.625
+    ],
+    [
+     0.5,
+     0.8
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Take-off",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.05,
+     "kind": "start"
+    },
+    {
+     "name": "Paris: the tall tower",
+     "x": 0.243,
+     "y": 0.625,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "Egypt: the pyramids",
+     "x": 0.329,
+     "y": 0.275,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "China: the Great Wall",
+     "x": 0.7,
+     "y": 0.275,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "Peru: the mountain city",
+     "x": 0.757,
+     "y": 0.625,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "Landing portal",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.07,
+     "kind": "goal"
+    },
+    {
+     "name": "Parents, beyond the floor edge",
+     "x": 0.5,
+     "y": 0.98,
+     "r": 0.06,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a child who tires quickly finish the 6.4 m walk comfortably, or do they want to stop partway?",
+   "Do 12 and 13 year olds find the four details worth looking for, or is the trip too simple?",
+   "Can the nurse walk beside the child without blocking the lane or the view?",
+   "Do children feel free to linger, even though the score has a time bonus?"
+  ],
+  "decisions": [
+   {
+    "what": "Comfort and stopping",
+    "choice": "Legs of 1.1 to 1.4 m, nothing that chases or appears suddenly, and no penalty for taking the headset off.",
+    "by": "creator",
+    "quote": "can stop at any moment, nothing sudden, short steps"
+   },
+   {
+    "what": "Where the bed is",
+    "choice": "The bed is assumed to stand outside the 3.5 x 4 m of empty floor.",
+    "by": "default",
+    "conflict": "You listed a bed along one wall. If it stands inside the 3.5 x 4 m, this loop does not fit safely. Please measure the clear floor again before building."
+   },
+   {
+    "what": "Stops and route",
+    "choice": "A loop through Paris, Egypt, China and Peru, landing where it began, about 6.4 m in all.",
+    "by": "option"
+   },
+   {
+    "what": "Hazards and time limit",
+    "choice": "None. The three minutes are a guide for the nurse, not a countdown.",
+    "by": "option"
+   },
+   {
+    "what": "Look and colours",
+    "choice": "Storybook low-poly in soft pastels, under the default light to match the even playroom light.",
+    "by": "card",
+    "card": "pt-style-storybook"
+   },
+   {
+    "what": "Wording of the stops",
+    "choice": "Labels name the place only, and everything happens by arriving and looking. None asks for hands, buttons or a choice.",
+    "by": "card",
+    "card": "st-pitfall-label-promises-mechanic"
+   },
+   {
+    "what": "What to look for at each stop",
+    "choice": "A boat at the foot of the tower, a camel behind a pyramid, watchtowers to count, then two llamas and a look back. The closest available models will be used.",
+    "by": "default"
+   },
+   {
+    "what": "The climax moment",
+    "choice": "Standing still in Peru and turning slowly to see the whole trip.",
+    "by": "default"
+   },
+   {
+    "what": "Score and time bonus",
+    "choice": "Each stop gives 100 points and the finish gives 300 plus a time bonus. The bonus cannot be removed, so the intro card says there is no hurry.",
+    "by": "engine"
+   },
+   {
+    "what": "How the flight feels",
+    "choice": "The child walks on the map as its pilot. The floor stays solid and nothing lifts or moves the child; the balloons are scenery.",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "default",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "fantasy",
+    "beat": "climax",
+    "how": "Seeing all the countries around the room from the last stop makes the child feel like the pilot of a real trip around the world."
+   },
+   {
+    "feeling": "discovery",
+    "beat": "middle",
+    "how": "Each country hides a detail found in a new way: looking low in Paris, behind in Egypt and along the wall in China."
+   }
+  ]
+ },
+ "build": {
+  "name": "Four Skies Before Teatime",
+  "description": "A calm walk across a pastel map of the world for one young balloon pilot: four countries to look at closely, then home to where you took off.",
+  "game": {
+   "title": "Four Skies Before Teatime",
+   "goal": "Visit four countries in order, look closely at each one, and land back where you took off.",
+   "story": "You are the pilot of a small hot air balloon trip, and the floor is your map of the world. Four countries are waiting, and each has a small detail to spot. There is no hurry: stay as long as you like, and stop at any moment.",
+   "rules": [
+    "Walk in short steps to the 4 stops in order: Paris, Egypt, China, Peru.",
+    "At each stop, stand still and look around for its small detail.",
+    "There are no hazards and no time limit.",
+    "Each stop gives 100 points. Landing gives 300 plus a time bonus, but there is no need to hurry.",
+    "You can stop and take the headset off at any moment.",
+    "After Peru, walk back to the landing portal where you began."
+   ],
+   "timeLimit": null
+  },
+  "lighting": "default",
+  "spectator_plan": "The nurse walks beside the child, and parents watch from beyond the floor edge behind the take-off point. They see slow steps, pauses, the gentle turn in Peru and the landing close to them, where they can clap softly and ask what the pilot saw.",
+  "layout_brief": "VENUE AND MODE. Mixed reality on Quest 3 in passthrough, in a hospital playroom with even indoor light in the afternoon. The real room stays visible and only the floor changes. Empty floor 3.5 m wide (x from -1.75 to 1.75) by 4 m deep (z from -2 to 2), centre (0, 0). 0.6 m is kept clear for the route at every edge, so all route points stay within x -1.15 to 1.15 and z -1.4 to 1.4. One child (10 to 13, first time in VR, tires quickly) walks at a time, with a nurse beside them, so no division of the floor into cells is needed. The bed along one wall is ASSUMED to be outside the 3.5 x 4 m: measure the clear floor again before building. If the bed is inside it, this loop must not be used.\n\nNUMBERS. 4 checkpoints, 0 hazards, no time limit (null), lighting default. One play is about 3 minutes as a guide only. Solid floor, no void floor.\n\nROUTE. A loop across all four quarters of the floor, ending where it began. Spawn at (0, 1.2), facing -z into the map.\n1. 'Paris: the tall tower' at (-0.9, 0.5). Leg from spawn 1.14 m.\n2. 'Egypt: the pyramids' at (-0.6, -0.9). Leg 1.43 m.\n3. 'China: the Great Wall' at (0.7, -0.9). Leg 1.30 m.\n4. 'Peru: the mountain city' at (0.9, 0.5). Leg 1.41 m.\nPortal, the landing, at (0, 1.2), the same place as the spawn. Leg 1.14 m. It finishes the game only after checkpoint 4.\nTotal 1.14 + 1.43 + 1.30 + 1.41 + 1.14 = 6.42 m. Use exactly these labels.\n\nHAZARDS. None on any segment. Nothing chases, pops up, falls, flashes or makes a sudden sound.\n\nCLEAR SPACE. Keep a 1.2 m lane (0.6 m each side) along every leg and 0.6 m around every stop, the spawn and the portal. The loop's centre stays free of standing models so that Peru has an open view back over the trip.\n\nSCENERY MODELS. Everything in this section is scenery that nobody walks to. It stands in the border strip outside the lane and inside the 3.5 x 4 m floor. Radii are footprints. Use the closest available models and scale them to these sizes. Each country's detail is found by a different way of looking.\n\nParis, look LOW: one tall tower centred at x = -1.4, z = 1.3, radius 0.22 m, about 1.1 m high. At its foot a tiny boat centred at x = -1.5, z = 0.95, radius 0.12 m, about 0.15 m high.\n\nEgypt, look BEHIND: one main pyramid centred at x = -1.3, z = -1.55, radius 0.28 m, about 0.6 m high. A little camel centred at x = -1.65, z = -1.41, radius 0.08 m, about 0.15 m high, is half hidden by the pyramid's left side as seen from checkpoint 2, so a small lean shows it without taking a step.\n\nChina, look ALONG: a low Great Wall on the far edge, from x = 0.1 to x = 1.4 at z = -1.75, 0.2 m deep, wall about 0.25 m high, with four evenly spaced watchtowers about 0.45 m high, all visible from checkpoint 3. Do not write their number anywhere.\n\nPeru, FIND, then TURN: a green terraced mountain with small stone houses centred at x = 1.4, z = 1.3, radius 0.3 m, about 0.7 m high. Two llamas at its foot, on the side facing the child, centred at x = 1.46, z = 0.93 and at x = 1.63, z = 0.98, radius 0.06 m each, about 0.15 m high. If a terrace model can carry them, they may stand on its lowest step. After the llamas, the child turns slowly and sees the wall, the pyramid and the tower around the room: this is the climax, so nothing taller than 0.5 m may stand between checkpoint 4 and those three landmarks.\n\nBalloons and clouds: three small pastel balloons resting on the ground, still, about 0.4 m high, centred at x = -1.55, z = -0.4 (radius 0.14 m), at x = 1.6, z = -0.4 (radius 0.14 m), and at x = -0.4, z = -1.75 (radius 0.15 m). One soft low cloud, about 0.2 m high, centred at x = 1.55, z = -1.3, radius 0.15 m. Balloons are scenery: nothing lifts or moves the child.\n\nLOOK. Storybook low-poly, flat shaded, calm and bright. Palette: sky blue #BFE3F2 as the sea of the map floor, mountain green #A9D3B0 and desert sand #F6DE9C for the land, balloon coral #F7B7A3 and evening lilac #C9B8E0 for the balloons, cloud cream #FFF8EC for clouds. The map is flat floor colour with no raised edges to trip on.\n\nFROM THE SPAWN. The child faces the open middle of the map, with the pyramid far left, the Great Wall far right and a balloon between them. The tower and the mountain stand to either side of the take-off point. The first stop, Paris, is ahead and to the left. The real walls are the far edge of the map.\n\nSPECTATORS. Parents stand beyond the floor's near edge (z greater than 2), behind the spawn, with a seat there. Keep the strip from x = -0.9 to x = 0.9 with z above 1.6 free of models. Their two key moments are the slow turn at checkpoint 4 and the landing at (0, 1.2), close to the parents. The nurse walks beside the child on the inside of the loop and helps take the headset off at any moment.",
+  "followed": [
+   {
+    "what": "Comfort and stopping",
+    "how": "Legs of 1.14 to 1.43 m, about 1.1 to 1.4 m, nothing sudden or chasing, and a rule says the child can stop at any moment."
+   },
+   {
+    "what": "Where the bed is",
+    "how": "The layout assumes the bed is outside the 3.5 x 4 m and asks for the clear floor to be measured again before building."
+   },
+   {
+    "what": "Stops and route",
+    "how": "A loop through Paris, Egypt, China and Peru, landing at (0, 1.2) where it began, 6.42 m in all."
+   },
+   {
+    "what": "Hazards and time limit",
+    "how": "0 hazards and timeLimit null. Three minutes appears only as a guide in the layout."
+   },
+   {
+    "what": "Look and colours",
+    "how": "Storybook low-poly, the six approved pastel colours and default lighting."
+   },
+   {
+    "what": "Wording of the stops",
+    "how": "The four labels name only the place, and the rules ask only for walking, standing still and looking."
+   },
+   {
+    "what": "What to look for at each stop",
+    "how": "Boat at the tower's foot, camel half hidden by the pyramid, watchtowers along the wall, two llamas and a look back, with the closest available models."
+   },
+   {
+    "what": "The climax moment",
+    "how": "At Peru the centre stays open, so a slow turn shows the wall, the pyramid and the tower."
+   },
+   {
+    "what": "Score and time bonus",
+    "how": "The rules state 100 per stop and 300 plus a time bonus, and both the story card and the rules say there is no hurry."
+   },
+   {
+    "what": "How the flight feels",
+    "how": "The story makes the child the pilot on a map floor. The floor is solid and the balloons are still scenery."
+   }
+  ],
+  "counts": {
+   "checkpoints": 4,
+   "hazards": 0
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "null",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "default",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "0",
+    "by": "prototype"
+   },
+   {
+    "field": "route coordinates",
+    "value": "loop, 6.42 m",
+    "by": "prototype"
+   },
+   {
+    "field": "score rules",
+    "value": "100 / 300 plus time bonus",
+    "by": "engine"
+   },
+   {
+    "field": "model positions and sizes",
+    "value": "outside the 1.2 m lane",
+    "by": "default"
+   },
+   {
+    "field": "number of watchtowers",
+    "value": "4",
+    "by": "default"
+   },
+   {
+    "field": "nurse's side of the lane",
+    "value": "inside of the loop",
+    "by": "default"
+   },
+   {
+    "field": "bed position",
+    "value": "outside the floor, assumed",
+    "by": "prototype"
+   }
+  ]
+ },
+ "tries": 1
+}

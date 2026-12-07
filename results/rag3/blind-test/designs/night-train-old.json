@@ -1,0 +1,644 @@
+{
+ "id": "night-train",
+ "set": "tactics",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 30.685,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14465,
+    "output": 3139,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "st-mystery-reveal",
+    "gn-tactics-pvp-pitfall",
+    "gn-tactics-story-wrap",
+    "cs-pc-fantasy-story",
+    "st-example-tactics",
+    "pt-flow-tactics-8min",
+    "cs-pc-gamers",
+    "th-formal-players-objectives"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 35.828,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15783,
+    "output": 3644,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-tactics-story-wrap",
+    "gn-turn-taking-tactics-time-trial",
+    "pt-flow-tactics-8min",
+    "gn-tactics-pvp-pitfall",
+    "st-tactics-arc",
+    "pt-sb-tactics-beats",
+    "st-example-tactics",
+    "st-tactics-piece-roles",
+    "pt-flow-tactics-2min"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 17.898,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17542,
+    "output": 1988,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-tactics-story-wrap",
+    "gn-turn-taking-tactics-time-trial",
+    "st-example-tactics",
+    "st-tactics-arc",
+    "gn-build-tactics-around-ordered-captures-and",
+    "st-tactics-piece-roles"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Night Train Cipher",
+    "pitch": "A spy has boarded the sleeper to the coast, and you are the agent who becomes a new chess piece in every carriage. Take the clues in order, stay out of the guards' sight, and corner the spy in the last carriage.",
+    "core_loop": "Read the carriage, plan a safe line, move on the beat, capture the next clue in order.",
+    "mechanics": "Tactics, 6 boards of 6 x 8 squares, one carriage each, about 2 minutes per board for a 12-minute run. Luggage van and sleeping car: knight, 2 then 3 targets, 1 guard. Dining car and corridor: rook, 3 targets, 2 guards, cracked squares appear. Mail car: bishop, tables block lines. Last carriage: queen, 4 targets, 3 guards on a 3-second beat, and the final target is the spy. Targets are clues or suspects, and each board has one story line that moves the mystery on. Guards follow patrols and do not chase. There is no time limit; the clock only counts up for the leaderboard. Solo.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "Each carriage's story line narrows the list of suspects, while new pieces and more guards make each board harder to solve.",
+    "environment_fit": "Played on a PC, so no real space is needed. The long 6 x 8 board suits a train carriage, and the whole board can be studied on one screen. The train is told through words, because the kit has no custom train models.",
+    "players_fit": "Adults who like mysteries get a steady plot and time to think, with planning mattering more than fast hands.",
+    "theme": "1930s-style night express, told through the story lines on the standard chess board kit",
+    "lighting": "night",
+    "route": "One board per carriage, from the luggage van at the rear to the last carriage at the front; on each board the order of the clues makes a zigzag.",
+    "risks": [
+     "The board kit cannot show train carriages or custom suspects, so the setting relies on the writing.",
+     "The 2 minutes per board is an estimate; quick chess players may finish well before 12 minutes."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "story",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Anyone passing the screen can see the whole board, the next target and the threatened squares.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "A new piece or obstacle comes every board or two, but the clues are told rather than deduced.",
+     "mr_fit": "Rated for PC: a single readable board works well with a mouse and keyboard.",
+     "players_fit": "The brief asks for chess pieces, a moving story and medium difficulty for adult mystery fans.",
+     "buildability": "All the rules are native to tactics, and only the look of the train is missing."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "You asked for chess pieces moving through train carriages with the story moving on every board, and this genre does that directly. One story line per board carries the mystery, and the final capture is the reveal. Difficulty climbs through pieces, cracked squares, tables and guards, with the beat never faster than 3 seconds.",
+    "sources": [
+     "gn-tactics-story-wrap",
+     "st-mystery-reveal",
+     "pt-flow-tactics-8min",
+     "gn-tactics-pvp-pitfall"
+    ]
+   },
+   {
+    "title": "Eight Carriages to Dawn",
+    "pitch": "Walk the sleeping train from end to end as the White Knight, following one clue per carriage. The last label names the spy, if you reach it before sunrise.",
+    "core_loop": "Enter a carriage, read the clue, spot the safe way past the hazards, reach the next clue.",
+    "mechanics": "Runner, played with WASD. 8 checkpoints in order, one per carriage, each label adding a clue, and the eighth names the spy. 5 hazards are watched squares marked as red circles; stepping on one sends you back to the last checkpoint and costs 25 points. A 720 s time limit stands for sunrise, and the portal is the arrival platform. Chess pieces are the characters of the story, but you walk freely and do not move by chess rules. Solo.",
+    "feelings": [
+     "narrative",
+     "discovery"
+    ],
+    "feelings_how": "Clues in the labels and scenery build one mystery, and looking around each carriage is rewarded with the next piece of it.",
+    "environment_fit": "Played on a PC, so the course can be a long line of carriages with no real floor to fit. Night lighting suits a screen, where dark scenes stay readable.",
+    "players_fit": "Mystery fans set their own pace and can enjoy the scenery and the clues without needing to know chess.",
+    "theme": "Moonlit sleeper train with lamps, luggage, dining tables and chess-inspired decor, using the closest models in the library",
+    "lighting": "night",
+    "route": "Outward along the carriages to the engine, then back down the corridor side to the platform.",
+    "risks": [
+     "The player is not moving by chess rules, so the chess idea is only a theme.",
+     "Eight checkpoints may take far less than 12 minutes, so the time limit may add little pressure."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "explore",
+     "social": "solo",
+     "route": "out-and-back"
+    },
+    "spectator_view": "No spectators are planned. Someone beside the player could read the clue labels on screen and guess the spy.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The mystery is pleasant, but walking and avoiding circles is a light challenge.",
+     "mr_fit": "Rated for PC: WASD walking and a dark scene suit a screen well.",
+     "players_fit": "It serves mystery lovers strongly but only partly meets the wish for challenge.",
+     "buildability": "Checkpoints, hazards and a portal are native; train interiors depend on the available models."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This option puts the story first and shows the train best, with a clue in every carriage and the answer in the last label. It gives up chess movement in return for atmosphere and exploration. Choose it if the mystery matters more to you than the puzzle.",
+    "sources": [
+     "st-mystery-reveal",
+     "th-formal-players-objectives"
+    ]
+   },
+   {
+    "title": "The Black Queen's Express",
+    "pitch": "The spy's agents have seized the night train. Fight from carriage to carriage with your sword, recover the stolen dossier, and face the Black Queen at the front.",
+    "core_loop": "Enter a carriage, beat its goal while reading attacks, collect evidence, push on to the next.",
+    "mechanics": "Battle, 5 chapters of about 2 minutes and then the boss, about 12 minutes in total. You have a 3-hit sword combo and a dash. Luggage van: clear basic enemies. Sleeping car: collect dossier pages while swarms attack. Dining car: defend the witness's core against shield enemies. Mail car: carry evidence to a zone with archers shooting. Engine approach: survive bombers and one beast. Boss: the Black Queen, whose intro line reveals who the spy is. Enemies keep their own look; the chess ranks are story names only. The clock only counts up. Solo.",
+    "feelings": [
+     "challenge",
+     "narrative",
+     "fantasy"
+    ],
+    "feelings_how": "Each chapter brings a new goal and enemy to master, and its story line uncovers more of the plot until the boss reveal.",
+    "environment_fit": "Played on a PC in third person, with no real space needed. The dark theme with the ruined keep scene at night is the closest kit setting, and the train itself is told in words.",
+    "players_fit": "Adults who want more action get a spy thriller in short chapters at medium difficulty, though it asks for quicker hands.",
+    "theme": "Dark battle theme, ruined keep scene at night, with a spy thriller story",
+    "lighting": "night",
+    "route": "One arena per chapter, with pickups and zones placed around a central point.",
+    "risks": [
+     "There is no train scene and no chess movement, so it is furthest from the concept.",
+     "Players who come for a mystery may find sword fighting the wrong kind of challenge."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "collect",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Anyone glancing at the screen can follow the fight and the boss easily.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Varied goals and a boss keep the action lively for the full run.",
+     "mr_fit": "Rated for PC: the controls fit well, but no kit scene resembles a train.",
+     "players_fit": "The brief describes mystery lovers and chess pieces, and this is mainly combat.",
+     "buildability": "Goals and enemies are native, while carrying evidence needs its own scripted rule and testing."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "This is the thriller version of your idea, with action providing the challenge and a story line moving the plot in every chapter. The boss intro gives the mystery a clear reveal. It is offered as a real contrast, and it trades away chess play for excitement.",
+    "sources": [
+     "st-mystery-reveal",
+     "cs-pc-gamers",
+     "th-formal-players-objectives"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Night Train Cipher is the only option where the player truly moves as chess pieces from carriage to carriage, with the story advancing on every board at medium difficulty."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Night Train Cipher",
+  "logline": "You are an agent who takes on a new chess piece's way of moving in each carriage of a night express, capturing clues under the guards' eyes until you corner the spy in the last carriage.",
+  "pillars": [
+   "Every board moves the mystery on: each carriage adds a fact or clears a suspect",
+   "Plan first, then move: careful thinking and good timing beat fast hands",
+   "Each piece is a role: the way you move fits the carriage you are in"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a clean 6 x 8 chess board with bold pieces and clear square markings",
+   "mood": "Quiet, tense 1930s night-express intrigue",
+   "prompt_style": "stylized low-poly 3D, flat shaded, 6 by 8 chess board, midnight blue and warm brass light, quiet 1930s spy mystery mood",
+   "palette": [
+    "#141d33",
+    "#2f4266",
+    "#c79a4b",
+    "#f0e4c8",
+    "#a83a36"
+   ],
+   "palette_names": [
+    "Midnight blue",
+    "Steel blue",
+    "Lamp brass",
+    "Ticket cream",
+    "Signal red"
+   ]
+  },
+  "key_art": {
+   "caption": "The last carriage: your queen is one safe beat away from the spy.",
+   "prompt": "A computer game view from a high three-quarter camera over a single 6 by 8 chess board, stylized low-poly 3D, flat shaded. The player's cream queen piece stands near the middle of the board, one clear line away from a marked target at the far end. Three dark guard chess pieces stand around it, their attacked squares tinted red, with one safe line of squares open between them. A few simple table blocks interrupt the lines. Dark midnight blue surroundings, warm brass light on the board, tense and quiet mood, whole board visible, no people, no train models."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Luggage Van and Sleeping Car",
+    "caption": "As a knight, you are the courier who leaps over the trunks. A cipher wheel lies hidden in the luggage. In the sleeping car, the Doctor's draught proves he slept all night: one of four suspects is cleared.",
+    "player_does": "Reads the board, plans knight jumps and captures 2, then 3 clues in order past 1 guard."
+   },
+   {
+    "beat": "middle",
+    "title": "Dining Car, Corridor and Mail Car",
+    "caption": "As a rook, you are the steward walking the straight aisles: the dining car clears the Singer and the corridor clears the Colonel. As a bishop, you are the clerk slipping diagonally between the mail tables, where a coded telegram points to the Conductor.",
+    "player_does": "Counts guard beats as a rook, avoids cracked squares, then finds bishop diagonals around tables; 3 clues on each board."
+   },
+   {
+    "beat": "climax",
+    "title": "The Last Carriage",
+    "caption": "No more disguises: as the queen, you are the agent herself. Three guards move every 3 seconds. Three last proofs lead to the fourth target, the Conductor, who waits beside a threatened square.",
+    "player_does": "Moves the queen between guard beats, captures 3 proofs in order, then takes the spy on the right beat."
+   },
+   {
+    "beat": "end",
+    "title": "Case Closed",
+    "caption": "The spy is caught before the train reaches the coast. The last board clears and your time goes on the leaderboard.",
+    "player_does": "Sees the final time and decides whether to replay for a faster run."
+   }
+  ],
+  "hud": [
+   "Carriage number and the board's story line",
+   "Current target and how many are left",
+   "Squares the guards threaten",
+   "Clock counting up, with no limit"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: four suspects (Doctor, Singer, Colonel, Conductor), one spy, and the basic rules"
+   },
+   {
+    "t": "0:20",
+    "what": "Board 1, Luggage Van: knight, 2 clues, 1 guard. A cipher wheel is found"
+   },
+   {
+    "t": "1:40",
+    "what": "Board 2, Sleeping Car: knight, 3 clues, 1 guard. The Doctor is cleared"
+   },
+   {
+    "t": "3:20",
+    "what": "Board 3, Dining Car: rook, 3 clues, 2 guards, first cracked squares. The Singer is cleared"
+   },
+   {
+    "t": "5:20",
+    "what": "Board 4, Corridor: rook, 3 clues, 2 guards, more cracked squares. The Colonel is cleared"
+   },
+   {
+    "t": "7:20",
+    "what": "Board 5, Mail Car: bishop, 3 clues, 2 guards, tables block lines. The telegram points to the Conductor"
+   },
+   {
+    "t": "9:30",
+    "what": "Board 6, Last Carriage: queen, 4 targets, 3 guards on a 3-second beat. The final target is the spy"
+   },
+   {
+    "t": "12:00",
+    "what": "Case closed: final time and leaderboard. 12 minutes is an estimate, not a limit"
+   }
+  ],
+  "sketch": {
+   "shape": "board",
+   "zones": [
+    {
+     "name": "Queen starts (board 6)",
+     "x": 0.42,
+     "y": 0.92,
+     "r": 0.05,
+     "kind": "start"
+    },
+    {
+     "name": "Guard 1",
+     "x": 0.2,
+     "y": 0.6,
+     "r": 0.07,
+     "kind": "danger"
+    },
+    {
+     "name": "Guard 2",
+     "x": 0.78,
+     "y": 0.45,
+     "r": 0.07,
+     "kind": "danger"
+    },
+    {
+     "name": "Guard 3",
+     "x": 0.4,
+     "y": 0.18,
+     "r": 0.07,
+     "kind": "danger"
+    },
+    {
+     "name": "Proof 1",
+     "x": 0.78,
+     "y": 0.72,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Proof 2",
+     "x": 0.2,
+     "y": 0.4,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Proof 3",
+     "x": 0.85,
+     "y": 0.22,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "The spy (target 4)",
+     "x": 0.6,
+     "y": 0.08,
+     "r": 0.05,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do first-time players finish the 6 boards in roughly 12 minutes, or much sooner?",
+   "After each board, can players say what they learned and who is still a suspect?",
+   "Does the mystery feel satisfying when the clues are told to the player rather than deduced?",
+   "Do boards 5 and 6 feel like medium difficulty, with the 3-second beat readable?"
+  ],
+  "decisions": [
+   {
+    "what": "Core idea",
+    "choice": "You move as a chess piece through six train carriages to find a spy",
+    "by": "creator",
+    "quote": "chess pieces move through the carriages of a night train to find a spy"
+   },
+   {
+    "what": "Story pace",
+    "choice": "Every board adds a fact, clears a suspect or reveals the spy",
+    "by": "creator",
+    "quote": "the story moves on every board"
+   },
+   {
+    "what": "Difficulty",
+    "choice": "Medium, as you asked",
+    "by": "creator",
+    "quote": "medium difficulty"
+   },
+   {
+    "what": "Board line-up",
+    "choice": "Knight, knight, rook, rook, bishop, queen; 1, 1, 2, 2, 2 and 3 guards. The last board's beat is 3 seconds. The sketch and the hazard count of 3 show that board's three guards",
+    "by": "option"
+   },
+   {
+    "what": "A reason for each piece",
+    "choice": "Courier (knight), steward (rook), clerk (bishop), then the agent herself (queen)",
+    "by": "card",
+    "card": "st-tactics-arc"
+   },
+   {
+    "what": "Climax",
+    "choice": "The spy stands beside a threatened square and must be taken on the right beat",
+    "by": "card",
+    "card": "pt-sb-tactics-beats"
+   },
+   {
+    "what": "Suspects and culprit",
+    "choice": "Doctor, Singer, Colonel and Conductor; the Conductor is the spy. I invented these, so change them freely",
+    "by": "default"
+   },
+   {
+    "what": "Clues in the mail car and time per board",
+    "choice": "3 clues in the mail car, and roughly 1 to 2.5 minutes per board. Both are estimates to playtest",
+    "by": "default"
+   },
+   {
+    "what": "What the train will look like",
+    "choice": "The standard chess board kit is used. Carriages, suspects and clues are told in words, and the palette guides the key art only; it does not recolour the board",
+    "by": "engine"
+   },
+   {
+    "what": "Guards and clock",
+    "choice": "Guards follow patrols and never chase, attacked squares must be avoided, and the clock only counts up for the leaderboard",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 3,
+   "time_limit_s": null,
+   "lighting": "night",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "narrative",
+    "beat": "middle",
+    "how": "Each carriage's story line clears a suspect, until the telegram in the mail car points to the Conductor."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The queen must take four targets in order past three guards on a 3-second beat, ending beside a threatened square."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Night Train Cipher",
+  "description": "A solo chess-piece mystery in six carriages: change your disguise, take the clues in order and corner the spy before the coast.",
+  "game": {
+   "title": "The Night Train Cipher",
+   "goal": "Capture the clues in order through six carriages and catch the spy in the last one.",
+   "story": "A spy has boarded the night express to the coast, carrying a stolen cipher. There are four suspects: the Doctor, the Singer, the Colonel and the Conductor. You are the agent on board, and in each carriage you take on a role and move as its chess piece. Gather the clues under the guards' eyes and corner the spy in the last carriage.",
+   "rules": [
+    "Move as the chess piece you are in this carriage: knight, rook, bishop or queen.",
+    "Capture the targets in their numbered order.",
+    "Never stop on a square a guard attacks. Guards move on a beat along their patrols and never chase you.",
+    "Watch the cracked squares in the dining car and corridor, and plan around the tables in the mail car.",
+    "There is no time limit. The clock only counts up for the leaderboard."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "Luggage Van: as the courier, leap over the trunks. Among the cases lies a cipher wheel: the spy is aboard.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Sleeping Car: the courier leaps from berth to berth. A sleeping draught proves the Doctor slept all night. One suspect is cleared.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "Dining Car: as the steward, walk the straight aisles. The evidence here clears the Singer. Two suspects remain.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 1,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "Corridor: the steward walks the long straight passage. What you find clears the Colonel. Only one name is left to prove.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 3,
+     "beat": 3.3,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "Mail Car: as the clerk, slip diagonally between the mail tables. A coded telegram points to the Conductor.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 3,
+     "cracks": 0,
+     "beat": 3.2,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The Last Carriage: no more disguises. As the agent herself, free to move every way, take three last proofs, then catch the spy: the Conductor.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "None. The standard chess board kit is used; the train, suspects and clues are told in words, and the approved palette guides the key art only.",
+  "followed": [
+   {
+    "what": "Core idea",
+    "how": "Six boards are six carriages, and the player moves as a chess piece through them to find the spy."
+   },
+   {
+    "what": "Story pace",
+    "how": "Every story line moves the case on: the cipher wheel, three suspects cleared, the telegram, then the capture."
+   },
+   {
+    "what": "Difficulty",
+    "how": "Medium: one guard on the first two boards, two on the next three and three on the last, with the beat easing from 3.5 to 3 seconds."
+   },
+   {
+    "what": "Board line-up",
+    "how": "Knight, knight, rook, rook, bishop, queen with 1, 1, 2, 2, 2 and 3 guards. The last board's beat is 3 seconds."
+   },
+   {
+    "what": "A reason for each piece",
+    "how": "The story lines name the courier (knight), steward (rook), clerk (bishop) and the agent herself (queen)."
+   },
+   {
+    "what": "Climax",
+    "how": "The spy is the king, the fourth and last target, with three guards on a 3-second beat. Code places the pieces, so a threatened square beside the spy cannot be set here: check it in the playtest."
+   },
+   {
+    "what": "Suspects and culprit",
+    "how": "The intro names the Doctor, Singer, Colonel and Conductor. The first three are cleared in turn and the Conductor is the spy."
+   },
+   {
+    "what": "Clues in the mail car and time per board",
+    "how": "The mail car has 3 targets. The time per board is an estimate to playtest, and no board has a limit."
+   },
+   {
+    "what": "What the train will look like",
+    "how": "Only the standard board kit is used, with no custom models or colours. The carriages and clues live in the story lines."
+   },
+   {
+    "what": "Guards and clock",
+    "how": "The rules say guards patrol and never chase, attacked squares must be avoided, and the clock only counts up for the leaderboard."
+   }
+  ],
+  "sources": [
+   {
+    "field": "number of boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "knight x2, rook x2, bishop, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "targets",
+    "value": "2, 3, 3, 3, 3, 4",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "1, 1, 2, 2, 2, 3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat, board 6",
+    "value": "3 s",
+    "by": "prototype"
+   },
+   {
+    "field": "beat, boards 1-5",
+    "value": "3.5, 3.5, 3.5, 3.3, 3.2 s",
+    "by": "default"
+   },
+   {
+    "field": "cracks and tables",
+    "value": "cracks 1 and 3 (boards 3, 4); tables 3 (board 5)",
+    "by": "default"
+   },
+   {
+    "field": "king on the last board",
+    "value": "the spy is the king",
+    "by": "card",
+    "card": "st-tactics-arc"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn on every board",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

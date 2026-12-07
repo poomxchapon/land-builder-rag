@@ -1,0 +1,633 @@
+{
+ "id": "rhythm-river",
+ "set": "lane",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 43.001,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15165,
+    "output": 4014,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-fortal-court-race-6",
+    "gn-runner-race-vs-together",
+    "cs-car-park-event",
+    "cs-songkran-outdoor-booth",
+    "th-single-headset-short-race",
+    "gn-runner-hazard-slalom",
+    "sp-players-teens",
+    "th-party-game-seconds-to-understand",
+    "pu-team-mixed-fitness"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 58.137,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.sketch.shape: a lane game is drawn as \"arena\""
+    ]
+   ],
+   "usage": {
+    "input": 38677,
+    "output": 6862,
+    "thinking": 0
+   },
+   "rag": [
+    "pt-pal-music-stage",
+    "pt-high-contrast-neon-versus-palette",
+    "th-party-game-seconds-to-understand",
+    "pt-logline-formula",
+    "th-teach-the-action-before-a-synchronized",
+    "sp-size-movement-and-readability-to-the",
+    "th-walk-in-casual-play-needs-instant",
+    "sp-spectator-queue-visible-payoff",
+    "pu-busy-booth-two-minute-score-loop"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 150.882,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 18959,
+    "output": 17267,
+    "thinking": 0
+   },
+   "rag": [
+    "sp-light-night",
+    "pt-pal-music-stage",
+    "th-teach-the-action-before-a-synchronized",
+    "sp-give-waiting-teammates-a-real-supporting",
+    "sp-players-teens",
+    "pt-separate-player-identity-game-state-and"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Beat Crossing",
+    "pitch": "Three rivers, three rivals, one beat. Stones light up ahead of you, and you step on each one exactly as its ring closes, bank to bank, while the rhythm gets nastier.",
+    "core_loop": "See the next stone light, step on it on the beat, reach the bank, turn and cross back.",
+    "mechanics": "One 120 s round. The floor is split into three side-by-side lanes, one per player, and all get the same stone pattern. A ring shrinks onto the next stone: stepping as it closes scores Perfect, slightly off scores Good, a miss makes the stone sink and breaks the streak. The next stone always lights, so nobody gets stuck. At each bank there are 2 free beats to turn around, so every crossing faces forward. Four 30 s phases: 80 BPM with steady beats, 92 BPM with left-right zigzag stones, 100 BPM with off-beats and double steps, then 110 BPM with syncopation and cracked decoy stones marked with a bold X. Stones are large circles at least 0.08 of the short side, placed one natural step apart. Music and hit sounds are made in code. The wall only shows the three scores, time left and big status words. A touch after the end starts a new round.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Tight timing and a hard last 30 seconds give challenge; light and sound landing under each foot give sensation.",
+    "environment_fit": "Uses the length of the LED floor as the river and the end wall only for score and time. Everything needed to play is at the feet, so nobody looks up while stepping. Separate lanes keep the three players apart.",
+    "players_fit": "Rhythm gamers aged 14 to 25 already know closing rings and streaks, so they understand it in seconds and can chase Perfects.",
+    "theme": "Night river: near-black water, bright white stones with thick rings, decoys shown by an X shape rather than by colour",
+    "lighting": "neon",
+    "route": "Three parallel straight lanes, bank to bank and back, with a small zigzag from the second phase",
+    "risks": [
+     "Floor sensing delay could make good steps feel late: the timing windows must be tuned on the real floor.",
+     "The fixed standard prefers friendly co-op over one player beating another. The race is kept as asked; a safer addition is a combined crew score shown at the end."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "race",
+     "social": "race",
+     "route": "lanes"
+    },
+    "spectator_view": "Friends in the queue see three people stepping side by side to the same beat, so a stumble is obvious. They can clap the beat, watch the scores on the wall and learn the pattern before their turn.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "It is the creator's own idea with a clear skill to master and a fierce ending.",
+     "mr_fit": "Lanes use the whole floor and prevent collisions, but turning at each bank needs testing.",
+     "players_fit": "Rhythm skill, a race and instant restarts match ages 14 to 25.",
+     "buildability": "Simple circles on a beat clock with lanes, but timing accuracy depends on sensing delay."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This is the most direct form of stones lighting in rhythm and players stepping across in time. Identical patterns in separate lanes make the race fair, and difficulty rises through rhythm rather than running. Shape and brightness carry every signal, so colour vision does not matter.",
+    "sources": [
+     "sp-players-teens",
+     "th-party-game-seconds-to-understand",
+     "gn-runner-race-vs-together"
+    ]
+   },
+   {
+    "title": "Flood Pulse",
+    "pitch": "You hold a small island in a river that surges with the bass. Every pulse drowns some stones, and you must be on a dry one when it hits.",
+    "core_loop": "Read which stones will flood, step to a dry one before the pulse, return to the centre stone.",
+    "mechanics": "One 120 s round. Each player has their own third of the floor: a centre stone with four stones around it. In each bar, the stones about to flood fill with thick moving stripes while the safe stone stays solid white. On the pulse the water bursts, and the game checks for a touch on the safe stone: on time scores, very close to the beat scores double, and a miss costs the streak but never removes anyone. The bar then brings the player back to the centre. Four 30 s phases: one pulse per bar with a long warning, two pulses per bar, shorter warnings with off-beat pulses, then chains of three pulses with the safe stone changing each time. All three players get the same pattern. Bass and splash sounds are made in code. The wall shows scores, time and big status words.",
+    "feelings": [
+     "sensation",
+     "challenge"
+    ],
+    "feelings_how": "Water bursts and bass under the feet give sensation; shrinking warnings and chained pulses give challenge.",
+    "environment_fit": "Each player stays within one third of the floor, so there is little travel and no crossing paths. High-contrast floor waves do the spectacle and the wall stays a scoreboard.",
+    "players_fit": "Good rhythm players can anticipate the pulse from the music, and up to 3 play at once with the same pattern.",
+    "theme": "Storm river: white stones, striped flood warnings and large expanding wave rings",
+    "lighting": "night",
+    "route": "A centre stone with four stones around it, repeated once for each player",
+    "risks": [
+     "It keeps the rhythm but loses the crossing: players hold an island instead of travelling over the river.",
+     "Quick side steps in the last phase may be tiring or slippery, so stones must sit within one short step."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "dodge",
+     "social": "race",
+     "route": "hub"
+    },
+    "spectator_view": "The queue sees three dancers snap to a safe stone together as waves burst across the floor. They can shout when the next pulse is coming and follow the scores on the wall.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Big bursts of light feel great, but the dodge pattern could repeat over 120 s.",
+     "mr_fit": "Short steps inside separate areas are the safest use of the floor for three.",
+     "players_fit": "Hard and showy for rhythm players, though less like the crossing they were promised.",
+     "buildability": "Five targets per player and one timed check; only the wave drawing needs care."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This option puts the physical thrill first: the whole floor bursts on the beat and players react with their bodies. It still tests rhythm, because the music predicts the pulse. Stripes against solid white keep the warning readable for colour-blind players.",
+    "sources": [
+     "th-party-game-seconds-to-understand",
+     "sp-players-teens"
+    ]
+   },
+   {
+    "title": "Echo Stones",
+    "pitch": "The river plays you a phrase in light and sound. Now step it back, same stones, same rhythm, before the next and longer phrase arrives.",
+    "core_loop": "Watch and listen to a phrase, step it back in rhythm, bank the stones you got right.",
+    "mechanics": "One 120 s round. Each player has a ring of six stones in their own third of the floor, each with its own large shape (circle, triangle, square, star, cross, diamond) and its own note. The river plays a phrase, then players echo it. Right stone and right time earns a bright banked stone; right stone off the beat earns half; a wrong stone earns nothing and play goes on. All three players get the same phrase. Four 30 s phases: 3-note phrases at 80 BPM, 4 notes with a rest, 5 notes with off-beats at 92 BPM, then 6 notes at 104 BPM where the last phrases are shown by sound and only a faint glow. Notes are made in code. The wall shows scores, time and big words for Watch and Echo, which are also drawn on the floor.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Memory plus timing gives challenge; every step playing a glowing note gives sensation.",
+    "environment_fit": "Standing still to watch, then stepping within a small ring, suits the floor and keeps players apart. The shapes lie on the floor, so nobody needs the wall to play.",
+    "players_fit": "Skilled rhythm players get a fresh test of ear and memory, and the queue can play along in their heads.",
+    "theme": "Moonlit river with six white shape-marked stones in a ring per player, on dark water",
+    "lighting": "studio",
+    "route": "A small ring of six stones for each player, stepped in the order of the phrase",
+    "risks": [
+     "Half the round is watching, so it has less movement and energy than a constant crossing.",
+     "Memory can beat rhythm skill, which may frustrate players who came for timing. Faint final cues also need a contrast check."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "race",
+     "route": "loop"
+    },
+    "spectator_view": "Friends hear the phrase and see who steps it back correctly. They can hum it, guess along and watch the banked scores rise on the wall.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Strong tension on each echo, but the watching turns slow the pace.",
+     "mr_fit": "Small safe steps on the floor, with less use of its length.",
+     "players_fit": "Skilled players get a deep test, but memory matters as much as timing.",
+     "buildability": "Six targets per player, a phrase list and a beat clock keep the state very small."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "Echoing phrases makes the game hard by the end without asking for faster feet. Shape and sound identify every stone, so it works without colour. It is the choice for a smarter duel, with the crossing reduced to a ring of stones.",
+    "sources": [
+     "sp-players-teens",
+     "th-party-game-seconds-to-understand",
+     "gn-runner-race-vs-together"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Beat Crossing is the closest to the creator's idea: a real crossing in time with the beat, a fair three-lane race, and difficulty that climbs through rhythm instead of running."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Beat Crossing",
+  "logline": "You are one of 3 river runners, stepping stone to stone as each ring closes, through 4 ever-trickier rhythms in 120 seconds, because every Perfect lands in light and sound right under your foot.",
+  "pillars": [
+   "On the beat: timing decides the score, never running speed",
+   "Fair and readable: identical patterns for all 3 lanes, every signal a shape or brightness",
+   "Hard by the end: each phase adds one new rhythm problem"
+  ],
+  "art": {
+   "style": "Flat, bold top-down 2D shapes on an LED floor: pale round stones on near-black water, stylized and high contrast",
+   "mood": "Focused, electric, a night river that pulses with the music",
+   "prompt_style": "stylized flat geometric night river on a glowing LED floor, near-black water, bright white circular stones with thick shrinking rings, crisp high contrast, dark room, energetic rhythm game mood",
+   "palette": [
+    "#05070d",
+    "#ffffff",
+    "#ffd84d",
+    "#4fa8ff",
+    "#2b3650"
+   ],
+   "palette_names": [
+    "Night water",
+    "Stone white",
+    "Perfect gold",
+    "Ripple blue",
+    "Bank slate"
+   ]
+  },
+  "key_art": {
+   "caption": "The last 30 seconds: three rivals, one beat, and a cracked X stone beside every safe choice that matters.",
+   "prompt": "Slightly high three-quarter view of three young adults stepping side by side along three separate straight lanes on a glowing LED floor in a dark room, near-black flat river graphics, large bright white circular stones, a thick white ring shrinking onto the next stone in each lane, a few cracked stones marked with a bold X shape, a golden ripple bursting under one foot, all three facing the same way, plain dark wall screen at the far end, friends watching from outside the floor, crisp high contrast, no text, no logos, no interface"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Find the beat",
+    "caption": "80 BPM. One white stone lights in each lane and a ring closes onto it on every steady beat. The first landing sends a bright ripple and a note out from under the foot.",
+    "player_does": "Steps forward onto each stone as its ring closes, reaches the bank, and turns during 2 free beats."
+   },
+   {
+    "beat": "middle",
+    "title": "The river bends",
+    "caption": "Stones zigzag left and right at 92 BPM, then off-beats and double steps arrive at 100 BPM. A missed stone sinks and the streak breaks, but the next one always lights.",
+    "player_does": "Reads the next stone at their feet, shifts left and right inside their own lane, and places double steps in time."
+   },
+   {
+    "beat": "climax",
+    "title": "Cracked stones",
+    "caption": "110 BPM. The rhythm turns syncopated and cracked decoys with a bold X appear next to the real stones. All three rivals face the same pattern, so every stumble shows.",
+    "player_does": "Steps only on the ringed stones, ignores the X decoys, and holds a streak through the hardest 30 seconds."
+   },
+   {
+    "beat": "end",
+    "title": "The river goes still",
+    "caption": "At 120 seconds the water calms and stones stop lighting. The wall shows the three scores and the top lane's shape, then the ready screen.",
+    "player_does": "Stops, reads the result on the wall, and steps off for the next group or touches the floor to start a new round."
+   }
+  ],
+  "hud": [
+   "Wall: three scores, each with its lane shape (circle, triangle, square)",
+   "Wall: time left, counting down from 120 s",
+   "Wall: big status words (Ready, Faster, Cracked stones, Finish)",
+   "Floor: shrinking timing ring on the next stone",
+   "Floor: Perfect is a double ripple, Good a single ripple, a miss is a sinking stone",
+   "Floor: bold X on every decoy stone"
+  ],
+  "flow": [
+   {
+    "t": "Before 0:00",
+    "what": "Ready screen. Up to 3 players stand on the start bank, one per lane. A touch plays one short demonstration of a closing ring, then 3, 2, 1. This is outside the 120 s round."
+   },
+   {
+    "t": "0:00",
+    "what": "Phase 1: 80 BPM, steady beats, straight stones. Turn with 2 free beats at each bank, in every phase."
+   },
+   {
+    "t": "0:30",
+    "what": "Phase 2: 92 BPM, stones zigzag left and right inside each lane."
+   },
+   {
+    "t": "1:00",
+    "what": "Phase 3: 100 BPM, off-beats and double steps."
+   },
+   {
+    "t": "1:30",
+    "what": "Phase 4: 110 BPM, syncopation and cracked X decoys, the hardest part."
+   },
+   {
+    "t": "2:00",
+    "what": "The round ends by itself. The three scores are shown, then the ready screen; a new touch starts a new round."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Start bank: lane 1, circle",
+     "x": 0.18,
+     "y": 0.9,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Start bank: lane 2, triangle",
+     "x": 0.5,
+     "y": 0.9,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Start bank: lane 3, square",
+     "x": 0.82,
+     "y": 0.9,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Far bank, turn here (2 free beats)",
+     "x": 0.5,
+     "y": 0.12,
+     "r": 0.08,
+     "kind": "goal"
+    },
+    {
+     "name": "Lane 1 decoys (phase 4)",
+     "x": 0.18,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Lane 2 decoys (phase 4)",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Lane 3 decoys (phase 4)",
+     "x": 0.82,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Queue watches from outside the floor",
+     "x": 0.97,
+     "y": 0.98,
+     "r": 0.03,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Does a step that feels on the beat score Perfect on the real floor, or does sensing delay make it late?",
+   "Can players turn safely within 2 beats at 110 BPM (about 1.1 s), without stepping backwards?",
+   "Do colour-blind players read every ring, decoy and lane shape as fast as everyone else?",
+   "Is the last 30 seconds hard for good rhythm players while a newcomer still lands some stones?"
+  ],
+  "decisions": [
+   {
+    "what": "Core action",
+    "choice": "Stones light on the beat; step on each as its ring closes.",
+    "by": "creator",
+    "quote": "stones light up in a rhythm"
+   },
+   {
+    "what": "How people play",
+    "choice": "A race between up to 3 players in separate lanes with identical patterns.",
+    "by": "creator",
+    "quote": "race",
+    "conflict": "The Lane standard prefers one team score or friendly co-op over one player beating another. A safer addition is a combined crew score at the end. Keep the race only, or add it?"
+   },
+   {
+    "what": "Difficulty curve",
+    "choice": "Four 30 s phases at 80, 92, 100 and 110 BPM; each adds one new rhythm problem.",
+    "by": "option"
+   },
+   {
+    "what": "Hardest moment",
+    "choice": "The last 30 s combine syncopation with X decoys.",
+    "by": "creator",
+    "quote": "must be hard by the end",
+    "conflict": "The booth play card warns that very high difficulty can shut newcomers out. Misses only cost the streak and the next stone always lights, so everyone reaches the end. Is that soft enough?"
+   },
+   {
+    "what": "Colour-blind support",
+    "choice": "Every signal uses shape, size or brightness; colour is only decoration.",
+    "by": "creator",
+    "quote": "works for colour-blind players"
+   },
+   {
+    "what": "Start of the round",
+    "choice": "One animated demonstration of a closing ring, then 3, 2, 1 for all lanes together.",
+    "by": "card",
+    "card": "th-teach-the-action-before-a-synchronized"
+   },
+   {
+    "what": "Role of the queue",
+    "choice": "Friends watch the steps and wall scores from outside the floor, and can cheer or clap.",
+    "by": "card",
+    "card": "sp-spectator-queue-visible-payoff"
+   },
+   {
+    "what": "Scoring values",
+    "choice": "Perfect 100, Good 50, miss 0. A decoy scores 0 and breaks the streak. Every 10 hits in a row adds 100.",
+    "by": "default"
+   },
+   {
+    "what": "Look and lane marks",
+    "choice": "Near-black river, white stones, and a circle, triangle or square per lane. The hex colours are my assumption.",
+    "by": "default"
+   },
+   {
+    "what": "End and restart",
+    "choice": "The round ends by itself at 120 s; a touch after the end starts a new one.",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "race",
+  "plan": {
+   "units": 4,
+   "hazards": 3,
+   "time_limit_s": 120,
+   "lighting": "neon",
+   "players_at_once": 3
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "At 110 BPM, syncopation and X decoys test timing and reading together while rivals face the same pattern."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "start",
+    "how": "The first on-beat landing sends light and a note out from under the foot, so stepping feels like playing the music."
+   }
+  ]
+ },
+ "build": {
+  "name": "Beat Crossing",
+  "description": "A 120-second rhythm race for up to 3 players: step on each river stone exactly as its ring closes, through 4 ever-trickier rhythms.",
+  "game": {
+   "title": "Beat Crossing",
+   "goal": "Step on each stone exactly as its ring closes and score more than your rivals in 120 seconds.",
+   "story": "Night falls and the river starts to pulse. Stones surface only on the beat, and 3 runners set out side by side. Cross, turn, cross again, while the rhythm gets nastier. In the last 30 seconds the stones begin to crack.",
+   "rules": [
+    "Pick a lane: circle, triangle or square. Stay in it.",
+    "Step on the ringed stone as the ring closes: Perfect 100, Good 50, miss 0.",
+    "A missed stone sinks and breaks your streak. The next one always lights.",
+    "Every 10 hits in a row adds 100.",
+    "Step onto the bank, then use 2 free beats to turn. Always walk facing forward.",
+    "4 phases of 30 s: 80, 92, 100, then 110 BPM.",
+    "Phase 4: stones with a bold X are decoys. They score 0 and break your streak."
+   ]
+  },
+  "gdd": {
+   "pitch": "Three rivers, three rivals, one beat. Stones light up on the LED floor and you step on each one as its ring closes, bank to bank, until syncopation and cracked decoys test everything you have.",
+   "players": "1 to 3 players aged 14 to 25 who are good at rhythm games, one per lane. An empty lane does not affect the others.",
+   "space": "Floor: near-black river with three side-by-side lanes, a bank at each end, white stones with shrinking rings, X decoys and lane shapes. Five stone rows per crossing. Wall: three scores with lane shapes, time left and big status words only. Nothing on the wall is needed to play.",
+   "core_loop": "See the next stone, step on it as the ring closes, reach the bank, turn in 2 free beats, cross back.",
+   "session_flow": "Ready screen: players stand on their shape on the start bank. A touch plays one closing-ring demonstration and then 3, 2, 1 (4.5 s in total, outside the round). Round, 120 s: 0:00 80 BPM steady straight stones; 0:30 92 BPM zigzag; 1:00 100 BPM off-beats and double steps; 1:30 110 BPM syncopation and X decoys. Each crossing has 5 stones, one step onto the bank, and at least 2 free beats. Phase 2 ends with a rest of about 4 s so that the tempo changes exactly at 1:00. At 2:00 the round ends by itself. Scores and the top lane's shape are shown. Touches are ignored for 3 s so that last steps cannot skip the result; then a touch starts a new round, or the ready screen returns after 12 s.",
+   "roles": "All players have the same role, the same pattern and their own lane. They race each other.",
+   "scoring": "Perfect (within 0.10 s) 100, Good (within 0.20 s) 50, miss 0. A decoy scores 0 and breaks the streak. Every 10 hits in a row adds 100. The highest lane score wins; tied lanes share the win. The timing limits and a 0.04 s sensor delay allowance are first guesses to tune on the real floor.",
+   "safety": "Separate lanes keep players apart. Turning happens on the bank, so nobody crosses backwards. Play needs only the floor, so nobody looks up while stepping. Stones are drawn with a radius of 0.08 of the short side and accept steps within 0.10. Pace comes from the beat, not running. No full-floor flashing.",
+   "staff": "One staff member places one player per lane on the start bank before the first touch, keeps the queue off the floor, reminds players to turn on the bank, and stops play if someone leaves their lane.",
+   "spectators": "Friends in the queue stand outside the floor. They see three people stepping to the same beat, watch the wall scores, and can clap the beat or cheer.",
+   "test_plan": "1) Measure sensing delay on the real floor and tune LATENCY. 2) Can rhythm players reach mostly Perfects in phase 1? 3) Is phase 4 hard but readable? 4) Is the turn comfortable at 110 BPM? 5) Can colour-blind players, or anyone viewing in greyscale, read every signal? 6) Does the stone spacing suit a natural step? 7) Bot test: taps everywhere, full round, restart.",
+   "standard": [
+    {
+     "rule": "lane-surfaces",
+     "how": "The floor senses steps and runs the game; the wall only draws scores, time and status words."
+    },
+    {
+     "rule": "lane-players",
+     "how": "Up to 3 players in separate lanes; each touch is judged alone by distance, with stones of radius 0.08 of the short side."
+    },
+    {
+     "rule": "lane-round",
+     "how": "The round ends by itself at 120 s, then shows scores; a touch after a 3 s guard starts a new round, or the ready screen returns."
+    },
+    {
+     "rule": "lane-comfort",
+     "how": "White on near-black, turns only on banks, lanes apart, everything needed is on the floor."
+    },
+    {
+     "rule": "lane-state",
+     "how": "State is a few numbers, short arrays and plain objects, far under 50 KB; the wall draws a title if the state is empty."
+    },
+    {
+     "rule": "lane-sandbox",
+     "how": "Canvas 2D drawing and code-made WebAudio sounds only."
+    },
+    {
+     "rule": "lane-team",
+     "how": "The creator asked for a race, so it is kept. Misses never eliminate anyone and friends can cheer. A combined crew score remains an optional addition for the creator to decide."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "Any touch starts from ready; touches anywhere are safe; the round ends on its clock and restarts after the end guard."
+    }
+   ]
+  },
+  "config": {
+   "players": 3,
+   "round_s": 120,
+   "colors": [
+    "#05070d",
+    "#ffffff",
+    "#ffd84d",
+    "#4fa8ff",
+    "#2b3650"
+   ],
+   "code": "// BEAT CROSSING: three lanes, one beat. Step on each stone as its ring closes.\nvar ROUND_S = 120, LEAD = 4.5, PHASE_S = 30;\nvar BPM = [80, 92, 100, 110];\nvar PERFECT = 0.10, GOOD = 0.20;   // seconds either side of the beat\nvar LATENCY = 0.04;                // floor sensing delay, tune on site\nvar R = 0.08, HIT = 0.10;          // drawn and accepted radius, of the short side\nvar SIDE = 0.085;                  // sideways offset of a zigzag stone\nvar NIGHT = '#05070d', WHITE = '#ffffff', GOLD = '#ffd84d', BLUE = '#4fa8ff', SLATE = '#2b3650';\nvar aspect = 1;                    // W / H, measured when the floor draws\nvar audio = null;\n\n// Beat offsets of the 5 stones in one 8-beat crossing, by phase.\nvar RHYTHM = [\n  [[0, 1, 2, 3, 4]],\n  [[0, 1, 2, 3, 4]],\n  [[0, 1.5, 2.5, 3.5, 4.5], [0, 1, 1.5, 3, 3.5]],\n  [[0, 0.75, 1.5, 2.5, 3.5], [0, 1.5, 2.25, 3, 4.5], [0, 0.5, 1.5, 2.25, 4]]\n];\nvar CROSSINGS = [5, 5, 6, 7];\nvar HARD_SIDES = [[-1, 1, 1, -1, 1], [1, -1, 1, 1, -1], [-1, -1, 1, -1, 1]];\n\n// The chart is fixed and the same for every lane, so the race is fair.\nvar CHART = (function () {\n  var out = [], cross = 0;\n  for (var p = 0; p < 4; p++) {\n    var b = 60 / BPM[p];\n    for (var c = 0; c < CROSSINGS[p]; c++) {\n      var beats = RHYTHM[p][c % RHYTHM[p].length];\n      for (var i = 0; i < 5; i++) {\n        var side = 0;\n        if (p === 1 || p === 2) side = (i + c) % 2 ? 1 : -1;\n        if (p === 3) side = HARD_SIDES[c % 3][i];\n        var row = cross % 2 ? 4 - i : i; // even crossings go up, odd come back\n        out.push({\n          t: p * PHASE_S + (c * 8 + beats[i]) * b,\n          y: 0.8 - row * 0.15, side: side, first: i === 0, up: cross % 2 === 0,\n          decoy: p === 3 && (i + c) % 2 === 1, app: 2 * b\n        });\n      }\n      cross++;\n    }\n  }\n  return out;\n})();\n\nfunction laneX(l, side) { return (l + 0.5) / 3 + side * SIDE; }\nfunction phaseOf(t) { return Math.max(0, Math.min(3, Math.floor(t / PHASE_S))); }\n\n// Distance in units of the short side.\nfunction dist(ax, ay, bx, by) {\n  var dx = (ax - bx) * Math.max(1, aspect), dy = (ay - by) * Math.max(1, 1 / aspect);\n  return Math.sqrt(dx * dx + dy * dy);\n}\n\nfunction freshLanes() {\n  var a = [];\n  for (var l = 0; l < 3; l++) {\n    var j = [];\n    for (var i = 0; i < CHART.length; i++) j.push(0); // 0 open, 1 miss, 2 good, 3 perfect\n    a.push({ score: 0, streak: 0, lastDecoy: -1, j: j });\n  }\n  return a;\n}\n\n// ---- Sound, made in code ----\nfunction wakeAudio() {\n  try {\n    if (!audio && typeof AudioContext !== 'undefined') audio = new AudioContext();\n    if (audio && audio.state === 'suspended') {\n      var pr = audio.resume();\n      if (pr && pr.catch) pr.catch(function () {});\n    }\n  } catch (e) { audio = null; }\n}\nfunction tone(freq, len, vol, type, endFreq) {\n  if (!audio) return;\n  try {\n    var o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;\n    o.type = type;\n    o.frequency.setValueAtTime(freq, t);\n    if (endFreq) o.frequency.exponentialRampToValueAtTime(endFreq, t + len);\n    g.gain.setValueAtTime(vol, t);\n    g.gain.exponentialRampToValueAtTime(0.001, t + len);\n    o.connect(g); g.connect(audio.destination);\n    o.start(t); o.stop(t + len);\n  } catch (e) { /* play on in silence */ }\n}\nvar SCALE = [262, 311, 349, 392, 466];\n\n// ---- Rules ----\nfunction addFx(s, x, y, k) {\n  s.fx.push({ x: x, y: y, k: k, a: 0 });\n  if (s.fx.length > 30) s.fx.shift();\n}\nfunction startLead(s) {\n  s.phase = 'ready'; s.lead = true; s.t = -LEAD; s.idx = 0; s.half = -99;\n  s.endT = 0; s.fx = []; s.lanes = freshLanes();\n}\n\nfunction judge(pt, s) {\n  var l = Math.max(0, Math.min(2, Math.floor(pt.x * 3)));\n  var lane = s.lanes[l], now = s.t - LATENCY, best = -1, bestD = 9, i, n, d;\n  // 1. A real stone always wins over a decoy.\n  for (i = s.idx; i < CHART.length && CHART[i].t < now + GOOD + 0.01; i++) {\n    n = CHART[i]; d = Math.abs(n.t - now);\n    if (lane.j[i] || d > GOOD) continue;\n    if (dist(pt.x, pt.y, laneX(l, n.side), n.y) <= HIT && d < bestD) { best = i; bestD = d; }\n  }\n  if (best >= 0) {\n    n = CHART[best];\n    var perfect = bestD <= PERFECT;\n    lane.j[best] = perfect ? 3 : 2;\n    lane.score += perfect ? 100 : 50;\n    lane.streak++;\n    if (lane.streak % 10 === 0) lane.score += 100;\n    addFx(s, laneX(l, n.side), n.y, perfect ? 'perfect' : 'good');\n    tone(SCALE[best % 5] * (perfect ? 2 : 1), 0.22, 0.16, 'triangle');\n    return;\n  }\n  // 2. A cracked stone breaks the streak, once per decoy.\n  for (i = s.idx; i < CHART.length && CHART[i].t < now + 0.3; i++) {\n    n = CHART[i];\n    if (!n.decoy || lane.j[i] || lane.lastDecoy >= i) continue;\n    if (dist(pt.x, pt.y, laneX(l, -n.side), n.y) <= HIT) {\n      lane.lastDecoy = i; lane.streak = 0;\n      addFx(s, laneX(l, -n.side), n.y, 'decoy');\n      tone(110, 0.25, 0.15, 'sawtooth', 60);\n      return;\n    }\n  }\n}\n\n// ---- Drawing helpers ----\nfunction circle(ctx, x, y, r) { ctx.beginPath(); ctx.arc(x, y, Math.max(0.1, r), 0, Math.PI * 2); }\nfunction text(ctx, str, x, y, size, color) {\n  ctx.fillStyle = color; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';\n  ctx.font = 'bold ' + Math.max(8, Math.round(size)) + 'px sans-serif';\n  ctx.fillText(str, x, y);\n}\n// Lane marks: 0 circle, 1 triangle, 2 square.\nfunction mark(ctx, l, x, y, r, color) {\n  ctx.strokeStyle = color; ctx.lineWidth = Math.max(2, r * 0.22);\n  if (l === 0) circle(ctx, x, y, r);\n  else {\n    ctx.beginPath();\n    if (l === 1) {\n      ctx.moveTo(x, y - r); ctx.lineTo(x + r, y + r * 0.8); ctx.lineTo(x - r, y + r * 0.8);\n    } else {\n      ctx.moveTo(x - r, y - r); ctx.lineTo(x + r, y - r); ctx.lineTo(x + r, y + r); ctx.lineTo(x - r, y + r);\n    }\n    ctx.closePath();\n  }\n  ctx.stroke();\n}\n// k: 0 ring far, 1 ring closed on the stone.\nfunction stone(ctx, x, y, r, k, next) {\n  ctx.globalAlpha = next ? 1 : 0.5;\n  ctx.fillStyle = WHITE; circle(ctx, x, y, next ? r : r * 0.45); ctx.fill();\n  ctx.strokeStyle = next ? GOLD : WHITE; ctx.lineWidth = r * (next ? 0.16 : 0.07);\n  circle(ctx, x, y, r * (1 + 1.2 * (1 - k))); ctx.stroke();\n  ctx.globalAlpha = 1;\n}\nfunction decoy(ctx, x, y, r) {\n  ctx.fillStyle = SLATE; circle(ctx, x, y, r); ctx.fill();\n  ctx.strokeStyle = WHITE; ctx.lineWidth = r * 0.22;\n  var d = r * 0.55;\n  ctx.beginPath();\n  ctx.moveTo(x - d, y - d); ctx.lineTo(x + d, y + d);\n  ctx.moveTo(x + d, y - d); ctx.lineTo(x - d, y + d);\n  ctx.stroke();\n}\nfunction topScore(s) { return Math.max(s.lanes[0].score, s.lanes[1].score, s.lanes[2].score); }\n\nfunction drawFloor(ctx, s, W, H) {\n  var m = Math.min(W, H), r = R * m, l, i, x, y;\n  ctx.fillStyle = SLATE;\n  ctx.fillRect(0, 0, W, H * 0.1); ctx.fillRect(0, H * 0.9, W, H * 0.1);\n  ctx.fillRect(W / 3 - 1, 0, 3, H); ctx.fillRect(W * 2 / 3 - 1, 0, 3, H);\n  for (l = 0; l < 3; l++) {\n    mark(ctx, l, laneX(l, 0) * W, H * 0.05, m * 0.03, WHITE);\n    mark(ctx, l, laneX(l, 0) * W, H * 0.95, m * 0.03, WHITE);\n  }\n\n  if (s.phase === 'end') {\n    var top = topScore(s);\n    for (l = 0; l < 3; l++) {\n      x = laneX(l, 0) * W;\n      var win = top > 0 && s.lanes[l].score === top;\n      mark(ctx, l, x, H * 0.4, m * (win ? 0.1 : 0.05), win ? GOLD : WHITE);\n      text(ctx, String(s.lanes[l].score), x, H * 0.6, m * 0.07, WHITE);\n    }\n    return;\n  }\n\n  if (s.phase === 'ready' && !s.lead) {\n    text(ctx, 'BEAT CROSSING', W / 2, H * 0.3, m * 0.09, WHITE);\n    text(ctx, 'Stand on your shape', W / 2, H * 0.45, m * 0.05, WHITE);\n    text(ctx, 'and step to start', W / 2, H * 0.53, m * 0.05, WHITE);\n    for (l = 0; l < 3; l++) {\n      x = laneX(l, 0) * W; y = H * 0.8;\n      ctx.fillStyle = WHITE; circle(ctx, x, y, m * 0.13); ctx.fill();\n      mark(ctx, l, x, y, m * 0.06, NIGHT);\n    }\n    return;\n  }\n\n  // Lead-in: one demonstration, then 3, 2, 1.\n  if (s.t < 0) {\n    for (l = 0; l < 3; l++) {\n      x = laneX(l, 0) * W;\n      if (s.t < -2.25) {\n        var k = (s.t + LEAD) / 1.5;\n        if (k < 1) stone(ctx, x, H * 0.5, r, k, true);\n        else {\n          ctx.strokeStyle = GOLD; ctx.lineWidth = r * 0.15;\n          circle(ctx, x, H * 0.5, r * (1 + (k - 1) * 2)); ctx.stroke();\n          ctx.fillStyle = WHITE; // a foot lands on the stone\n          ctx.beginPath();\n          ctx.ellipse(x, H * 0.5, r * 0.3, r * 0.6, 0, 0, Math.PI * 2);\n          ctx.fill();\n        }\n      } else text(ctx, String(Math.max(1, Math.ceil(-s.t / 0.75))), x, H * 0.45, m * 0.16, WHITE);\n    }\n  }\n\n  // Bank arrows during the free beats show which way to face next.\n  var n0 = CHART[s.idx];\n  if (n0 && n0.first && s.t >= 0 && n0.t - s.t > 0.3) {\n    y = n0.up ? 0.87 * H : 0.13 * H;\n    var dir = n0.up ? -1 : 1;\n    ctx.fillStyle = BLUE;\n    for (l = 0; l < 3; l++) {\n      x = laneX(l, 0) * W;\n      ctx.beginPath();\n      ctx.moveTo(x, y + dir * m * 0.03); ctx.lineTo(x + m * 0.05, y - dir * m * 0.02);\n      ctx.lineTo(x - m * 0.05, y - dir * m * 0.02); ctx.closePath(); ctx.fill();\n    }\n  }\n\n  // Stones: the next open one in each lane is solid, later ones are small.\n  for (l = 0; l < 3; l++) {\n    var lane = s.lanes[l], next = true;\n    for (i = s.idx; i < CHART.length; i++) {\n      var n = CHART[i], left = n.t - s.t;\n      if (left > n.app) break;\n      if (lane.j[i]) continue;\n      if (n.decoy) decoy(ctx, laneX(l, -n.side) * W, n.y * H, r);\n      stone(ctx, laneX(l, n.side) * W, n.y * H, r, Math.max(0, Math.min(1, 1 - left / n.app)), next);\n      next = false;\n    }\n  }\n\n  // Feedback under the foot: double ripple, single ripple, sinking stone, X.\n  for (i = 0; i < s.fx.length; i++) {\n    var f = s.fx[i], a = Math.min(1, f.a / 0.5);\n    x = f.x * W; y = f.y * H;\n    ctx.globalAlpha = 1 - a;\n    if (f.k === 'miss') { ctx.fillStyle = WHITE; circle(ctx, x, y, r * (1 - a)); ctx.fill(); }\n    else if (f.k === 'decoy') decoy(ctx, x, y, r * (1 + 0.3 * a));\n    else {\n      ctx.strokeStyle = f.k === 'perfect' ? GOLD : BLUE; ctx.lineWidth = r * 0.18;\n      circle(ctx, x, y, r * (0.8 + a)); ctx.stroke();\n      if (f.k === 'perfect') { circle(ctx, x, y, r * (0.3 + a)); ctx.stroke(); }\n    }\n    ctx.globalAlpha = 1;\n  }\n}\n\nfunction drawWall(ctx, s, W, H) {\n  var m = Math.min(W, H), word = 'Ready', l;\n  if (s.phase === 'play') word = ['Go', 'Faster', 'Faster', 'Cracked stones'][phaseOf(s.t)];\n  if (s.phase === 'end') word = 'Finish';\n  text(ctx, word, W / 2, H * 0.17, m * 0.15, WHITE);\n  var left = s.phase === 'end' ? 0 : Math.ceil(ROUND_S - Math.max(0, s.t));\n  text(ctx, String(left), W / 2, H * 0.4, m * 0.2, GOLD);\n  var top = topScore(s);\n  for (l = 0; l < 3; l++) {\n    var x = laneX(l, 0) * W, win = s.phase === 'end' && top > 0 && s.lanes[l].score === top;\n    mark(ctx, l, x, H * 0.64, m * (win ? 0.09 : 0.055), win ? GOLD : WHITE);\n    text(ctx, String(s.lanes[l].score), x, H * 0.84, m * 0.12, WHITE);\n  }\n}\n\nwindow.GAME = {\n  title: 'Beat Crossing',\n  init: function (arena) {\n    return { phase: 'ready', lead: false, t: -LEAD, idx: 0, half: -99, endT: 0, fx: [], lanes: freshLanes() };\n  },\n  onTouch: function (pt, s, arena) {\n    wakeAudio();\n    if (s.phase === 'ready' && !s.lead) { startLead(s); return; }\n    if (s.phase === 'end') {\n      if (s.endT > 3) startLead(s); // the guard keeps last steps from skipping the result\n      return;\n    }\n    if (s.t > -0.3) judge(pt, s);\n  },\n  update: function (dt, s, arena) {\n    var i, l;\n    for (i = s.fx.length - 1; i >= 0; i--) {\n      s.fx[i].a += dt;\n      if (s.fx[i].a > 0.5) s.fx.splice(i, 1);\n    }\n    if (s.phase === 'end') {\n      s.endT += dt;\n      if (s.endT > 12) { s.phase = 'ready'; s.lead = false; s.t = -LEAD; s.idx = 0; s.fx = []; s.lanes = freshLanes(); }\n      return;\n    }\n    if (s.phase === 'ready' && !s.lead) return;\n    s.t += dt;\n    if (s.phase === 'ready' && s.t >= 0) { s.phase = 'play'; s.lead = false; }\n\n    // Music: bass on the beat, a light tick between beats.\n    var p = phaseOf(s.t), start = s.t < 0 ? 0 : p * PHASE_S;\n    var h = Math.floor((s.t - start) / (30 / BPM[p])), key = p * 1000 + h;\n    if (key !== s.half) {\n      s.half = key;\n      if (h % 2 === 0) tone(h % 8 === 0 ? 130 : 98, 0.16, 0.3, 'sine', 45);\n      else if (p > 0) tone(1800, 0.03, 0.03, 'square');\n    }\n\n    // Stones whose time has passed sink; the next one always lights.\n    while (s.idx < CHART.length && s.t - LATENCY > CHART[s.idx].t + GOOD) {\n      var n = CHART[s.idx];\n      for (l = 0; l < 3; l++) {\n        if (!s.lanes[l].j[s.idx]) {\n          s.lanes[l].j[s.idx] = 1; s.lanes[l].streak = 0;\n          addFx(s, laneX(l, n.side), n.y, 'miss');\n        }\n      }\n      s.idx++;\n    }\n    if (s.t >= ROUND_S) {\n      s.phase = 'end'; s.endT = 0; s.fx = [];\n      tone(392, 0.8, 0.2, 'triangle', 196);\n    }\n  },\n  render: function (ctx, surface, s, W, H) {\n    ctx.globalAlpha = 1;\n    ctx.fillStyle = NIGHT; ctx.fillRect(0, 0, W, H);\n    if (surface === 'floor' && H > 0 && W > 0) aspect = W / H;\n    if (!s || !s.lanes || s.lanes.length < 3 || !s.fx) {\n      text(ctx, 'BEAT CROSSING', W / 2, H / 2, Math.min(W, H) * 0.1, WHITE);\n      return;\n    }\n    if (surface === 'wall') drawWall(ctx, s, W, H);\n    else drawFloor(ctx, s, W, H);\n  }\n};\n"
+  },
+  "followed": [
+   {
+    "what": "Core action",
+    "how": "Each stone has a ring that closes on its beat; judge() scores the step by timing and distance."
+   },
+   {
+    "what": "How people play",
+    "how": "Three separate lanes share one fixed chart, so the race is fair. No combined score was added, as the creator has not chosen it."
+   },
+   {
+    "what": "Difficulty curve",
+    "how": "Four 30 s phases at 80, 92, 100 and 110 BPM: steady, zigzag, off-beats with doubles, syncopation with decoys."
+   },
+   {
+    "what": "Hardest moment",
+    "how": "From 1:30 the syncopated patterns and X decoys run together until the end. Misses only cost the streak."
+   },
+   {
+    "what": "Colour-blind support",
+    "how": "Shapes mark lanes, X marks decoys, double or single ripples and sinking stones mark results; colour is only decoration."
+   },
+   {
+    "what": "Start of the round",
+    "how": "A touch plays one closing-ring demonstration, then 3, 2, 1 in all lanes together, outside the 120 s."
+   },
+   {
+    "what": "Role of the queue",
+    "how": "Friends watch from outside the floor, see the wall scores and clap or cheer. The game gives them no task on the floor."
+   },
+   {
+    "what": "Scoring values",
+    "how": "Perfect 100, Good 50, miss 0; a decoy scores 0 and resets the streak; every 10 hits in a row adds 100."
+   },
+   {
+    "what": "Look and lane marks",
+    "how": "The five prototype colours, white stones on near-black water, and a circle, triangle or square per lane."
+   },
+   {
+    "what": "End and restart",
+    "how": "The clock ends the round at 120 s. After a 3 s guard a touch starts a new round; otherwise the ready screen returns after 12 s."
+   }
+  ],
+  "sources": [
+   {
+    "field": "round_s",
+    "value": "120",
+    "by": "creator"
+   },
+   {
+    "field": "players",
+    "value": "3",
+    "by": "creator"
+   },
+   {
+    "field": "code main rule",
+    "value": "step as the ring closes",
+    "by": "prototype"
+   },
+   {
+    "field": "phases",
+    "value": "80, 92, 100, 110 BPM, 30 s each",
+    "by": "prototype"
+   },
+   {
+    "field": "scoring",
+    "value": "100 / 50 / 0, +100 per 10 hits",
+    "by": "prototype"
+   },
+   {
+    "field": "start sequence",
+    "value": "demo, then 3, 2, 1",
+    "by": "card",
+    "card": "th-teach-the-action-before-a-synchronized"
+   },
+   {
+    "field": "timing limits",
+    "value": "0.10 s, 0.20 s, 0.04 s sensor delay",
+    "by": "default"
+   },
+   {
+    "field": "crossing layout",
+    "value": "5 stones per 8 beats, exact rhythms",
+    "by": "default"
+   },
+   {
+    "field": "end screen timing",
+    "value": "3 s guard, 12 s to ready",
+    "by": "default"
+   },
+   {
+    "field": "target size",
+    "value": "0.08 drawn, 0.10 accepted",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

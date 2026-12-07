@@ -1,0 +1,861 @@
+{
+ "id": "reactor-team",
+ "set": "fortal",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 53.211,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15940,
+    "output": 5113,
+    "thinking": 0
+   },
+   "rag": [
+    "st-feel-fellowship-words",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "cs-office-team-building",
+    "th-mda-fellowship",
+    "sp-players-adults",
+    "pu-team-relay-total-time",
+    "sp-shared-foe-focus-risk",
+    "cs-fortal-court-race-6"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 83.123,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.plan.time_limit_s: a mr_game game has no time limit (its clock counts up for the leaderboard): set it to null and do not promise a countdown"
+    ]
+   ],
+   "usage": {
+    "input": 39708,
+    "output": 8918,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-key-art-ui-text",
+    "st-feel-fellowship-words",
+    "gn-field-win-needs-team",
+    "pt-high-contrast-neon-versus-palette",
+    "sp-shared-foe-focus-risk",
+    "th-mda-fellowship",
+    "pt-pal-office-teambuilding",
+    "pt-single-statement-checks",
+    "th-ten-second-party-game-onboarding"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 213.599,
+   "attempts": 2,
+   "problems": [
+    [
+     "the plan has 5 play phases but the approved prototype says 4: keep 4",
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: script"
+    ]
+   ],
+   "usage": {
+    "input": 53068,
+    "output": 25072,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-time-limit-range",
+    "st-feel-fellowship-words",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "sp-shared-foe-focus-risk",
+    "th-mda-fellowship"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Four Degrees to Meltdown",
+    "pitch": "One reactor, four overheating ports and never enough hands. Your crew splits into carriers who cannot fight and guards who cannot carry, and swaps jobs in seconds as the heat moves.",
+    "core_loop": "Spot the hottest port, carry the matching part to it while guards clear the way, then swap jobs and choose the next port.",
+    "mechanics": "About 600 s: 10 s countdown, 4 phases (80, 90, 95 and 100 s) with three 15 s breaks, a 150 s boss and 30 s of results. Six stations: the core at the centre, four cooling ports at about x ±4, z ±2, and a parts rack at x -6, z 0. Three item kinds: coolant cell, filter and rod. Holding a part means you cannot hit. Phase 1: match single parts to ports. Phase 2: two ports heat at once, so the crew chooses which to save first. Phase 3: each port needs two different parts close together, so carriers must time their arrivals. Phase 4: 3-hit drones besiege the ports and guards must hold while parts arrive. Boss: the Overload Drone opens to hits only after two opposite ports are fed within 10 s of each other, and the gap shortens to 6 s near the end. A neglected port costs team score and locks for a short time. Downed players are revived by a teammate standing next to them, and there is no game over. Foe numbers and boss strength scale to the team, and with one or two players a single port is asked for at a time.",
+    "feelings": [
+     "challenge",
+     "fellowship"
+    ],
+    "feelings_how": "Challenge comes from deciding which port to save under pressure. Fellowship comes from carriers who depend on guards and from feeding two ports in time with each other.",
+    "environment_fit": "The 15 x 8 m field fits a central core with four ports well apart, so six people spread out instead of crowding. Steady indoor light keeps heat colours readable. Drones come in from outside the field after the 1.2 s warning, and every station stays at least 1 m inside the edge.",
+    "players_fit": "Experienced players aged 18 to 30 can handle role swaps and triage without a long lesson. Six people fill three carrying and three guarding jobs, so nobody is idle.",
+    "theme": "Industrial reactor hall: steel floor plates, coolant pipes, blue for cool and orange for hot",
+    "lighting": "studio",
+    "route": "Hub and spokes: short walks between the rack, the central core and four ports, with about 1.5 m kept clear between walking lines.",
+    "risks": [
+     "Carriers converge around the rack and core, so pick-up spots need spacing and walking lines must not cross in tight places.",
+     "A loud leader could make every choice for the crew. Several ports calling at once should spread the decisions."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Friends see the crew split, call for help, escort carriers and swap jobs. In the boss they see two pairs on opposite sides time their delivery together, and they can cheer the count from outside the field.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Every phase adds a new decision, and the boss tests all of them at once.",
+     "mr_fit": "Walking and carrying suit the 15 x 8 m field, but the centre can get busy with six people.",
+     "players_fit": "The brief asks for demanding teamwork with no one idle, and this has six active jobs.",
+     "buildability": "It stays within six stations, three items and the boss, but the two-port timing rule needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "The brief's carrying and drones become two jobs that cannot be done at the same time, so teamwork is required by the rules. Difficulty rises through more things to juggle rather than faster drones. The shrinking boss window delivers the tense finish.",
+    "sources": [
+     "sp-shared-foe-focus-risk",
+     "un-default-lighting",
+     "sp-players-adults"
+    ]
+   },
+   {
+    "title": "Split Core",
+    "pitch": "The reactor has cracked in two and each half makes the parts the other half needs. Two crews of three must feed each other across the centre line while drones press both sides.",
+    "core_loop": "Read what the other half needs, fetch it, set it on an exchange tray, then collect what they sent and fit it on your own side.",
+    "mechanics": "About 600 s: 10 s countdown, 3 phases of 120 s with three 20 s breaks, a 140 s boss and 30 s of results. Six stations: one supply rack and one reactor port on each half, plus two exchange trays on the centre line at about z -2 and z 2. Four item kinds, two made on each side. Phase 1: simple swaps, one part at a time. Phase 2: each port shows an order of parts, so the sides must call out what they need and send it in sequence. Phase 3: drones block one tray at a time, so the crews reroute through the other and spare a guard to clear it. Boss: the Twin Drone's shield drops only when both halves have been fed, and the time allowed between the two feeds shrinks as its hits run down. One team score for both crews. Holding a part means you cannot hit. Revives work between teammates, and there is no game over. With few players anyone may cross the line and work both sides, and foe numbers scale to the team.",
+    "feelings": [
+     "fellowship",
+     "challenge"
+    ],
+    "feelings_how": "Fellowship comes from needing the other crew for every delivery. Challenge comes from ordering, rerouting and balancing two halves that fail in different ways.",
+    "environment_fit": "The long 15 m side splits naturally into two 7.5 x 8 m halves, giving each crew its own area to work and fight in. Steady light keeps the two crew colours distinct. Trays sit well inside the field, and drones enter from outside on each half.",
+    "players_fit": "Regular XR players can talk and work at the same time. Three jobs on each side (fetch, fit and guard) occupy all six, and the crew can rotate them.",
+    "theme": "A cracked reactor hall with a cyan half and an amber half, joined by exchange trays over a floor seam",
+    "lighting": "studio",
+    "route": "Two lanes: each crew walks its own half between rack, tray and port, meeting only at the trays.",
+    "risks": [
+     "If one half falls behind, the other may wait. Each side needs repair and guard work that does not depend on a delivery.",
+     "Six voices across the field can blur, so each port must show its needs clearly on the floor."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "race",
+     "social": "together",
+     "route": "lanes"
+    },
+    "spectator_view": "Friends see two crews facing each other, calling requests and setting parts down on the centre line. The story reads from bodies alone, and they can each cheer for one half, though the score is shared.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Constant exchange is lively, but a stalled half can briefly slow the rhythm.",
+     "mr_fit": "Two separate halves make the best use of the field and keep teammates apart.",
+     "players_fit": "Demanding teamwork fits the brief, but waiting on deliveries puts no one idle slightly at risk.",
+     "buildability": "Tray hand-offs and ordered needs are the most custom logic of the three options."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "Dependence is built into the space: no crew can save its own half alone, which answers the wish for demanding teamwork. Separate fighting areas lower the contact risk of shared drones. The shrinking gap between the two final feeds makes the finish tense.",
+    "sources": [
+     "sp-shared-foe-focus-risk",
+     "un-default-lighting"
+    ]
+   },
+   {
+    "title": "Last Shift at Core Nine",
+    "pitch": "You are the final crew inside a failing reactor. Move together from system to system, restart each one a different way, and stand as one for the last shutdown.",
+    "core_loop": "Arrive together, work out what this system needs, divide the work, finish before time runs out, then gather and move on.",
+    "mechanics": "About 600 s: 10 s countdown, 4 stages of 130 s with three 15 s moves between them, and 25 s of results. It is an experience, so there is no boss and the finale is a shared goal. Four stations are spaced around the field. Stage 1, find: locate scattered coolant cells and bring them to the pump. Stage 2, feed: fill the filter bank with parts in the order shown, while drones settle on parts and must be cleared first. Stage 3, unlock: hold three floor zones at once while teammates carry rods past the drones. Stage 4, gather: feed the last cells from all round the loop, then most of the crew stands in the shutdown zone to hold it while the rest guard the edge. A stage ends when its goal is met or its time is up, and missed goals lower the team score. Items and zones scale so that every player has work in every stage, from 1 to 6 players.",
+    "feelings": [
+     "fellowship",
+     "challenge"
+    ],
+    "feelings_how": "Fellowship comes from one crew advancing through one story. Challenge comes from four different tasks under a clock, ending in a shared hold.",
+    "environment_fit": "The four systems use the corners of the 15 x 8 m field in turn, so the whole space becomes one plant. Steady indoor light keeps parts and floor zones readable. The group walks between systems, and drones come from outside the field with a warning.",
+    "players_fit": "Experienced players can reorganise for four different tasks. Enough parts and zones for all six keep everyone working.",
+    "theme": "Ageing reactor plant with four colour-coded systems: pump, filter bank, rod hall and shutdown ring",
+    "lighting": "studio",
+    "route": "Loop: pump, filter bank, rod hall, then the shutdown ring at the centre, walked as a group.",
+    "risks": [
+     "With no boss and lighter drone pressure, it may feel too gentle for players who want a demanding game.",
+     "Six people moving as a group are closer together, so zones and parts must be spread out."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "story",
+     "social": "together",
+     "route": "loop"
+    },
+    "spectator_view": "Friends see the crew travel round the field, spread into different jobs at each system, then close into one ring for the final hold, a clear ending to cheer.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "The variety is good, but the pressure rises less than in the two action games.",
+     "mr_fit": "The group loop uses the whole field, though players travel closer together.",
+     "players_fit": "It keeps all six busy, but it is softer than the challenge the brief asks for.",
+     "buildability": "Find, feed, unlock and gather are standard stage goals, with no boss to build."
+    },
+    "confidence": "medium",
+    "genre": "experience",
+    "why": "This is the story-led answer: the crew shares a journey and solves a new kind of task in each stage. It keeps the carrying and the drones from the brief, and ends with a tense hold instead of a fight. It trades some difficulty for variety and a simpler build.",
+    "sources": [
+     "sp-players-adults",
+     "un-default-lighting"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Four Degrees to Meltdown fits best because carriers and guards truly need each other, every phase adds a new decision, and the shrinking boss window gives the tense finish you asked for."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Four Degrees to Meltdown",
+  "logline": "You are a six-person reactor crew with four overheating ports and one parts rack: carriers cannot fight, guards cannot carry, and only quick job swaps and well-timed deliveries keep the core cool.",
+  "pillars": [
+   "Two jobs that need each other: holding a part means you cannot hit",
+   "Too many calls at once: the crew must choose what to save first",
+   "Timing beats speed: deliveries are won by waiting for each other, always at walking pace"
+  ],
+  "art": {
+   "style": "Stylized low-poly, flat-shaded industrial reactor hall: steel floor plates, coolant pipes, chunky machines",
+   "mood": "Focused, hot and tense, with cool relief each time a port is fed",
+   "prompt_style": "stylized low-poly flat-shaded 3D, industrial reactor machinery, steel grey plates, blue coolant and orange heat, clean even studio light, tense co-op mood",
+   "palette": [
+    "#2f3b47",
+    "#8796a5",
+    "#2fa8e0",
+    "#ff9a3c",
+    "#f2f6f9",
+    "#d7191c"
+   ],
+   "palette_names": [
+    "Dark steel",
+    "Plate grey",
+    "Coolant blue",
+    "Heat orange",
+    "Clean white",
+    "Danger red (warnings only)"
+   ]
+  },
+  "key_art": {
+   "caption": "Two carriers hold at opposite ports, ready to feed them together, while guards keep the drones away and the Overload Drone waits.",
+   "prompt": "First-person view through a mixed reality headset at eye height in a real indoor hall, real walls and ceiling visible, only the floor changed to low-poly steel plates with coolant pipes. A glowing orange reactor core stands at the centre. Two adult players wearing headsets stand far apart at diagonally opposite cooling ports, one holding a blue coolant cell and the other a metal rod, both about to insert them. Two other players face small hovering drones near the core. A large boxy drone hovers at chest height at the far end of the field. Stylized low-poly flat-shaded models, steel grey, coolant blue and heat orange, steady even indoor light, wide composition with clear space between people, no text, logos or interface"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "First heat",
+    "caption": "Phase 1 (80 s). One port calls for one part, shown by the shape of the part. Light 2-hit drones drift in from outside the field, and the crew learns that full hands cannot hit.",
+    "player_does": "Carriers take the matching part from the rack to the calling port. Guards walk ahead and clear drones, then the jobs swap."
+   },
+   {
+    "beat": "middle",
+    "title": "Never enough hands",
+    "caption": "Phase 2 (90 s): two ports heat at once, and one left too long locks for 8 s. Phase 3 (95 s): each port needs two different parts placed within 8 s of each other, so carriers must meet there.",
+    "player_does": "The crew chooses which port to save first, then two carriers wait for each other at a port while guards hold the way."
+   },
+   {
+    "beat": "climax",
+    "title": "Siege and overload",
+    "caption": "Phase 4 (100 s): 3-hit drones besiege the ports. Then the Overload Drone (150 s) opens to hits for 12 s only after two diagonally opposite ports are fed within 10 s of each other. In the last 60 s that gap shrinks to 6 s.",
+    "player_does": "Guards hold the ports. In the boss, two carriers stand ready at opposite ports, count together and feed them, then everyone with free hands hits the boss from separate spots."
+   },
+   {
+    "beat": "end",
+    "title": "The heat report",
+    "caption": "The core turns blue if the boss falls. If the boss phase ends first, the core goes into emergency shutdown and the crew still gets its results: one team score, an MVP and a title for every player, for 30 s.",
+    "player_does": "Stands with the crew, reads the titles earned by carrying, guarding, reviving and hitting, and celebrates with friends at the side."
+   }
+  ],
+  "hud": [
+   "Heat marker and part shape above each port",
+   "Phase number and session clock counting up",
+   "Team score",
+   "Waiting marker on a port until its partner delivery arrives",
+   "Boss hits left",
+   "Downed teammate marker"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "After practice, staff press Start: 10 s to get ready, with six separate starting spots"
+   },
+   {
+    "t": "0:10",
+    "what": "Phase 1, 80 s: match single parts to ports. A 15 s break follows at 1:30"
+   },
+   {
+    "t": "1:45",
+    "what": "Phase 2, 90 s: two ports heat at once, choose which to save. A 15 s break follows at 3:15"
+   },
+   {
+    "t": "3:30",
+    "what": "Phase 3, 95 s: two different parts per port within 8 s. A 15 s break follows at 5:05"
+   },
+   {
+    "t": "5:20",
+    "what": "Phase 4, 100 s: 3-hit drones besiege the ports while parts arrive"
+   },
+   {
+    "t": "7:00",
+    "what": "Boss, 150 s: feed two opposite ports within 10 s to open the Overload Drone for 12 s"
+   },
+   {
+    "t": "8:30",
+    "what": "Last 60 s of the boss: the delivery gap shrinks to 6 s"
+   },
+   {
+    "t": "9:30",
+    "what": "Results, 30 s: team score, MVP and a title for every player, ending at 10:00"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Crew start (six spots, near and far side)",
+     "x": 0.57,
+     "y": 0.8,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Reactor core",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.07,
+     "kind": "goal"
+    },
+    {
+     "name": "Parts rack",
+     "x": 0.1,
+     "y": 0.5,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Port A",
+     "x": 0.233,
+     "y": 0.25,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Port B",
+     "x": 0.767,
+     "y": 0.25,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Port C",
+     "x": 0.233,
+     "y": 0.75,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Port D",
+     "x": 0.767,
+     "y": 0.75,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Overload Drone",
+     "x": 0.87,
+     "y": 0.5,
+     "r": 0.07,
+     "kind": "boss"
+    },
+    {
+     "name": "Friends watching (outside the field)",
+     "x": 0.5,
+     "y": 0.97,
+     "r": 0.04,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Agree or disagree: in phase 1 I knew which part the calling port needed.",
+   "Agree or disagree: I always had a useful job during the boss, even while it was closed.",
+   "Agree or disagree: I could meet the 6 s delivery gap without hurrying my walk.",
+   "Agree or disagree: I never had to step aside for a teammate at the parts rack."
+  ],
+  "decisions": [
+   {
+    "what": "How many play together",
+    "choice": "Six people on one shared field",
+    "by": "creator",
+    "quote": "6 at once",
+    "conflict": "Teammates beside you fall outside the headset's view, and the rack and core can get busy. Separate pick-up spots and walking lines that stay 1.5 m apart reduce this. A safer alternative is four at once. Keep six?"
+   },
+   {
+    "what": "The central rule",
+    "choice": "A player holding a part cannot hit; putting it down frees the hands, so anyone can change jobs",
+    "by": "option"
+   },
+   {
+    "what": "Stations that need a split crew",
+    "choice": "Four ports far apart around the core and one rack at the left end, with simultaneous calls from phase 2",
+    "by": "card",
+    "card": "gn-field-win-needs-team"
+   },
+   {
+    "what": "How difficulty rises",
+    "choice": "More calls, paired deliveries and 3-hit drones in phase 4. Drones never get faster",
+    "by": "card",
+    "card": "sp-shared-foe-focus-risk"
+   },
+   {
+    "what": "The tense finish",
+    "choice": "The boss delivery gap shrinks from 10 s to 6 s in the last 60 s; carriers get into place before they count, so nobody needs to run",
+    "by": "option"
+   },
+   {
+    "what": "Clock and ending",
+    "choice": "The game has no overall time limit: its clock counts up. Phases still change at their set lengths, and results always follow the boss phase, with no game over",
+    "by": "engine"
+   },
+   {
+    "what": "Values and places still to be tested",
+    "choice": "Paired parts within 8 s, a neglected port locks for 8 s, the boss opens for 12 s and takes 30 hits with six players. A drone reaching the core costs team score. The boss stays at the right end, opposite the rack, with separate hitting spots",
+    "by": "default"
+   },
+   {
+    "what": "Being downed, and smaller crews",
+    "choice": "A teammate standing next to you revives you; a fully downed crew gets up after 10 s. Foe numbers and boss strength scale to the crew",
+    "by": "engine"
+   },
+   {
+    "what": "One or two players",
+    "choice": "Only one port calls at a time, one part fills it in phase 3, and one fed port opens the boss",
+    "by": "default"
+   },
+   {
+    "what": "Colours",
+    "choice": "Blue for cool, orange for hot and red only for warnings. Part shapes and heat markers repeat the meaning without colour",
+    "by": "default"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "studio",
+   "players_at_once": 6
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "middle",
+    "how": "Two ports call at once and one may lock, so the crew must decide what to save under pressure."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Tough drones besiege the ports, then the boss gap shrinks to 6 s and tests every skill at once."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "Two carriers across the field count together while guards protect them; in a full crew, opening the boss takes both deliveries."
+   }
+  ]
+ },
+ "build": {
+  "name": "Four Degrees to Meltdown",
+  "description": "A six-person co-op field game: carry parts to four overheating ports, guard the carriers from drones, and time paired deliveries to expose the Overload Drone.",
+  "game": {
+   "title": "Four Degrees to Meltdown",
+   "goal": "Keep four ports cool together and bring down the Overload Drone.",
+   "story": "The reactor is four degrees from meltdown, with four overheating ports and one parts rack. Carriers have their hands full and guards have to clear the way. Swap jobs, choose what to save first, and count your deliveries in together before the drones overload the core.",
+   "rules": [
+    "Pick up one part near the rack and walk it to a port whose ring names that part. Full hands cannot fight.",
+    "To free your hands, walk the part into the rack, the core or a port that does not need it. A part set down at a port or the core waits beside it.",
+    "From phase 2, two ports call at once. A port left for 30 s costs 20 team points and locks for 8 s.",
+    "Phase 3: each port needs two different parts within 8 s of each other.",
+    "Phase 4, the siege, follows phase 3 after a 15 s lull. With three or more players, a guard with empty hands must stand in the port's ring while the part arrives.",
+    "Boss: feed two diagonally opposite ports within 10 s to call the Overload Drone in and open a 12 s strike window. In the last 60 s the gap is 6 s.",
+    "With one or two players, one port calls at a time, one part fills it, and one fed port opens the boss.",
+    "Walk, never run. Stand next to a downed teammate to revive them. There is no game over: one team score and a title for everyone."
+   ]
+  },
+  "gdd": {
+   "pitch": "Six crew members, four overheating ports and one rack. Carriers depend on guards, jobs swap in seconds, and the finish depends on two carriers across the field counting together.",
+   "players": "1-6 at once, designed for six experienced XR players aged 18 to 30. A full crew starts with about three carriers and three guards and swaps whenever the calls move.",
+   "space": "The 15 x 8 m Happitat MR field. Core at (0, 0), rack at (-6, 0), ports at (-4, -2), (4, -2), (-4, 2) and (4, 2). The three pick-up spots are at (-6, -1.5), (-6, 1.5) and (-4.2, 0), so carriers do not stack up at the rack. Everything to reach is at least 1 m inside the edge. Carriers walk along the inner side of the ports and pass around the core, keeping about 1.5 m between lines. Drones come from outside the field, at positions the engine picks.",
+   "core_loop": "Read which ports call and for what, carry the right part while guards clear the way, deliver or wait for a partner, then free your hands or fetch the next part.",
+   "session_flow": "Wait 60 s: practise picking up and setting down parts until staff press Start. Countdown 10 s: take separate starting spots. Phase 1 First Heat, 80 s: one port calls for one part, with light 2-hit drones. Break 15 s. Phase 2 Never Enough Hands, 90 s: two ports call and neglect locks a port for 8 s. Break 15 s. Phases 3 and 4 run in one 210 s engine phase: In Step, 95 s, where two ports each need two different parts within 8 s; a 15 s lull with no calls and no new drones; then Siege, 100 s, with 3-hit drones, two calling ports and a guard who must hold the ring as a part arrives. Boss Overload, 150 s: two diagonal ports call; feeding both within 10 s (6 s in the last 60 s) calls the boss in and opens a 12 s strike window. Results 30 s. Countdown to results is 600 s; beating the boss may end it sooner.",
+   "roles": "Carriers read shapes, fetch parts and time arrivals. Guards clear drones, escort, hold rings in the siege and revive. Anyone changes job by picking up or setting down a part. With six players: one carrier and one guard for each calling port, plus a spare carrier and a spare guard. In the boss: two delivery pairs and two free guards.",
+   "scoring": "One team score. Single part +20, each part of a completed phase 3 pair +25, guard holding a ring as a part arrives +10 (help), drone defeated with empty hands +5, each boss delivery +30, each strike window +60 for the team. A neglected port costs 20 and a drone downing a player costs 5. Beating the boss gives +200 inside a strike window or +100 outside it. Results show an MVP and a title for every player from helping, finding or hitting.",
+   "safety": "Walking pace only: carriers get into place before counting, so the shorter gap never needs running. Drones appear outside the field, at least 4 m away, after a 1.2 s warning, and never get faster. Nothing flies at heads, no shake, no flashes. Rings show status on the floor. Guards stand on the core side of a port, away from the field edge and about 1.5 m from the carrier. Six at once is the creator's choice; teammates may be outside the headset's view, so staff can suggest four at once for a crew that crowds together.",
+   "staff": "Staff use the staff page to see every headset, press Start after practice, and skip, end or reset with a hold to confirm. They remind players to walk, help a stuck player find the rack, and ask crews that bunch up to spread out.",
+   "spectators": "Friends stand outside the long near side. They see carriers escorted, jobs swap and two people on opposite sides count a delivery together, and they can cheer the count. They have no task inside the field.",
+   "test_plan": "Bot test: the session runs from start to results with no script error for 1, 2, 4 and 6 players; parts always restock; every phase ends by its timer; the 210 s phase changes to the lull at 95 s and the siege at 110 s. Engine checks: holding a part prevents hitting, the boss phase accepts a late boss call, boss hits scale to about 30 for six, and negative team scores are accepted. Play test: can six adults read calls in 2 s, do all six stay busy, do they walk during the 6 s gap, is the core too crowded, and do 30 s neglect, 8 s pairing and 12 s strike windows feel fair?",
+   "standard": [
+    {
+     "rule": "space-venue",
+     "how": "Designed for 1-6 players walking on the fixed 15 x 8 m field."
+    },
+    {
+     "rule": "space-clear-lines",
+     "how": "Stations and pick-up spots are at least 1.5 m apart and at least 1 m inside the edge; walking lines need a play test at the core."
+    },
+    {
+     "rule": "space-safe-spawns",
+     "how": "All drones use the engine's outside spawns with 4 m distance and a 1.2 s warning."
+    },
+    {
+     "rule": "space-safe-landing",
+     "how": "The script throws nothing; parts and rings stay at fixed places."
+    },
+    {
+     "rule": "comfort-no-shake-flash",
+     "how": "Only small spark, ring and burst effects at stations, with confetti on victory."
+    },
+    {
+     "rule": "comfort-no-run",
+     "how": "Timed deliveries are won by waiting in place and counting, always at walking pace."
+    },
+    {
+     "rule": "ui-hold-to-confirm",
+     "how": "Skip, end and reset on the staff page need a hold."
+    },
+    {
+     "rule": "game-phases",
+     "how": "Wait, countdown, play phases that get harder with two breaks and one scripted lull, boss, then results."
+    },
+    {
+     "rule": "game-no-game-over",
+     "how": "A teammate revives a downed player, a fully downed crew rises after 10 s, and results always come."
+    },
+    {
+     "rule": "game-difficulty-by-count",
+     "how": "More calls, paired parts, guard duty and 3-hit drones; speed stays at 0.7."
+    },
+    {
+     "rule": "game-scale-by-players",
+     "how": "The engine scales foes and boss; the script simplifies calls for one or two players."
+    },
+    {
+     "rule": "game-team-score",
+     "how": "One team score, an MVP and a title for everyone from helping, finding and hitting."
+    },
+    {
+     "rule": "game-roles",
+     "how": "Carriers and guards need each other and swap freely."
+    },
+    {
+     "rule": "staff-page",
+     "how": "Staff start, skip, end and reset and see every headset."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "No phase depends on a count goal, so timers carry bots to results."
+    },
+    {
+     "rule": "session-length",
+     "how": "600 s from countdown through results."
+    }
+   ]
+  },
+  "config": {
+   "type": "game",
+   "scene": "lab",
+   "light": "day",
+   "players": 6,
+   "phases": [
+    {
+     "id": "practice",
+     "title": "Crew Practice",
+     "kind": "wait",
+     "seconds": 60,
+     "line": "Pick up a part near the rack. Walk it into the rack or core to free your hands."
+    },
+    {
+     "id": "ready",
+     "title": "Get Ready",
+     "kind": "countdown",
+     "seconds": 10,
+     "line": "Spread out. Choose carriers and guards."
+    },
+    {
+     "id": "heat1",
+     "title": "First Heat",
+     "kind": "play",
+     "seconds": 80,
+     "line": "One port calls for one part. Full hands cannot fight."
+    },
+    {
+     "id": "rest1",
+     "title": "Swap Jobs",
+     "kind": "break",
+     "seconds": 15,
+     "line": "Next: two ports at once. Choose what to save first."
+    },
+    {
+     "id": "heat2",
+     "title": "Never Enough Hands",
+     "kind": "play",
+     "seconds": 90,
+     "line": "Two ports are heating. A neglected port locks."
+    },
+    {
+     "id": "rest2",
+     "title": "Find a Partner",
+     "kind": "break",
+     "seconds": 15,
+     "line": "Next: two different parts per port, within 8 seconds."
+    },
+    {
+     "id": "heat3",
+     "title": "In Step, then Siege",
+     "kind": "play",
+     "seconds": 210,
+     "line": "Wait for your partner, then deliver both parts."
+    },
+    {
+     "id": "overload",
+     "title": "Overload",
+     "kind": "boss",
+     "seconds": 150,
+     "line": "Feed two opposite ports together. Count it in. Walk, do not run."
+    },
+    {
+     "id": "report",
+     "title": "The Heat Report",
+     "kind": "results",
+     "seconds": 30,
+     "line": "One team score, and a title for everyone."
+    }
+   ],
+   "foes": [
+    {
+     "id": "light_drone",
+     "name": "Light Drone",
+     "look": "robot",
+     "hits": 2,
+     "speed": 0.7
+    },
+    {
+     "id": "siege_drone",
+     "name": "Siege Drone",
+     "look": "robot",
+     "hits": 3,
+     "speed": 0.7
+    }
+   ],
+   "boss": {
+    "name": "Overload Drone",
+    "look": "robot",
+    "hits": 20,
+    "intro": "The Overload Drone is exposed. Free hands, strike from separate spots!"
+   },
+   "items": [
+    {
+     "id": "cell",
+     "name": "Coolant Cell",
+     "shape": "orb",
+     "color": "#2fa8e0"
+    },
+    {
+     "id": "filter",
+     "name": "Filter",
+     "shape": "crate",
+     "color": "#f2f6f9"
+    },
+    {
+     "id": "rod",
+     "name": "Rod",
+     "shape": "gem",
+     "color": "#8796a5"
+    }
+   ],
+   "stations": [
+    {
+     "id": "core",
+     "name": "Reactor Core",
+     "look": "core",
+     "x": 0,
+     "z": 0
+    },
+    {
+     "id": "rack",
+     "name": "Parts Rack",
+     "look": "table",
+     "x": -6,
+     "z": 0
+    },
+    {
+     "id": "port_a",
+     "name": "Port A",
+     "look": "tower",
+     "x": -4,
+     "z": -2
+    },
+    {
+     "id": "port_b",
+     "name": "Port B",
+     "look": "tower",
+     "x": 4,
+     "z": -2
+    },
+    {
+     "id": "port_c",
+     "name": "Port C",
+     "look": "tower",
+     "x": -4,
+     "z": 2
+    },
+    {
+     "id": "port_d",
+     "name": "Port D",
+     "look": "tower",
+     "x": 4,
+     "z": 2
+    }
+   ],
+   "titles": [
+    {
+     "name": "Crew Lifeline",
+     "stat": "help"
+    },
+    {
+     "name": "Steady Guardian",
+     "stat": "help"
+    },
+    {
+     "name": "Coolant Courier",
+     "stat": "found"
+    },
+    {
+     "name": "Perfect Timing",
+     "stat": "found"
+    },
+    {
+     "name": "Drone Breaker",
+     "stat": "hit"
+    },
+    {
+     "name": "Path Clearer",
+     "stat": "hit"
+    }
+   ],
+   "script": "var P={port_a:{x:-4,z:-2,n:'A'},port_b:{x:4,z:-2,n:'B'},port_c:{x:-4,z:2,n:'C'},port_d:{x:4,z:2,n:'D'}};\nvar IDS=['port_a','port_b','port_c','port_d'],K=['cell','filter','rod'];\nvar NAME={cell:'Cell (orb)',filter:'Filter (crate)',rod:'Rod (gem)'};\nvar SPOT={cell:{x:-6,z:-1.5},filter:{x:-6,z:1.5},rod:{x:-4.2,z:0}};\nvar L='light_drone',S='siege_drone';\nvar CFG={heat1:{n:1,foe:L,k:2,every:12},heat2:{n:2,foe:L,k:3,every:12},heat3:{n:2,pair:true,foe:L,k:3,every:10},siege:{n:2,guard:true,foe:S,k:3,every:12},overload:{boss:true,foe:L,k:2,every:15}};\nvar PAIRS=[['port_a','port_d'],['port_b','port_c']];\nvar now=0,pt=0,clock=0,part=0,phase='',kind='',cfg=null;\nvar calls={},lock={},shown={},stock={},restock={},drops={};\nvar nextCall=0,nextFoe=0,fed=null,win=0,pairNo=0,bossIn=false,bossDone=false;\nfunction small(){return game.players().length<=2;}\nfunction pick(n){return Math.min(n-1,Math.floor(game.rand(0,n)));}\nfunction gap(){return pt>=90?6:10;}\nfunction left(c){return c.need.filter(function(k){return c.got.indexOf(k)<0;});}\nfunction names(c){return left(c).map(function(k){return NAME[k];}).join(' + ');}\nfunction draw(id){\nvar c=calls[id],text='',col='#ff9a3c',r=0.9;\nif(lock[id]){text='LOCKED';col='#d7191c';}\nelse if(fed&&fed.id===id){text='WAITING for partner';col='#2fa8e0';}\nelse if(c){\ntext=names(c);\nif(c.got.length){text='WAITING: '+text;col='#2fa8e0';}\nelse if(!cfg.boss&&now-c.t>20)text='HOT! '+text;\nif(cfg.guard&&!small())r=1.8;\n}\nvar key=text?text+col+r:'';\nif((shown[id]||'')===key)return;\nif(shown[id])game.remove('ring_'+id);\nshown[id]=key;\nif(key)game.zone('ring_'+id,{x:P[id].x,z:P[id].z,r:r,color:col,label:text});\n}\nfunction drawAll(){\nvar s=[],i,id;\nfor(i=0;i<4;i++){id=IDS[i];draw(id);if(calls[id])s.push(P[id].n+': '+names(calls[id]));}\ngame.hud('calls',s.join(' | ')||'No port is calling');\n}\nfunction call(id){\nvar a=pick(3),need=[K[a]];\nif(cfg.pair&&!small())need.push(K[(a+1)%3]);\ncalls[id]={need:need,got:[],who:[],t:now,wait:0};\n}\nfunction bossCalls(){\nvar p=PAIRS[pairNo%2];\ncalls={};fed=null;call(p[0]);\nif(!small())call(p[1]);\n}\nfunction fill(){for(var i=0;i<3;i++){var k=K[i];if(!stock[k]&&now>=(restock[k]||0))stock[k]=game.item(k,SPOT[k]);}}\nfunction setDown(k,st){\nif(st==='rack')return;\nvar p=P[st]?{x:P[st].x>0?2.3:-2.3,z:P[st].z}:{x:0,z:-1.9};\nif(drops[st])game.remove(drops[st]);\ndrops[st]=game.item(k,p);\n}\nfunction guardNear(id,who){\nvar a=game.players(),i,x,z;\nfor(i=0;i<a.length;i++){\nx=a[i].x-P[id].x;z=a[i].z-P[id].z;\nif(a[i].id!==who&&!a[i].down&&!a[i].carry&&x*x+z*z<=3.24)return a[i].id;\n}\nreturn null;\n}\nfunction openWindow(){\ncalls={};fed=null;win=now+12;pairNo++;\ngame.score('team',60,'help');\ngame.say('OPEN! Free hands, strike for 12 seconds!');\ngame.fx('ring',{x:0,z:0});\nif(!bossIn){bossIn=true;game.boss();}\n}\ngame.on('start',function(){fill();});\ngame.on('phase',function(e){\nvar k;\nphase=e.id;kind=e.kind;cfg=CFG[e.id]||null;pt=0;part=0;\ncalls={};lock={};fed=null;win=0;nextCall=now+1;nextFoe=now+4;\nfor(k in stock)if(stock[k])game.remove(stock[k]);\nfor(k in drops)if(drops[k])game.remove(drops[k]);\nstock={};restock={};drops={};\nif(kind!=='results')fill();\nif(cfg&&cfg.boss)bossCalls();\ndrawAll();\n});\ngame.on('pickup',function(e){\nvar k;\nfor(k in stock)if(stock[k]===e.item){stock[k]=null;restock[k]=now+2;}\nfor(k in drops)if(drops[k]===e.item)drops[k]=null;\n});\ngame.on('deliver',function(e){\nvar id=e.station,c=calls[id],g,i;\nif(!c||!cfg||left(c).indexOf(e.kind)<0){setDown(e.kind,id);return;}\nif(cfg.guard&&!small()){\ng=guardNear(id,e.player);\nif(!g){setDown(e.kind,id);game.say('Port '+P[id].n+' needs a guard in its ring!');return;}\ngame.score(g,10,'help');\n}\ngame.fx('spark',{x:P[id].x,z:P[id].z});\nif(cfg.boss){\ngame.score(e.player,30,'found');\ndelete calls[id];\nif(small()||(fed&&now-fed.t<=gap()))openWindow();\nelse fed={id:id,t:now};\n}else{\nc.got.push(e.kind);c.who.push(e.player);\nif(left(c).length)c.wait=now+8;\nelse{\nfor(i=0;i<c.who.length;i++)game.score(c.who[i],c.need.length>1?25:20,'found');\ndelete calls[id];nextCall=now+2;\n}\n}\ndrawAll();\n});\ngame.on('defeat',function(e){\nif(e.kind!==L&&e.kind!==S){\nif(bossIn&&!bossDone){bossDone=true;calls={};fed=null;game.score('team',now<=win?200:100,'hit');game.say('The core turns blue. Meltdown stopped!');game.fx('confetti',{x:0,z:0});}\n}else if(e.by&&!game.carry(e.by))game.score(e.by,5,'hit');\n});\ngame.on('down',function(){if(cfg)game.score('team',-5,'help');});\ngame.on('tick',function(e){\nvar i,id,c,n=0,free=[];\nnow+=e.dt;pt+=e.dt;\nif(kind!=='wait'&&kind!=='results'){clock+=e.dt;game.hud('clock','Clock '+Math.floor(clock/60)+':'+('0'+Math.floor(clock%60)).slice(-2));}\nif(kind!=='results')fill();\nif(phase==='heat3'){\nif(part===0&&pt>=95){part=1;cfg=null;calls={};lock={};drawAll();game.say('Regroup! Siege next: guards hold the rings.');}\nif(part===1&&pt>=110){part=2;cfg=CFG.siege;nextCall=nextFoe=now+1;game.say('SIEGE! A guard in each ring, core side.');}\n}\nif(!cfg)return;\nif(now>=nextFoe&&!bossDone){game.foe(cfg.foe,{n:cfg.k});nextFoe=now+cfg.every;}\nif(cfg.boss){\nif(!bossDone){\nif(win&&now>win){win=0;bossCalls();game.say('Closed! Two opposite ports again.');}\nif(fed&&now-fed.t>gap()){game.say('Too far apart. Count it in together!');bossCalls();}\ngame.hud('gap',win?'OPEN: '+Math.ceil(win-now)+' s':small()?'Feed the calling port':'Delivery gap: '+gap()+' s');\n}\n}else{\nfor(i=0;i<4;i++){\nid=IDS[i];c=calls[id];\nif(lock[id]&&now>=lock[id])delete lock[id];\nif(c&&c.wait&&now>c.wait){c.got=[];c.who=[];c.wait=0;game.say('Pair missed. Meet at the port first.');}\nif(c&&phase!=='heat1'&&!c.wait&&now-c.t>30){delete calls[id];c=null;lock[id]=now+8;game.score('team',-20,'help');game.say('Port '+P[id].n+' locked!');}\nif(c)n++;else if(!lock[id])free.push(id);\n}\nif(n<(small()?1:cfg.n)&&now>=nextCall&&free.length){call(free[pick(free.length)]);nextCall=now+1;}\n}\ndrawAll();\n});"
+  },
+  "followed": [
+   {
+    "what": "How many play together",
+    "how": "players is 6 on one shared field; the crowding warning and the four-player alternative are kept in safety."
+   },
+   {
+    "what": "The central rule",
+    "how": "Parts are set down at the rack, core or a port that does not need them. The engine handles carrying and hits; the script gives no drone points to full hands. The test must confirm that the engine blocks their hits."
+   },
+   {
+    "what": "Stations that need a split crew",
+    "how": "Core, rack and four ports at x ±4, z ±2; two ports call at once from phase 2."
+   },
+   {
+    "what": "How difficulty rises",
+    "how": "More calls, then 8 s pairs, then 3-hit drones with guards holding rings. Both drones stay at speed 0.7. Guard duty in the ring is how the script makes guards hold while parts arrive."
+   },
+   {
+    "what": "The tense finish",
+    "how": "The script shortens the gap from 10 s to 6 s at 90 s into the boss, and the rules say walk, never run."
+   },
+   {
+    "what": "Clock and ending",
+    "how": "A HUD clock counts up and results always follow the boss phase with no game over. Difference: units 4 counts the boss, so phases 3 and 4 share one 210 s engine phase; the script keeps their 95 s, 15 s and 100 s times. Beating the boss may end the session early."
+   },
+   {
+    "what": "Values and places still to be tested",
+    "how": "8 s pair, 8 s lock and 12 s window are kept; boss is 20 hits for four, meant as 30 for six. Differences: the script cannot close the boss to hits or place it, so a timed pair first calls it in and beating it in a window pays double. Drone losses are charged when a player is downed, because core contact is not reported."
+   },
+   {
+    "what": "Being downed, and smaller crews",
+    "how": "Engine revives, 10 s team recovery and scaling are used unchanged."
+   },
+   {
+    "what": "One or two players",
+    "how": "The script's small-crew check gives one call at a time, one part in phase 3, no guard needed and one fed port to open the boss."
+   },
+   {
+    "what": "Colours",
+    "how": "Orange rings call, blue rings wait and red means locked. Labels give the part name, its shape and HOT in words."
+   }
+  ],
+  "sources": [
+   {
+    "field": "phases",
+    "value": "3 play (last holds phases 3 and 4) + boss, 600 s",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "8 s pair, 8 s lock, 12 s window, 10 to 6 s gap",
+    "by": "prototype"
+   },
+   {
+    "field": "players",
+    "value": "6 together",
+    "by": "creator"
+   },
+   {
+    "field": "stations",
+    "value": "core, rack, four ports",
+    "by": "prototype"
+   },
+   {
+    "field": "foes",
+    "value": "2 and 3 hits, speed 0.7",
+    "by": "card",
+    "card": "sp-shared-foe-focus-risk"
+   },
+   {
+    "field": "light",
+    "value": "day, for steady indoor light",
+    "by": "card",
+    "card": "un-default-lighting"
+   },
+   {
+    "field": "neglect time and points",
+    "value": "30 s, scores as listed",
+    "by": "default"
+   },
+   {
+    "field": "siege guard ring",
+    "value": "1.8 m, empty hands, crew of 3+",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "called by first timed pair; hits stay open",
+    "by": "engine"
+   },
+   {
+    "field": "revive and scaling",
+    "value": "teammate or 10 s team recovery",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

@@ -31,7 +31,8 @@
     "ธนู",
     "ซุ่มยิง"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-shooting"
   },
   {
    "id": "cs-inventory-wish",
@@ -91,7 +92,8 @@
     "บทสนทนา",
     "เควส"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-npc"
   },
   {
    "id": "cs-voice-chat-wish",
@@ -116,7 +118,8 @@
     "วอล์กกี้",
     "คุยกับเพื่อน"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-voice"
   },
   {
    "id": "cs-crafting-wish",
@@ -162,7 +165,8 @@
     "options"
    ],
    "side_max_m": 3,
-   "priority": 3
+   "priority": 3,
+   "topic": "small-room"
   },
   {
    "id": "cs-too-many-checkpoints-small",
@@ -1438,7 +1442,8 @@
     "options"
    ],
    "side_max_m": 3,
-   "priority": 3
+   "priority": 3,
+   "topic": "small-room"
   },
   {
    "id": "sp-light-preset-by-venue",
@@ -1705,7 +1710,8 @@
     "ยิง",
     "ปืน"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-shooting"
   },
   {
    "id": "un-impossible-npc-talk",
@@ -1735,7 +1741,8 @@
     "ชาวบ้าน",
     "เควส"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-npc"
   },
   {
    "id": "un-impossible-inventory-crafting",
@@ -1816,7 +1823,8 @@
     "คุยกับเพื่อน",
     "สื่อสารในทีม"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-voice"
   },
   {
    "id": "un-impossible-player-builds",
@@ -2045,5 +2053,6 @@
    "edited": "by hand, 2 Dec 2026: sent when play can end before the player finishes (cutoffState in rag3.mjs), not on race words. Review round 1 made it a rule; round 2 showed race words fire on a stopwatch race and miss a buzzer",
    "cutoff": true
   }
- ]
+ ],
+ "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807)."
 }

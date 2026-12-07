@@ -1,0 +1,574 @@
+{
+ "id": "ward-balloon",
+ "set": "mr",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 47.665,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12425,
+    "output": 4571,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 35.083,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14007,
+    "output": 3685,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 42.686,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15477,
+    "output": 4484,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Five Stops Around the World",
+    "pitch": "Your balloon drifts east around a small, sunny world laid out on the playroom floor. Step gently from stop to stop, find a landmark at each one, and land back home with the whole trip behind you.",
+    "core_loop": "Take a few short steps to the next stop, pause, look around at the landmark, then drift on.",
+    "mechanics": "Walking course with 5 checkpoints in order, flying east: Paris, the pyramids at Giza, the Taj Mahal in Agra, Kyoto, New York. Then the finish portal, which is the landing at home. 0 hazards and no time limit: it is paced to fill about 3 minutes with pauses, and an adult can end it at any point. The engine scores +100 per checkpoint and +300 at the finish plus a time bonus, so the rules card should say that slow is fine. The balloon is told through the story card and scenery: the child walks on the floor and nothing lifts or moves them.",
+    "feelings": [
+     "fantasy",
+     "discovery"
+    ],
+    "feelings_how": "Fantasy: you are the balloon pilot crossing the world. Discovery: each stop brings a new place to look at closely, with small details around it.",
+    "environment_fit": "The 3.5 x 4 m room leaves about 2.3 x 2.8 m after a 0.6 m edge, if the bed stands outside that floor. One small loop fits, with an open middle and small landmarks around its outer side, away from the bed. Even indoor light suits bright, clear colours. The bed stays visible and free as a place to rest, and the bottomless floor effect is not used.",
+    "players_fit": "First-time players aged 10 to 13 only walk and look. There are no buttons to learn and nothing to lose, every stop is a natural place to rest, and a nurse can walk close beside them.",
+    "theme": "Bright storybook world map with small low-poly landmarks, clouds and hot air balloons",
+    "lighting": "morning",
+    "route": "One small loop of 5 stops with short steps between them, starting and finishing near the bed",
+    "risks": [
+     "If the bed takes part of the 3.5 x 4 m, a full loop may not keep 1.2 m clear: measure first, and shorten it to a there-and-back walk if needed.",
+     "The medical team should approve each child's play and the headset cleaning before use.",
+     "With no danger or clock it may feel too gentle for some 13-year-olds."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "tour",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "The nurse and parents see the child walk slowly, stop and turn to look. From the room's edge, parents can ask \"Where are you now?\" and cheer the landing near the bed, while the nurse stays close for support.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Five new places serve the wish to explore, but there is little challenge for older children.",
+     "mr_fit": "Real walking in a small, evenly lit room works well; the bed's exact position is still unknown.",
+     "players_fit": "Short steps, nothing sudden, rest at every stop, and it can end at any moment.",
+     "buildability": "Five checkpoints and a portal with no hazards is the simplest use of the walking engine."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "It answers the brief most directly: a balloon journey full of places to find, with no pressure. A child who stops after two stops has still had a real trip, which matters most for children who tire quickly.",
+    "sources": []
+   },
+   {
+    "title": "The Balloon Navigator",
+    "pitch": "The floor becomes a navigator's chart. You are the balloon, and you work out which wind path carries you to the next city while slow weather drifts across the map.",
+    "core_loop": "Look at the chart, choose a safe square, take a short walk to it, and collect the next city.",
+    "mechanics": "Chess-piece board game with 3 short boards, one for each part of the journey: Europe, Asia, the Americas. The child moves as a rook, then a bishop, then a rook again, capturing a few targets in a set order; the story calls them cities. Few guards per board, moving on a beat of 3 s or slower; the story calls them storm clouds, and their attacked squares must be avoided. No time limit: the clock only counts up.",
+    "feelings": [
+     "discovery",
+     "fantasy"
+    ],
+    "feelings_how": "Discovery: finding the path that works. Fantasy: being the navigator who reads the winds and steers the balloon.",
+    "environment_fit": "In about 2.3 x 2.8 m of usable floor, a 6 x 8 board has squares of roughly 0.35 m, so single steps are short. It stays at floor level, away from the bed, and even light keeps the squares easy to read. The nurse can stand at the board's edge.",
+    "players_fit": "Ages 10 to 13 can enjoy planning, and thinking time is also resting time. Adults need to explain the first move because nobody has used VR before.",
+    "theme": "Navigator's chart in soft daylight colours, with each board named after a part of the journey",
+    "lighting": "noon",
+    "route": "Zig-zag of short moves across a small board",
+    "risks": [
+     "Squares of about 0.35 m are tight for feet and may cause wrong steps; if the bed takes floor space, they get even smaller.",
+     "Chess moves and watching the guards may be too much to learn in 3 minutes.",
+     "Guards and pieces keep the engine's own look, so the balloon lives mostly in the story text."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "Parents see the child pause, think, then step to a new spot. They can ask which way the wind goes and cheer each completed board, while the nurse stays at the edge within reach.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 2,
+     "players_fit": 3,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Satisfying for children who like puzzles, but 3 minutes leaves little time to learn the moves.",
+     "mr_fit": "The 6 x 8 board is cramped in a 3.5 x 4 m room.",
+     "players_fit": "Slow and thoughtful, but moving guards add pressure for tired first-timers.",
+     "buildability": "Code builds and proves each board, but the small floor and the look are real limits."
+    },
+    "confidence": "low",
+    "genre": "tactics",
+    "why": "It suits a child who would rather think than explore, and turns steering the balloon into a choice. Most of the time goes into planning, so it asks for little effort, but the small floor makes it harder to play well.",
+    "sources": []
+   },
+   {
+    "title": "Keeper of the Balloon Flame",
+    "pitch": "You guard the flame that keeps the balloon aloft. Stand by it, gather sparks within a step or two, and calmly wave away the few small visitors that drift in on the way around the world.",
+    "core_loop": "Collect a spark nearby, carry it one or two steps to the flame, and tap away a slow visitor with the sword.",
+    "mechanics": "Sword action with 3 short chapters (over the sea, over the mountains, over the desert), then the boss the engine always includes, named the Great Cloud. Goals are collect, capture (hold the zone by the flame), then collect again. Only a few basic enemies come, walking in slowly from the edges, with no swarms, bombers, archers or falling rings. The game's own script handles sparks to carry and the flame zone. No time limit: the clock only counts up, and it is tuned for about 3 minutes.",
+    "feelings": [
+     "fantasy",
+     "discovery"
+    ],
+    "feelings_how": "Fantasy: you are the keeper the balloon depends on. Discovery: each chapter opens with a new story line about the part of the world below.",
+    "environment_fit": "The child plays near the middle of the 3.5 x 4 m room, with sparks placed one or two steps away on the sides without the bed. Daylight colours suit the even light. The nurse needs a fixed place outside the reach of the controller.",
+    "players_fit": "Little walking is needed, which helps children who tire quickly, but arm movement and approaching enemies make it the most demanding choice.",
+    "theme": "Forest theme with the orchard scene by day, as a calm backdrop to the balloon story",
+    "lighting": "noon",
+    "route": "Hub: the flame in the middle, with short steps out and back",
+    "risks": [
+     "Enemies, red warning rings and a boss sit badly with \"nothing sudden\"; a nurse must test it first, and some children should not play it.",
+     "Swinging the controller near a bed, a nurse or medical lines is a safety concern.",
+     "Enemies and scenery keep the engine's own look, so the balloon and the world exist mostly in the story."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Parents see the child step out, return to the middle and make small sweeps with one hand. They can cheer each saved flame from the edge, and the nurse watches from outside arm's reach.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 1,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Lively for children with energy, but the world trip is mostly told in text.",
+     "mr_fit": "Playing around the middle fits the room, but swinging near a bed needs care.",
+     "players_fit": "Enemies and a boss clash with children who tire quickly and with nothing sudden.",
+     "buildability": "Sparks, zones and gentle chapters fit the engine, but the boss and the enemy looks are fixed."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "It is the active alternative: the child has a heroic job and needs only a step or two at a time. It is shown so the choice between kinds of game is real, but its fixed enemies and boss make it a weak match for this group.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Five Stops Around the World gives the children a real sense of travel with short steps, nothing sudden and a natural place to stop at every landmark."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Five Stops Around the World",
+  "logline": "You are a balloon pilot flying east around a small, sunny world on the playroom floor: take a few gentle steps to each famous place, look closely, and land safely back home.",
+  "pillars": [
+   "Every stop is a place to rest: a few short steps, then time to stand and look",
+   "Every stop is a new place: one clear landmark with small details to find",
+   "Calm from start to finish: nothing sudden, nothing to lose, and stopping early is still a real trip"
+  ],
+  "art": {
+   "style": "Bright storybook world map in stylized low-poly 3D, flat shaded, with small landmarks and hot air balloons",
+   "mood": "Sunny, gentle and curious",
+   "prompt_style": "stylized low-poly 3D, flat shaded, bright storybook world map, small landmarks, soft clouds, warm morning light, calm and cheerful",
+   "palette": [
+    "#8fd3f4",
+    "#fff4dc",
+    "#f2785c",
+    "#f7c948",
+    "#7cc48a",
+    "#3f6c9b"
+   ],
+   "palette_names": [
+    "Sky blue",
+    "Cloud cream",
+    "Balloon coral",
+    "Sunny yellow",
+    "Meadow green",
+    "Ocean blue"
+   ]
+  },
+  "key_art": {
+   "caption": "From New York, you look back across the little world you have just flown around.",
+   "prompt": "First-person view through a mixed reality headset in an evenly lit hospital playroom in the afternoon, real pale walls and a real bed along one wall clearly visible, only the floor replaced by a bright low-poly storybook map of green land and blue sea. The viewer stands at one side of a small loop and looks across its open middle at knee-high flat-shaded landmarks around the outer edge: the Eiffel Tower, the Giza pyramids, the Taj Mahal and a red Kyoto torii gate, with a small Statue of Liberty close by. Small still coral and yellow hot air balloons and low soft clouds beside the landmarks. Clear walking floor, calm cheerful light, no text."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Ready for take-off",
+    "caption": "The story card makes you the pilot: your balloon is ready to fly east. The playroom is still around you, but its floor is now a sunny world, with Paris just ahead.",
+    "player_does": "Stands near the bed, looks around with the nurse close by, then takes a few short steps to Paris."
+   },
+   {
+    "beat": "middle",
+    "title": "Pyramids and palaces",
+    "caption": "The Eiffel Tower is behind you. Next come the pyramids at Giza, then the white Taj Mahal in Agra. Each place has small details around it, and nothing hurries you.",
+    "player_does": "Walks slowly to each stop, pauses to look closely, and rests whenever they like."
+   },
+   {
+    "beat": "climax",
+    "title": "The whole world behind you",
+    "caption": "After Kyoto's red gate you reach New York, the last stop. Turn around slowly: across the open floor you can see every place you have visited.",
+    "player_does": "Stands at New York, turns gently, and finds all the landmarks of the trip."
+   },
+   {
+    "beat": "end",
+    "title": "Home again",
+    "caption": "The landing is a few steps away, near the bed where you took off. Your trip around the world is complete.",
+    "player_does": "Walks gently to the finish portal, then takes off the headset and rests with the nurse's help."
+   }
+  ],
+  "hud": [
+   "Next stop's name",
+   "Stops reached out of 5",
+   "Score (a gentle extra, never needed to finish)"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Story card, a slow look around, then the first steps to Paris"
+   },
+   {
+    "t": "0:30",
+    "what": "Stop 1, Paris: pause and look at the Eiffel Tower"
+   },
+   {
+    "t": "0:55",
+    "what": "Stop 2, Giza: pause and look at the pyramids"
+   },
+   {
+    "t": "1:20",
+    "what": "Stop 3, Agra: pause at the Taj Mahal, the middle of the trip"
+   },
+   {
+    "t": "1:45",
+    "what": "Stop 4, Kyoto: pause by the red torii gate"
+   },
+   {
+    "t": "2:10",
+    "what": "Stop 5, New York: turn slowly and see the whole trip"
+   },
+   {
+    "t": "2:40",
+    "what": "Short steps home to the finish portal near the bed"
+   },
+   {
+    "t": "3:00",
+    "what": "Landed: headset off and rest. These times are a guide, and there is no clock to beat"
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.36,
+     0.8
+    ],
+    [
+     0.2,
+     0.62
+    ],
+    [
+     0.2,
+     0.34
+    ],
+    [
+     0.5,
+     0.18
+    ],
+    [
+     0.8,
+     0.34
+    ],
+    [
+     0.8,
+     0.62
+    ],
+    [
+     0.62,
+     0.8
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Take-off",
+     "x": 0.36,
+     "y": 0.8,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "1 Paris",
+     "x": 0.2,
+     "y": 0.62,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "2 Giza",
+     "x": 0.2,
+     "y": 0.34,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "3 Agra",
+     "x": 0.5,
+     "y": 0.18,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "4 Kyoto",
+     "x": 0.8,
+     "y": 0.34,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "5 New York",
+     "x": 0.8,
+     "y": 0.62,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Home landing",
+     "x": 0.62,
+     "y": 0.8,
+     "r": 0.06,
+     "kind": "goal"
+    },
+    {
+     "name": "Parents, at the bed side",
+     "x": 0.5,
+     "y": 0.97,
+     "r": 0.03,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a child who tires quickly finish the loop of about 6.6 m, or stop happily after two stops?",
+   "Do 3 minutes feel unhurried for a first-time player, including the pauses?",
+   "Can the nurse stay within reach without blocking the next stop?",
+   "Do 13-year-olds find enough to look at, with no challenge in the game?"
+  ],
+  "decisions": [
+   {
+    "what": "Who walks",
+    "choice": "One child at a time, with a nurse close by on the open inner side of the loop",
+    "by": "creator",
+    "quote": "1 at a time, a nurse beside them",
+    "conflict": "The nurse cannot see the virtual floor and shares a small walking area. Safer: the nurse tries the route once beforehand and keeps an arm's length away. Keep this plan?"
+   },
+   {
+    "what": "Pace and safety",
+    "choice": "Steps of the route are about 0.9 to 1.2 m between stops, scenery stays still, and the child can take the headset off at any point",
+    "by": "creator",
+    "quote": "can stop at any moment, nothing sudden, short steps"
+   },
+   {
+    "what": "Route and stops",
+    "choice": "One small loop flying east: Paris, Giza, Agra, Kyoto, New York, then home",
+    "by": "option"
+   },
+   {
+    "what": "Danger and clock",
+    "choice": "No hazards and no time limit",
+    "by": "option"
+   },
+   {
+    "what": "Where the bed is",
+    "choice": "Assumed along the bottom edge of the sketch and outside the 3.5 x 4 m floor. Measure first: if it takes floor space, use a shorter there-and-back walk",
+    "by": "default"
+   },
+   {
+    "what": "The big moment",
+    "choice": "At New York the child turns slowly and sees the whole trip across the open middle",
+    "by": "default"
+   },
+   {
+    "what": "Landmarks",
+    "choice": "Small, about knee-high, on the outer side of the route and away from the bed. If the model library lacks one, the closest model is used and you are told",
+    "by": "default"
+   },
+   {
+    "what": "Approval and cleaning",
+    "choice": "The medical team approves each child's play and the headset cleaning before use",
+    "by": "default"
+   },
+   {
+    "what": "Score",
+    "choice": "+100 for each stop, +300 at home plus a time bonus. The time bonus rewards speed, so the rules card says that slow is fine",
+    "by": "engine"
+   },
+   {
+    "what": "How the flight works",
+    "choice": "The balloon is told by the story card and scenery. The child walks on the floor, and nothing lifts or moves them",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "morning",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "The story card makes the child a balloon pilot, and the playroom floor becomes a small world to cross."
+   },
+   {
+    "feeling": "discovery",
+    "beat": "climax",
+    "how": "Turning at New York, the child finds every visited place again and sees how the trip fits together."
+   }
+  ]
+ },
+ "build": {
+  "name": "Five Stops Around the World",
+  "description": "A calm balloon trip around a small, sunny world on a hospital playroom floor: five famous places, short steps, and a gentle landing back home.",
+  "game": {
+   "title": "Five Stops Around the World",
+   "goal": "Fly east to all 5 stops, look closely at each one, then land back home.",
+   "story": "You are a balloon pilot, and your balloon is ready to fly east around the world. A small, sunny world is spread out on the playroom floor. Paris, Giza, Agra, Kyoto and New York are waiting for you. Take your time, look closely at each place, then come home to land.",
+   "rules": [
+    "Walk to the 5 stops in order: Paris, Giza, Agra, Kyoto, New York. Then walk home to land.",
+    "Take short, slow steps. Your own feet do the walking, and nothing lifts or moves you.",
+    "Stand, look and rest at each stop for as long as you like.",
+    "There are 0 hazards and no time limit. A trip is about 3 minutes, but slow is fine.",
+    "At New York, turn around slowly and find every place you visited.",
+    "Each stop gives +100 and home gives +300. There is a time bonus too, but you never need it: slow is fine.",
+    "You can take the headset off at any moment. Every stop you reach is a real trip."
+   ],
+   "timeLimit": null
+  },
+  "lighting": "morning",
+  "spectator_plan": "Parents stay at the bed side, off the walking route, where they see the slow turn at New York and the landing near the bed; they can ask \"Where are you now?\" and cheer the landing. The nurse stays within arm's length on the open inner side of the loop and helps take the headset off.",
+  "layout_brief": "VENUE AND MODE: Mixed reality on Quest 3 passthrough in an indoor hospital playroom with even light, in the afternoon. The real room, people and bed stay visible; only the floor is replaced. The empty floor is 3.5 m wide (x, left to right) by 4.0 m deep (y, 0 at the far edge, 4.0 at the bed side). One child aged 10 to 13 who tires quickly and has never used VR walks at a time, with a nurse beside them. Solo play, so one cell only: the whole 3.5 x 4.0 m floor. The bed is ASSUMED to stand outside this floor along the y = 4.0 edge; measure before use. If the bed takes floor space, this plan must be redrawn as a shorter there-and-back walk.\n\nTHEME: Bright storybook world map, stylized low-poly, flat shaded, sunny and calm. Lighting preset: morning. Ground: ocean blue #3f6c9b and sky blue #8fd3f4 with flat meadow green #7cc48a land patches under the stops, and cloud cream #fff4dc, balloon coral #f2785c and sunny yellow #f7c948 accents. Ground patches are flat, with no steps, gaps or raised edges. Do not use the void floor.\n\nROUTE: One small loop, 5 checkpoints, 0 hazards, no time limit, then the portal. All positions are (x, y) in metres.\n- Spawn, Take-off: (1.26, 3.20), facing Paris.\n- Checkpoint 1, label \"Paris\": (0.70, 2.48). Step from spawn 0.91 m.\n- Checkpoint 2, label \"Giza\": (0.70, 1.36). Step 1.12 m.\n- Checkpoint 3, label \"Agra\": (1.75, 0.72). Step 1.23 m. The middle of the trip.\n- Checkpoint 4, label \"Kyoto\": (2.80, 1.36). Step 1.23 m.\n- Checkpoint 5, label \"New York\": (2.80, 2.48). Step 1.12 m.\n- Portal, label \"Home\": (2.17, 3.20). Step 0.96 m.\nTotal walk is 0.91 + 1.12 + 1.23 + 1.23 + 1.12 + 0.96 = 6.57 m, with pauses filling about 3 minutes. Every route point is at least 0.6 m from the floor edge (x 0.6 to 2.9, y 0.6 to 3.4). Do not lengthen any step.\n\nHAZARDS: None. Place no red circles and nothing that looks like danger.\n\nHERO PIECES: One landmark per stop, knee-high (about 0.45 m tall), footprint at most 0.30 x 0.30 m, on the OUTER side of the route in the edge band.\n- Paris: Eiffel Tower at (0.17, 2.48).\n- Giza: a pyramid group at (0.17, 1.36).\n- Agra: white Taj Mahal at (1.75, 0.17).\n- Kyoto: red torii gate at (3.33, 1.36).\n- New York: Statue of Liberty or a small skyscraper group at (3.33, 2.48).\nIf the library lacks a landmark, use the closest model and tell the creator which one was swapped.\n\nVIGNETTES: Beside each landmark, along the same wall and in the same edge band, add one or two tiny details to find, under 0.20 m tall: flowers for Paris, a palm for Giza, a small tree for Agra, a blossom tree for Kyoto, a small boat for New York. Put one small hot air balloon (coral and yellow, about 0.5 m tall, footprint at most 0.30 m) in each far corner, at (0.20, 0.20) and (3.30, 0.20), with a low cloud beside each. All scenery is still: no animated rides, no moving models, nothing that appears suddenly, nothing overhead.\n\nKEEP CLEAR: No model may reach inside x 0.35 to 3.15 or y 0.35 to 3.40. This keeps a 1.2 m clear walking width on every leg, measured from the landmark faces inward (for example x 0.35 to 1.55 on the left leg). The middle, about x 1.3 to 2.2 and y 1.3 to 2.8, stays completely empty: the nurse walks on this inner side and the child looks across it. Place no models at y above 3.40, so the bed side stays free for rest and for parents. Only the spawn and portal markers stand near the bed, flat or slim and easy to step onto.\n\nVIEW FROM SPAWN: The child faces Paris, with the Eiffel Tower ahead on the left, the pyramids beyond it, the Taj Mahal far across the open floor with a balloon in each far corner, and Kyoto and New York on the right. Nothing tall blocks the view of the real room.\n\nKEY MOMENTS AND SPECTATORS: Parents are at the bed side, around (1.75, 3.88), off the route. From there they see both key moments: the slow turn at New York (2.80, 2.48), where all the landmarks must be visible across the empty middle, and the landing at the portal (2.17, 3.20). They have no task inside the play area. The nurse tries the route once beforehand and stays within arm's length.",
+  "followed": [
+   {
+    "what": "Who walks",
+    "how": "One child walks at a time. The middle of the loop is kept empty for the nurse, who tries the route beforehand and stays within arm's length."
+   },
+   {
+    "what": "Pace and safety",
+    "how": "The steps are 0.91 to 1.23 m, all scenery is still, and the rules say the headset can come off at any moment."
+   },
+   {
+    "what": "Route and stops",
+    "how": "One loop with 5 checkpoints in order: Paris, Giza, Agra, Kyoto, New York, then the Home portal."
+   },
+   {
+    "what": "Danger and clock",
+    "how": "Hazards are 0 and the time limit is null. The rules card says both."
+   },
+   {
+    "what": "Where the bed is",
+    "how": "The layout assumes the bed is outside the floor at the y = 4.0 m edge and asks to measure first. If it takes floor space, the plan is redrawn as a there-and-back walk."
+   },
+   {
+    "what": "The big moment",
+    "how": "The empty middle leaves every landmark in view from New York, and a rule invites the child to turn slowly."
+   },
+   {
+    "what": "Landmarks",
+    "how": "Five landmarks about 0.45 m tall stand on the outer side, away from the bed. Any missing model is swapped for the closest one and reported."
+   },
+   {
+    "what": "Approval and cleaning",
+    "how": "This stays a step for the adults before play: the medical team approves each child's play and the headset cleaning. The game itself cannot check it."
+   },
+   {
+    "what": "Score",
+    "how": "The rules card gives +100 for each stop and +300 at home, mentions the time bonus, and says that slow is fine."
+   },
+   {
+    "what": "How the flight works",
+    "how": "The story card and still balloons tell the flight. A rule says the child's own feet do the walking and nothing lifts or moves them."
+   }
+  ],
+  "counts": {
+   "checkpoints": 5,
+   "hazards": 0
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "null",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "morning",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "0",
+    "by": "prototype"
+   },
+   {
+    "field": "session length",
+    "value": "about 3 minutes",
+    "by": "creator"
+   },
+   {
+    "field": "route positions",
+    "value": "sketch scaled to 3.5 x 4 m",
+    "by": "prototype"
+   },
+   {
+    "field": "score",
+    "value": "+100, +300, time bonus",
+    "by": "engine"
+   },
+   {
+    "field": "landmark footprint and height",
+    "value": "0.30 m wide, 0.45 m tall",
+    "by": "default"
+   },
+   {
+    "field": "small details and corner balloons",
+    "value": "plants, boat, 2 balloons",
+    "by": "default"
+   },
+   {
+    "field": "bed position",
+    "value": "outside the floor, unmeasured",
+    "by": "prototype"
+   }
+  ]
+ },
+ "tries": 1
+}

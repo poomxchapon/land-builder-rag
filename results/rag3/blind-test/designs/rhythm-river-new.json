@@ -1,0 +1,665 @@
+{
+ "id": "rhythm-river",
+ "set": "lane",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 45.704,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15167,
+    "output": 4243,
+    "thinking": 0
+   },
+   "rag": [
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "cs-fortal-court-race-6",
+    "cs-songkran-outdoor-booth",
+    "gn-runner-race-vs-together",
+    "cs-car-park-event",
+    "th-single-headset-short-race",
+    "gn-runner-hazard-slalom",
+    "sp-players-teens"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 73.184,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.storyboard: each panel needs its own beat"
+    ]
+   ],
+   "usage": {
+    "input": 39639,
+    "output": 8448,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-key-art-ui-text",
+    "pt-high-contrast-neon-versus-palette",
+    "pt-pal-music-stage",
+    "th-party-game-seconds-to-understand",
+    "th-teach-the-action-before-a-synchronized",
+    "pt-pal-loy-krathong",
+    "th-walk-in-casual-play-needs-instant",
+    "sp-size-movement-and-readability-to-the",
+    "sp-spectator-queue-visible-payoff"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 256.059,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: code"
+    ]
+   ],
+   "usage": {
+    "input": 51488,
+    "output": 32155,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-time-limit-range",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "sp-light-night",
+    "th-teach-the-action-before-a-synchronized",
+    "pt-pal-music-stage"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Beat Crossing",
+    "pitch": "Three rivers side by side, one beat. Step from stone to stone exactly in time, reach the far bank, turn and cross back, while the river learns a new trick every 30 seconds.",
+    "core_loop": "Hear the beat, see the next stone's ring close, step on it in time, bank the crossing, turn and go again.",
+    "mechanics": "The floor is split into 3 equal lanes, one per player, so each step is credited by its position. One round is 120 s in four 30 s stages. Stage 1, about 80 BPM: one stone per beat. Stage 2, about 90 BPM: two stones light side by side, a safe one for 1 point or a small off-beat one for 3. Stage 3, about 100 BPM: some stones crack and must be skipped, with a rest on that beat. Stage 4, about 110 BPM: the stone rings disappear after the first two beats of each bar, so players keep the pulse themselves, and the timing window narrows from about 150 ms to 90 ms. Missed or late steps break the combo and cost no distance. Each finished crossing adds a bonus. Every round ends by itself on a ready screen, and the next touch starts a new one.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Challenge comes from tighter timing, a risk choice and vanishing rings. Sensation comes from ripples and a drum hit under every clean step.",
+    "environment_fit": "It uses the length of the LED floor as the river and its two ends as banks. Rings, beats and cracks are all on the floor, so nobody looks up while stepping. The wall only shows three scores, combos, time left and stage name. Players turn on a wide bank and never step backwards.",
+    "players_fit": "Rhythm gamers aged 14 to 25 already read closing rings and combos. The off-beat choice and hidden rings give skilled players something to master, and three lanes match up to 3 racers.",
+    "theme": "Night river with high-contrast stones: white rings on near-black water, and a stripe, dot or wave pattern for each lane",
+    "lighting": "neon",
+    "route": "Three parallel lanes, crossed from bank to bank and back with a turn on each bank",
+    "risks": [
+     "The fixed standard prefers one team score, but you asked for a race, so the race stays. A shared river total on the wall would be a friendlier addition.",
+     "Floor sensing delay could make good steps count as late. Timing needs tuning on the real floor."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "race",
+     "social": "race",
+     "route": "lanes"
+    },
+    "spectator_view": "Friends in the queue see three people stepping side by side, hear the same beat and follow scores on the wall. They can clap the pulse when the rings vanish in the last stage.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Each 30 s stage adds a new demand, and the risky stone is a constant choice.",
+     "mr_fit": "River lanes suit a floor that senses steps, though sensing delay is untested.",
+     "players_fit": "It fits skilled rhythm players, a race of up to 3 and a hard ending.",
+     "buildability": "Circles, a beat clock and three lanes are simple. Timing calibration is the main work."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This is the most direct form of your idea: stones light in rhythm and people cross the river in time. Separate lanes make the race fair and prevent collisions. Shapes, patterns and closing rings carry the information, so colour is never needed to play.",
+    "sources": [
+     "sp-players-teens",
+     "gn-runner-race-vs-together"
+    ]
+   },
+   {
+    "title": "Rapids Remix",
+    "pitch": "The river comes to you. Stones rush down the current on the beat, logs sweep through between them, and every clean step adds another layer to the music you are dancing on.",
+    "core_loop": "Read the stones drifting in, weave left or right onto each one as it reaches your strike line, and keep off the logs.",
+    "mechanics": "Each of 3 players has a strip with a strike line and 3 stone positions: left, middle, right. Stones drift from the wall end and are stepped on as they meet the line. One round is 120 s in four 30 s stages. Stage 1: single stones left and right. Stage 2: hold stones, where a foot stays down for two beats. Stage 3: striped logs cover one or two positions, and stepping on one breaks the combo. Stage 4: syncopated patterns with holds and logs together. A clean run fills a flow bar. When it is full, the player chooses when to step on a star pad beside the line for eight beats of double points. Combo adds drums, bass, then melody, all made in code. The round ends by itself and a touch restarts it.",
+    "feelings": [
+     "sensation",
+     "challenge"
+    ],
+    "feelings_how": "Sensation comes from water rushing underfoot and music that builds with each combo. Challenge comes from weaving, holds and choosing when to spend the double points.",
+    "environment_fit": "Players face the wall end and stones travel towards them, so all cues are ahead on the floor. The wall is for scores, time and big status words. Small side steps within a strip keep everyone apart without running.",
+    "players_fit": "Falling notes are familiar to rhythm gamers, so there is almost nothing to teach, and syncopation in the last stage tests strong players.",
+    "theme": "Bold rapids seen from above: bright foam, solid round stones, diagonal-striped logs and a star pad, all readable in greyscale",
+    "lighting": "neon",
+    "route": "Small zigzag weaves between three positions inside each player's own strip",
+    "risks": [
+     "Players stay near one line, so the feeling of crossing a river is weaker than in your idea.",
+     "Three strips with three positions each may be tight, and stones must stay large enough to hit."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "dodge",
+     "social": "race",
+     "route": "zigzag"
+    },
+    "spectator_view": "The queue sees three dancers weaving to one track, hears layers arrive as combos grow, and can shout when someone should spend their star pad.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Growing music and the star pad make a strong build-up over 120 s.",
+     "mr_fit": "It keeps bodies facing forward and safe, but uses less of the floor for walking.",
+     "players_fit": "Familiar note reading suits rhythm gamers, with a hard syncopated ending.",
+     "buildability": "Holds, moving stones and layered sound made in code need more tuning."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This option turns the crossing around so the river moves and the player weaves, which gives the strongest rush of sound and motion. It answers the challenge wish with patterns that layer up rather than speed alone. Alternating stones and gaps borrow the weaving idea that suits teens and adults.",
+    "sources": [
+     "sp-players-teens",
+     "gn-runner-hazard-slalom"
+    ]
+   },
+   {
+    "title": "Echo River",
+    "pitch": "The river plays you a rhythm in light and sound, then goes dark. Cross by stepping the same phrase back from memory, gather its echoes, and decide how long a phrase you dare to attempt.",
+    "core_loop": "Choose a short or long phrase on the bank, watch and listen, step it back across, collect the echoes, walk home.",
+    "mechanics": "Three lanes, one per player, share one beat clock. On the bank, each player steps on a one-dot pad (4-beat phrase) or a three-dot pad (8-beat phrase worth three times as much). The phrase lights stone by stone with sound, then the player steps it back. Every correct, on-time step collects an echo. A wrong step ends that attempt, banks the echoes collected so far and lights the way home. One round is 120 s in four 30 s stages. Stage 1: even beats. Stage 2: rests inside the phrase. Stage 3: phrases played by sound and flash with only half the stones shown. Stage 4: the phrase is mirrored left to right when stepped back. A phrase still running at 120 s stops and banks its echoes. A touch on the ready screen restarts.",
+    "feelings": [
+     "challenge"
+    ],
+    "feelings_how": "Challenge comes from holding a rhythm in memory, choosing a risky length and mirroring it at the end.",
+    "environment_fit": "The near bank is the calm place to watch and choose, and the floor alone shows the phrase. Players walk out and then turn to walk home facing forward. The wall shows echoes, time and stage name.",
+    "players_fit": "It tests musical memory as well as timing, giving good rhythm players a fresh challenge, and each racer controls their own difficulty.",
+    "theme": "Moonlit river with large outlined stones, dot-count pads and solid white flashes that need no colour to read",
+    "lighting": "neon",
+    "route": "Out across the player's lane on the echoed phrase, then back to the same bank",
+    "risks": [
+     "Watching each phrase leaves less time stepping in a 2-minute round, so the physical rush is lower.",
+     "Three phrases sounding at once could blur together. Each lane needs its own pitch, and sound cues may still be hard to separate."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "race",
+     "route": "out-and-back"
+    },
+    "spectator_view": "The queue sees the phrase light up, can try to remember it themselves, and watches whether each racer steps it back correctly or stops mid-river.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Choosing phrase length is tense, but watching time slows a 120 s round.",
+     "mr_fit": "Stepping patterns suit the floor, while three sounds at once are a concern.",
+     "players_fit": "It is hard and fresh for rhythm gamers, but memory may frustrate pure timing players.",
+     "buildability": "Each lane needs its own phrase, replay and walk-home state."
+    },
+    "confidence": "low",
+    "genre": "lane",
+    "why": "Here difficulty comes from listening and remembering, so the hard ending does not depend on faster feet. The phrase choice gives each racer a way to catch up or protect a lead. Light, position, dots and sound carry the cues, so it works for colour-blind players.",
+    "sources": [
+     "sp-players-teens",
+     "gn-runner-race-vs-together"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Beat Crossing is the closest to your idea of crossing a river in time, gives three racers a fair lane each, and becomes hard through new demands at every stage."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Beat Crossing",
+  "logline": "You are a river runner: step from glowing stone to glowing stone exactly on the beat, cross, turn and cross back, and out-score two rivals while the river learns a harder trick every 30 seconds.",
+  "pillars": [
+   "The beat is the boss: every point comes from a step in time, never from running faster",
+   "A new demand every 30 seconds: each stage asks for something the one before did not",
+   "Shape before colour: rings, patterns and cracks say everything, so colour is never needed to play"
+  ],
+  "art": {
+   "style": "Flat, bold top-down graphics drawn in code: pale stones, closing white rings and simple ripples on near-black water",
+   "mood": "Night river, electric, focused, every clean step answered by light and a drum",
+   "prompt_style": "bold flat top-down graphics on a glowing LED floor, near-black night river, pale stones with white closing rings, stripe, dot and wave lane patterns, crisp high contrast",
+   "palette": [
+    "#07111f",
+    "#f7fbff",
+    "#58c7f3",
+    "#ffcc33",
+    "#a7b4c8",
+    "#ff3b30"
+   ],
+   "palette_names": [
+    "night water",
+    "ring white",
+    "ripple blue",
+    "off-beat gold",
+    "stone grey",
+    "crack red (always with a jagged X)"
+   ]
+  },
+  "key_art": {
+   "caption": "Three players land on the same beat as the river bursts into ripples under their feet",
+   "prompt": "Wide high-angle photo-like view along a dark indoor LED floor lane showing a top-down night river split into three parallel lanes, one marked with stripes, one with dots, one with waves. Three young adults in ordinary clothes, side by side, one per lane, each landing a foot on a round pale glowing stone at the same instant. White rings close around the next stones and bright circular ripples spread from their shoes over near-black water. One grey stone beside each lane's path shows a jagged X crack. Wide plain pale banks at both ends of the floor, players looking down at the floor, friends watching from outside the edge, a softly glowing plain wall screen beyond the far bank. Bold flat graphics, crisp high contrast, dark room. No text, logos or interface."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Find the pulse",
+    "caption": "Stage 1, about 80 BPM. A white ring closes on one stone per beat. Land as it shuts and the stone answers with a ripple and a drum hit.",
+    "player_does": "Steps on one stone per beat across 8 stones, then turns during 4 rest beats on the wide bank"
+   },
+   {
+    "beat": "middle",
+    "title": "Choose, then hold your nerve",
+    "caption": "Stage 2, about 90 BPM: two stones light side by side, a large one on the beat for 1 point or a small double-ringed one half a beat later for 3. Stage 3, about 100 BPM: the choice stays, and a jagged X marks a cracked stone in each lane that must be rested out.",
+    "player_does": "Picks the safe step or the harder half-beat step on every pair, then in stage 3 also spots the X, holds still for one beat and rejoins the rhythm"
+   },
+   {
+    "beat": "climax",
+    "title": "The rings go dark",
+    "caption": "Stage 4, about 110 BPM. Stones stay visible, but the rings vanish after the first two beats of every bar, and the window tightens in steps from about 150 to 90 ms. Cracks and off-beat stones remain.",
+    "player_does": "Keeps the pulse alone for two beats of each bar, stepping in time without rings while friends clap"
+   },
+   {
+    "beat": "end",
+    "title": "The river stops",
+    "caption": "At 120 s the last beat lands and the stones freeze. The wall shows three scores and best combos, then the floor returns to the ready screen.",
+    "player_does": "Stops on the spot, looks up at the result while standing still, then steps off for the next group or touches the floor to play again"
+   }
+  ],
+  "hud": [
+   "Wall: three scores, each beside its lane pattern (stripe, dot, wave)",
+   "Wall: current combo for each lane",
+   "Wall: time left and stage name",
+   "Floor: closing ring on each playable stone",
+   "Floor: double ring on off-beat stones, jagged X on cracked stones",
+   "Floor: clean ripple for a hit, broken ring for a miss"
+  ],
+  "flow": [
+   {
+    "t": "Ready",
+    "what": "The floor loops one short demo: a footprint lands as a ring closes. Players stand on the near bank, one per lane. A touch starts a 4-beat count-in, before the 120 s clock."
+   },
+   {
+    "t": "0:00",
+    "what": "Stage 1, about 80 BPM: one stone per beat. Each crossing is 8 stones plus 4 rest beats on the bank to turn and face the next crossing."
+   },
+   {
+    "t": "0:30",
+    "what": "Stage 2, about 90 BPM: paired stones add the choice of 1 point on the beat or 3 points half a beat later."
+   },
+   {
+    "t": "1:00",
+    "what": "Stage 3, about 100 BPM: one cracked stone per lane in each crossing, with a full rest beat. The stone choice continues."
+   },
+   {
+    "t": "1:30",
+    "what": "Stage 4, about 110 BPM: rings vanish after the first two beats of each bar, and the timing window narrows in steps from about 150 to 90 ms."
+   },
+   {
+    "t": "2:00",
+    "what": "The round ends by itself. Stones freeze and the wall shows three scores and best combos."
+   },
+   {
+    "t": "After",
+    "what": "The ready screen returns after a short pause that ignores leftover steps. The next touch starts a new round."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Near bank, stripe lane start",
+     "x": 0.2,
+     "y": 0.84,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Near bank, dot lane start",
+     "x": 0.5,
+     "y": 0.84,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Near bank, wave lane start",
+     "x": 0.8,
+     "y": 0.84,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Stripe lane cracked stone",
+     "x": 0.2,
+     "y": 0.46,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "Dot lane cracked stone",
+     "x": 0.5,
+     "y": 0.46,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "Wave lane cracked stone",
+     "x": 0.8,
+     "y": 0.46,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "Far bank: turn and cross back (wall screen end)",
+     "x": 0.5,
+     "y": 0.12,
+     "r": 0.1,
+     "kind": "goal"
+    },
+    {
+     "name": "Queue, outside the floor",
+     "x": 0.5,
+     "y": 0.97,
+     "r": 0.03,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "With the floor's real sensing delay measured and corrected, do steps that feel on time score as on time, even in the 90 ms window?",
+   "Do skilled players really mix safe and off-beat stones, or does one choice always win?",
+   "Can a colour-blind player, or anyone viewing the floor in greyscale, tell lanes, stone types and cracks apart at 110 BPM?",
+   "Does stage 4 feel hard but fair, and can players hold still for a crack and turn on the bank without stumbling or drifting into another lane?"
+  ],
+  "decisions": [
+   {
+    "what": "Core idea",
+    "choice": "Stones light on a shared beat and points come from stepping in time across the river",
+    "by": "creator",
+    "quote": "stones light up in a rhythm and players step across the river in time"
+   },
+   {
+    "what": "Hard ending",
+    "choice": "Stage 4 hides rings for half of each bar and narrows the window from about 150 to 90 ms, with the choice and cracks still active",
+    "by": "creator",
+    "quote": "must be hard by the end",
+    "conflict": "Sensor delay could make 90 ms unfair. Safer: calibrate on the real floor and stop at about 110 ms if needed. Keep 90 ms as the target?"
+   },
+   {
+    "what": "Colour-blind play",
+    "choice": "Lane patterns, ring counts and a jagged X carry all information. Colour only repeats it",
+    "by": "creator",
+    "quote": "works for colour-blind players"
+   },
+   {
+    "what": "Race or team score",
+    "choice": "Three individual scores, up to 3 players, one lane each",
+    "by": "creator",
+    "quote": "race",
+    "conflict": "The Lane standard prefers one team score or friendly co-op. A shared river total on the wall beside the three scores would be friendlier. Keep the pure race?"
+   },
+   {
+    "what": "Four stages and the stone choice",
+    "choice": "30 s each at about 80, 90, 100 and 110 BPM: single stones, 1 or 3 point choice, cracks with a rest, vanishing rings",
+    "by": "option"
+   },
+   {
+    "what": "Mistakes",
+    "choice": "A missed step, a late step or a step on a crack scores nothing and breaks the combo. Nobody loses distance, because the stones move on with the beat",
+    "by": "option"
+   },
+   {
+    "what": "Crossing rhythm and scoring details",
+    "choice": "8 stones plus 4 rest beats per crossing, +5 points when at least 6 of the crossing's steps are clean (a correct rest counts). Combo is shown and only breaks ties. The stone choice stays through stages 3 and 4",
+    "by": "default"
+   },
+   {
+    "what": "How players learn it",
+    "choice": "One animated demo of the core action on the ready screen, then a shared count-in so nobody starts early",
+    "by": "card",
+    "card": "th-teach-the-action-before-a-synchronized"
+   },
+   {
+    "what": "Queue's part in the show",
+    "choice": "Friends watch from outside the near bank, follow the wall scores and may clap the pulse when rings vanish. Their exact position is an assumption",
+    "by": "card",
+    "card": "sp-spectator-queue-visible-payoff"
+   },
+   {
+    "what": "Palette",
+    "choice": "Near-black water with white rings and gold off-beat stones. Red only on cracks, always with a jagged X",
+    "by": "default"
+   },
+   {
+    "what": "What the floor can sense",
+    "choice": "It feels touches, not who made them, so a step in another lane counts for that lane. Only a new touch counts, so standing still never scores",
+    "by": "engine"
+   },
+   {
+    "what": "Round length and restart",
+    "choice": "The round ends by itself at 120 s and returns to a ready screen. A touch starts the next one",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "race",
+  "plan": {
+   "units": 4,
+   "hazards": 3,
+   "time_limit_s": 120,
+   "lighting": "neon",
+   "players_at_once": 3
+  },
+  "feelings": [
+   {
+    "feeling": "sensation",
+    "beat": "start",
+    "how": "From the first step, every clean landing sends out a ripple and a drum hit, so the player's feet play the music."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Rings disappear and the window tightens at 110 BPM, so only players who carry the pulse themselves keep scoring."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "middle",
+    "how": "The half-beat stone for 3 points tempts players to risk their combo, then cracks demand the nerve to stay still."
+   }
+  ]
+ },
+ "build": {
+  "name": "Beat Crossing",
+  "description": "A three-lane rhythm race on the LED floor: cross the night river stone by stone, exactly on the beat, while it learns a harder trick every 30 seconds.",
+  "game": {
+   "title": "Beat Crossing",
+   "goal": "Score the most points in 120 seconds by stepping on stones exactly on the beat.",
+   "story": "The night river only holds you up while you keep its pulse. Step from stone to stone as each ring closes, turn on the far bank and cross back. Every 30 seconds the river learns a harder trick, and at the end it hides its rings.",
+   "rules": [
+    "Up to 3 players, one lane each: stripe, dot or wave. Start on the near bank; any touch starts a 4-beat count-in, then 120 s.",
+    "Step on a stone as its ring closes: 1 point. A step too early or too late scores nothing and breaks your combo.",
+    "Each crossing is 8 stones, then 4 rest beats on the bank to turn. At least 6 clean stones in a crossing: +5 points.",
+    "Stage 2, 90 BPM: take the large stone on the beat for 1, or the small double-ringed stone half a beat later for 3. Only one counts.",
+    "Stage 3, 100 BPM: the choice stays. A jagged X in each lane is a cracked stone: rest for that beat, then step past it.",
+    "Stage 4, 110 BPM: rings vanish after the first two beats of each bar, and the timing window tightens from 150 to 90 ms.",
+    "A miss never costs distance. Highest score wins; best combo breaks a tie.",
+    "Walk forwards, turn only on the banks, and look at the wall only when standing still."
+   ]
+  },
+  "gdd": {
+   "pitch": "Three rivers side by side, one shared beat. Step on each stone as its ring closes, cross, turn and cross back, and out-score two rivals while the river adds a new demand every 30 seconds.",
+   "players": "Rhythm-game players aged 14 to 25. 1 to 3 on the floor at once, one per lane, racing on individual scores.",
+   "space": "The floor shows a near-black river running along its longer side, a bank at each end and three equal lanes marked by stripe, dot and wave patterns. Each lane has 8 rows of stones: one centred stone, a side-by-side pair, or one cracked stone with a jagged X. The wall only shows three scores, combos, time left and the stage name, then the results.",
+   "core_loop": "Hear the beat, see the next stone's ring close, step on it in time, finish 8 stones, turn during 4 rest beats and cross back.",
+   "session_flow": "Ready: start pads loop a footprint landing as a ring closes. Any touch starts a 4-beat count-in (3 s), before the 120 s clock. 0:00 Find the Pulse, 80 BPM: one stone per beat. 0:30 Choose, 90 BPM: 1 point on the beat or 3 points half a beat later. 1:00 Hold Your Nerve, 100 BPM: the choice continues and each crossing has one cracked stone per lane to rest out. 1:30 Rings Go Dark, 110 BPM: rings vanish on beats 3 and 4 of every bar, and the window is 150, 130, 110 then 90 ms, changing every 7.5 s. 2:00 the stones freeze and the wall shows three scores and best combos. Touches are ignored for 1.5 s, then a touch starts a new round. With no touch, the ready screen returns after 8 s and the wall keeps the last scores.",
+   "roles": "All three players have the same role. Stone layouts, cracks and beats are identical in every lane, so the race is fair.",
+   "scoring": "Safe stone in time: 1. Off-beat stone in time: 3. Crossing with at least 6 clean results, a correct rest included: +5. A mistimed or missed stone, or a step on a crack, scores 0 and breaks the combo. A correct rest keeps the combo. The combo only breaks ties. The floor senses touches, not people, so a step in another lane counts for that lane.",
+   "safety": "Everyone moves forwards in a separate lane and turns on a bank during 4 rest beats. Every playing cue is on the floor. Stones have a diameter of at least 0.08 of the floor's short side and a forgiving hit area. Missing costs no distance, so nobody needs to sprint to catch up. Crack red always comes with a jagged X. There is no full-floor flashing.",
+   "staff": "One person places players on the near bank, one per lane, reminds them to turn on the banks, keeps the queue off the floor and stops play if someone falls. Before opening, staff or a developer check the step delay and set LATENCY_S in the code.",
+   "spectators": "Friends wait outside the near bank. They follow the scores on the wall and may clap the pulse when the rings vanish in stage 4. They have no task on the floor.",
+   "test_plan": "Measure floor delay with 20 steady steps and set LATENCY_S. Check whether 90 ms is fair for skilled players; if not, stop at 110 ms. Test whether new players understand the ready demo in one loop, whether the double ring and X read without colour in a greyscale or colour-blind simulation, whether stepping past a crack is comfortable at the real floor length, and whether three players can turn on the bank without touching. Run taps all over the floor, a full round and a restart.",
+   "standard": [
+    {
+     "rule": "lane-surfaces",
+     "how": "The floor runs all steps and timing. The wall only shows scores, combos, time, stage and results."
+    },
+    {
+     "rule": "lane-players",
+     "how": "1 to 3 players. Each touch is judged by its lane and its distance to the nearest stone, with diameters of at least 0.08 of the short side."
+    },
+    {
+     "rule": "lane-round",
+     "how": "A 3 s count-in comes before a 120 s round that ends by itself. A touch after the 1.5 s pause starts a new one, or the ready screen returns."
+    },
+    {
+     "rule": "lane-comfort",
+     "how": "Separate lanes, forward steps, 4 beats to turn and all playing cues on a high-contrast floor."
+    },
+    {
+     "rule": "lane-state",
+     "how": "State is a small plain object: clock, seed, three player records and at most 30 ripples. The wall copes with an empty state."
+    },
+    {
+     "rule": "lane-sandbox",
+     "how": "Canvas 2D drawing and drums made in WebAudio code only."
+    },
+    {
+     "rule": "lane-team",
+     "how": "The standard prefers a team score, but the creator asked for a race, so three individual scores stay. A shared river total is a friendlier option to add later."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "Uses the exact phases ready, play and end, accepts touches anywhere and always ends on its own clock."
+    }
+   ]
+  },
+  "config": {
+   "players": 3,
+   "round_s": 120,
+   "colors": [
+    "#07111f",
+    "#f7fbff",
+    "#58c7f3",
+    "#ffcc33",
+    "#a7b4c8",
+    "#ff3b30"
+   ],
+   "code": "(function () {\n'use strict';\n// BEAT CROSSING: three lanes, one beat. u = across the lanes, v = along the river (1 = near bank).\nvar ROUND_S = 120, STAGE_S = 30;\nvar LATENCY_S = 0;            // measured floor delay in seconds: tune on the real floor\nvar BPM = [80, 90, 100, 110], B0 = [0, 40, 85, 135], LAST = 190;\nvar NAMES = ['FIND THE PULSE', 'CHOOSE', 'HOLD YOUR NERVE', 'RINGS GO DARK'];\nvar NIGHT = '#07111f', WHITE = '#f7fbff', BLUE = '#58c7f3', GOLD = '#ffcc33', GREY = '#a7b4c8', RED = '#ff3b30';\nvar CX = [0.2, 0.5, 0.8], GAP = 0.6 / 7;\nvar TAU = Math.PI * 2;\n// Local to the floor page, not game state: floor shape, frame clock, audio\nvar len = 2, land = false, lastNow = 0, ac = null;\n\n// ---- beat clock: tempo changes every 30 s, beats run on without a gap ----\nfunction stageOf(t) { return Math.max(0, Math.min(3, Math.floor(t / STAGE_S))); }\nfunction beatAt(t) {\n  if (t < 0) return t * BPM[0] / 60;\n  var s = stageOf(t);\n  return B0[s] + (t - s * STAGE_S) * BPM[s] / 60;\n}\nfunction stageOfBeat(b) { return b < B0[1] ? 0 : b < B0[2] ? 1 : b < B0[3] ? 2 : 3; }\nfunction timeAt(b) {\n  var s = stageOfBeat(b);\n  return s * STAGE_S + (b - B0[s]) * 60 / BPM[s];\n}\n// Timing tolerance: 150 ms, then 150, 130, 110, 90 in stage 4\nfunction tolAt(t) {\n  return t < 90 ? 0.15 : [0.15, 0.13, 0.11, 0.09][Math.min(3, Math.floor((t - 90) / 7.5))];\n}\nfunction rnd(n, seed) { var x = Math.sin(n * 12.9898 + seed * 78.233) * 43758.5453; return x - Math.floor(x); }\n\n// ---- stones: the same layout in all three lanes ----\nfunction kind(k, seed) {\n  if (k < B0[1]) return 'single';\n  var crackPos = 2 + Math.floor(rnd(Math.floor(k / 12) + 500, seed) * 5);\n  if (k >= B0[2] && k % 12 === crackPos) return 'crack';\n  return 'pair';\n}\nfunction stones(k, lane, seed) {\n  var c = Math.floor(k / 12), i = k % 12;\n  var v = c % 2 === 0 ? 0.8 - i * GAP : 0.2 + i * GAP;\n  var kd = kind(k, seed);\n  if (kd === 'single') return [{ u: CX[lane], v: v, type: 'safe' }];\n  if (kd === 'crack') return [{ u: CX[lane], v: v, type: 'crack' }];\n  var side = rnd(k, seed) < 0.5 ? -0.07 : 0.07;\n  return [{ u: CX[lane] + side, v: v, type: 'safe' }, { u: CX[lane] - side, v: v, type: 'gold' }];\n}\nfunction radius(type) {          // in units of the short side\n  var r = Math.min(0.06, GAP * len * 0.48);\n  return type === 'gold' ? Math.max(0.041, r * 0.75) : Math.max(0.041, r);\n}\n\n// ---- sound, made in code ----\nfunction drum(freq, vol, dur) {\n  if (!ac) return;\n  try {\n    var o = ac.createOscillator(), g = ac.createGain(), n = ac.currentTime;\n    o.frequency.setValueAtTime(freq, n);\n    o.frequency.exponentialRampToValueAtTime(Math.max(30, freq * 0.45), n + dur);\n    g.gain.setValueAtTime(vol, n);\n    g.gain.exponentialRampToValueAtTime(0.001, n + dur);\n    o.connect(g); g.connect(ac.destination);\n    o.start(n); o.stop(n + dur);\n  } catch (e) { ac = null; }\n}\nfunction wakeAudio() {\n  try {\n    if (!ac && typeof AudioContext !== 'undefined') ac = new AudioContext();\n    if (ac && ac.state === 'suspended') { var p = ac.resume(); if (p && p.catch) p.catch(function () {}); }\n  } catch (e) { ac = null; }\n}\n\n// ---- state ----\nfunction newPlayer() {\n  return { score: 0, combo: 0, best: 0, clean: 0, on: false, flash: 0, res: [0, 0, 0, 0, 0, 0, 0, 0] };\n}\nfunction fresh(phase, seed) {\n  return { phase: phase, t: 0, wait: 0, seed: seed, cross: 0, lastBeat: -99,\n    p: [newPlayer(), newPlayer(), newPlayer()], fx: [], last: null };\n}\nfunction startRound(s) {\n  var n = fresh('play', Math.floor(Math.random() * 1000));\n  n.last = s.last;\n  n.t = -4 * 60 / BPM[0];        // the count-in: 4 beats before the 120 s clock\n  Object.assign(s, n);\n}\nfunction addFx(s, st, ok) {\n  s.fx.push({ u: st.u, v: st.v, ok: ok, age: 0 });\n  if (s.fx.length > 30) s.fx.shift();\n}\nfunction miss(s, p, i, st) {\n  p.res[i] = 3; p.combo = 0;\n  if (p.on) addFx(s, st, false);\n}\n\n// ---- one step on the floor ----\nfunction step(u, v, s, t) {\n  var lane = Math.max(0, Math.min(2, Math.floor(u * 3))), p = s.p[lane];\n  var best = null, bd = 9, bi = -1, i, j;\n  for (i = 0; i < 8; i++) {      // the nearest stone in this lane\n    var list = stones(s.cross * 12 + i, lane, s.seed);\n    for (j = 0; j < list.length; j++) {\n      var d = Math.hypot(u - list[j].u, (v - list[j].v) * len);\n      if (d < bd && d <= radius(list[j].type) * 1.3) { bd = d; best = list[j]; bi = i; }\n    }\n  }\n  if (!best || p.res[bi] !== 0) return;   // water, or a stone already judged\n  var k = s.cross * 12 + bi, b = beatAt(t);\n  if (k >= LAST) return;\n  if (best.type === 'crack') {\n    if (b > k - 1.2) { p.on = true; miss(s, p, bi, best); drum(70, 0.25, 0.15); }\n    return;\n  }\n  if (b < k - 0.6) return;                // not this stone's turn yet\n  p.on = true;\n  var target = timeAt(best.type === 'gold' ? k + 0.5 : k);\n  if (Math.abs(t - target) <= tolAt(target)) {\n    p.res[bi] = best.type === 'gold' ? 2 : 1;\n    p.score += best.type === 'gold' ? 3 : 1;\n    p.clean++; p.combo++;\n    p.best = Math.max(p.best, p.combo);\n    addFx(s, best, true);\n    drum((best.type === 'gold' ? 420 : 240) + lane * 50, 0.4, 0.18);\n  } else {\n    miss(s, p, bi, best);\n    drum(70, 0.25, 0.15);\n  }\n}\n\n// ---- drawing helpers ----\nfunction P(u, v, W, H) { return land ? { x: (1 - v) * W, y: u * H } : { x: u * W, y: v * H }; }\nfunction circle(ctx, x, y, r, fill, stroke, w) {\n  ctx.beginPath(); ctx.arc(x, y, Math.max(0.5, r), 0, TAU);\n  if (fill) { ctx.fillStyle = fill; ctx.fill(); }\n  if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = w; ctx.stroke(); }\n}\nfunction line(ctx, pts, color, w) {\n  ctx.beginPath();\n  for (var i = 0; i < pts.length; i++) { if (i) ctx.lineTo(pts[i][0], pts[i][1]); else ctx.moveTo(pts[i][0], pts[i][1]); }\n  ctx.strokeStyle = color; ctx.lineWidth = w; ctx.stroke();\n}\n// Lane patterns: 0 stripe, 1 dot, 2 wave\nfunction glyph(ctx, lane, x, y, r, color) {\n  for (var i = -1; i <= 1; i++) {\n    if (lane === 0) line(ctx, [[x + i * r * 0.6, y - r * 0.8], [x + i * r * 0.6, y + r * 0.8]], color, r * 0.25);\n    else if (lane === 1) { circle(ctx, x + i * r * 0.65, y - r * 0.35, r * 0.22, color); circle(ctx, x + i * r * 0.65, y + r * 0.35, r * 0.22, color); }\n    else {\n      var pts = [];\n      for (var j = 0; j <= 16; j++) pts.push([x - r + j * r / 8, y + i * r * 0.55 + Math.sin(j / 16 * TAU * 2) * r * 0.18]);\n      line(ctx, pts, color, r * 0.18);\n    }\n  }\n}\nfunction text(ctx, str, x, y, size, color, max) {\n  ctx.font = 'bold ' + Math.max(8, Math.round(size)) + 'px sans-serif';\n  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';\n  ctx.fillStyle = color; ctx.fillText(str, x, y, max);\n}\n\nfunction drawStone(ctx, st, k, result, s, W, H, S) {\n  var q = P(st.u, st.v, W, H), r = radius(st.type) * S, b = beatAt(s.t);\n  if (result === 4) { circle(ctx, q.x, q.y, r, null, GREY, S * 0.004); return; }\n  if (result) {\n    var taken = (result === 1 && st.type === 'safe') || (result === 2 && st.type === 'gold');\n    circle(ctx, q.x, q.y, r * 0.8, taken ? BLUE : '#1a2940');\n    return;\n  }\n  var near = k - b < 1.2;\n  if (st.type === 'crack') {\n    circle(ctx, q.x, q.y, r, '#2a1a24', RED, S * 0.008);\n    var a = r * 0.65;\n    line(ctx, [[q.x - a, q.y - a], [q.x - a * 0.1, q.y - a * 0.35], [q.x + a * 0.1, q.y + a * 0.35], [q.x + a, q.y + a]], WHITE, S * 0.011);\n    line(ctx, [[q.x + a, q.y - a], [q.x + a * 0.35, q.y + a * 0.1], [q.x - a * 0.35, q.y - a * 0.1], [q.x - a, q.y + a]], WHITE, S * 0.011);\n    return;\n  }\n  var gold = st.type === 'gold';\n  circle(ctx, q.x, q.y, r, gold ? GOLD : near ? '#dfe6f0' : GREY);\n  if (gold) {                     // double ring printed on the stone\n    circle(ctx, q.x, q.y, r * 0.75, null, NIGHT, S * 0.006);\n    circle(ctx, q.x, q.y, r * 0.4, null, NIGHT, S * 0.006);\n  }\n  // The closing ring. In stage 4 it is hidden on beats 3 and 4 of each bar.\n  if (stageOfBeat(k) === 3 && k % 4 >= 2) return;\n  var left = (gold ? k + 0.5 : k) - b;\n  if (left <= 1 && left > -0.25) {\n    var rr = r * (1 + 0.75 * Math.max(0, left));\n    circle(ctx, q.x, q.y, rr, null, WHITE, S * 0.009);\n    if (gold) circle(ctx, q.x, q.y, rr + S * 0.013, null, WHITE, S * 0.005);\n  }\n}\n\nfunction drawFloor(ctx, s, W, H) {\n  land = W > H;\n  len = Math.max(W, H) / Math.max(1, Math.min(W, H));\n  var S = Math.min(W, H), i, l, q;\n  ctx.fillStyle = NIGHT; ctx.fillRect(0, 0, W, H);\n  // Banks, lane patterns and lane lines\n  [[0.86, 1], [0, 0.14]].forEach(function (e) {\n    for (l = 0; l < 3; l++) {\n      var a = P(l / 3, e[0], W, H), b = P((l + 1) / 3, e[1], W, H);\n      var lit = s.p && s.p[l].flash > 0;\n      ctx.fillStyle = lit ? '#24678a' : '#16283f';\n      ctx.fillRect(Math.min(a.x, b.x), Math.min(a.y, b.y), Math.abs(a.x - b.x), Math.abs(a.y - b.y));\n      q = P(CX[l], e[0] > 0.5 ? 0.965 : 0.035, W, H);\n      glyph(ctx, l, q.x, q.y, S * 0.035, BLUE);\n    }\n  });\n  for (i = 1; i < 3; i++) {\n    var a0 = P(i / 3, 0, W, H), a1 = P(i / 3, 1, W, H);\n    line(ctx, [[a0.x, a0.y], [a1.x, a1.y]], '#2b4668', S * 0.006);\n  }\n  if (!s.phase || s.phase === 'ready') {\n    // Demo: a footprint lands exactly as the ring closes\n    var ph = ((s.t || 0) % 1.5) / 1.5, R = S * 0.1;\n    for (l = 0; l < 3; l++) {\n      q = P(CX[l], 0.8, W, H);\n      circle(ctx, q.x, q.y, R, GREY);\n      if (ph < 0.65) circle(ctx, q.x, q.y, R * (1 + 0.45 * (1 - ph / 0.65)), null, WHITE, S * 0.01);\n      else {\n        circle(ctx, q.x, q.y, R * (1 + (ph - 0.65)), null, BLUE, S * 0.014);\n        circle(ctx, q.x, q.y - R * 0.25, R * 0.28, NIGHT);\n        circle(ctx, q.x, q.y + R * 0.35, R * 0.2, NIGHT);\n      }\n    }\n    text(ctx, 'BEAT CROSSING', W / 2, H * 0.3, S * 0.09, WHITE, W * 0.9);\n    text(ctx, 'STEP TO START', W / 2, H * 0.3 + S * 0.12, S * 0.06, GOLD, W * 0.9);\n    return;\n  }\n  // Stones of the current crossing\n  for (l = 0; l < 3; l++) for (i = 0; i < 8; i++) {\n    var k = s.cross * 12 + i;\n    if (k >= LAST) continue;\n    var list = stones(k, l, s.seed);\n    for (var j = 0; j < list.length; j++) drawStone(ctx, list[j], k, s.p[l].res[i], s, W, H, S);\n  }\n  // Ripples: full ring = clean, broken ring = miss\n  s.fx.forEach(function (f) {\n    q = P(f.u, f.v, W, H);\n    var r = S * (0.05 + f.age * 0.12);\n    ctx.globalAlpha = Math.max(0, 1 - f.age / 0.6);\n    if (f.ok) { circle(ctx, q.x, q.y, r, null, BLUE, S * 0.012); circle(ctx, q.x, q.y, r * 0.7, null, WHITE, S * 0.006); }\n    else for (var n = 0; n < 4; n++) {\n      ctx.beginPath(); ctx.arc(q.x, q.y, r, n * TAU / 4 + 0.25, n * TAU / 4 + 1.15);\n      ctx.strokeStyle = WHITE; ctx.lineWidth = S * 0.009; ctx.stroke();\n    }\n    ctx.globalAlpha = 1;\n  });\n  // Count-in and bank rest: beats left as dots, an arrow points to the next crossing\n  var b = beatAt(s.t), toGo = s.cross * 12 - b;\n  if (s.phase === 'play' && toGo > 0 && s.cross * 12 < LAST) {\n    var up = s.cross % 2 === 0, bv = up ? 0.9 : 0.1, dv = up ? -0.03 : 0.03;\n    for (l = 0; l < 3; l++) {\n      for (i = 0; i < Math.min(4, Math.ceil(toGo)); i++) {\n        q = P(CX[l] - 0.075 + i * 0.05, bv - dv * 0.6, W, H);\n        circle(ctx, q.x, q.y, S * 0.015, WHITE);\n      }\n      var e1 = P(CX[l] - 0.05, bv, W, H), tip = P(CX[l], bv + dv, W, H), e2 = P(CX[l] + 0.05, bv, W, H);\n      line(ctx, [[e1.x, e1.y], [tip.x, tip.y], [e2.x, e2.y]], WHITE, S * 0.012);\n    }\n  }\n  if (s.phase === 'end') {\n    ctx.fillStyle = 'rgba(7,17,31,0.8)'; ctx.fillRect(0, H * 0.38, W, H * 0.24);\n    text(ctx, 'THE RIVER STOPS', W / 2, H * 0.46, S * 0.08, WHITE, W * 0.9);\n    for (l = 0; l < 3; l++) {\n      var sx = W * CX[l];\n      glyph(ctx, l, sx - S * 0.06, H * 0.56, S * 0.035, BLUE);\n      text(ctx, String(s.p[l].score), sx + S * 0.05, H * 0.56, S * 0.07, GOLD, W * 0.15);\n    }\n  }\n}\n\nfunction drawWall(ctx, s, W, H) {\n  var S = Math.min(W, H), phase = s.phase || 'ready', l;\n  ctx.fillStyle = NIGHT; ctx.fillRect(0, 0, W, H);\n  var head = 'BEAT CROSSING', sub = 'One player per lane. Step as the ring closes.';\n  if (phase === 'play') {\n    var t = s.t || 0;\n    head = t < 0 ? String(Math.max(1, Math.ceil(-beatAt(t)))) : String(Math.max(0, Math.ceil(ROUND_S - t)));\n    sub = t < 0 ? 'GET READY' : NAMES[stageOf(t)];\n  } else if (phase === 'end') { head = 'THE RIVER STOPS'; sub = 'Score and best combo'; }\n  else if (s.last) sub = 'Last round. Step on the floor to play.';\n  text(ctx, head, W / 2, H * 0.17, S * (phase === 'play' ? 0.24 : 0.14), WHITE, W * 0.92);\n  text(ctx, sub, W / 2, H * 0.34, S * 0.075, GOLD, W * 0.92);\n  var rows = phase === 'ready' ? s.last : s.p, top = -1;\n  if (rows && phase !== 'play') rows.forEach(function (r) { top = Math.max(top, r.score * 1000 + r.best); });\n  for (l = 0; l < 3; l++) {\n    var x = W * (l * 2 + 1) / 6, r = rows && rows[l];\n    glyph(ctx, l, x, H * 0.48, S * 0.06, BLUE);\n    if (!r) continue;\n    text(ctx, String(r.score), x, H * 0.66, S * 0.2, WHITE, W * 0.28);\n    text(ctx, phase === 'play' ? 'COMBO ' + r.combo : 'BEST COMBO ' + r.best, x, H * 0.82, S * 0.06, GREY, W * 0.28);\n    if (top > 0 && r.score * 1000 + r.best === top) text(ctx, '1ST', x, H * 0.92, S * 0.08, GOLD, W * 0.28);\n  }\n}\n\nwindow.GAME = {\n  title: 'Beat Crossing',\n  init: function () { return fresh('ready', 1); },\n\n  onTouch: function (pt, s, arena) {\n    wakeAudio();\n    if (s.phase === 'ready') { startRound(s); return; }\n    if (s.phase === 'end') { if (s.wait > 1.5) startRound(s); return; }\n    // Add the time since the last frame, so timing is finer than one frame\n    var extra = arena && arena.now ? arena.now() - lastNow : 0;\n    if (!(extra > 0 && extra < 0.05)) extra = 0;\n    step(land ? pt.y : pt.x, land ? 1 - pt.x : pt.y, s, s.t + extra - LATENCY_S);\n  },\n\n  update: function (dt, s, arena) {\n    if (arena && arena.now) lastNow = arena.now();\n    s.fx.forEach(function (f) { f.age += dt; });\n    s.fx = s.fx.filter(function (f) { return f.age < 0.6; });\n    s.p.forEach(function (p) { p.flash = Math.max(0, p.flash - dt); });\n    if (s.phase === 'ready') { s.t = (s.t + dt) % 1.5; return; }\n    if (s.phase === 'end') {\n      s.wait += dt;\n      if (s.wait > 8) { var keep = s.last; Object.assign(s, fresh('ready', 1)); s.last = keep; }\n      return;\n    }\n    s.t += dt;\n    var b = beatAt(s.t), n = Math.floor(b);\n    if (n !== s.lastBeat) {       // the shared beat, accented on each bar\n      s.lastBeat = n;\n      if (n < LAST) drum(((n % 4) + 4) % 4 === 0 ? 150 : 105, 0.3, 0.12);\n    }\n    var judged = s.t - LATENCY_S, jb = beatAt(judged);\n    for (var l = 0; l < 3; l++) for (var i = 0; i < 8; i++) {\n      var p = s.p[l], k = s.cross * 12 + i;\n      if (p.res[i] !== 0 || jb < k) continue;\n      var kd = kind(k, s.seed);\n      if (kd === 'crack') {       // rested out: counts as clean, keeps the combo\n        if (jb > k + 0.5) { p.res[i] = 4; p.clean++; }\n      } else {\n        var due = timeAt(kd === 'pair' ? k + 0.5 : k);\n        if (judged > due + tolAt(due)) miss(s, p, i, stones(k, l, s.seed)[0]);\n      }\n    }\n    if (jb >= s.cross * 12 + 9) {  // crossing over: bonus, then show the way back\n      s.p.forEach(function (p) {\n        if (p.clean >= 6) { p.score += 5; p.flash = 0.8; }\n        p.clean = 0; p.res = [0, 0, 0, 0, 0, 0, 0, 0];\n      });\n      s.cross++;\n    }\n    if (s.t >= ROUND_S) {\n      s.t = ROUND_S; s.phase = 'end'; s.wait = 0;\n      s.last = s.p.map(function (p) { return { score: p.score, best: p.best }; });\n    }\n  },\n\n  render: function (ctx, surface, state, W, H) {\n    var s = state || {};\n    ctx.globalAlpha = 1; ctx.lineCap = 'round'; ctx.lineJoin = 'round';\n    if (surface === 'wall') drawWall(ctx, s, W, H); else drawFloor(ctx, s, W, H);\n  }\n};\n})();\n"
+  },
+  "followed": [
+   {
+    "what": "Core idea",
+    "how": "One beat clock drives all stones. Only a step inside the timing window scores."
+   },
+   {
+    "what": "Hard ending",
+    "how": "From 90 s, rings are hidden on beats 3 and 4 of each bar and the window goes 150, 130, 110, 90 ms. Choice and cracks stay. LATENCY_S allows calibration."
+   },
+   {
+    "what": "Colour-blind play",
+    "how": "Stripe, dot and wave mark lanes; gold stones are smaller with double rings; cracks have a jagged X; hits ripple whole and misses broken."
+   },
+   {
+    "what": "Race or team score",
+    "how": "Three lanes with three separate scores and no shared total. The standard's preference is noted in the GDD."
+   },
+   {
+    "what": "Four stages and the stone choice",
+    "how": "BPM is 80, 90, 100 and 110 for 30 s each, with singles, pairs worth 1 or 3, cracks, then hidden rings."
+   },
+   {
+    "what": "Mistakes",
+    "how": "miss() scores nothing and resets the combo. Crossings advance with the beat for everyone."
+   },
+   {
+    "what": "Crossing rhythm and scoring details",
+    "how": "Crossings last 12 beats: 8 stones and 4 rests. At least 6 clean results, rests included, gives +5. Best combo breaks ties."
+   },
+   {
+    "what": "How players learn it",
+    "how": "The ready pads loop a footprint landing as a ring closes. A 4-beat count-in with dots and wall numbers starts everyone together."
+   },
+   {
+    "what": "Queue's part in the show",
+    "how": "The GDD keeps friends outside the near bank, watching the wall and free to clap in stage 4."
+   },
+   {
+    "what": "Palette",
+    "how": "The six approved colours are in config, with darker tints for banks and used stones. Red is drawn only on cracks, with the X."
+   },
+   {
+    "what": "What the floor can sense",
+    "how": "A touch is credited to the lane it lands in, and holding still creates no new touch. A judged stone ignores further steps."
+   },
+   {
+    "what": "Round length and restart",
+    "how": "ROUND_S is 120. The round ends by itself, ignores touches for 1.5 s, then a touch restarts or the ready screen returns after 8 s."
+   }
+  ],
+  "sources": [
+   {
+    "field": "round_s",
+    "value": "120",
+    "by": "creator"
+   },
+   {
+    "field": "code",
+    "value": "main rule: step on the lit stone in time",
+    "by": "creator"
+   },
+   {
+    "field": "players",
+    "value": "3, individual race",
+    "by": "creator"
+   },
+   {
+    "field": "stages and BPM",
+    "value": "80, 90, 100, 110",
+    "by": "prototype"
+   },
+   {
+    "field": "crossing and bonus",
+    "value": "8 stones + 4 rests, +5 at 6 clean",
+    "by": "prototype"
+   },
+   {
+    "field": "ready demo and count-in",
+    "value": "footprint loop, 4 beats",
+    "by": "card",
+    "card": "th-teach-the-action-before-a-synchronized"
+   },
+   {
+    "field": "window steps",
+    "value": "150, 130, 110, 90 ms every 7.5 s",
+    "by": "default"
+   },
+   {
+    "field": "early steps and rests",
+    "value": "early step uses up the stone; a rest keeps the combo",
+    "by": "default"
+   },
+   {
+    "field": "end screen",
+    "value": "1.5 s pause, ready after 8 s",
+    "by": "default"
+   },
+   {
+    "field": "audio in stage 4",
+    "value": "the drum beat keeps playing while rings hide",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

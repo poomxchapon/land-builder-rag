@@ -4,6 +4,8 @@
 //   2. multiplayer layouts must be measured, not assumed: split the floor into one cell per walking player
 // Pure code, no model call and no Node imports (runs in the local server and in the Cloudflare Worker).
 
+import { timingFacts } from './timing.mjs';
+
 export const SPACE = { edge: .6, gap: 1, cellMin: 2, sharedM2: 6, court: [14, 22] };
 // gap = clear strip between two players' cells (an arm's reach each side); cellMin = Meta's 2 x 2 m roomscale minimum;
 // sharedM2 = floor per player when everyone walks one shared route. gap and sharedM2 are our assumptions until walk tests.
@@ -44,6 +46,9 @@ export function briefFacts(b = {}) {
   f.outdoor = b.indoor === false;
   f.wantsDark = WANTS_DARK.test(`${b.concept || ''} ${b.constraints || ''} ${env}`);
   f.players = playersAtOnce(b); f.playMode = b.play_mode || null; f.floor = floorOf(b);
+  // match length and turn length are different clocks (review rounds 2 and 3)
+  const T = timingFacts({ brief: b }); f.turnS = T.turnS; f.exact = T.exact;
+  f.turns = !!T.turnS || TURNS.test(`${b.concept || ''} ${b.constraints || ''} ${b.group_size || ''}`);
   return f;
 }
 
@@ -69,7 +74,8 @@ export function factsBlock(q) {
   const f = briefFacts(b), L = solveLayout(b), out = [];
   if (f.sessionS && b.platform === 'fortal') out.push(`- The creator wants one session to last about ${f.sessionS} s (${b.session_minutes} min). Fit the phases (countdown to results) to it, within the standard's limits. A card's example number does not change it.`);
   else if (f.sessionS && b.platform === 'lane') out.push(`- The creator wants one play to last about ${f.sessionS} s (${b.session_minutes} min): round_s is that number, kept within 60-180 s.`);
-  else if (f.sessionS) out.push(`- One play lasts ${f.sessionS} s (${b.session_minutes} min, the creator's number). If the game has a time limit it is ${f.sessionS} s (only a walking course can have one; battle and tactics never do). A card's worked example with another number does not change it. Time for handing over the headset is not part of the time limit.`);
+  else if (f.sessionS && f.turns) out.push(`- The whole match lasts ${f.sessionS} s (${b.session_minutes} min, the creator's number${f.exact ? ', exact' : ''}) and players take turns${f.turnS ? ` of ${f.turnS} s each (the creator's number)` : ''}. These are two different clocks: the match length is the sum of every phase (countdown, turns, handovers, results); a time limit on one run is ${f.turnS ? `${f.turnS} s` : 'the length of one turn'}, never the match length. A card's worked example with another number changes neither.`);
+  else if (f.sessionS) out.push(`- One play lasts ${f.sessionS} s (${b.session_minutes} min, the creator's number${f.exact ? ', exact' : ''}). If the game has a time limit it is ${f.sessionS} s (only a walking course can have one; battle and tactics never do). A card's worked example with another number does not change it. Time for handing over the headset is not part of the time limit.`);
   if (f.daylight && !f.wantsDark) out.push(`- It is played in daylight ("${b.time_of_day}"${f.outdoor ? ', outdoors' : ''}) and the creator did not ask for a dark look: the lighting preset is not night, spooky or neon, even if a card for this theme suggests one.`);
   if (isCalm(b)) out.push('- This is a calm game (the creator asked to relax, or for no pressure). The engine still counts points silently, but nothing the player reads talks about them: no score, points, bonus, ranking or leaderboard in the goal, the rules, the HUD or the story. Say what the player sees and does instead.');
   if (f.playMode) out.push(`- Play mode is "${f.playMode}"${f.players ? `, ${f.players} ${b.platform === 'pc' ? 'playing' : 'walking'} at once` : ''} (the creator's choice).`);
@@ -83,11 +89,17 @@ export function factsBlock(q) {
   return out.length ? `## Facts of this brief that no card may change (computed from the brief)\nThe design knowledge cards are guidance. These facts come from the creator and from measuring the floor; follow them exactly.\n${out.join('\n')}` : '';
 }
 
+const TURNS = /\btake turns\b|\btaking turns\b|\bturn[- ]based\b|\bturns?\b|\bone (?:at a time|after (?:the|an)other)\b|\bpass(?:es|ing)? the (?:keyboard|controller|headset|pad)\b|\bhot[- ]?seat\b|ผลัดกัน|สลับกัน|ทีละคน|คนละตา|ส่งต่อ/i;
 /** errors when an answer goes against the brief. plan = { time_limit_s, lighting } read from the step's answer */
 export function briefErrors(b, plan = {}, where = '') {
   const f = briefFacts(b || {}), e = [];
-  if (f.sessionS && plan.time_limit_s != null && Math.abs(plan.time_limit_s - f.sessionS) > f.sessionS * .1)
-    e.push(`${where}time limit ${plan.time_limit_s} s goes against the brief: the creator said one play lasts ${b.session_minutes} min, so the limit is ${f.sessionS} s (or no limit). Do not take the number from a card`);
+  // an exact length allows no slack; otherwise 10%. A limit on one run may be a turn: the creator's turn length, or any length shorter than
+  // the match when players take turns. It may never be longer than the whole match.
+  const L = plan.time_limit_s, near = (x, y) => Math.abs(x - y) <= (f.exact ? 1 : y * .1);
+  if (f.sessionS && L != null && !near(L, f.sessionS)) {
+    if (f.turnS) { if (!near(L, f.turnS)) e.push(`${where}time limit ${L} s goes against the brief: the creator said a turn lasts ${f.turnS} s and the whole match ${f.sessionS} s. The limit of one run is ${f.turnS} s (or no limit). Do not take the number from a card`); }
+    else if (!(f.turns && L < f.sessionS)) e.push(`${where}time limit ${L} s goes against the brief: the creator said one play lasts ${f.exact ? 'exactly ' : ''}${b.session_minutes} min, so the limit is ${f.sessionS} s (or no limit). Do not take the number from a card`);
+  }
   if (f.daylight && !f.wantsDark && DARK.includes(plan.lighting))
     e.push(`${where}lighting "${plan.lighting}" goes against the brief: it is played in daylight ("${b.time_of_day}") and the creator did not ask for a dark look. Use noon, morning, evening, studio or default`);
   return e;

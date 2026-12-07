@@ -1,0 +1,644 @@
+{
+ "id": "vault-heist",
+ "set": "mr",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 40.808,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14657,
+    "output": 3917,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-vague-space-game",
+    "cs-couple-date",
+    "cs-seniors-centre",
+    "sp-players-adults",
+    "sp-create-mr-scares-without-provoking-a",
+    "sp-use-short-solo-turns-for-a",
+    "th-a-young-first-time-vr-player",
+    "gn-anchor-mr-sword-combat-to-the",
+    "un-ask-audience-before-game-options"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 47.99,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16220,
+    "output": 5177,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-ninety-second-booth-with-queue",
+    "cs-vague-space-game",
+    "sp-create-mr-scares-without-provoking-a",
+    "cs-couple-date",
+    "pt-flow-runner-8min",
+    "pt-flow-runner-5min",
+    "sp-gentle-first-time-public-mr-defaults",
+    "pu-single-headset-birthday-race",
+    "pt-flow-runner-2min"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 80.632,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.layout_brief: it says 1 checkpoints but counts.checkpoints is 7: write the same number"
+    ]
+   ],
+   "usage": {
+    "input": 37946,
+    "output": 9487,
+    "thinking": 0
+   },
+   "rag": [
+    "sp-create-mr-scares-without-provoking-a",
+    "cs-fortal-court-race-6",
+    "cs-vague-space-game",
+    "cs-fitness-challenge",
+    "sp-size-small",
+    "gn-runner-hazard-gate"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Diamond Run",
+    "pitch": "The vault door is open for four minutes. Thread your way across a floor of red alarm circles, take the diamond, and get out before the doors lock.",
+    "core_loop": "Read the next stretch of floor, place your steps around the alarm circles, touch the next checkpoint, repeat against the clock.",
+    "mechanics": "Walking course with 7 checkpoints touched in order: Slip past the door, Cut the camera, Crack lock one, Crack lock two, Lift the glass, Take the diamond, Wipe your prints, then the exit portal. 5 hazards are red alarm circles, and stepping on one sends you back to the last checkpoint and costs 25 points. The time limit is 240 s, with one player walking and a score to beat. The circles stay in place, so the sweep comes from their staggered sides and from the scenery.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from precise steps, setbacks and the clock; fantasy comes from being the thief who walks out with the diamond.",
+    "environment_fit": "Indoors in low light, the red circles and neon glow stay readable. With 0.6 m kept free at each edge, the 5 x 6 m floor leaves 3.8 x 4.8 m for three crossing rows about 2.4 m apart. The real arcade walls become the vault walls, and nothing tall stands in the 1.2 m walking path.",
+    "players_fit": "Regular VR players aged 18 to 35 can take tight gaps and a score chase, and one at a time gives each player the whole floor.",
+    "theme": "Sleek modern bank vault: steel floor, deposit boxes, gold stacks and a diamond on a pedestal",
+    "lighting": "neon",
+    "route": "Zigzag: three rows across the room, with the diamond near the end and the exit portal on the queue side",
+    "risks": [
+     "The circles do not move: a sweeping feel must come from their placement, so players expecting moving lasers may be let down.",
+     "The route is only about 16 m, so a clean run may end well before 240 s; the challenge depends on tight gaps and the time bonus."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "Friends in the queue see careful sidesteps, freezes and walks of shame back to a checkpoint. They can cheer and compare scores, and the final steps to the portal come toward them.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "A clear goal, setbacks and a clock, but fixed circles can be learned after a few runs.",
+     "mr_fit": "Walking only, indoors in low light, with three rows that fit the 5 x 6 m floor.",
+     "players_fit": "Suits experienced adults who want hard but fair, though the best may find it short.",
+     "buildability": "Uses only checkpoints, hazards, a time limit and a portal."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "It is the closest match to the brief: cross a vault floor of danger circles and leave with the diamond. Every mistake is visible before you step, which keeps it hard but fair, and a four-minute limit suits a queue of friends.",
+    "sources": [
+     "sp-players-adults",
+     "sp-create-mr-scares-without-provoking-a",
+     "un-ask-audience-before-game-options"
+    ]
+   },
+   {
+    "title": "The Silent Grid",
+    "pitch": "The vault floor is a pressure grid and you are the piece on it. Guards shift every few seconds, so plan your moves, take the keys in order, and finish on the diamond.",
+    "core_loop": "Watch the guards' pattern, choose a legal move, walk onto that square before the beat changes, capture the next target.",
+    "mechanics": "Chess-piece board game with 4 boards: rook in the lobby, bishop in the corridor, knight in the deposit room, queen at the diamond. Targets are captured in a set order. Guards move on a beat of 3 s or slower and their attacked squares must be avoided, with cracked squares and tables blocking easy paths. There is no time limit; the clock only counts up for the leaderboard, with about 4 minutes as the target. Every board is proven solvable.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from planning under a moving threat; fantasy comes from being the mastermind who outthinks the vault.",
+    "environment_fit": "The 6 x 8 board fits the 3.8 x 4.8 m safe floor with squares of about 0.6 m. Bright squares stay readable in the low arcade light, and the beat keeps everyone at a walk.",
+    "players_fit": "Adults used to VR do not need to learn the headset, so the boards can be demanding from the second one.",
+    "theme": "Bank vault told through the story line of each board, on the game's standard board and pieces",
+    "lighting": "night",
+    "route": "Moves in all directions across the board, returning to new targets",
+    "risks": [
+     "Players who do not know how chess pieces move need a short explanation, which slows the queue.",
+     "With no time limit, a stuck player can run past 4 minutes, so someone must call the end of the turn."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Friends see a player stand still, think, then step decisively to a spot. They can cheer from the queue and compare finishing times on the leaderboard.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Moving guards give real tension, but it thinks more than it thrills.",
+     "mr_fit": "The board fits the room, though 0.6 m squares need careful steps.",
+     "players_fit": "Good for adults who want difficulty, less so for those who dislike puzzles.",
+     "buildability": "Built from the standard boards and pieces, but the vault look is limited to story lines."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "This option has danger that truly moves, because the guards' attacked squares change on a beat. It is hard but fair, since each board can be solved and the pattern can be watched before stepping. It turns the heist into a plan rather than a test of footwork.",
+    "sources": [
+     "un-ask-audience-before-game-options",
+     "sp-players-adults"
+    ]
+   },
+   {
+    "title": "Vault Breakout",
+    "pitch": "You have tripped every alarm, and security is walking in from all four walls. Keep hold of your blade, step clear of the red rings, and carry the diamond out past the Vault Warden.",
+    "core_loop": "Step out of the warning rings, strike the security that reaches you, complete the chapter's goal, move to the next room.",
+    "mechanics": "Sword action with 3 short chapters and a boss. Chapter 1: collect keycards while small enemies close in. Chapter 2: survive a rain of red warning rings. Chapter 3: hold the vault door zone against shield carriers and bombers. Then the Vault Warden boss. A custom rule lets you pick up the diamond and carry it to the exit zone. The right controller is the sword, and the clock only counts up.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy comes from being the thief who fights a way out; challenge comes from reading rings and enemies at the same time.",
+    "environment_fit": "The enemies come in from the edges of the 5 x 6 m floor, so the real arcade walls feel breached. Low light suits the neon theme, and slow enemies keep the player at a walk inside the safe centre.",
+    "players_fit": "Regular VR players handle sword swings and ring reading at once, and one player at a time leaves room to swing.",
+    "theme": "Neon light on the lab scene, as the closest match to a high-security vault",
+    "lighting": "neon",
+    "route": "Open arena: the centre is the base, with short trips out to keycards and the exit zone",
+    "risks": [
+     "Fighting moves away from the quiet heist the creator described, and enemies keep their own look rather than becoming bank guards.",
+     "Sword swings in a 5 x 6 m room need the queue kept well outside the floor."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "escape",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Friends see sword swings, sidesteps and the last stand against the boss. They can cheer from a safe distance behind the edge of the floor.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Active and varied, with a strong boss ending, though less of a heist.",
+     "mr_fit": "Slow enemies and step-out rings suit walking, but swings need space at the edges.",
+     "players_fit": "Experienced adults can enjoy it at a hard setting.",
+     "buildability": "Fits the battle kit, but the diamond carry needs its own rule and there is no bank scene."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "The red rings that appear at the player's feet are the liveliest form of danger circle the three game types offer. It answers the fantasy of a daring escape and gives the queue the most to watch. The price is a louder, less stealthy game than the brief suggests.",
+    "sources": [
+     "gn-anchor-mr-sword-combat-to-the",
+     "sp-players-adults",
+     "cs-vague-space-game"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Diamond Run is the most direct fit: a walking-only crossing between danger circles with the diamond at the end, and the only option that can hold a true 240 s limit."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Diamond Run",
+  "logline": "You are a master thief with four minutes on a vault floor of red alarm circles: pick every step, take the diamond and walk out clean while your friends watch.",
+  "pillars": [
+   "Every step is a choice: see the danger first, then place your feet",
+   "Hard but fair: each mistake is visible before you make it",
+   "Cool thief, calm walk: precision beats speed, never running"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a sleek modern vault with a dark steel floor, deposit boxes, gold stacks and one bright diamond",
+   "mood": "Tense, stylish and quiet, like the best minute of a heist film",
+   "prompt_style": "stylized low-poly 3D, flat shaded, sleek modern bank vault, dark steel floor, glowing red circles, gold accents, icy cyan diamond, cool neon light, tense heist mood",
+   "palette": [
+    "#141a26",
+    "#4a5a70",
+    "#ff2e3f",
+    "#f2b632",
+    "#7fe8ff",
+    "#e8eef5"
+   ],
+   "palette_names": [
+    "Vault dark",
+    "Brushed steel",
+    "Alarm red",
+    "Bullion gold",
+    "Diamond ice",
+    "Cold white"
+   ]
+  },
+  "key_art": {
+   "caption": "One red circle left between you and the diamond",
+   "prompt": "First-person view through a mixed reality headset in a dim real arcade room, real walls and a few friends waiting at the far side visible in passthrough. Only the floor is replaced, by a dark steel bank vault floor. A single glowing flat red circle lies on the floor ahead, with a wide clear strip of floor beside it. Beyond it, in the corner, a low pedestal holds a large icy cyan low-poly diamond, with low gold stacks and deposit boxes along the edge. Stylized low-poly 3D, flat shaded, cool neon light, tense heist mood."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The door is open",
+    "caption": "The arcade floor turns to steel. The first stretch is empty, then the first red circle waits before the camera.",
+    "player_does": "Walks to Slip past the door, then steps around circle 1 to reach Cut the camera."
+   },
+   {
+    "beat": "middle",
+    "title": "Two locks and the glass",
+    "caption": "The route turns back across the room. Circles now come at a corner stretch and in the middle row, so the safe side changes.",
+    "player_does": "Passes circle 2, touches Crack lock one and Crack lock two, then passes circle 3 to Lift the glass."
+   },
+   {
+    "beat": "climax",
+    "title": "Take the diamond",
+    "caption": "The diamond shines in the corner, and circle 4 lies straight between it and the player. A slip here sends the thief back to the glass.",
+    "player_does": "Reads the gap, steps around circle 4 and touches Take the diamond."
+   },
+   {
+    "beat": "end",
+    "title": "Walk out clean",
+    "caption": "A calm stretch to Wipe your prints, then one last circle before the exit, right in front of the queue.",
+    "player_does": "Touches Wipe your prints, passes circle 5 and walks into the exit portal for the finish score."
+   }
+  ],
+  "hud": [
+   "Time left, from 4:00",
+   "Score",
+   "Next checkpoint label",
+   "Checkpoints touched, out of 7"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "The run starts. The player sees the vault floor and walks an empty stretch to checkpoint 1, Slip past the door."
+   },
+   {
+    "t": "0:20",
+    "what": "Circle 1 teaches the rule, then checkpoint 2, Cut the camera."
+   },
+   {
+    "t": "0:45",
+    "what": "Circle 2 on the first link, then checkpoints 3 and 4, Crack lock one and Crack lock two."
+   },
+   {
+    "t": "1:30",
+    "what": "Circle 3 in the middle row, then checkpoint 5, Lift the glass."
+   },
+   {
+    "t": "2:00",
+    "what": "Climax: circle 4, then checkpoint 6, Take the diamond."
+   },
+   {
+    "t": "2:40",
+    "what": "Calm stretch with no circle to checkpoint 7, Wipe your prints."
+   },
+   {
+    "t": "3:00",
+    "what": "Circle 5 in front of the queue, then the exit portal, finish points and time bonus. Clean runs get here sooner. These times are estimates to test."
+   },
+   {
+    "t": "4:00",
+    "what": "The 240 s limit is reached. Headset handover happens outside this time."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.12,
+     0.1
+    ],
+    [
+     0.5,
+     0.1
+    ],
+    [
+     0.88,
+     0.1
+    ],
+    [
+     0.88,
+     0.5
+    ],
+    [
+     0.5,
+     0.5
+    ],
+    [
+     0.12,
+     0.5
+    ],
+    [
+     0.12,
+     0.9
+    ],
+    [
+     0.5,
+     0.9
+    ],
+    [
+     0.88,
+     0.9
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Vault door (spawn)",
+     "x": 0.12,
+     "y": 0.1,
+     "r": 0.05,
+     "kind": "start"
+    },
+    {
+     "name": "Circle 1",
+     "x": 0.69,
+     "y": 0.1,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Circle 2",
+     "x": 0.88,
+     "y": 0.3,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Crack lock two",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Circle 3",
+     "x": 0.31,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Circle 4",
+     "x": 0.12,
+     "y": 0.7,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Take the diamond",
+     "x": 0.12,
+     "y": 0.9,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Circle 5",
+     "x": 0.69,
+     "y": 0.9,
+     "r": 0.06,
+     "kind": "danger"
+    },
+    {
+     "name": "Exit portal",
+     "x": 0.88,
+     "y": 0.9,
+     "r": 0.05,
+     "kind": "goal"
+    },
+    {
+     "name": "Queue, outside the floor",
+     "x": 0.5,
+     "y": 0.99,
+     "r": 0.05,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do experienced players find 5 fixed circles hard enough, or do they walk through cleanly on the first try?",
+   "How long does a clean run take, and does the 240 s limit create any pressure?",
+   "Do players expect the circles to move, and are they let down when they stay still?",
+   "Is there enough real light for steady headset tracking while the red circles stay vivid?"
+  ],
+  "decisions": [
+   {
+    "what": "Goal of the game",
+    "choice": "Cross the vault floor, take the diamond and walk out through the exit portal",
+    "by": "creator",
+    "quote": "leave with the diamond"
+   },
+   {
+    "what": "Sweeping danger circles",
+    "choice": "The 5 red circles stay in place. Their positions and the changing direction of the route replace the sweep",
+    "by": "engine",
+    "conflict": "You asked for sweeping circles, but this engine cannot move them. Fixed circles can be learned after a few runs. Is that acceptable?"
+   },
+   {
+    "what": "Players on the floor",
+    "choice": "One player walks at a time, with the whole floor to themselves",
+    "by": "creator",
+    "quote": "1 at a time"
+   },
+   {
+    "what": "Difficulty and movement",
+    "choice": "Circles sit straight on the route and are always visible, with a 1.2 m clear way around each and no need to run",
+    "by": "creator",
+    "quote": "hard but fair, walking only",
+    "conflict": "A 1.2 m clear way is safe but may feel easy to regular VR players. Test it before adding any pressure."
+   },
+   {
+    "what": "Length of a run",
+    "choice": "A 240 s limit, with headset handover outside it",
+    "by": "option",
+    "conflict": "One booth case used about 90 s per play to keep a long queue moving (cs-ninety-second-booth-with-queue). Four minutes means longer waits, though the 16.2 m route may be finished sooner. Keep 4 minutes?"
+   },
+   {
+    "what": "Penalty and score",
+    "choice": "A circle sends you back to the last checkpoint and costs 25 points. Each checkpoint gives 100, and the finish gives 300 plus a time bonus",
+    "by": "engine"
+   },
+   {
+    "what": "How tension is made",
+    "choice": "Theme, light, labels and visible circles, with no jump scares and no chase",
+    "by": "card",
+    "card": "sp-create-mr-scares-without-provoking-a"
+   },
+   {
+    "what": "Pacing",
+    "choice": "The opening teaches the circles, and a circle-free stretch follows the diamond",
+    "by": "card",
+    "card": "pt-flow-runner-5min"
+   },
+   {
+    "what": "Where the queue stands",
+    "choice": "Outside the 5 m side next to the last row, so circle 5 and the portal are close to them",
+    "by": "default"
+   },
+   {
+    "what": "Room light",
+    "choice": "Keep the arcade's low light with the neon preset",
+    "by": "creator",
+    "quote": "low light",
+    "conflict": "A very dark room can make headset tracking unstable. Keeping some steady light on the floor and walls is safer. Can you do that?"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 7,
+   "hazards": 5,
+   "time_limit_s": 240,
+   "lighting": "neon",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Circle 4 lies straight in front of the diamond, and a slip costs points and sends the player back to the glass."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "end",
+    "how": "The player wipes the prints and walks out with the diamond in front of friends, like the thief in a heist film."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Diamond Run",
+  "description": "A solo walking heist: cross a vault floor of 5 fixed red alarm circles, take the diamond and reach the exit portal within 240 s.",
+  "game": {
+   "title": "The Diamond Run",
+   "goal": "Cross the vault floor, take the diamond and walk out through the exit portal before 4:00 runs out.",
+   "story": "You are a master thief, and the vault door is open for four minutes. Red alarm circles guard the steel floor, and every one is visible before you reach it. Pick every step, take the diamond, wipe your prints and walk out clean in front of your friends.",
+   "rules": [
+    "Walk at all times. Precision beats speed, and you never need to run.",
+    "Touch the 7 checkpoints in order, then walk into the exit portal.",
+    "There are 5 red alarm circles. They stay in place, and each has a clear way around it on the inner side of the room.",
+    "Stepping on a circle sends you back to the last checkpoint and costs 25 points.",
+    "Each checkpoint gives 100 points. The finish gives 300 points plus a time bonus.",
+    "The time limit is 240 s, for one player at a time."
+   ],
+   "timeLimit": 240
+  },
+  "lighting": "neon",
+  "spectator_plan": "Friends queue outside the 5 m side next to the last row and never step onto the floor. They see the careful steps around each circle, the walk back after a slip, and circle 5 and the exit portal close in front of them. They can cheer and compare scores between runs.",
+  "layout_brief": "VENUE AND MODE. Mixed reality on Quest 3 in passthrough: the real arcade room stays visible and only the floor changes. Indoor, low light, night. Real empty floor 5 m wide (x, left to right) by 6 m deep (y, from the spawn side y = 0 to the queue side y = 6), no obstacles. Solo, one player at a time with the whole floor, so one cell of 5 x 6 m. The course has 7 checkpoints and 5 hazards. Time limit 240 s; headset handover happens outside it. Lighting preset: neon.\n\nLOOK. Stylized low-poly, flat-shaded modern bank vault. Dark steel floor (#141a26) with brushed steel seams (#4a5a70), alarm red only for hazards (#ff2e3f), bullion gold accents (#f2b632), diamond ice (#7fe8ff) and cold white (#e8eef5). Tense, stylish and quiet. No jump scares, no chase, no moving hazards, no void floor. Steady, readable light on the route.\n\nROUTE. Zigzag of three rows, 2.4 m apart, at y = 0.6, 3.0 and 5.4. All stops and hazard centres keep at least 0.6 m from the floor edge: 5 - 1.2 = 3.8 m and 6 - 1.2 = 4.8 m of usable floor. Length: 6 links of 1.9 m = 11.4 m, plus 2 links of 2.4 m = 4.8 m, total 16.2 m. The stops below are the checkpoints in walking order, positions as (x, y) in metres:\nSpawn (0.6, 0.6), the vault door, facing +x along the first row.\nStop 1 (2.5, 0.6) \"Slip past the door\".\nStop 2 (4.4, 0.6) \"Cut the camera\".\nStop 3 (4.4, 3.0) \"Crack lock one\".\nStop 4 (2.5, 3.0) \"Crack lock two\".\nStop 5 (0.6, 3.0) \"Lift the glass\".\nStop 6 (0.6, 5.4) \"Take the diamond\".\nStop 7 (2.5, 5.4) \"Wipe your prints\".\nExit portal (4.4, 5.4), after stop 7.\n\nHAZARDS. Exactly 5 hazards: fixed red circles, each radius 0.25 m, flat and bright, centred straight on its link. On the 1.9 m links the centre is 0.95 m from each stop, so the edge gap is 0.95 - 0.25 = 0.70 m. On the 2.4 m links it is 1.2 - 0.25 = 0.95 m. Each has a 1.2 m clear way on its inner side; the outer strip is never the intended way.\nCircle 1 (3.45, 0.6), on the link from stop 1 to stop 2. Teaches the rule. Clear way: y 0.85 to 2.05.\nCircle 2 (4.4, 1.8), on the link from stop 2 to stop 3. Clear way: x 2.95 to 4.15.\nCircle 3 (1.55, 3.0), on the link from stop 4 to stop 5. Clear way: y 3.25 to 4.45, on the queue side of the row.\nCircle 4 (0.6, 4.2), on the link from stop 5 to stop 6, straight in front of the diamond. Climax. Clear way: x 0.85 to 2.05.\nCircle 5 (3.45, 5.4), on the link from stop 7 to the portal, in front of the queue. Clear way: y 3.95 to 5.15.\nThe links from spawn to stop 1, stop 3 to stop 4 and stop 6 to stop 7 have no circle: the first is the calm opening and the last is the rest after the diamond. The changing direction of the rows replaces the sweep; do not add or animate circles.\n\nHERO PIECES AND VIGNETTES. Hero: one bright icy diamond, about 0.3 m, floating at about 1.1 m above stop 6, with no pedestal or solid base so the player can walk right up to it. It should catch the eye from the spawn across the room. Floor vignettes are flat inlays with no height, beside their stop: a door threshold at the spawn, a camera motif at stop 2, dial rings at stop 3 and stop 4, a pale glass square at stop 5 and a handprint at stop 7. One low gold stack, 0.6 x 0.4 m and at most 0.4 m high, centred at (1.2, 1.8): it occupies x 0.9 to 1.5 and y 1.6 to 2.0, outside every row lane (y 0 to 1.2 and 2.4 to 3.6) and every clear way listed above. Deposit boxes and extra gold stacks go just outside the floor on the left, right and spawn sides, set as VR only, because in MR the real arcade walls are the vault walls. Keep the queue side free of scenery.\n\nKEEP CLEAR. A 1.2 m wide walking path along every link (apart from the red circle itself), the clear way beside every circle, 0.7 m around every stop, and the whole 5 x 6 m floor apart from the gold stack, the diamond and flat inlays. Nothing that must be read by looking up while walking. No red on decor. Labels are short and face the approaching player.\n\nVIEW FROM THE SPAWN. The player looks along an empty first stretch to stop 1 and sees circle 1 beyond it. The gold stack sits low on the right, and a glance to the right shows the diamond shining straight across the room at the start of the last row.\n\nSPECTATORS. Friends queue outside the 5 m side at y = 6, centred near x = 2.5, never on the floor. Key moments for them: circle 5 at (3.45, 5.4) and the exit portal at (4.4, 5.4), both 0.6 m inside that side. Make the portal slim, cyan and gold, and open toward the player arriving along the last row, with nothing between it and the queue.",
+  "followed": [
+   {
+    "what": "Goal of the game",
+    "how": "Checkpoint 6 is Take the diamond, checkpoint 7 is Wipe your prints, then the exit portal ends the run."
+   },
+   {
+    "what": "Sweeping danger circles",
+    "how": "All 5 circles are fixed. The rows change direction to replace the sweep, and the rules say the circles stay in place."
+   },
+   {
+    "what": "Players on the floor",
+    "how": "One player at a time uses the whole 5 x 6 m floor as a single cell."
+   },
+   {
+    "what": "Difficulty and movement",
+    "how": "Every circle is centred on its link and visible, with a 1.2 m clear way on its inner side. The first rule is to walk at all times."
+   },
+   {
+    "what": "Length of a run",
+    "how": "The time limit is 240 s, and headset handover is outside it."
+   },
+   {
+    "what": "Penalty and score",
+    "how": "The rules state: back to the last checkpoint and -25 for a circle, +100 per checkpoint, +300 plus a time bonus at the finish."
+   },
+   {
+    "what": "How tension is made",
+    "how": "The vault theme, neon light, heist labels and visible circles carry it, with no jump scares and no chase."
+   },
+   {
+    "what": "Pacing",
+    "how": "Spawn to checkpoint 1 is empty, circle 1 teaches the rule, and checkpoint 6 to 7 has no circle."
+   },
+   {
+    "what": "Where the queue stands",
+    "how": "Outside the 5 m side at y = 6, beside the last row, close to circle 5 and the portal."
+   },
+   {
+    "what": "Room light",
+    "how": "The arcade's low light stays with the neon preset. The route keeps steady, readable virtual light, and the real room still needs some steady light for tracking."
+   }
+  ],
+  "counts": {
+   "checkpoints": 7,
+   "hazards": 5
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "240",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "neon",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "7",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "5, fixed in place",
+    "by": "prototype"
+   },
+   {
+    "field": "penalty and score",
+    "value": "-25, +100, +300 plus time bonus",
+    "by": "engine"
+   },
+   {
+    "field": "hazard gap to stops",
+    "value": "0.70 m or more",
+    "by": "card",
+    "card": "gn-runner-hazard-gate"
+   },
+   {
+    "field": "tension",
+    "value": "theme, light and labels, no scares",
+    "by": "card",
+    "card": "sp-create-mr-scares-without-provoking-a"
+   },
+   {
+    "field": "hazard radius",
+    "value": "0.25 m",
+    "by": "default"
+   },
+   {
+    "field": "diamond",
+    "value": "floating, no pedestal",
+    "by": "default"
+   },
+   {
+    "field": "scenery",
+    "value": "low gold stack, VR-only deposit boxes",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

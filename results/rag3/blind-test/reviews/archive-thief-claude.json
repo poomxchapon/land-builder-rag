@@ -1,0 +1,40 @@
+{
+ "id": "archive-thief",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "old",
+  "C": "new"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "players": 7,
+   "challenge_variety": 7,
+   "brief": 8,
+   "coherence": 6,
+   "strength": "Each board states a distinct chess-problem idea: forced detour, captures that open the next diagonal, crossing files on the beat, a planned return over cracks. Difficulty ramps cleanly from a 3 s to a 2 s beat and from 1 to 4 guards.",
+   "weakness": "Several config choices do not serve the stated ideas. The board 1 table and the varied target pieces (knight, bishop, rook) have no rule meaning. The pitch also promises 'the one line of moves' that a code generator only proves solvable, not unique. The crack rule ('watch the cracked squares') is too vague to plan around, and the HUD never shows which squares the guards attack."
+  },
+  "B": {
+   "overall": 6,
+   "players": 6,
+   "challenge_variety": 6,
+   "brief": 7,
+   "coherence": 6,
+   "strength": "The thief changing shape like a disguise gives the piece swaps a fantasy reason. The steady tightening of the beat (2.5 s to 1.5 s) and the guard count (2 to 3) give a readable difficulty curve, and the watched squares are marked on the HUD.",
+   "weakness": "Some board ideas are thin for club players. The bishop on 'live on one colour' is a fact of the piece, not a problem, and the knight-on-cracks board does not explain what cracks do. The queen finale has no tables or cracks and a 1.5 s beat, which risks testing mouse speed over calculation, as the design itself admits. 'Before the night is over' also hints at a time limit that does not exist."
+  },
+  "C": {
+   "overall": 8,
+   "players": 8,
+   "challenge_variety": 8,
+   "brief": 8,
+   "coherence": 9,
+   "strength": "The most internally consistent design. Per-board numbers match the flow, storyboard and rules, and the 20 targets add up. A clear floor-colour HUD, including a preview of squares attacked after the next guard move, supports real calculation. The Vault finale is a clever callback: the knight leaps the tables that stopped the rook, and those tables also block the guards' lines.",
+   "weakness": "Board 4 is framed as 'pure timing' for the queen: 4 guards, a 1.5 s beat, only 3 targets and no obstacles. Club players want calculation, and this board risks guessing. Boards 1 to 3 also share the same 3 s beat, so the early difficulty curve is flat."
+  },
+  "build": "C",
+  "why": "C has the tightest agreement between numbers, rules and story, the best support for reading threats ahead (the next-beat attack preview), and the strongest finale idea. Its one weak board, the timing-heavy queen board, is easy to fix by slowing the beat or adding tables."
+ }
+}

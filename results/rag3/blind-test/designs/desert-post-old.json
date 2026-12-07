@@ -1,0 +1,660 @@
+{
+ "id": "desert-post",
+ "set": "battle",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 31.066,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14385,
+    "output": 2656,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-fantasy-story",
+    "cs-pc-gamers",
+    "gn-cross-pc-genres",
+    "gn-runner-race-vs-together",
+    "th-formal-players-objectives",
+    "gn-turn-taking-tactics-time-trial",
+    "sp-pc-controls",
+    "th-options-differ-on-axes",
+    "pu-access-seated-pc"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 25.357,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16380,
+    "output": 2372,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-fantasy-story",
+    "gn-make-battle-defense-readable-on-the",
+    "gn-escalate-chapters-before-the-boss",
+    "st-mystery-reveal",
+    "pt-sb-battle-beats",
+    "pt-flow-battle-3min-pc",
+    "st-battle-foe-meaning",
+    "cs-pc-gamers",
+    "th-mda-narrative"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 27.932,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 18959,
+    "output": 3121,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-fantasy-story",
+    "gn-make-battle-defense-readable-on-the",
+    "cs-pc-gamers",
+    "cu-egyptian-ruins",
+    "gn-battle-line-as-hint",
+    "gn-battle-pc-controls"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Last Satchel",
+    "pitch": "A desert messenger fights through bandit camps across the dunes, chapter by chapter, to deliver sealed letters before the Sand Khan takes them.",
+    "core_loop": "Enter a dune camp, cut down bandits with combo and dash, guard or collect the letters, move to the next camp.",
+    "mechanics": "Battle, desert theme, dunes scene from dusk to night. 4 chapters then a boss: 1) clear grunts at the oasis; 2) collect 5 scattered letters while swarms harass you; 3) defend the letter cart (core) against shields and archers; 4) survive 60 s in a sandstorm (rain warning rings) with bombers. Boss: the Sand Khan, a beast who charges. Solo, the clock only counts up.",
+    "feelings": [
+     "challenge",
+     "narrative"
+    ],
+    "feelings_how": "Each chapter is one story beat on the route (lose the letters, gather them, protect them, outlast the storm), and the difficulty climbs to a medium boss.",
+    "environment_fit": "PC, no room needed. Third person sword with a 3-hit combo and a dash on mouse and keyboard; the desert theme and the dunes scene match the concept directly.",
+    "players_fit": "Adults who play action games now and then know combo and dash controls, and medium difficulty keeps enemy counts moderate.",
+    "theme": "desert dunes, bandit camps, sandstorm",
+    "lighting": "evening",
+    "route": "arena chapters along one journey",
+    "risks": [
+     "The story lives in chapter lines and the boss intro, so it is thinner than a cutscene game.",
+     "Mixing a sandstorm with bombers could spike the difficulty above medium."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Friends watching the screen see the sword combos, the storm rings and the boss charge, and can call out dodges.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Action with a dash and combos and a named boss suits action-game adults.",
+     "mr_fit": "Scored as platform fit: on PC battle works fully and the desert theme exists.",
+     "players_fit": "Medium challenge fits players who play action games sometimes.",
+     "buildability": "Every goal uses kit parts (clear, collect, defend, survive, rain), but the chapter tuning needs testing."
+    },
+    "confidence": "high",
+    "genre": "battle",
+    "why": "The brief asks for bandits, sandstorms and medium challenge. The battle kit has a desert theme, rain for sandstorms and chapter goals that tell the delivery story. A ramp from grunts to a beast boss keeps the difficulty at medium.",
+    "sources": [
+     "gn-cross-pc-genres",
+     "cs-pc-gamers",
+     "th-formal-players-objectives",
+     "sp-pc-controls"
+    ]
+   },
+   {
+    "title": "Road of Seven Wells",
+    "pitch": "Walk the messenger's road from well to well across a 9-minute desert journey, where every stop tells the next line of the story and the sand hides traps.",
+    "core_loop": "Read the next well's label, find a safe line past the quicksand and bandit traps, touch the well, continue.",
+    "mechanics": "Runner with WASD. 8 checkpoints in order, each a story beat: Leave the city gate, First well, Bandit lookout, Hide the letters, Storm wall, Dry riverbed, Last well, Reach the far city. 7 hazards (quicksand pits, bandit snares) mean any misstep sends you back to the last well. Time limit 540 s, solo; the portal is the far city's gate.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "The checkpoint labels and intro card tell one clear story, and the time limit and dense hazards add medium pressure.",
+    "environment_fit": "PC, no room needed. A long zig-zag across open dunes uses the PC freedom for longer routes and denser hazards than MR allows.",
+    "players_fit": "Easy WASD control for occasional players, and the story leads them from start to end.",
+    "theme": "desert caravan road, wells, ruins, cacti",
+    "lighting": "morning",
+    "route": "zigzag across the dunes",
+    "risks": [
+     "There is no fighting, so the bandits only appear as scenery and traps.",
+     "Walking 8 checkpoints in 9 minutes may feel slow without tight hazard placement."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "story",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "A friend on the couch can read each well's label aloud and warn about quicksand.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "A strong story, but light action for players who like action.",
+     "mr_fit": "Scored as platform fit: the runner works directly with WASD on PC.",
+     "players_fit": "Simple controls; the challenge comes only from the time limit and the traps.",
+     "buildability": "Checkpoints, hazards, a portal and a time limit are all native runner parts."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "The narrative feeling is best served by labelled checkpoints that read like a journey. The 540 s time limit and dense hazards keep the challenge at medium for a solo play.",
+    "sources": [
+     "cs-pc-fantasy-story",
+     "gn-cross-pc-genres",
+     "sp-pc-controls",
+     "gn-runner-race-vs-together"
+    ]
+   },
+   {
+    "title": "The Messenger's Gambit",
+    "pitch": "You are a knight-piece messenger slipping across desert boards past bandit guards, picking up letters in the right order before the storm closes in.",
+    "core_loop": "Plan a knight route, capture the letters in order, avoid the squares the bandit guards attack on the beat.",
+    "mechanics": "Tactics on a 6 x 8 board. 4 boards, one story line each: Oasis market, Bandit canyon, Storm-cracked flats (cracked squares), Khan's gate. The piece is a knight, later a rook. Guards are 1 at first, then 2, with beats from 3 s down to 2 s. Solo; the clock counts up for a best time.",
+    "feelings": [
+     "challenge",
+     "narrative"
+    ],
+    "feelings_how": "Each board is one leg of the delivery, and the medium puzzles test planning under a guard beat.",
+    "environment_fit": "PC, no room needed. Click-to-move on a readable board; the desert story frames the boards.",
+    "players_fit": "Suits adults who like thinking, but action players may want more movement.",
+    "theme": "desert market and canyon boards",
+    "lighting": "noon",
+    "route": "board crossing, captures in order",
+    "risks": [
+     "Chess-move logic may not feel like 'bandits and sandstorms' to action fans.",
+     "The story is only one line per board."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "lanes"
+    },
+    "spectator_view": "Friends see the target and the threatened squares on screen and can suggest the next move.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Smart puzzles, but slower than the action the players like.",
+     "mr_fit": "Scored as platform fit: tactics runs fully on PC.",
+     "players_fit": "Action-game adults may find chess moves less exciting.",
+     "buildability": "Code builds and proves each board from the kit."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "It gives a thinking take on the same delivery: letters as ordered captures, bandits as guards on a beat. Medium difficulty comes from 1-2 guards and beats no faster than 2 s.",
+    "sources": [
+     "gn-cross-pc-genres",
+     "gn-turn-taking-tactics-time-trial",
+     "th-options-differ-on-axes"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Last Satchel fits adults who play action games best: its desert chapters and sandstorm tell one clear delivery story at medium difficulty."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Last Satchel",
+  "logline": "You are the last desert messenger, cutting through bandit camps and a sandstorm with sword and dash to deliver sealed letters before the Sand Khan seizes them.",
+  "pillars": [
+   "Every chapter is one beat of the delivery story",
+   "Medium challenge that climbs fairly: learn, combine, survive",
+   "Read the red rings, dash out, strike back"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded desert dunes",
+   "mood": "Lonely, determined, warm dusk turning to stormy night",
+   "prompt_style": "stylized low-poly 3D, flat shaded, warm desert dunes at dusk turning to night, sand haze, heroic and lonely mood",
+   "palette": [
+    "#E8B86D",
+    "#C2562F",
+    "#3B2A4A",
+    "#F4E3C1",
+    "#7A3B2E",
+    "#D93A2B"
+   ],
+   "palette_names": [
+    "Dune gold",
+    "Sunset clay",
+    "Dusk violet",
+    "Letter parchment",
+    "Bandit rust",
+    "Warning red"
+   ]
+  },
+  "key_art": {
+   "caption": "The messenger dashes out of a red ring as the Sand Khan charges through the storm.",
+   "prompt": "Third-person camera behind and above a lone desert messenger with a satchel and a curved sword, mid-dash across low-poly flat-shaded sand dunes at dusk turning to night, a huge charging beast boss kicking up sand ahead, red warning circles glowing on the sand around the hero, swirling sand haze, warm orange and violet light, dramatic action moment, no text, no UI"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Ambush at the Oasis",
+    "caption": "Sand rats raid the oasis camp and scatter the messenger's route. Clear them to press on.",
+    "player_does": "Learns the 3-hit combo on a few slow grunts, then tries the dash."
+   },
+   {
+    "beat": "middle",
+    "title": "Letters on the Wind",
+    "caption": "The satchel was torn open: 5 sealed letters lie across the dunes while tiny raiders swarm, then the letter cart must be defended from shield guards and archers.",
+    "player_does": "Collects the 5 letters, dashes behind shields, defends the cart."
+   },
+   {
+    "beat": "climax",
+    "title": "The Sand Khan",
+    "caption": "After outlasting a 60-second sandstorm of falling red rings, the Sand Khan charges out of the dust to take the letters.",
+    "player_does": "Dashes out of red rings and the charge, lands full combos on the boss."
+   },
+   {
+    "beat": "end",
+    "title": "Delivered",
+    "caption": "The storm settles, the Khan falls and the letters are safe. Score and time appear.",
+    "player_does": "Reads the final score and time, chooses to retry for a faster run."
+   }
+  ],
+  "hud": [
+   "Health",
+   "Chapter title and goal",
+   "Letters collected (chapter 2)",
+   "Cart health (chapter 3)",
+   "Survive timer (chapter 4)",
+   "Boss health"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: the story, the goal, controls (combo, dash, red rings)."
+   },
+   {
+    "t": "0:30",
+    "what": "Chapter 1 Ambush at the Oasis: 4 grunts, learn the combo and dash."
+   },
+   {
+    "t": "1:45",
+    "what": "Chapter 2 Letters on the Wind: collect 5 letters while swarms harass."
+   },
+   {
+    "t": "3:15",
+    "what": "Chapter 3 Guard the Cart: defend the letter cart from shields and archers."
+   },
+   {
+    "t": "5:00",
+    "what": "Chapter 4 The Sandstorm: survive 60 s of falling rings with bombers."
+   },
+   {
+    "t": "6:30",
+    "what": "Boss: Face the Sand Khan, a charging beast."
+   },
+   {
+    "t": "8:30",
+    "what": "Victory: score and time shown, run ends by 9:00."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Messenger start",
+     "x": 0.5,
+     "y": 0.85,
+     "kind": "start"
+    },
+    {
+     "name": "Letter cart",
+     "x": 0.5,
+     "y": 0.55,
+     "r": 0.08,
+     "kind": "goal"
+    },
+    {
+     "name": "Scattered letters",
+     "x": 0.25,
+     "y": 0.35,
+     "r": 0.15,
+     "kind": "story"
+    },
+    {
+     "name": "Storm ring field",
+     "x": 0.7,
+     "y": 0.35,
+     "r": 0.2,
+     "kind": "danger"
+    },
+    {
+     "name": "Sand Khan",
+     "x": 0.5,
+     "y": 0.15,
+     "r": 0.1,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do players read the red rings and dash out in time once storm rings and bombers combine in chapter 4?",
+   "Does the run fit in about 9 minutes for a player who plays action games sometimes?",
+   "Can players retell the delivery story from the chapter lines and boss intro alone?",
+   "Does the Sand Khan feel medium, not punishing, on a first attempt?"
+  ],
+  "decisions": [
+   {
+    "what": "Platform and genre",
+    "choice": "PC battle with sword combo and dash",
+    "by": "option"
+   },
+   {
+    "what": "Difficulty",
+    "choice": "Medium: 4 grunts first, no beast before the boss, at most 6 of a kind per chapter",
+    "by": "creator",
+    "quote": "medium difficulty"
+   },
+   {
+    "what": "Story structure",
+    "choice": "One clear story: ambush, gather the letters, guard the cart, outlast the storm, face the Khan",
+    "by": "creator",
+    "quote": "one clear story"
+   },
+   {
+    "what": "Chapters",
+    "choice": "4 chapters then the Sand Khan boss",
+    "by": "option"
+   },
+   {
+    "what": "Teaching the controls",
+    "choice": "Combo and dash taught in chapter 1 at low pressure",
+    "by": "card",
+    "card": "gn-make-battle-defense-readable-on-the"
+   },
+   {
+    "what": "Escalation",
+    "choice": "Change the enemy mix each chapter, rain only in the sandstorm chapter",
+    "by": "card",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "what": "Enemy meaning",
+    "choice": "Swarms are sand rats, shields are bandit guards, rain is the sandstorm, the beast is the Khan",
+    "by": "card",
+    "card": "st-battle-foe-meaning"
+   },
+   {
+    "what": "Length",
+    "choice": "About 9 minutes; the clock only counts up, no time limit",
+    "by": "creator",
+    "quote": "9"
+   },
+   {
+    "what": "Look and palette",
+    "choice": "Desert theme, dunes scene from dusk to night, warm gold and violet palette",
+    "by": "default"
+   },
+   {
+    "what": "Hazard rule",
+    "choice": "Red rings on the ground warn of attacks; leave before they flash",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 4,
+   "hazards": 1,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "narrative",
+    "beat": "start",
+    "how": "The ambush scatters the messenger's route and sets up the delivery story."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "middle",
+    "how": "Collecting under swarm pressure and defending the cart test positioning."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Dodging the Khan's charge and storm rings tests combo and dash timing."
+   },
+   {
+    "feeling": "narrative",
+    "beat": "end",
+    "how": "The letters are delivered safe, closing the story."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Last Satchel",
+  "description": "A lone desert messenger fights through bandit camps and a sandstorm to deliver sealed letters before the Sand Khan seizes them.",
+  "game": {
+   "title": "The Last Satchel",
+   "goal": "Deliver the sealed letters safely: survive four bandit camps and defeat the Sand Khan.",
+   "story": "You are the last messenger of the desert road, carrying sealed letters across the dunes. The Sand Khan's bandits have ambushed the oasis and torn your satchel open. Gather the letters, guard the cart, outlast the sandstorm and face the Khan himself.",
+   "rules": [
+    "WASD to move, mouse to aim, left click for a 3-hit sword combo: the third hit deals double damage.",
+    "Space or right click to dash and dodge attacks.",
+    "Red rings on the ground warn of an attack: leave them before they flash.",
+    "Bandits you defeat may drop a stolen letter. Pick it up within 8 seconds for points and a little health, or the wind takes it.",
+    "Recover 3 stolen letters in a row to gain the Messenger's Resolve: double sword damage for 6 seconds.",
+    "Each camp has its own goal: clear, collect, defend the cart or survive the storm. Then the Sand Khan. The clock only counts up."
+   ]
+  },
+  "config": {
+   "theme": "desert",
+   "scene": "dunes",
+   "light": "dusk",
+   "hero": {
+    "look": "ranger",
+    "body": "#C2562F",
+    "cape": "#3B2A4A"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Sand Khan",
+    "intro": "The dust parts. The Sand Khan charges for your letters: watch his ring, step out, strike his back!"
+   },
+   "chapters": [
+    {
+     "title": "Ambush at the Oasis",
+     "line": "Sand rats raid the oasis! Swing three times for a heavy blow, and dash out of red rings.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Letters on the Wind",
+     "line": "Your satchel is torn! Gather the letters, and keep dashing: the tiny raiders swarm fast.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 6
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 5,
+      "text": "Gather the sealed letters",
+      "color": "#F4E3C1",
+      "shape": "crate"
+     }
+    },
+    {
+     "title": "Guard the Cart",
+     "line": "Bandit guards close on the letter cart. Their shields block the front: hit them from the side.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 45,
+      "text": "Keep the letter cart safe"
+     }
+    },
+    {
+     "title": "The Sandstorm",
+     "line": "The storm breaks and rings fall from the sky. Keep moving, and dash away from the bombers!",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 3
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 60,
+      "text": "Outlast the sandstorm"
+     }
+    }
+   ],
+   "script": "game.on(\"start\", function () {\n  game.vars.n = 0;\n  game.vars.streak = 0;\n});\ngame.on(\"kill\", function (e) {\n  if (e.kind === \"grunt\" || e.kind === \"shield\" || e.kind === \"archer\") {\n    if (game.rand(0, 1) < 0.4) {\n      game.vars.n = game.vars.n + 1;\n      var tag = \"stolen\" + game.vars.n;\n      game.item({ x: e.x, z: e.z, tag: tag, color: \"#F4E3C1\", shape: \"crate\" });\n      game.timer(8, tag);\n    }\n  }\n});\ngame.on(\"pickup\", function (p) {\n  if (p.tag && p.tag.indexOf(\"stolen\") === 0) {\n    game.score(50);\n    game.heal(5);\n    game.fx(p.x, p.z, \"#E8B86D\");\n    game.vars.streak = game.vars.streak + 1;\n    if (game.vars.streak >= 3) {\n      game.vars.streak = 0;\n      game.power(2, 6);\n      game.say(\"Messenger's Resolve\", \"Three letters saved: your blade strikes twice as hard!\");\n    }\n  }\n});\ngame.on(\"timer\", function (tag) {\n  if (typeof tag === \"string\" && tag.indexOf(\"stolen\") === 0) {\n    var items = game.state.items;\n    for (var i = 0; i < items.length; i++) {\n      if (items[i].tag === tag) {\n        game.remove(items[i].id);\n        game.vars.streak = 0;\n        game.say(\"Lost to the wind\", \"A stolen letter blew away.\");\n        break;\n      }\n    }\n  }\n});"
+  },
+  "followed": [
+   {
+    "what": "Platform and genre",
+    "how": "Built as a PC battle; rules list the 3-hit combo and the dash."
+   },
+   {
+    "what": "Difficulty",
+    "how": "Chapter 1 has 4 grunts, no beast before the boss, at most 6 of one kind per chapter."
+   },
+   {
+    "what": "Story structure",
+    "how": "Chapters run ambush, gather letters, guard the cart, outlast the storm, then the Sand Khan."
+   },
+   {
+    "what": "Chapters",
+    "how": "4 chapters then the Sand Khan boss."
+   },
+   {
+    "what": "Teaching the controls",
+    "how": "Chapter 1 line teaches the combo and dash against 4 slow grunts."
+   },
+   {
+    "what": "Escalation",
+    "how": "Each chapter changes the enemy mix; rain only in The Sandstorm."
+   },
+   {
+    "what": "Enemy meaning",
+    "how": "Swarms are sand rats, shields are bandit guards, rain is the sandstorm, the beast is the Khan."
+   },
+   {
+    "what": "Length",
+    "how": "About 9 minutes of chapters and boss; no time limit, the clock counts up."
+   },
+   {
+    "what": "Look and palette",
+    "how": "Desert theme, dunes scene at dusk, hero in sunset clay and dusk violet."
+   },
+   {
+    "what": "Hazard rule",
+    "how": "Rules say to leave red rings before they flash."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "desert",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "dunes, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter lines",
+    "value": "hint for each new threat",
+    "by": "card",
+    "card": "gn-battle-line-as-hint"
+   },
+   {
+    "field": "controls",
+    "value": "combo and dash",
+    "by": "card",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "field": "script",
+    "value": "stolen letters drop, 8 s, Resolve streak",
+    "by": "default"
+   },
+   {
+    "field": "defend",
+    "value": "45 s",
+    "by": "default"
+   },
+   {
+    "field": "survive",
+    "value": "60 s",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "The Sand Khan",
+    "by": "prototype"
+   },
+   {
+    "field": "hero colours",
+    "value": "clay and violet",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

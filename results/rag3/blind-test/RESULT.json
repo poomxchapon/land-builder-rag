@@ -1,0 +1,314 @@
+{
+ "n": 20,
+ "mean": {
+  "overall": {
+   "none": 6.38,
+   "old": 6.7,
+   "new": 7.13
+  },
+  "players": {
+   "none": 6.88,
+   "old": 7.4,
+   "new": 7.3
+  },
+  "challenge_variety": {
+   "none": 5.83,
+   "old": 5.7,
+   "new": 7.35
+  },
+  "brief": {
+   "none": 7,
+   "old": 7.4,
+   "new": 7.47
+  },
+  "coherence": {
+   "none": 6.2,
+   "old": 6.83,
+   "new": 6.85
+  }
+ },
+ "main": {
+  "new_none": {
+   "n": 20,
+   "mean": 0.75,
+   "ci": [
+    -0.037,
+    1.537
+   ],
+   "p": 0.0607,
+   "win": 12,
+   "loss": 6,
+   "tie": 2,
+   "p_holm": 0.1214
+  },
+  "new_old": {
+   "n": 20,
+   "mean": 0.425,
+   "ci": [
+    -0.394,
+    1.244
+   ],
+   "p": 0.2908,
+   "win": 11,
+   "loss": 7,
+   "tie": 2,
+   "p_holm": 0.2908
+  }
+ },
+ "exploratory": {
+  "old_none": {
+   "n": 20,
+   "mean": 0.325,
+   "ci": [
+    -0.606,
+    1.256
+   ],
+   "p": 0.4738,
+   "win": 11,
+   "loss": 9,
+   "tie": 0
+  },
+  "by_score": {
+   "players": {
+    "new_none": {
+     "n": 20,
+     "mean": 0.425,
+     "ci": [
+      -0.242,
+      1.092
+     ],
+     "p": 0.1983,
+     "win": 10,
+     "loss": 5,
+     "tie": 5
+    },
+    "new_old": {
+     "n": 20,
+     "mean": -0.1,
+     "ci": [
+      -0.807,
+      0.607
+     ],
+     "p": 0.7703,
+     "win": 9,
+     "loss": 10,
+     "tie": 1
+    }
+   },
+   "challenge_variety": {
+    "new_none": {
+     "n": 20,
+     "mean": 1.525,
+     "ci": [
+      0.906,
+      2.144
+     ],
+     "p": 0.0001,
+     "win": 16,
+     "loss": 2,
+     "tie": 2
+    },
+    "new_old": {
+     "n": 20,
+     "mean": 1.65,
+     "ci": [
+      0.966,
+      2.334
+     ],
+     "p": 0.0001,
+     "win": 17,
+     "loss": 3,
+     "tie": 0
+    }
+   },
+   "brief": {
+    "new_none": {
+     "n": 20,
+     "mean": 0.475,
+     "ci": [
+      -0.162,
+      1.112
+     ],
+     "p": 0.1353,
+     "win": 13,
+     "loss": 6,
+     "tie": 1
+    },
+    "new_old": {
+     "n": 20,
+     "mean": 0.075,
+     "ci": [
+      -0.719,
+      0.869
+     ],
+     "p": 0.8453,
+     "win": 9,
+     "loss": 8,
+     "tie": 3
+    }
+   },
+   "coherence": {
+    "new_none": {
+     "n": 20,
+     "mean": 0.65,
+     "ci": [
+      -0.302,
+      1.602
+     ],
+     "p": 0.1691,
+     "win": 11,
+     "loss": 7,
+     "tie": 2
+    },
+    "new_old": {
+     "n": 20,
+     "mean": 0.025,
+     "ci": [
+      -0.969,
+      1.019
+     ],
+     "p": 0.9586,
+     "win": 10,
+     "loss": 10,
+     "tie": 0
+    }
+   }
+  },
+  "by_reviewer": {
+   "claude": {
+    "new_none": {
+     "n": 20,
+     "mean": 1.1,
+     "ci": [
+      0.242,
+      1.958
+     ],
+     "p": 0.0147,
+     "win": 14,
+     "loss": 6,
+     "tie": 0
+    },
+    "new_old": {
+     "n": 20,
+     "mean": 0.6,
+     "ci": [
+      -0.223,
+      1.423
+     ],
+     "p": 0.1437,
+     "win": 14,
+     "loss": 6,
+     "tie": 0
+    },
+    "build": {
+     "none": 4,
+     "old": 5,
+     "new": 11
+    }
+   },
+   "chatgpt": {
+    "new_none": {
+     "n": 20,
+     "mean": 0.4,
+     "ci": [
+      -0.464,
+      1.264
+     ],
+     "p": 0.3449,
+     "win": 11,
+     "loss": 8,
+     "tie": 1
+    },
+    "new_old": {
+     "n": 20,
+     "mean": 0.25,
+     "ci": [
+      -0.659,
+      1.159
+     ],
+     "p": 0.5718,
+     "win": 11,
+     "loss": 8,
+     "tie": 1
+    },
+    "build": {
+     "none": 6,
+     "old": 8,
+     "new": 6
+    }
+   }
+  },
+  "by_set": {
+   "mr": {
+    "none": 5.2,
+    "old": 7.1,
+    "new": 6.7
+   },
+   "battle": {
+    "none": 7.5,
+    "old": 6.2,
+    "new": 7.2
+   },
+   "tactics": {
+    "none": 6.4,
+    "old": 6.6,
+    "new": 7.7
+   },
+   "fortal": {
+    "none": 5.67,
+    "old": 6.67,
+    "new": 7.17
+   },
+   "lane": {
+    "none": 7.5,
+    "old": 7.25,
+    "new": 6.5
+   }
+  },
+  "same_pick": 14
+ },
+ "engine_breaks": {
+  "none": {
+   "designs": 2,
+   "examples": [
+    "ward-balloon: $.plan.units: 5 checkpoints, but this floor takes 3 to 4",
+    "bakery-dawn: $.plan.units: 7 checkpoints, but this floor takes 3 to 6"
+   ]
+  },
+  "old": {
+   "designs": 2,
+   "examples": [
+    "vault-heist: $.plan.units: 7 checkpoints, but this floor takes 3 to 6",
+    "ward-balloon: $.plan.units: 5 checkpoints, but this floor takes 3 to 4"
+   ]
+  },
+  "new": {
+   "designs": 0,
+   "examples": []
+  }
+ },
+ "cost": {
+  "none": {
+   "input_tokens": 56629.9,
+   "repairs": 0.6,
+   "restarts": 0
+  },
+  "old": {
+   "input_tokens": 63404.9,
+   "repairs": 0.6,
+   "restarts": 0
+  },
+  "new": {
+   "input_tokens": 71267.8,
+   "repairs": 0.8,
+   "restarts": 0
+  }
+ },
+ "reworded_for_blinding": {
+  "ward-balloon-new": [
+   "the story card says",
+   "The intro card says"
+  ]
+ },
+ "dropped": []
+}

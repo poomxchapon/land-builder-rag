@@ -1,0 +1,633 @@
+{
+ "id": "gear-tower",
+ "set": "tactics",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 33.045,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14979,
+    "output": 3185,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "cs-pc-gamers",
+    "gn-tactics-pvp-pitfall",
+    "pt-flow-tactics-8min",
+    "th-reuse-one-core-challenge-across-three",
+    "un-default-play-mode",
+    "th-ten-minute-phase-escalation",
+    "th-formal-players-objectives",
+    "pu-edu-age-bands"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 38.048,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15821,
+    "output": 3989,
+    "thinking": 0
+   },
+   "rag": [
+    "pt-flow-tactics-8min",
+    "gn-turn-taking-tactics-time-trial",
+    "gn-tactics-code-places",
+    "gn-tactics-pvp-pitfall",
+    "cs-unsolvable-board",
+    "pt-sb-tactics-beats",
+    "pt-flow-tactics-5min",
+    "st-tactics-arc",
+    "cs-pc-fantasy-story"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 25.433,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17853,
+    "output": 2648,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "gn-tactics-ramp-templates",
+    "cs-unsolvable-board",
+    "pt-flow-tactics-8min",
+    "gn-build-tactics-around-ordered-captures-and",
+    "cs-pc-gamers"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Cracking Clockwork",
+    "pitch": "You are a chess piece trapped inside a giant gear tower. Climb six boards, each with more broken floor than the last, until the final board leaves you almost no safe squares.",
+    "core_loop": "Read the board, plan a line around the cracks, move between guard beats, capture the targets in order, climb.",
+    "mechanics": "Tactics, 6 different boards of 6 x 8 squares, one per tower floor, about 2 minutes each, for a 14-minute climb. Two boards each with rook, knight and queen, so every piece returns on a harder board. Cracked squares start on board 1 and increase on every board, narrowing the routes you can plan. Targets grow from 2 to 5 in a set order, guards from 1 to 3, and tables block lines on the last boards. Guards patrol on a beat that tightens from 3 s to about 2 s; they do not chase. Code proves every board can be solved. The clock only counts up, for the leaderboard.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Challenge comes from ordered captures through a shrinking floor; sensation comes from watching the safe floor thin out board by board while the guards' beat quickens.",
+    "environment_fit": "Made for a PC screen: the whole 6 x 8 board, the cracks, the threatened squares and the next target can be read in one view. No real room is needed.",
+    "players_fit": "Experienced puzzle players aged 16 to 30 can start with cracks on board 1 and meet planning problems that need several moves of foresight.",
+    "theme": "A gear tower told through the story line of each board. The engine's standard board and pieces are used, with no custom gear models.",
+    "lighting": "studio",
+    "route": "A vertical climb in story: six separate boards, with a back-and-forth path across each one set by the capture order.",
+    "risks": [
+     "The tower and gears live mainly in the story text, so the spectacle is modest.",
+     "Two boards per piece may feel gentle to experts at the start; a playtest should check whether the curve is steep enough."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "escape",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No audience is planned. Anyone glancing at the screen can follow the current target, the cracks and the guards' attacked squares.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Cracks and guard beats create real planning pressure, but there is little spectacle for the sensation goal.",
+     "mr_fit": "Judged as PC fit: the full board reads clearly on one screen.",
+     "players_fit": "Solo planning with a steep curve matches experienced puzzle players directly.",
+     "buildability": "Pieces, ordered targets, guards, cracks and tables are all native parts, and code proves the boards solvable."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "This is the only type of game that has chess pieces and cracked squares as real rules, so the cracks truly decide your path. Six different boards with rising crack counts answer the steep curve and the no-repeat rule. A piece pair every two boards keeps the rules learnable while the difficulty climbs.",
+    "sources": [
+     "pt-flow-tactics-8min",
+     "cs-pc-gamers",
+     "gn-tactics-pvp-pitfall",
+     "th-formal-players-objectives"
+    ]
+   },
+   {
+    "title": "Siege of the Mainspring",
+    "pitch": "Fight up through five floors of a failing clock tower as a lone knight with a sword. Every floor has less safe ground, and the tower's master waits at the top.",
+    "core_loop": "Read the warning rings, dash to safe ground, strike, complete the floor's goal, climb.",
+    "mechanics": "Battle, 5 chapters then a boss, planned for about 14 minutes with no time limit. Each chapter is a tower floor with its own goal: clear, collect, capture, survive, then defend the mainspring core. Falling warning rings (rain) stand in for collapsing floor, joining in chapter 2 and increasing after that. The game's own script adds crack zones: standing in one too long costs you, and each chapter has more of them. Enemies start as grunts, then shields, archers, bombers and finally a beast.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Sensation comes from three-hit combos, dashes and falling rings; challenge comes from fighting while the safe ground shrinks.",
+    "environment_fit": "Uses the PC's third-person camera with mouse and keyboard, so rings and crack zones are visible around your character. The ruined keep scene carries the tower.",
+    "players_fit": "Players aged 16 to 30 get a demanding solo fight, with zone and goal puzzles for those who like to think ahead.",
+    "theme": "Dark theme in the ruined keep scene. Chess ranks and gears appear in story lines and the boss's name; enemies keep their standard look.",
+    "lighting": "night",
+    "route": "A central arena in each chapter, with loops out to the goal zones and back to the middle.",
+    "risks": [
+     "It tests reflexes more than planning, so puzzle players may miss the chess, which is only story here.",
+     "The cracks are scripted zones and falling rings rather than breaking tiles, and the zone timing needs playtesting."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No audience is planned. Anyone near the screen would easily follow the sword fights, the falling rings and the boss.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Combat, dashes and a boss give the strongest thrills of the three.",
+     "mr_fit": "Judged as PC fit: third-person sword and dash suit mouse and keyboard.",
+     "players_fit": "The steep challenge fits, but the brief names puzzle players and chess pieces.",
+     "buildability": "Chapters, goals and rain are native, while the crack zones need a custom script and tuning."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The brief asks for sensation as well as challenge, and battle delivers the strongest physical thrill on a PC. Five chapters with different goals and more crack zones each time keep the climb steep without repeating a floor. It gives up real chess movement in exchange.",
+    "sources": [
+     "cs-pc-gamers",
+     "th-ten-minute-phase-escalation",
+     "th-formal-players-objectives"
+    ]
+   },
+   {
+    "title": "Fourteen Minutes to the Top Gear",
+    "pitch": "You are a pawn crossing the workings of a vast gear tower before its clock stops. Wind through ten landings on ever more broken ground, and every wrong step sends you back.",
+    "core_loop": "Study the next stretch, choose a safe line between the cracks, reach the landing, repeat on denser ground.",
+    "mechanics": "Runner, 10 checkpoints in order, each named for a tower landing, then a portal, with an 840 s time limit. Hazards are the cracks: red circles that send you back to the last checkpoint and cost 25 points. There are none on the first stretch, then more on each later one, with narrower gaps near the top. Checkpoints give 100 points, and the finish gives 300 plus a time bonus. Solo, played with WASD.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Challenge comes from threading tighter gaps under one clock; sensation comes from walking among large scenery as the spiral closes in on the portal.",
+    "environment_fit": "Walked with WASD on a PC, so the course can be long and the scenery large. No real room limits the route.",
+    "players_fit": "Experienced players can perfect a clean line and chase the time bonus, and the rules take seconds to learn.",
+    "theme": "Clockwork tower look assembled from sci-fi and fantasy library models, with large chess-like landmarks if suitable models are available.",
+    "lighting": "evening",
+    "route": "A spiral that winds inward to a central portal, standing for the climb since the course is walked on a floor.",
+    "risks": [
+     "There is no chess movement, and the spiral only suggests height.",
+     "Careful walking may be too simple to hold expert puzzle players for a full 14 minutes."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "race",
+     "social": "solo",
+     "route": "spiral"
+    },
+    "spectator_view": "No audience is planned. Anyone at the screen would see the pawn's progress along the spiral, each reset and the remaining time.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Clean lines under a clock are satisfying, but there is one main skill.",
+     "mr_fit": "Judged as PC fit: WASD works, but the course's walking pace gains less from a computer.",
+     "players_fit": "The steep hazards fit, but there is little deep puzzle for expert players.",
+     "buildability": "Checkpoints, hazards, timer and portal are native; the gear and chess look depends on the model library."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "A walking course is the one type here that can put the 14 minutes on a real countdown and surround the player with scenery. Cracks matter because each one costs progress and points, and no stretch repeats. It suits a creator who values place and tension over chess logic.",
+    "sources": [
+     "cs-pc-gamers",
+     "th-ten-minute-phase-escalation",
+     "th-formal-players-objectives"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Cracking Clockwork is my pick because it is the only option where chess movement and cracked squares are real rules, which is what experienced puzzle players asked to climb through."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Cracking Clockwork",
+  "logline": "You are a chess piece trapped in a giant gear tower: plan a line through the cracks, slip between guard beats and capture your targets in order, as six different floors leave you less and less safe ground.",
+  "pillars": [
+   "Cracks decide the plan: every board has more of them, and they narrow the lines you can use",
+   "Think, then move on the beat: foresight picks the path, timing makes it work",
+   "Steep and never repeated: six different boards, each one harder in numbers you can see"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, the engine's standard 6 x 8 board and chess pieces",
+   "mood": "Tense, precise and clear, with a floor that looks less trustworthy on every board",
+   "prompt_style": "stylized low-poly 3D, flat shaded, clean studio light, plain dark backdrop, readable chess board, tense and precise mood",
+   "palette": [
+    "#1f2430",
+    "#d9c9a3",
+    "#b5793a",
+    "#c8402f",
+    "#3fa7a0",
+    "#f2ead8"
+   ],
+   "palette_names": [
+    "Tower shadow",
+    "Pale square",
+    "Old brass",
+    "Guard red",
+    "Target teal",
+    "Studio light"
+   ]
+  },
+  "key_art": {
+   "caption": "Board 6: the queen looks for a line across the most broken floor in the tower, between three guards.",
+   "prompt": "High three-quarter camera on a computer screen view of one low-poly 6 by 8 chess board floating against a plain dark backdrop. A pale queen piece stands near the front edge. Many squares are visibly cracked, three solid tables block lines, three dark guard pieces stand across the board with the squares they attack tinted red, and one target piece is highlighted in teal at the far side. Flat shaded, clean studio light, long crisp shadows, tense and readable."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The first crack",
+    "caption": "Board 1. You are a rook on the lowest floor. Two targets, one guard on a 3 s beat, and three squares already cracked.",
+    "player_does": "Reads the board, checks the rook's straight lines and plans a route to the first target around the cracks and the guard's attacked squares."
+   },
+   {
+    "beat": "middle",
+    "title": "Leap the broken floor",
+    "caption": "Boards 3 and 4. You become a knight, because straight lines no longer carry you across the broken floor. The second knight board has twelve cracked squares and four targets.",
+    "player_does": "Plans several knight jumps ahead, waits for the guards' beat and captures the targets in their set order."
+   },
+   {
+    "beat": "climax",
+    "title": "Almost nothing left to stand on",
+    "caption": "Board 6. You are the queen with five targets, three guards on a 2 s beat, eighteen cracked squares and three tables. The floor is at its thinnest and the beat at its fastest.",
+    "player_does": "Plans the queen's line through the few safe squares and commits to each capture between two guard beats."
+   },
+   {
+    "beat": "end",
+    "title": "The top of the tower",
+    "caption": "The queen takes the fifth target, the last board clears and the clock stops. Your total time goes on the leaderboard.",
+    "player_does": "Captures the last target with the queen, reads the final time and decides whether to climb again for a faster one."
+   }
+  ],
+  "hud": [
+   "Board number, 1 to 6",
+   "Current target and targets left",
+   "Squares the guards attack",
+   "Guard beat",
+   "Clock counting up"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: the story of the tower and how the pieces, targets, guards and cracks work."
+   },
+   {
+    "t": "0:20",
+    "what": "Board 1, rook: 2 targets, 1 guard, 3 cracked squares, 3.0 s beat."
+   },
+   {
+    "t": "1:50",
+    "what": "Board 2, rook: 3 targets, 1 guard, 6 cracked squares, 2.8 s beat."
+   },
+   {
+    "t": "3:40",
+    "what": "Board 3, knight: 3 targets, 2 guards, 9 cracked squares, 2.6 s beat."
+   },
+   {
+    "t": "5:50",
+    "what": "Board 4, knight: 4 targets, 2 guards, 12 cracked squares, 2.4 s beat."
+   },
+   {
+    "t": "8:10",
+    "what": "Board 5, queen: 4 targets, 3 guards, 15 cracked squares, 2 tables, 2.2 s beat."
+   },
+   {
+    "t": "10:50",
+    "what": "Board 6, queen: 5 targets, 3 guards, 18 cracked squares, 3 tables, 2.0 s beat."
+   },
+   {
+    "t": "13:40",
+    "what": "Last board clears, final time and leaderboard, ending at about 14:00."
+   }
+  ],
+  "sketch": {
+   "shape": "board",
+   "zones": [
+    {
+     "name": "Queen's start (board 6)",
+     "x": 0.5,
+     "y": 0.9,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Guard 1's area",
+     "x": 0.25,
+     "y": 0.6,
+     "r": 0.1,
+     "kind": "danger"
+    },
+    {
+     "name": "Guard 2's area",
+     "x": 0.75,
+     "y": 0.48,
+     "r": 0.1,
+     "kind": "danger"
+    },
+    {
+     "name": "Guard 3's area",
+     "x": 0.35,
+     "y": 0.24,
+     "r": 0.1,
+     "kind": "danger"
+    },
+    {
+     "name": "Cracked floor and tables",
+     "x": 0.5,
+     "y": 0.42,
+     "r": 0.1,
+     "kind": "story"
+    },
+    {
+     "name": "Last target",
+     "x": 0.7,
+     "y": 0.1,
+     "r": 0.07,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do experienced puzzle players find boards 1 and 2 engaging, or is the start too gentle for a steep curve?",
+   "Do the cracks change the route players choose on every board, or can they be ignored on some?",
+   "Does the 2 s beat on board 6 feel like fair pressure, or does it replace planning with rushing?",
+   "Does a first full climb take about 14 minutes, or far more or less?"
+  ],
+  "decisions": [
+   {
+    "what": "What makes each board harder",
+    "choice": "Cracked squares rise on every board: 3, 6, 9, 12, 15, 18. Code may need to adjust a count to keep a board solvable, but it must still rise each time.",
+    "by": "creator",
+    "quote": "the floor cracks more on every level"
+   },
+   {
+    "what": "Repeated boards",
+    "choice": "Six different boards. A piece returns once, always on a new board with more cracks.",
+    "by": "creator",
+    "quote": "no repeated board"
+   },
+   {
+    "what": "Order of the pieces",
+    "choice": "Rook on boards 1-2, knight on 3-4, queen on 5-6.",
+    "by": "option"
+   },
+   {
+    "what": "Guard beat",
+    "choice": "It tightens from 3.0 s on board 1 to 2.0 s on board 6. Guards patrol and never chase.",
+    "by": "option",
+    "conflict": "Card pt-flow-tactics-8min advises against guards faster than every 3 s. A safer version keeps 3 s on every board and raises difficulty with cracks and guards only. Keep the 2 s finish?"
+   },
+   {
+    "what": "Targets, guards and tables on each board",
+    "choice": "Targets 2, 3, 3, 4, 4, 5. Guards 1, 1, 2, 2, 3, 3. Tables 0, 0, 0, 0, 2, 3. The option gave the ranges; the exact steps are my assumption.",
+    "by": "default"
+   },
+   {
+    "what": "Exact square positions",
+    "choice": "None are promised. The design sets the counts; code places everything and proves each board can be solved. The sketch shows areas only.",
+    "by": "card",
+    "card": "gn-tactics-code-places"
+   },
+   {
+    "what": "Why the piece changes",
+    "choice": "Each change has a story reason in the board's story line: the rook takes the straight halls, the knight leaps the broken floor, the queen finishes the climb.",
+    "by": "card",
+    "card": "st-tactics-arc"
+   },
+   {
+    "what": "Time on each board",
+    "choice": "From 90 s on board 1 to 170 s on board 6, to fill the 14 minutes. These are estimates, not limits.",
+    "by": "default"
+   },
+   {
+    "what": "Gear tower look and palette",
+    "choice": "The gears and the climb are told in the story lines. The engine uses its standard board and pieces, with no custom gear models. The prototype palette guides this picture only and cannot be added to the game.",
+    "by": "engine"
+   },
+   {
+    "what": "Clock and capture rules",
+    "choice": "The clock only counts up for the leaderboard and never ends a run. Targets must be captured in the set order, and squares attacked by guards must be avoided.",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 3,
+   "time_limit_s": null,
+   "lighting": "studio",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Board 6 combines five ordered targets, three guards, eighteen cracked squares and the fastest beat, so the player must plan ahead and time every move."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "climax",
+    "how": "The player sees the most broken floor of the climb while the guards move at their quickest beat, so the safe ground feels almost gone."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Cracking Clockwork",
+  "description": "A solo chess-piece puzzle climb: six different boards in a gear tower, with ordered captures, cracked floors and guards on a quickening beat.",
+  "game": {
+   "title": "The Cracking Clockwork",
+   "goal": "Capture every target in order on all six boards and reach the top of the tower.",
+   "story": "You are a chess piece trapped inside a giant gear tower, and its floors are breaking. The rook takes the straight halls, the knight leaps the broken floor, and the queen finishes the climb. Read each board, plan around the cracks and move between the guards' beats.",
+   "rules": [
+    "You are the piece: move as a rook on boards 1-2, a knight on 3-4 and a queen on 5-6.",
+    "Capture the targets in their set order: 2, 3, 3, 4, 4, then 5.",
+    "Avoid every square a guard attacks. Guards patrol on a beat that quickens from 3.0 s to 2.0 s, and they never chase you.",
+    "Plan around the cracked squares: none on board 1, one more on each board up to 4 on board 5, and 4 again on board 6.",
+    "Tables block the way: 2 on board 5 and 3 on board 6.",
+    "The clock only counts up for the leaderboard. It never ends your run."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The lowest hall still holds. As a rook, learn its straight lines and the guard's beat before the gears begin to bite.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The gears turn and the first square cracks. The straight halls are no longer yours to trust.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 1,
+     "beat": 2.8,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Straight lines will not carry you over the broken floor. Become the knight and leap, with two guards now on patrol.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2.6,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Another square gives way and the beat quickens. Plan several jumps ahead before you leave the ground.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 3,
+     "beat": 2.4,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "Only the queen can finish the climb. Four cracks, two tables and three guards stand between you and the last stair.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 4,
+     "beat": 2.2,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The top floor: five targets, one more table and the fastest beat in the tower. Find the safe line and stop the clock.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 4,
+     "beat": 2,
+     "king": false,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "What makes each board harder",
+    "how": "Only partly followed. The engine allows at most 4 cracked squares per board, so 3, 6, 9, 12, 15, 18 cannot be built. The plan uses 0, 1, 2, 3, 4, 4: cracks rise on every board up to board 5, then stay at the limit. Board 1 therefore loses its cracks, and board 6 gets harder through one more target, one more table and a faster beat. Starting cracks on board 1 would mean 1, 2, 3, 4, 4, 4, with fewer rises. Please confirm this change."
+   },
+   {
+    "what": "Repeated boards",
+    "how": "Six boards with different settings. Each piece returns once, with more targets and a faster beat. The rook and knight also return with more cracks; the queen's second board has the same 4 cracks because of the engine limit."
+   },
+   {
+    "what": "Order of the pieces",
+    "how": "Rook on boards 1-2, knight on 3-4, queen on 5-6."
+   },
+   {
+    "what": "Guard beat",
+    "how": "3.0, 2.8, 2.6, 2.4, 2.2, 2.0 s, as approved. The rules say guards patrol and never chase. The card's warning about beats under 3 s still stands for the creator to decide."
+   },
+   {
+    "what": "Targets, guards and tables on each board",
+    "how": "Targets 2, 3, 3, 4, 4, 5; guards 1, 1, 2, 2, 3, 3; tables 0, 0, 0, 0, 2, 3, exactly as approved."
+   },
+   {
+    "what": "Exact square positions",
+    "how": "No positions are given. Only counts are set; code places everything and proves each board can be solved."
+   },
+   {
+    "what": "Why the piece changes",
+    "how": "The intro and the story lines of boards 1, 3 and 5 give the reasons: straight halls, broken floor, the last climb."
+   },
+   {
+    "what": "Time on each board",
+    "how": "No limits are set. The estimates of 90 to 170 s per board still aim at 14 minutes, but with far fewer cracks than planned the climb may run shorter, so a playtest must check it."
+   },
+   {
+    "what": "Gear tower look and palette",
+    "how": "The tower and gears appear only in the story text. The standard board and pieces are used, with no custom models or palette."
+   },
+   {
+    "what": "Clock and capture rules",
+    "how": "The rules state the set capture order, the attacked squares to avoid, and a clock that only counts up for the leaderboard."
+   }
+  ],
+  "sources": [
+   {
+    "field": "number of boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "piece order",
+    "value": "rook x2, knight x2, queen x2",
+    "by": "prototype"
+   },
+   {
+    "field": "targets",
+    "value": "2, 3, 3, 4, 4, 5",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "1, 1, 2, 2, 3, 3",
+    "by": "prototype"
+   },
+   {
+    "field": "tables",
+    "value": "0, 0, 0, 0, 2, 3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.0 to 2.0 s, down 0.2 s a board",
+    "by": "prototype"
+   },
+   {
+    "field": "cracks limit",
+    "value": "at most 4 per board",
+    "by": "engine"
+   },
+   {
+    "field": "cracks",
+    "value": "0, 1, 2, 3, 4, 4",
+    "by": "card",
+    "card": "gn-tactics-ramp-templates"
+   },
+   {
+    "field": "king",
+    "value": "false, not in the prototype",
+    "by": "prototype"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn on every board",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

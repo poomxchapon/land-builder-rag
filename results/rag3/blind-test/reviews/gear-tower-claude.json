@@ -1,0 +1,40 @@
+{
+ "id": "gear-tower",
+ "w": "claude",
+ "arm": {
+  "A": "new",
+  "B": "none",
+  "C": "old"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 8,
+   "challenge_variety": 8,
+   "brief": 8,
+   "coherence": 9,
+   "strength": "The cracks rise strictly 0, 1, 2, 3, 4 across five boards, matching the engine cap. Every floor changes the piece or the problem (timing, one colour, jumps, open lines, a long chain), so the curve is steep and readable.",
+   "weakness": "The 1.5 s beat on board 5 risks turning the finale into a reflex test for planners. Five boards may also run well under 14 minutes for fast experts, and the cap means a sixth board could not add another crack."
+  },
+  "B": {
+   "overall": 6,
+   "players": 7,
+   "challenge_variety": 7,
+   "brief": 6,
+   "coherence": 5,
+   "strength": "The target pieces change across floors (pawn, knight, bishop, rook) and the beat tightens on every floor, so each board adds variety beyond the piece change and the difficulty rises evenly.",
+   "weakness": "The flow, storyboard and pillars promise 5 and 6 cracks, but the config caps at 4 from floor 4 onward. The 'one more crack every floor' promise therefore breaks for the last three floors, and the climax copy is wrong."
+  },
+  "C": {
+   "overall": 4,
+   "players": 6,
+   "challenge_variety": 5,
+   "brief": 5,
+   "coherence": 2,
+   "strength": "The piece progression of rook, knight and queen has a clear story reason (the knight leaps the broken floor, the queen finishes the climb), and the beat quickens steadily from 3.0 s to 2.0 s.",
+   "weakness": "The documents contradict each other badly: the flow and storyboard claim 3 to 18 cracked squares, including three on board 1, while the rules and config give 0 to 4 with no rise on the last board. Two boards per piece also makes the start gentle for experts."
+  },
+  "build": "A",
+  "why": "A is the only design whose rules, flow and config agree. It delivers cracks that rise on every floor within the engine limit, gives each board a distinct demand, and openly flags its real risks (session length and the fast final beat) for playtesting."
+ }
+}

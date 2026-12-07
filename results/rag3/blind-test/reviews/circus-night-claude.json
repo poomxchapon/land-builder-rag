@@ -1,0 +1,40 @@
+{
+ "id": "circus-night",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "old",
+  "C": "new"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 8,
+   "challenge_variety": 8,
+   "brief": 9,
+   "coherence": 8,
+   "strength": "Each chapter casts a different circus animal (Lion, Monkey, Elephant, Bear), so the animals really defend their own tent and the family hand-over becomes part of the story. Every chapter also asks for something different: clear, carry 6 balls, defend the pole, hold the stage under falling rings.",
+   "weakness": "The animals exist only in the story lines, because the hero keeps one generic 'nature' model. Chapter 4 adds sky rings while holding a zone, a big step up for a 7-year-old. The swap seconds count toward the leaderboard time, which slightly punishes passing the mouse."
+  },
+  "B": {
+   "overall": 6,
+   "players": 8,
+   "challenge_variety": 6,
+   "brief": 6,
+   "coherence": 8,
+   "strength": "Very gentle ramp and a clean, bug-safe lamp script. It shows an explicit 'Pass the keyboard to the next hero' prompt after every act, which makes hand-over truly easy for families.",
+   "weakness": "The player is a knight the animals chose, not the animals themselves, which drifts from the concept. Daytime forest colours lose the circus mood. The only own twist, speed after returning a lamp, adds little challenge, and act 1 with 3 grunts is unlikely to fill its planned 80 seconds."
+  },
+  "C": {
+   "overall": 7,
+   "players": 6,
+   "challenge_variety": 9,
+   "brief": 7,
+   "coherence": 7,
+   "strength": "The chapter 3 key run is a real decision: leave the fight to repair the tent canvas or keep bonking. The script backs it with a canvas meter, keys that bounce away, a cap on dropped keys and a custom lose condition.",
+   "weakness": "Two tent health values (core and canvas) plus 4 shields and 4 bombers in chapter 4 are a lot for 7-year-olds, as the design itself admits. The script never prompts the seat swap. The hero is an understudy rather than the animals defending."
+  },
+  "build": "A",
+  "why": "A best matches the brief: animals defending the tent, funny and bloodless, built around hand-overs. It has four clearly different chapter goals and a coherent script. C has the deepest mechanic but is too heavy for young children, and B is safe but thin and off-concept."
+ }
+}

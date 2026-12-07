@@ -1,0 +1,622 @@
+{
+ "id": "tea-house",
+ "set": "tactics",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 35.434,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14686,
+    "output": 3450,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "th-mda-submission",
+    "gn-tactics-pvp-pitfall",
+    "pu-calm-no-pressure",
+    "cs-pc-gamers",
+    "pt-flow-tactics-8min",
+    "sp-seated-alternative",
+    "cs-pc-fantasy-story",
+    "th-walk-in-casual-play-needs-instant"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 32.859,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16005,
+    "output": 3274,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "pt-flow-tactics-8min",
+    "gn-tactics-code-places",
+    "gn-tactics-pvp-pitfall",
+    "pt-flow-tactics-2min",
+    "cs-pc-fantasy-story",
+    "pt-sb-tactics-beats",
+    "th-ambient-onlookers-reinforce-tactics",
+    "st-tactics-piece-roles"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 16.014,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17245,
+    "output": 1581,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "gn-tactics-pvp-pitfall",
+    "gn-tactics-piece-order",
+    "pt-flow-tactics-8min",
+    "th-ambient-onlookers-reinforce-tactics",
+    "cs-pc-gamers"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Unhurried Tea House",
+    "pitch": "You are a chess piece carrying tea across a quiet floor. Look at who is waiting, think for as long as you like, and visit each guest in the right order.",
+    "core_loop": "See which guest is next, plan your moves around the tables, step to that guest's square, then look for the next one.",
+    "mechanics": "Tactics on the 6 x 8 board with 5 boards, about 2 minutes each at an easy pace, for 10 minutes in all. The pieces are a rook on boards 1 and 2, a bishop on board 3 and a queen on boards 4 and 5. Guests are the targets, 2 on the early boards and 3 on the later ones, served in a set order. Tables block some paths. There are no guards, no cracked squares and no time limit, so nothing punishes a slow or wrong move. Each board opens with one short story line.",
+    "feelings": [
+     "submission",
+     "sensation"
+    ],
+    "feelings_how": "Nothing chases or hurries the player, and each served guest is a small, quiet moment of satisfaction on a calm board.",
+    "environment_fit": "Played seated at a computer with no real space needed. The whole board is in view, so there is no searching, quick turning or precise steering.",
+    "players_fit": "Suits adults aged 60 and over: one decision at a time, familiar chess moves, no reflexes needed, and only one new piece at a time.",
+    "theme": "A quiet tea house told through the story lines, on the simple chess board the engine provides",
+    "lighting": "morning",
+    "route": "A slow zig-zag across the board from guest to guest, shaped by how each piece moves",
+    "risks": [
+     "The board uses the engine's own look: guests are target squares and there are no custom tea pots or guest figures, so the tea house lives mostly in the words.",
+     "Players who do not know chess need the legal squares to be easy to see, and the size of the on-screen text must be tested with older eyes."
+    ],
+    "axes": {
+     "aesthetic": "submission",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Anyone sitting nearby can read the whole board and quietly think along.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Satisfying small puzzles, though with no guards the challenge stays mild.",
+     "mr_fit": "Judged as fit to PC: a turn-by-turn board works well seated, but its look is limited.",
+     "players_fit": "Solo, no hurry and no reflexes, as the brief asks for adults aged 60 and over.",
+     "buildability": "Pieces, ordered targets and tables are exactly what the tactics engine makes and proves solvable."
+    },
+    "confidence": "high",
+    "genre": "tactics",
+    "why": "This is the game the creator described: a slow chess-piece puzzle where serving in the right order is the whole idea. Removing guards and time limits keeps it gentle, and the pieces add variety without adding pressure.",
+    "sources": [
+     "th-mda-submission",
+     "pu-calm-no-pressure",
+     "sp-seated-alternative",
+     "pt-flow-tactics-8min"
+    ]
+   },
+   {
+    "title": "Morning Round at the Tea Garden",
+    "pitch": "Stroll through a beautiful tea garden in soft morning light and bring tea to each guest in turn. There is nothing to solve and nothing to fail.",
+    "core_loop": "Read the next guest's place, stroll there along a clear path, pause to enjoy the view, then move on.",
+    "mechanics": "Runner walking course with 7 checkpoints in order, each a guest or a tea moment such as 'Tea by the pond'. No hazards and no time limit. A portal shaped into the story as the tea house door ends the walk back near the start. At an easy pace with pauses it fills about 10 minutes. Arriving at a checkpoint serves the guest, with nothing to carry.",
+    "feelings": [
+     "submission",
+     "sensation"
+    ],
+    "feelings_how": "Beauty comes from a new garden view at every stop, and calm comes from an open path with no danger and no clock.",
+    "environment_fit": "Played on a computer with WASD keys. Everything is on screen, so the scenery and morning light carry the mood, with wide paths and few turns to keep steering easy.",
+    "players_fit": "Seated and low effort, with one short label at each stop. It suits people who want a pleasant stroll more than a puzzle.",
+    "theme": "A low-poly tea garden with a pond, trees, flowers, lanterns and wooden pavilions",
+    "lighting": "morning",
+    "route": "One wide loop through the garden, ending back at the tea house near the start",
+    "risks": [
+     "It drops the chess-piece puzzle: the serving order is simply the order of the path.",
+     "Steering with WASD in 3D can be unfamiliar or slightly dizzying for some older players."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "tour",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No spectators are planned. Someone beside the player would see a pretty garden walk on the screen.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Lovely to look at, but there is no puzzle to think about.",
+     "mr_fit": "Judged as fit to PC: a WASD walk works well on a screen and shows off the scenery.",
+     "players_fit": "Very gentle, held back only by 3D steering for people new to it.",
+     "buildability": "Seven ordered checkpoints, no hazards and a portal are standard for the walking course."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This option puts beauty first, using the rich scenery the board game cannot show. It keeps the tea serving and the gentle pace, and trades the puzzle for an easy stroll.",
+    "sources": [
+     "th-mda-submission",
+     "pu-calm-no-pressure",
+     "sp-seated-alternative"
+    ]
+   },
+   {
+    "title": "The Orchard Tea Keeper",
+    "pitch": "Look after a tea house in a peaceful orchard: gather tea things, take them to the right place, and shoo away a few small visitors before one last big guest arrives.",
+    "core_loop": "Pick up a tea item, carry it to its marked zone in the right order, and tap away an occasional small visitor.",
+    "mechanics": "Battle with 3 chapters of about 2 to 3 minutes and then the boss, about 10 minutes in all with no time limit. Chapters use the collect goal, with a script that adds pick-up items in simple shapes and zones on the floor for each guest. Only 2 or 3 of the basic enemy appear at once, with no rain and no large enemies. The boss is presented as a grumpy last guest and is fought with the sword and dash.",
+    "feelings": [
+     "sensation",
+     "submission"
+    ],
+    "feelings_how": "Sensation comes from the daylight orchard and carrying items to glowing zones. Calm comes from very few enemies, though the fights do interrupt it.",
+    "environment_fit": "Played on a computer with mouse and keyboard in the orchard scene by day, with the forest theme. The open scene is easy to read and needs no real space.",
+    "players_fit": "For the more active players in this age group, as it needs a mouse, keys and some timing even at its gentlest.",
+    "theme": "Forest theme in the orchard scene by day, warm and green",
+    "lighting": "noon",
+    "route": "A hub: the tea table in the middle, with guest zones around it",
+    "risks": [
+     "It is the least gentle option: the sword, the enemies and the final boss are part of the engine and work against 'as gentle as possible'.",
+     "Enemies, boss and items keep the engine's own look, so they will not look like guests or tea cups, and there is no chess piece."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "story",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Someone nearby would see carrying tasks and short, mild fights on the screen.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Carrying and serving is pleasant, but the fights do not match the calm mood.",
+     "mr_fit": "Judged as fit to PC: it plays on mouse and keyboard but asks for quicker hands.",
+     "players_fit": "Adults aged 60 and over who want no hurry would still face enemies and a boss.",
+     "buildability": "Items, zones and collect goals are in the kit, but the serving order needs its own script."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "This is the active alternative, so the creator can see what hands-on serving would feel like. It is softened as far as the engine allows, but the fixed boss means it fits this brief least.",
+    "sources": [
+     "th-mda-submission",
+     "pu-calm-no-pressure"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Unhurried Tea House is the chess-piece puzzle the creator asked for, with no guards, no time limit and no reflexes needed, so it is the gentlest fit for adults aged 60 and over."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Unhurried Tea House",
+  "logline": "You are a chess piece carrying tea across a quiet floor: see which guest is next, think as long as you like, and enjoy the calm of serving everyone in the right order.",
+  "pillars": [
+   "No hurry: nothing chases you and no move is punished",
+   "One clear thing at a time: one guest, one piece, one short line to read",
+   "Quiet pleasure: an uncluttered board and a small satisfaction with every cup served"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a simple chess board with a few tables",
+   "mood": "Calm, warm and unhurried, like a tea house on a slow morning",
+   "prompt_style": "stylized low-poly 3D, flat shaded, simple chess board, warm cream and wood tones, soft morning light, calm and uncluttered",
+   "palette": [
+    "#F4E9D4",
+    "#8A5A3C",
+    "#6F8F72",
+    "#D9A441",
+    "#33312E"
+   ],
+   "palette_names": [
+    "Warm cream",
+    "Tea wood",
+    "Tea leaf green",
+    "Honey gold",
+    "Ink"
+   ]
+  },
+  "key_art": {
+   "caption": "The last guest is in sight. The tea master has all the time in the world.",
+   "prompt": "Stylized low-poly 3D, flat shaded computer game view from a high, steady three-quarter camera: a whole chess board, 6 squares wide and 8 squares long, with a single large queen chess piece standing near the middle. Three target squares are softly highlighted, the next one brightest in honey gold. Four simple low tables stand on other squares and block some lines. No other pieces, no people. Plain calm warm cream surroundings, soft morning light, gentle shadows, strong contrast between light and dark squares, uncluttered composition."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The doors open",
+    "caption": "Board 1. You are the rook, the tea trolley that rolls in straight lines. Two guests are waiting, and the first one is marked.",
+    "player_does": "Looks over the whole board, then moves the rook in straight lines to the first guest's square, and then to the second."
+   },
+   {
+    "beat": "middle",
+    "title": "A new way to walk",
+    "caption": "Board 3. You are the bishop, the waiter who glides along the diagonals between the tables. Three guests are waiting.",
+    "player_does": "Thinks for as long as needed, then moves the bishop diagonally around the tables to each guest in order."
+   },
+   {
+    "beat": "climax",
+    "title": "The last full house",
+    "caption": "Board 5. You are the queen, the tea master, free to go in every direction. Three guests wait among the most tables of the game, and you find your own calm way to each.",
+    "player_does": "Plans a route with the queen, serves two guests, pauses, then crosses to the third for the last cup of the day."
+   },
+   {
+    "beat": "end",
+    "title": "Every cup served",
+    "caption": "The last board is clear and the tea house is quiet. A short closing line thanks you for your care.",
+    "player_does": "Reads the closing line and rests, or plays again whenever they like."
+   }
+  ],
+  "hud": [
+   "The next guest, marked on the board",
+   "Squares you can move to, shown on the board",
+   "Guests still waiting on this board",
+   "Board number, 1 to 5",
+   "One short story line as each board opens"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Welcome card: who you are, how to move, and that there is no hurry."
+   },
+   {
+    "t": "0:30",
+    "what": "Board 1, rook: 2 guests and 1 table. Learn to move in straight lines."
+   },
+   {
+    "t": "2:00",
+    "what": "Board 2, rook: 2 guests and 2 tables. The same piece, with a little more planning."
+   },
+   {
+    "t": "3:45",
+    "what": "Board 3, bishop: 3 guests and 2 tables. Learn to move on diagonals."
+   },
+   {
+    "t": "5:45",
+    "what": "Board 4, queen: 3 guests and 3 tables. Every direction is open."
+   },
+   {
+    "t": "7:45",
+    "what": "Board 5, queen: 3 guests and 4 tables. The last full house."
+   },
+   {
+    "t": "9:40",
+    "what": "The last guest is served and the closing line appears."
+   },
+   {
+    "t": "10:00",
+    "what": "A typical easy-paced play ends. Anyone who wants longer simply takes longer."
+   }
+  ],
+  "sketch": {
+   "shape": "board",
+   "zones": [
+    {
+     "name": "Your piece starts",
+     "x": 0.5,
+     "y": 0.9,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "First guest",
+     "x": 0.25,
+     "y": 0.62,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Tables to go around",
+     "x": 0.5,
+     "y": 0.45,
+     "r": 0.1,
+     "kind": "story"
+    },
+    {
+     "name": "Second guest",
+     "x": 0.75,
+     "y": 0.38,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Last guest",
+     "x": 0.35,
+     "y": 0.12,
+     "r": 0.07,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can players aged 60 and over read every line on screen from their usual seat without leaning in?",
+   "Can someone who has never played chess tell where the rook, bishop and queen may move?",
+   "Does the player always know which guest is next, and what happens if they step on a later guest's square first?",
+   "Do players feel calm for all 5 boards, or does any board feel confusing or dull?"
+  ],
+  "decisions": [
+   {
+    "what": "Kind of game",
+    "choice": "A slow puzzle in which you are the chess piece and serve guests in a set order",
+    "by": "creator",
+    "quote": "a slow chess-piece puzzle about serving guests in a tea house in the right order"
+   },
+   {
+    "what": "Pressure",
+    "choice": "No guards, no cracked squares and no time limit on any board",
+    "by": "option"
+   },
+   {
+    "what": "Boards and pieces",
+    "choice": "5 boards: rook on 1 and 2, bishop on 3, queen on 4 and 5",
+    "by": "option"
+   },
+   {
+    "what": "Role of each piece",
+    "choice": "Rook is the tea trolley, bishop is the waiter who glides on diagonals, queen is the tea master",
+    "by": "card",
+    "card": "st-tactics-piece-roles"
+   },
+   {
+    "what": "Where guests and tables stand",
+    "choice": "Code places them and checks that every board can be solved, so the sketch shows the idea and not exact squares",
+    "by": "card",
+    "card": "gn-tactics-code-places"
+   },
+   {
+    "what": "Difficulty ramp",
+    "choice": "Guests per board: 2, 2, 3, 3, 3. Tables per board: 1, 2, 2, 3, 4",
+    "by": "default"
+   },
+   {
+    "what": "Large, clear text",
+    "choice": "Short plain sentences, one story line per board, and a readability check with older players before release",
+    "by": "creator",
+    "quote": "large clear text",
+    "conflict": "The plan can keep the words short, but it has no setting for text size. If the text looks small, enlarging the display is a safer fallback. Is that acceptable?"
+   },
+   {
+    "what": "What the tea house looks like",
+    "choice": "The engine's own board, pieces, target squares and tables. No custom guests, teapots or colours, so the palette here is a guide to the mood and the tea house lives in the story lines",
+    "by": "engine"
+   },
+   {
+    "what": "The engine's clock",
+    "choice": "The engine's clock only counts up and never ends a board. The rules and story never mention it, and no board asks for speed",
+    "by": "engine"
+   },
+   {
+    "what": "The climax",
+    "choice": "A calm last board with the freest piece and the most tables, with no added danger",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "morning",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "submission",
+    "beat": "start",
+    "how": "The first board has two guests, one table and nothing that moves against you, so the player can settle in and relax."
+   },
+   {
+    "feeling": "submission",
+    "beat": "climax",
+    "how": "Even the fullest board waits for the player, so the last cup is served at their own pace."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "middle",
+    "how": "The clean diagonal glide of the bishop between the tables is simple and pleasant to watch."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "climax",
+    "how": "The queen's long, free crossing of the board to the last guest is the most graceful move of the game."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Unhurried Tea House",
+  "description": "A slow chess-piece puzzle: serve tea to each guest in the right order, with no hurry at all.",
+  "game": {
+   "title": "The Unhurried Tea House",
+   "goal": "Serve every guest in the right order, at your own pace.",
+   "story": "Welcome to a quiet tea house on a slow morning. You are a chess piece carrying tea across the floor. See which guest is next, think as long as you like, and bring each cup in turn. When the last cup is served, the house is at peace. Thank you for your care.",
+   "rules": [
+    "Visit the marked guest first. Then look for the next one.",
+    "Trolley (rook): move in straight lines.",
+    "Waiter (bishop): move on diagonals.",
+    "Tea master (queen): move in straight lines or on diagonals.",
+    "Tables stay where they are. Go around them.",
+    "Take all the time you like. Nothing chases you."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The doors open. You are the tea trolley, and two guests are waiting.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The kettle sings softly. Two more guests would like tea.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "You are the waiter now. Glide on the diagonals to three guests.",
+     "targets": 3,
+     "guards": 0,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "You are the tea master. Every direction is open to you.",
+     "targets": 3,
+     "guards": 0,
+     "tables": 3,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The last full house. Serve three guests, and the day is done.",
+     "targets": 3,
+     "guards": 0,
+     "tables": 4,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "The game uses the engine's own board, pieces and tables. The cream, wood and tea green palette is only a guide to the mood, and the tea house is told through the story lines.",
+  "followed": [
+   {
+    "what": "Kind of game",
+    "how": "You are the chess piece on every board, and the goal and first rule ask you to serve the guests in order."
+   },
+   {
+    "what": "Pressure",
+    "how": "All 5 boards have 0 guards and 0 cracked squares, and there is no time limit."
+   },
+   {
+    "what": "Boards and pieces",
+    "how": "5 boards in order: rook, rook, bishop, queen, queen."
+   },
+   {
+    "what": "Role of each piece",
+    "how": "The rules and story lines name the rook as the trolley, the bishop as the waiter and the queen as the tea master."
+   },
+   {
+    "what": "Where guests and tables stand",
+    "how": "The plan gives only the numbers. Code places everything and checks that each board can be solved."
+   },
+   {
+    "what": "Difficulty ramp",
+    "how": "Guests are 2, 2, 3, 3, 3 and tables are 1, 2, 2, 3, 4."
+   },
+   {
+    "what": "Large, clear text",
+    "how": "Each board has one short story passage in plain words, and the rules are brief. Text size cannot be set here, so it still needs the readability check with older players."
+   },
+   {
+    "what": "What the tea house looks like",
+    "how": "No custom guests, teapots or colours are promised. Guests are plain pawns and the tea house lives in the words."
+   },
+   {
+    "what": "The engine's clock",
+    "how": "The goal, story and rules never mention the clock, and no board asks for speed."
+   },
+   {
+    "what": "The climax",
+    "how": "Board 5 has the queen and the most tables, 4, with no added danger. The closing thanks is written at the end of the intro story, because this plan has no separate field for a closing line."
+   }
+  ],
+  "sources": [
+   {
+    "field": "number of boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, rook, bishop, queen, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "targets",
+    "value": "2, 2, 3, 3, 3",
+    "by": "prototype"
+   },
+   {
+    "field": "tables",
+    "value": "1, 2, 2, 3, 4",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "0 on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "cracks",
+    "value": "0 on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s, the slowest; no guards use it",
+    "by": "default"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn on every board",
+    "by": "default"
+   },
+   {
+    "field": "king",
+    "value": "false, the last guest is like the others",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

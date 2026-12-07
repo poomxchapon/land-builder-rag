@@ -1,0 +1,563 @@
+{
+ "id": "bakery-dawn",
+ "set": "mr",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 30.324,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12406,
+    "output": 2405,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 22.576,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13692,
+    "output": 2350,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 27.627,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14820,
+    "output": 2744,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Dawn Bakery Dash",
+    "pitch": "The village wakes in three minutes: dash from oven to flour sacks to bread stall, setting out the bakery in order before the sun rises.",
+    "core_loop": "Read the next stop's label, walk to it, dodge spilled-flour hazards, touch it before time runs out.",
+    "mechanics": "Runner: 7 checkpoints in order (Light the oven, Fetch flour, Knead dough, Shape loaves, Bake, Stack the stall, Hang the sign), 3 hazards (spilled flour, hot tray, a sleeping cat), portal = shop door opens. Time limit 180 s, solo, score with time bonus.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "The 180 s sunrise clock and hazards give pressure; each stop is a different bakery set piece that looks great.",
+    "environment_fit": "6 x 6 m indoor fits a 7-stop zig-zag with 1.2 m lanes; the pillar sits inside a fenced 'well' prop so the route bends around it with 0.6 m clearance. Mixed indoor light keeps warm morning colours readable.",
+    "players_fit": "Teens with some VR like a timed run with a score to beat; walking only, no running needed.",
+    "theme": "Village bakery at dawn, low-poly stone ovens, carts, bread stalls",
+    "lighting": "morning",
+    "route": "Zig-zag across the floor, bending around the pillar",
+    "risks": [
+     "Racing the clock may tempt fast walking in a small room",
+     "Seven stops in 36 m² can feel crowded"
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "race",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "Friends on the sofa see the player weave and sidestep the hazards; the finish faces the sofa, and a leaderboard on the club screen keeps a quiet score battle going.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Clear clock plus varied stops matches 'race against sunrise'",
+     "mr_fit": "Fits 6 x 6 m indoors with pillar handled",
+     "players_fit": "Teens enjoy beating friends' times",
+     "buildability": "Pure runner features: checkpoints, hazards, timer"
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "It is the creator's concept almost word for word: an ordered set-up against a sunrise clock. Every stop is a distinct bakery task, and quiet competition via scores avoids shouting.",
+    "sources": []
+   },
+   {
+    "title": "Rush Hour at the Mill",
+    "pitch": "Grab sacks and baskets and carry them to the right stations while hungry pests creep in from the edges, then face the giant rat king.",
+    "core_loop": "Pick up an ingredient, carry it to its station zone, swat pests with your controller-sword, step out of red rings.",
+    "mechanics": "Battle in MR: 4 chapters then a boss. Ch1 collect flour sacks (grunts as rats), Ch2 defend the oven core (swarm moths), Ch3 carry loaves to the stall zone (shield crows), Ch4 survive with rain rings (bombers). Boss: beast 'Rat King'. Custom script: carry items to zones; time counts up for leaderboard.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Fending off pests while carrying is a skill test; enemies spawning from the room edges feel physical.",
+    "environment_fit": "Standing play in the middle of 6 x 6 m; enemies enter from the walls, red rings need only a step. Pillar corner marked as no-spawn, no-ring zone.",
+    "players_fit": "Teens who want action and fantasy get a sword in hand.",
+    "theme": "Village mill and bakery, forest theme, orchard scene by day",
+    "lighting": "morning",
+    "route": "Arena centred in the room, carry zones at the edges",
+    "risks": [
+     "Drifts from the 'set out in order' idea",
+     "Swinging near the pillar needs a clear safety ring"
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Friends watch big swings and sidesteps from the sofa; the boss fight is the loud-free highlight they follow on the screen.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Combat plus carrying is lively",
+     "mr_fit": "Swinging in 6 x 6 m with a pillar is tight",
+     "players_fit": "Teens like action",
+     "buildability": "All parts exist in the battle kit"
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "Turns the bakery rush into a defend-and-deliver fight with clear chapters. It brings the most sensation, but bends the order puzzle into chapter goals.",
+    "sources": []
+   },
+   {
+    "title": "The Baker's Board",
+    "pitch": "You are the baker's knight on a tiled bakery floor: capture each ingredient in recipe order while patrolling kitchen cats guard their squares.",
+    "core_loop": "Plan a path, walk onto the next legal square, capture the next target in order, avoid guarded squares.",
+    "mechanics": "Tactics: 4 boards on a 6 x 8 grid (squares 0.75 m fitted to 6 m), pieces knight, rook, bishop, queen. Targets in recipe order (flour, eggs, dough, loaf), guards move every 3 s, cracked squares, the pillar as a table square. Timed for a leaderboard, solo.",
+    "feelings": [
+     "challenge"
+    ],
+    "feelings_how": "Each board is a proven puzzle where order and timing must be planned.",
+    "environment_fit": "The board lies on the real floor and fills it; the pillar becomes a blocked table square. No fast walking: one step per move.",
+    "players_fit": "Thinkers among the teens get a fresh kind of challenge; calm and safe.",
+    "theme": "Checkered bakery floor, flour, eggs and bread pieces",
+    "lighting": "noon",
+    "route": "Board grid, stepping square to square",
+    "risks": [
+     "Less spectacle than the other two",
+     "Chess moves may confuse some players at first"
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Friends see the player pause, think and step; they can whisper hints and compare times on the screen.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 5,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Puzzle fun but low sensation",
+     "mr_fit": "Calm, grid fits 6 x 6 m and pillar",
+     "players_fit": "Suits planners, less so action fans",
+     "buildability": "Code builds and proves boards"
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Keeps the 'right order' heart as recipe-order captures and is the safest use of the room. It gives up the sunrise clock for a leaderboard.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Dawn Bakery Dash is the race against sunrise the creator described, with seven distinct stops and a real 180 s clock."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Dawn Bakery Dash",
+  "logline": "You are the village baker's apprentice racing the sunrise: walk the bakery stop by stop, dodge spills and a sleeping cat, and open the shop door before dawn breaks.",
+  "pillars": [
+   "Every stop looks and feels different",
+   "A calm but real race against the sun",
+   "Safe brisk walking, never running"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, cosy village bakery",
+   "mood": "Warm, busy, golden pre-dawn glow",
+   "prompt_style": "stylized low-poly 3D, flat shaded, cosy village bakery at dawn, warm golden and rosy light, soft shadows",
+   "palette": [
+    "#F2B45A",
+    "#C8643B",
+    "#F7E6C4",
+    "#7A4A2E",
+    "#8FA8C8",
+    "#E8826E"
+   ],
+   "palette_names": [
+    "Oven gold",
+    "Brick red",
+    "Flour cream",
+    "Crust brown",
+    "Dawn blue",
+    "Sunrise pink"
+   ]
+  },
+  "key_art": {
+   "caption": "Seconds before sunrise, the apprentice steps around a sleeping cat toward the glowing oven.",
+   "prompt": "First-person view through a Quest 3 headset in passthrough: a real youth club room with real walls, a sofa and a pillar visible, only the floor replaced by a low-poly cobbled bakery courtyard. A glowing stone oven ahead, flour sacks and a wooden bread stall beside it, a red warning circle around a curled sleeping cat on the path, a wooden well prop wrapped around the real pillar. Warm golden morning light, stylized low-poly flat shaded, no text."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The sun is coming",
+    "caption": "The intro card shows the sun on the horizon; the first stop, the cold stone oven, waits a few steps away.",
+    "player_does": "Reads the goal, walks to the oven and touches 'Light the oven'."
+   },
+   {
+    "beat": "middle",
+    "title": "Flour and dough",
+    "caption": "Flour sacks, then the kneading table, then the loaf shelf: each stop is a different set piece across the room.",
+    "player_does": "Zig-zags past the spilled flour and touches Fetch flour, Knead dough, Shape loaves."
+   },
+   {
+    "beat": "climax",
+    "title": "Hot tray, sleeping cat",
+    "caption": "Bake and stack the stall with the clock almost gone, a hot tray and the cat right on the line.",
+    "player_does": "Sidesteps the hot tray and the cat, touches Bake, Stack the stall and Hang the sign."
+   },
+   {
+    "beat": "end",
+    "title": "Shop is open",
+    "caption": "The shop door opens toward the sofa just as the sun rises; the score with time bonus joins the leaderboard.",
+    "player_does": "Walks through the portal and sees their score."
+   }
+  ],
+  "hud": [
+   "Sunrise timer (counts down from 3:00)",
+   "Next stop label",
+   "Stops done 0/7",
+   "Score"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: story, goal, 3:00 sunrise clock starts"
+   },
+   {
+    "t": "0:10",
+    "what": "Stop 1 Light the oven"
+   },
+   {
+    "t": "0:40",
+    "what": "Stops 2-3 Fetch flour, Knead dough, past the spilled flour"
+   },
+   {
+    "t": "1:30",
+    "what": "Stop 4 Shape loaves around the well (pillar)"
+   },
+   {
+    "t": "2:00",
+    "what": "Stops 5-6 Bake, Stack the stall, past the hot tray and cat"
+   },
+   {
+    "t": "2:40",
+    "what": "Stop 7 Hang the sign, shop door opens"
+   },
+   {
+    "t": "3:00",
+    "what": "Sun rises: finish or time up, score and leaderboard"
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.15,
+     0.85
+    ],
+    [
+     0.2,
+     0.6
+    ],
+    [
+     0.45,
+     0.75
+    ],
+    [
+     0.7,
+     0.6
+    ],
+    [
+     0.55,
+     0.4
+    ],
+    [
+     0.3,
+     0.3
+    ],
+    [
+     0.2,
+     0.15
+    ],
+    [
+     0.5,
+     0.15
+    ],
+    [
+     0.75,
+     0.3
+    ],
+    [
+     0.85,
+     0.15
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Spawn",
+     "x": 0.15,
+     "y": 0.85,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Spilled flour",
+     "x": 0.33,
+     "y": 0.68,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "Hot tray",
+     "x": 0.42,
+     "y": 0.35,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "Sleeping cat",
+     "x": 0.62,
+     "y": 0.22,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "Well (pillar)",
+     "x": 0.85,
+     "y": 0.85,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Shop door portal",
+     "x": 0.85,
+     "y": 0.15,
+     "r": 0.06,
+     "kind": "goal"
+    },
+    {
+     "name": "Friends on sofa",
+     "x": 0.95,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Does the 180 s clock tempt teens to run in a 6 x 6 m room?",
+   "Can players tell the 7 stops apart at a glance?",
+   "Is the route around the pillar well clear by 0.6 m?",
+   "Do friends on the sofa enjoy watching without shouting?"
+  ],
+  "decisions": [
+   {
+    "what": "Theme and goal",
+    "choice": "Race against sunrise setting out a village bakery in order",
+    "by": "creator",
+    "quote": "a race against sunrise to set out a village bakery in the right order"
+   },
+   {
+    "what": "Session length",
+    "choice": "180 s time limit",
+    "by": "creator",
+    "quote": "3"
+   },
+   {
+    "what": "Play mode",
+    "choice": "Solo, one player at a time",
+    "by": "creator",
+    "quote": "1 at a time"
+   },
+   {
+    "what": "Varied stops",
+    "choice": "7 checkpoints, each a different bakery set piece",
+    "by": "creator",
+    "quote": "every stop must feel different"
+   },
+   {
+    "what": "Hazards",
+    "choice": "3: spilled flour, hot tray, sleeping cat",
+    "by": "option"
+   },
+   {
+    "what": "Pillar",
+    "choice": "Wrapped in a well prop, route bends around it with 0.6 m clearance",
+    "by": "option"
+   },
+   {
+    "what": "Lighting and palette",
+    "choice": "Morning preset, warm golden and pink palette",
+    "by": "default"
+   },
+   {
+    "what": "Quiet audience",
+    "choice": "Finish faces the sofa; a leaderboard on the club screen instead of shouting",
+    "by": "default",
+    "conflict": "A club screen is assumed; without one, show the score in the headset only."
+   },
+   {
+    "what": "Hazard rule",
+    "choice": "Stepping on a hazard sends you back to the last checkpoint, -25 points",
+    "by": "engine"
+   },
+   {
+    "what": "Score",
+    "choice": "+100 per stop, +300 finish plus time bonus",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 7,
+   "hazards": 3,
+   "time_limit_s": 180,
+   "lighting": "morning",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The last stops come with the clock nearly gone and two hazards on the line."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "middle",
+    "how": "Each stop is a new glowing bakery set piece in warm dawn light."
+   }
+  ]
+ },
+ "build": {
+  "name": "Dawn Bakery Dash",
+  "description": "A solo 3-minute MR race against sunrise to set out a village bakery stop by stop in a 6 x 6 m youth club room.",
+  "game": {
+   "title": "Dawn Bakery Dash",
+   "goal": "Touch all 7 bakery stops in order and walk through the shop door before the sun rises (3:00).",
+   "story": "You are the village baker's apprentice, and you overslept. The sun rises in three minutes and the village wants its bread. Light the oven, make the loaves, set out the stall and open the shop door before dawn breaks!",
+   "rules": [
+    "Touch the 7 stops in order: Light the oven, Fetch flour, Knead dough, Shape loaves, Bake, Stack the stall, Hang the sign.",
+    "You have 180 seconds before the sun rises.",
+    "3 hazards: spilled flour, a hot tray and a sleeping cat. Step on one and you go back to your last stop (-25 points).",
+    "Each stop gives +100; the shop door gives +300 plus a time bonus.",
+    "Walk briskly, never run. Stay away from the well (it hides a real pillar).",
+    "One player at a time; beat your friends on the leaderboard."
+   ],
+   "timeLimit": 180
+  },
+  "lighting": "morning",
+  "spectator_plan": "Friends sit on the sofa along the right (east) wall and watch the player weave around the spilled flour, hot tray and sleeping cat. The shop door finish faces the sofa, and if the club has a screen it shows the leaderboard so the competition stays quiet; without a screen the score shows in the headset only.",
+  "layout_brief": "VENUE AND MODE: Mixed-reality runner in a 6 x 6 m indoor youth club room with mixed light, played in the afternoon. Players wear Quest 3 headsets in passthrough: they see the real walls, the real sofa and their friends; only the floor is replaced with the Land's ground. One player walks at a time (solo), with a 180 s time limit and the morning lighting preset. Coordinates below use x = 0 at the west wall to 6 m at the east wall, and y = 0 at the north wall to 6 m at the south wall. Keep every placed object at least 0.6 m from the walls, so the usable floor is x 0.6-5.4, y 0.6-5.4. Keep a clear walking lane of at least 1.2 m between consecutive stops. SPECTATORS: Friends sit on a sofa against the east wall around (5.7, 3.0). Nothing may be placed at x > 5.4 near the sofa. REAL OBSTACLE: A real pillar stands near the south-east corner at about (5.1, 5.1). Wrap it in a low-poly stone village well prop about 1.0 m across, with a 0.6 m clear ring around it. No checkpoint or hazard goes within 1.2 m of the pillar centre, and the route bends around it. THEME: A low-poly, flat-shaded village bakery at dawn: stone ovens, flour sacks, wooden carts, bread stalls, a warm golden and rosy palette (oven gold #F2B45A, brick red #C8643B, flour cream #F7E6C4, crust brown #7A4A2E, dawn blue #8FA8C8, sunrise pink #E8826E). The ground is cobblestone and packed earth. Every stop must look clearly different. ROUTE: A zig-zag of 7 checkpoints, following the prototype path. SPAWN at (0.9, 5.1), south-west, facing north-east toward Stop 1. Stop 1 'Light the oven' at (1.2, 3.6): a big domed stone bread oven with a cold hearth, about 1.2 m tall, placed behind the checkpoint, not on it. Stop 2 'Fetch flour' at (2.7, 4.5): a stack of flour sacks with a wooden scoop. Stop 3 'Knead dough' at (4.2, 3.6): a long kneading table with dough balls. Stop 4 'Shape loaves' at (3.3, 2.4): a shelf of bread tins and shaped loaves, with the route bending back west and away from the well. Stop 5 'Bake' at (1.8, 1.8): a second, glowing oven with a long wooden peel. Stop 6 'Stack the stall' at (1.2, 0.9): a striped market bread stall with baskets. Stop 7 'Hang the sign' at (3.0, 0.9): a hanging wooden bakery sign on a post. PORTAL (shop door opens) at (5.1, 0.9), north-east, framed as a wooden shop front with its door facing south-west toward the sofa side, so the friends see the finish. Segment lengths are about 1.5-2.1 m, which is brisk walking for about 3 minutes including reading the labels. HAZARDS (3 red circles, each about 0.6 m across, set on the line between stops but leaving room to step around): Hazard 1, spilled flour, at (2.0, 4.1) on the Stop 1 to Stop 2 segment, a white flour puddle with a tipped sack. Hazard 2, hot tray, at (2.5, 2.1) on the Stop 4 to Stop 5 segment, a glowing baking tray. Hazard 3, sleeping cat, at (3.7, 1.3) on the Stop 7 to portal segment, a curled ginger cat. Hazards 2 and 3 are the climax and must be easy to see from the sofa. Put no hazard right on a checkpoint or the portal. KEEP CLEAR: The 0.6 m wall margin, the well ring and the sofa side. Use only low props (under 0.5 m) inside lanes. Tall props (ovens, stall, shop front) stand at the outer edges. Decor such as rooftops or a distant village skyline can be 'VR only'. FROM SPAWN: The player sees the cold stone oven straight ahead, flour sacks and a stall beyond, and the shop door glowing faintly in the far north-east corner as the goal, in warm pre-dawn light. CELLS: Solo, one player at once, so the whole 6 x 6 m floor (36 m²) is one cell for one player. No shared-floor division.",
+  "followed": [
+   {
+    "what": "Theme and goal",
+    "how": "Story, goal and the layout brief set out a village bakery in order against a sunrise clock."
+   },
+   {
+    "what": "Session length",
+    "how": "timeLimit 180 s, stated in the rules and the layout brief."
+   },
+   {
+    "what": "Play mode",
+    "how": "Solo, one player at a time; the layout uses one cell for the whole floor."
+   },
+   {
+    "what": "Varied stops",
+    "how": "7 checkpoints, each a distinct set piece: oven, sacks, table, shelf, glowing oven, stall, sign."
+   },
+   {
+    "what": "Hazards",
+    "how": "3 hazards: spilled flour, hot tray, sleeping cat, each on a named segment."
+   },
+   {
+    "what": "Pillar",
+    "how": "The pillar is wrapped in a well prop with a 0.6 m clear ring, and the route bends away from it."
+   },
+   {
+    "what": "Lighting and palette",
+    "how": "Morning preset and the six-colour warm palette in the layout brief."
+   },
+   {
+    "what": "Quiet audience",
+    "how": "The portal faces the sofa; the leaderboard shows on the club screen if there is one, otherwise the score shows in the headset."
+   },
+   {
+    "what": "Hazard rule",
+    "how": "A rule says a hazard sends you back to your last stop, -25 points."
+   },
+   {
+    "what": "Score",
+    "how": "A rule gives +100 per stop and +300 plus a time bonus at the finish."
+   }
+  ],
+  "counts": {
+   "checkpoints": 7,
+   "hazards": 3
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "180",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "morning",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "7",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "play mode",
+    "value": "solo",
+    "by": "creator"
+   },
+   {
+    "field": "pillar well",
+    "value": "0.6 m ring",
+    "by": "prototype"
+   },
+   {
+    "field": "score",
+    "value": "+100/-25/+300",
+    "by": "engine"
+   },
+   {
+    "field": "stop coordinates",
+    "value": "zig-zag from SW to NE",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

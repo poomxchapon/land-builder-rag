@@ -1,0 +1,644 @@
+{
+ "id": "desert-post",
+ "set": "battle",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 55.84,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.options[0] and [2] are too alike: they share aesthetic, social, route. Change at least 2 of aesthetic / loop / social / route so they are different games, not skins of one idea"
+    ]
+   ],
+   "usage": {
+    "input": 33262,
+    "output": 6061,
+    "thinking": 0
+   },
+   "rag": [
+    "un-default-lighting",
+    "cs-pc-fantasy-story",
+    "cs-pc-gamers",
+    "gn-cross-pc-genres",
+    "gn-runner-race-vs-together",
+    "th-formal-players-objectives",
+    "pt-grade-challenge-axes-apart",
+    "gn-turn-taking-tactics-time-trial",
+    "sp-pc-controls"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 25.486,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16787,
+    "output": 2405,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-battle-boss-fixed",
+    "gn-battle-pc-controls",
+    "cs-key-art-ui-text",
+    "cs-pc-fantasy-story",
+    "pt-grade-challenge-axes-apart",
+    "st-battle-foe-meaning",
+    "pt-flow-battle-3min-pc",
+    "st-mystery-reveal",
+    "gn-escalate-chapters-before-the-boss"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 45.479,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+    ]
+   ],
+   "usage": {
+    "input": 40778,
+    "output": 5294,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-beast-chapter-1",
+    "cs-time-limit-range",
+    "gn-battle-chapter1-grunts-only",
+    "gn-battle-pc-nine-cap",
+    "cs-pc-fantasy-story",
+    "cs-pc-gamers"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Sand and Seal",
+    "pitch": "You are the last courier of the desert road. Fight bandits with your sword through four chapters and keep the letters out of their hands until the Bandit King blocks the final pass.",
+    "core_loop": "Fight a wave, gather or guard the letters, survive the storm, then push on to the next chapter.",
+    "mechanics": "Battle on PC, desert theme, dunes scene at dusk. 4 chapters, then a boss. Ch1 clear: 5 grunts (bandit scouts); it raises basic fighting. Ch2 collect: pick up 6 scattered letters from a raided caravan while 4 grunts and 2 swarm (desert foxes) chase you; it raises route choice. Ch3 defend: guard the mail satchel for 60 s against shields and archers; it raises positioning. Ch4 survive: 45 s with rain on (the sandstorm) against a bomber and a beast; it raises dodging. Boss: the Bandit King. Enemy speed 0.8 to 1.1 for medium difficulty. There is no time limit; the clock only counts up.",
+    "feelings": [
+     "challenge",
+     "narrative"
+    ],
+    "feelings_how": "Each chapter's goal is one step of the delivery story, and each asks for a new skill: fighting, then route choice, guarding and dodging.",
+    "environment_fit": "PC, so there is no real room. Desert dunes at dusk fit the story, and the warning rings of the rain mode read as the sandstorm. Battle has no time limit, so 9 minutes is a target length, not a clock.",
+    "players_fit": "Adults who sometimes play action games know a 3-hit combo and a dash. Four chapters at medium speed give a fair ramp.",
+    "theme": "desert, dunes at dusk",
+    "lighting": "evening",
+    "route": "arena, chapter by chapter",
+    "risks": [
+     "Enemies keep their own looks, so the bandits are grunts and shields in disguise",
+     "Battle has no clock, so whether a play lasts 9 minutes depends on the player's skill"
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Friends watching the screen can cheer the boss fight, and the clear time goes on the leaderboard.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Combat, a story goal in every chapter and a sandstorm make it the most action-packed option",
+     "mr_fit": "No MR here. PC fit is strong because the desert theme and the rain mode match the brief directly",
+     "players_fit": "The brief says adults who sometimes play action games and want medium difficulty",
+     "buildability": "Every part comes from the kit, but the chapter rules script needs tuning"
+    },
+    "confidence": "high",
+    "genre": "battle",
+    "why": "The brief asks for challenge and one clear story about bandits and sandstorms, and battle carries both: the bandits are enemies and the storm is rain. Each chapter raises one demand, which keeps the difficulty at medium.",
+    "sources": [
+     "cs-pc-fantasy-story",
+     "pt-grade-challenge-axes-apart",
+     "th-formal-players-objectives",
+     "gn-cross-pc-genres",
+     "sp-pc-controls"
+    ]
+   },
+   {
+    "title": "The Long Road to Qasr",
+    "pitch": "Cross the dunes on the courier's route in 9 minutes. Eight stops tell the story of the journey, and sandstorm patches and bandit camps stand in your way.",
+    "core_loop": "Run to the next stop, read the next part of the story, dodge the hazards and beat the clock.",
+    "mechanics": "Runner on PC with WASD. Time limit 540 s. 8 checkpoints in order: Leave the post house, Water at the oasis, Cross the salt flat, Hide from the bandits, Ruined watchtower, Through the storm wall, Bridge over the canyon, Deliver to the palace. 7 hazards (sinkholes, bandit campfires, storm vortexes), placed more densely in the second half. The portal is the palace gate. Solo.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "The checkpoint labels and the intro card tell the whole journey, while the clock and the hazards keep up the pressure.",
+    "environment_fit": "PC: the desert scenery and evening light give the long road a sense of distance. The route can be longer and the hazards denser than in MR.",
+    "players_fit": "Easy controls and a clear story suit occasional players, and a quick restart after a fall keeps frustration low.",
+    "theme": "desert caravan road, ruins, oasis",
+    "lighting": "evening",
+    "route": "zigzag",
+    "risks": [
+     "There is no combat, so the bandits are only hazards",
+     "A walking course can feel thin to people who play action games"
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "story",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "Friends watching the screen read the stop labels aloud and cheer the race against the 9-minute clock.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "The story is clear, but running and dodging grips less than sword fights",
+     "mr_fit": "PC fit: the timer and the desert theme match the 9-minute brief exactly",
+     "players_fit": "Easy for occasional players, and the hazards give medium difficulty",
+     "buildability": "Checkpoints, hazards and a portal are core runner features"
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "Here the story comes first: every checkpoint is a chapter of the delivery, and the 540 s limit matches the creator's 9 minutes. It is the safest build.",
+    "sources": [
+     "sp-pc-controls",
+     "un-default-lighting",
+     "gn-cross-pc-genres"
+    ]
+   },
+   {
+    "title": "The Courier's Gambit",
+    "pitch": "The desert road becomes a board and you are the courier knight. Leap past bandit patrols to pick up each letter in order, from the post house out to the far oasis and back.",
+    "core_loop": "Read the guard beat, plan a jump, capture the next letter, then move on to the next board.",
+    "mechanics": "Tactics on PC, 4 boards of 6 x 8 squares, played as the knight (the courier's horse). Board 1: 3 letters, 1 guard on a 3.5 s beat. Board 2: 4 letters, 1 guard, 2 tables (rocks) and 2 cracked squares (quicksand); it raises planning. Board 3: 4 letters, 3 guards on a 2.5 s beat; it raises speed. Board 4 (the road home): 5 letters, 3 guards on a 2.5 s beat, 2 tables and 2 cracked squares; it combines both. One story line per board tells the trip out and back. Solo time trial.",
+    "feelings": [
+     "challenge",
+     "narrative"
+    ],
+    "feelings_how": "The planning gives the challenge, and a story line on each board carries the outward trip and the return.",
+    "environment_fit": "PC: click to move on a desert-coloured board, with no room limits.",
+    "players_fit": "Adults who play action games may enjoy a thinking break, but it is far from action.",
+    "theme": "desert board with rocks and quicksand",
+    "lighting": "noon",
+    "route": "board stages out and back",
+    "risks": [
+     "It does not feel like action, and occasional action players may want more",
+     "The story is thin: one line per board"
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "collect",
+     "social": "solo",
+     "route": "out-and-back"
+    },
+    "spectator_view": "Friends watching the screen can see the threatened squares and the next target, and call out moves.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The puzzles are satisfying, but the feeling of a journey is weaker",
+     "mr_fit": "PC fit: tactics works well on any computer",
+     "players_fit": "These players asked for medium action-style challenge, not chess",
+     "buildability": "The engine builds the boards and proves each can be solved, but the story is limited to one line per board"
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "It is a thinking take on the bandit threat, framed as the outward trip and the return, with each board raising one demand. It lets the creator weigh puzzles against action and story.",
+    "sources": [
+     "pt-grade-challenge-axes-apart",
+     "gn-turn-taking-tactics-time-trial",
+     "gn-cross-pc-genres"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Sand and Seal best fits adults who play action games: sword fights with bandits and a sandstorm chapter give medium challenge inside one clear delivery story."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Sand and Seal",
+  "logline": "You are the last courier of the desert road: cut through bandits, gather and guard the letters, outlast the sandstorm and break past the Bandit King to deliver the mail.",
+  "pillars": [
+   "Every chapter is one step of the delivery story",
+   "Each chapter raises one new demand: fight, route, guard, dodge",
+   "Fair, readable medium difficulty: rings warn before they hurt"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, warm desert dunes",
+   "mood": "Lonely, determined, sunset adventure",
+   "prompt_style": "stylized low-poly 3D, flat shaded, desert dunes at dusk, warm orange and violet sky, long shadows, heroic lonely mood",
+   "palette": [
+    "#E8A15A",
+    "#C1543A",
+    "#5B3A6E",
+    "#F4D9A6",
+    "#2E2238",
+    "#D9372B"
+   ],
+   "palette_names": [
+    "Dune gold",
+    "Rust cliff",
+    "Dusk violet",
+    "Letter parchment",
+    "Night shadow",
+    "Warning red"
+   ]
+  },
+  "key_art": {
+   "caption": "The courier dashes out of a red ring as the sandstorm hits and bandits close in.",
+   "prompt": "Third-person camera behind and slightly above a cloaked desert courier with a curved sword and a leather mail satchel, mid-dash sideways out of a glowing red warning ring on the sand, low-poly dunes at dusk, a hulking charging beast and a bandit with a lit bomb rushing in, more red rings falling from a hazy violet-orange sky, blowing sand, warm rim light, long shadows, stylized low-poly flat-shaded 3D, no text, logos or interface"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The raided road",
+    "caption": "Chapter 1: five bandit scouts block the dune road at dusk. The intro card tells of the last letters to reach the city.",
+    "player_does": "Learns WASD and the 3-hit combo, beating 5 grunts."
+   },
+   {
+    "beat": "middle",
+    "title": "Scattered letters",
+    "caption": "Chapters 2 and 3: gather 6 letters from the broken caravan while sand rats chase you, then guard the mail satchel for 60 s against shield guards and archers.",
+    "player_does": "Picks a route through the letters, then holds position, dashing behind shields and finishing them with the third hit."
+   },
+   {
+    "beat": "climax",
+    "title": "Storm and the King",
+    "caption": "Chapter 4: the sandstorm rains warning rings for 45 s as a bomber and a desert beast charge. Then the Bandit King blocks the pass.",
+    "player_does": "Dashes out of rings, survives, and beats the Bandit King with combos while dodging his slams and the bandits he calls."
+   },
+   {
+    "beat": "end",
+    "title": "Through the pass",
+    "caption": "The King falls and the courier walks on; the clear time goes on the leaderboard.",
+    "player_does": "Sees the score and clear time, and can try again for a faster run."
+   }
+  ],
+  "hud": [
+   "Health",
+   "Chapter goal and progress (letters 0/6, timer for defend and survive)",
+   "Mail satchel health (chapter 3)",
+   "Boss health bar",
+   "Clear clock counting up"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: story, controls, goal"
+   },
+   {
+    "t": "0:30",
+    "what": "Chapter 1 clear: 5 bandit scouts, learn the combo"
+   },
+   {
+    "t": "1:30",
+    "what": "Chapter 2 collect: 6 letters, 4 grunts and 2 sand rats chase"
+   },
+   {
+    "t": "3:00",
+    "what": "Chapter 3 defend: guard the satchel 60 s vs shields and archers"
+   },
+   {
+    "t": "4:30",
+    "what": "Chapter 4 survive: 45 s sandstorm (rain), a bomber and a beast"
+   },
+   {
+    "t": "5:45",
+    "what": "Boss: the Bandit King blocks the pass"
+   },
+   {
+    "t": "8:15",
+    "what": "Victory, score and clear time, leaderboard"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Courier start",
+     "x": 0.5,
+     "y": 0.85,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Raided caravan (letters)",
+     "x": 0.25,
+     "y": 0.45,
+     "r": 0.15,
+     "kind": "story"
+    },
+    {
+     "name": "Mail satchel to defend",
+     "x": 0.5,
+     "y": 0.55,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Bandit camp edge",
+     "x": 0.85,
+     "y": 0.4,
+     "r": 0.1,
+     "kind": "danger"
+    },
+    {
+     "name": "Bandit King at the pass",
+     "x": 0.5,
+     "y": 0.15,
+     "r": 0.12,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Does one play land near 9 minutes for adults who play action games sometimes?",
+   "In the sandstorm chapter, can players read the falling rings in time while a bomber and a beast charge?",
+   "Do players feel the delivery story from the chapter lines alone, without dialogue?",
+   "Is guarding the satchel against archers fair at medium speed?"
+  ],
+  "decisions": [
+   {
+    "what": "Platform and play",
+    "choice": "PC battle game, one player",
+    "by": "option"
+   },
+   {
+    "what": "One clear story, medium difficulty",
+    "choice": "Delivery story told in the intro and one line per chapter; enemy speed 0.8 to 1.1",
+    "by": "creator",
+    "quote": "one clear story, medium difficulty"
+   },
+   {
+    "what": "Length",
+    "choice": "About 9 minutes as a target; no game clock, the clock only counts up",
+    "by": "engine",
+    "conflict": "The creator asked for 9 minutes, but battle has no time limit, so length depends on skill."
+   },
+   {
+    "what": "Chapters and goals",
+    "choice": "4 chapters: clear, collect, defend, survive; each raises one demand",
+    "by": "card",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "what": "Who the enemies are",
+    "choice": "Grunts are bandits, swarm are sand rats, shields are bandit guards, rain is the sandstorm",
+    "by": "card",
+    "card": "st-battle-foe-meaning"
+   },
+   {
+    "what": "Boss",
+    "choice": "The Bandit King, a fixed crowned warrior fight; intro: \"The Bandit King blocks the pass. Break through and deliver the letters.\"",
+    "by": "card",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "what": "Player moves",
+    "choice": "3-hit combo and dash only; no blocking, bows or jumping",
+    "by": "engine",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "what": "Look",
+    "choice": "Desert theme, dunes scene at dusk, warm gold and violet palette",
+    "by": "option"
+   },
+   {
+    "what": "Enemy looks",
+    "choice": "Enemies keep the engine's own looks; the story names them",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "narrative",
+    "beat": "start",
+    "how": "The intro card and the raided road set up the last delivery to the city."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The sandstorm with a bomber and a beast, then the Bandit King, test every skill learned."
+   },
+   {
+    "feeling": "narrative",
+    "beat": "end",
+    "how": "Breaking through the pass completes the delivery."
+   }
+  ]
+ },
+ "build": {
+  "name": "Sand and Seal",
+  "description": "A lone courier fights through bandits and a sandstorm across the dusk dunes to deliver the last letters.",
+  "game": {
+   "title": "Sand and Seal",
+   "goal": "Deliver the letters: win all 4 chapters, then break past the Bandit King.",
+   "story": "The bandits raided the caravan on the desert road, and you are the last courier left. The final letters must reach the city before night falls. Cut through the scouts, gather the scattered letters, guard the mail satchel and outlast the sandstorm. The Bandit King waits at the pass.",
+   "rules": [
+    "Move with WASD and attack with a 3-hit sword combo. Dash to escape. There is no blocking, bow or jump.",
+    "Red rings on the sand warn you before they hurt. Step out of them in time.",
+    "Each chapter has its own goal: beat the scouts, pick up 6 letters, guard the mail satchel, then outlast the sandstorm.",
+    "Courier's resolve: beat 3 enemies in a row without being hurt and your sword hits harder for a short while.",
+    "In the sandstorm, blue water skins appear on the sand. Pick one up to heal.",
+    "There is no time limit. The clock counts up and your clear time goes on the leaderboard."
+   ]
+  },
+  "config": {
+   "theme": "desert",
+   "scene": "dunes",
+   "light": "dusk",
+   "hero": {
+    "look": "ranger",
+    "body": "#E8A15A",
+    "cape": "#5B3A6E"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Bandit King",
+    "intro": "The Bandit King blocks the pass. Break through and deliver the letters."
+   },
+   "chapters": [
+    {
+     "title": "The raided road",
+     "line": "Bandit scouts block the dune road. Cut them down!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Scattered letters",
+     "line": "The caravan is broken. Gather every letter before the sand rats do!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "swarm",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 6,
+      "text": "Gather the letters",
+      "color": "#F4D9A6",
+      "shape": "crate"
+     }
+    },
+    {
+     "title": "Guard the satchel",
+     "line": "Bandit guards and archers want the mail. Hold them off!",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 60,
+      "text": "Guard the mail satchel"
+     }
+    },
+    {
+     "title": "The sandstorm",
+     "line": "The storm is coming. Dodge the rings and stay alive!",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 1
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 45,
+      "text": "Outlast the sandstorm"
+     }
+    }
+   ],
+   "script": "game.on(\"start\", function () { game.vars.streak = 0; });\ngame.on(\"kill\", function (e) {\n  game.vars.streak = (game.vars.streak || 0) + 1;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.5, 5);\n    game.fx(game.state.player.x, game.state.player.z, \"#E8A15A\");\n    game.say(\"Courier's resolve\", \"Three in a row without a scratch. Your blade bites harder!\");\n  }\n});\ngame.on(\"hurt\", function (d) { game.vars.streak = 0; });\ngame.on(\"chapter\", function (i) {\n  if (i === 3) {\n    game.item({ tag: \"water\", color: \"#4FA3D9\", shape: \"heart\" });\n    game.timer(20, \"water\");\n  }\n});\ngame.on(\"timer\", function (t) {\n  if (t === \"water\" && game.state.chapter === 3) {\n    game.item({ tag: \"water\", color: \"#4FA3D9\", shape: \"heart\" });\n  }\n});\ngame.on(\"pickup\", function (p) {\n  if (p.tag === \"water\") {\n    game.heal(20);\n    game.fx(p.x, p.z, \"#4FA3D9\");\n    game.say(\"Water skin\", \"A sip of water. Keep moving through the storm.\");\n  }\n});"
+  },
+  "followed": [
+   {
+    "what": "Platform and play",
+    "how": "PC battle, one player at the controls, solo."
+   },
+   {
+    "what": "One clear story, medium difficulty",
+    "how": "The delivery story runs through the intro card and one line per chapter. Speed is 1.0 and enemy counts stay at 6 or fewer."
+   },
+   {
+    "what": "Length",
+    "how": "There is no timeLimit and the clock only counts up. The 4 chapters and the boss aim at about 9 minutes."
+   },
+   {
+    "what": "Chapters and goals",
+    "how": "4 chapters in this order: clear, collect 6 letters, defend for 60 s, survive for 45 s."
+   },
+   {
+    "what": "Who the enemies are",
+    "how": "Grunts are the bandit scouts and swarm are the sand rats. Shields are the bandit guards, and rain is the sandstorm."
+   },
+   {
+    "what": "Boss",
+    "how": "The boss is the Bandit King, with the prototype's intro line copied exactly."
+   },
+   {
+    "what": "Player moves",
+    "how": "The rules name only the 3-hit combo and the dash, and say there is no blocking, bow or jump."
+   },
+   {
+    "what": "Look",
+    "how": "Desert theme, dunes scene, dusk light. The hero colours are taken from the gold and violet palette."
+   },
+   {
+    "what": "Enemy looks",
+    "how": "No custom models. The story names the engine's own enemies."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme/scene/light",
+    "value": "desert, dunes, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter 1 foes",
+    "value": "5 grunts, no beast",
+    "by": "prototype"
+   },
+   {
+    "field": "enemy totals",
+    "value": "5,6,5,2 (max 9)",
+    "by": "card",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "engine"
+   },
+   {
+    "field": "boss",
+    "value": "The Bandit King",
+    "by": "prototype"
+   },
+   {
+    "field": "script: courier's resolve",
+    "value": "3 kills unhurt = power 1.5 for 5 s",
+    "by": "default"
+   },
+   {
+    "field": "script: water skins",
+    "value": "heal 20 in the storm",
+    "by": "default"
+   },
+   {
+    "field": "hero",
+    "value": "ranger, gold body, violet cape",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

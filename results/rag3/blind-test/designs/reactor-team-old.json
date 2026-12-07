@@ -1,0 +1,818 @@
+{
+ "id": "reactor-team",
+ "set": "fortal",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 50.594,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15544,
+    "output": 4848,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-office-team-building",
+    "th-mda-fellowship",
+    "sp-give-waiting-teammates-a-real-supporting",
+    "pu-team-relay-total-time",
+    "sp-players-adults",
+    "st-feel-fellowship-words",
+    "cs-fortal-court-race-6",
+    "pu-team-mixed-fitness",
+    "cs-school-hall-8x8"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 78.044,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.plan.time_limit_s: a mr_game game has no time limit (its clock counts up for the leaderboard): set it to null and do not promise a countdown"
+    ]
+   ],
+   "usage": {
+    "input": 40221,
+    "output": 8774,
+    "thinking": 0
+   },
+   "rag": [
+    "st-feel-fellowship-words",
+    "th-mda-fellowship",
+    "sp-spectator-queue-visible-payoff",
+    "pt-pal-office-teambuilding",
+    "cs-short-match-complementary-team-roles",
+    "sp-spec-bodies-not-game",
+    "pt-high-contrast-neon-versus-palette",
+    "th-make-cooperation-a-visible-two-step",
+    "th-earned-cooperative-climax"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 193.453,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.config.script: the script may only use the game object and plain JavaScript. Remove \"window\"",
+     "the plan has 4 play phases but the approved prototype says 3: keep 3",
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: script"
+    ]
+   ],
+   "usage": {
+    "input": 52560,
+    "output": 22981,
+    "thinking": 0
+   },
+   "rag": [
+    "sp-give-waiting-teammates-a-real-supporting",
+    "st-feel-fellowship-words",
+    "sp-make-one-headset-queues-socially-competitive",
+    "th-mda-fellowship",
+    "sp-spec-bodies-not-game",
+    "th-make-cooperation-a-visible-two-step"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Core Six",
+    "pitch": "Six technicians, one overheating core in the middle of the field. Carry coolant cells in from the corners while drones try to block every delivery, then hold the core together against the Warden.",
+    "core_loop": "Fetch a cell from a corner rack, carry it to the core under escort, slot it, then swap jobs and go again.",
+    "mechanics": "Co-op action in 3 phases and a boss. A carrier's hands are full and cannot hit, so guards must clear the drones (2-3 hits each). A heat meter rises all the time and each slotted cell lowers it. Phase 1: one cell type, few drones. Phase 2: two colours, each with its own slot on the core. Phase 3: cells must go in as pairs within 8 s, so two carriers arrive together. Boss: the Warden, a large drone, shields itself until a pair is slotted, then is open to hits for a short time. Drones grow in number, not speed, and come from outside the field after a 1.2 s warning. A drone's hit makes a carrier drop the cell. A downed player is revived by a teammate standing next to them. If everyone is down, all get up after 10 s. Full heat never ends the game: it costs team score. Time: 10 s countdown, 100 s, 15 s break, 120 s, 15 s break, 140 s, 15 s break, 150 s boss, 35 s results = 600 s. One team score, an MVP and a title for everyone.",
+    "feelings": [
+     "challenge",
+     "fellowship"
+    ],
+    "feelings_how": "Challenge comes from juggling heat, colours and drones at once. Fellowship comes from carriers who cannot defend themselves and need guards.",
+    "environment_fit": "The core stands at the centre of the 15 x 8 m field, with four racks about 2 m in from the edges near the corners, so each carry is a walk of about 5-6 m. The open floor keeps 1.5 m walking lines clear, and steady indoor light keeps the cell colours readable. Nothing sits within 1 m of the edge.",
+    "players_fit": "Regular XR players aged 18 to 30 can juggle jobs from the first phase. With 6 players the usual split is 3 carriers and 3 guards. With fewer players, foe numbers scale down and a lone player can set a cell on the floor to fight.",
+    "theme": "Industrial reactor hall: steel racks, glowing coolant cells, a tall core with a heat ring low on its side.",
+    "lighting": "neon",
+    "route": "Hub and spokes: four racks around a central core, everyone walking in and out.",
+    "risks": [
+     "All six converge on the core, so slots must be spread around it to keep 1.5 m between players.",
+     "One loud player may give all the orders. The paired deliveries spread the responsibility, but a playtest must check it."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Friends at the side see pairs walk in step towards the middle while others turn outwards to guard them. They can cheer the carriers and count down the last seconds of the boss. They see bodies only, so a side screen with score and heat would help if the venue has one.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Carry, guard and paired deliveries build steadily to a tense boss.",
+     "mr_fit": "Short walks on a 15 x 8 m field at walking pace, but the centre can get crowded.",
+     "players_fit": "Experienced adults who asked for demanding teamwork with no one idle.",
+     "buildability": "Carrying, stations, foes, revive and a boss are the platform's core parts. Pair timing needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "It is the most direct reading of the brief: parts are carried, drones get in the way, and the reactor cools only if people cover each other. Difficulty rises through more things to juggle rather than faster foes, so it stays demanding at walking pace. The final pair deliveries give the tense finish.",
+    "sources": [
+     "sp-players-adults",
+     "cs-office-team-building",
+     "pu-team-mixed-fitness",
+     "sp-give-waiting-teammates-a-real-supporting"
+    ]
+   },
+   {
+    "title": "Two Halves, One Reactor",
+    "pitch": "The team splits into two crews of three, and each half of the reactor makes the part the other half needs. Pass it across the middle between drone sweeps, or both sides overheat.",
+    "core_loop": "Make a part on your side, time the gap in the sweeps, hand it over at the midline, and cool with what the other crew sends back.",
+    "mechanics": "Co-op action in 3 phases and a boss. The west crew fills coolant canisters, and the east crew charges filter plates by standing in a zone. Each side needs the other's part, handed over at 3 pads on the midline. Sweeper drones cross the midline along floor lanes marked in advance, and players wait or step aside. A touch costs the part, never the game. Raider drones come from outside the field after a 1.2 s warning and go down in 2-3 hits. Jobs in each crew: maker, runner of parts (at walking pace) and guard. Phase 1: one pad, one sweep lane. Phase 2: two pads, and the crews' needs change. Phase 3: three pads, and one crew overheats at a time so the other must send help. Boss: the Splitter hovers outside the long side opposite the friends and sends more sweeps. Each simultaneous handover at two pads brings it to the midline, low enough to hit. A teammate next to a downed player revives them, and if all are down everyone gets up after 10 s. Time: 10 s countdown, 110 s, 15 s break, 130 s, 15 s break, 130 s, 15 s break, 140 s boss, 35 s results = 600 s. One team score, an MVP and a title for everyone.",
+    "feelings": [
+     "fellowship",
+     "challenge"
+    ],
+    "feelings_how": "Fellowship comes from depending on a crew you can see but cannot replace. Challenge comes from timing handovers between sweeps.",
+    "environment_fit": "The 15 m length splits into two work areas of about 7.5 x 8 m with three midline pads about 2 m apart, all at least 1 m from the edge. Passthrough lets the crews see and talk to each other across the real room, and steady light keeps the marked lanes clear.",
+    "players_fit": "Three per side means everyone has a job in every phase. Experienced players can watch two meters and the sweeps together. With fewer than 4 players, the stations merge and one person may work both halves.",
+    "theme": "A reactor split in two, one half cold blue and the other hot amber, with a gap of light running down the midline.",
+    "lighting": "neon",
+    "route": "Two lanes: parallel work areas that meet at three handover pads on the midline.",
+    "risks": [
+     "With odd or small groups the two-crew split weakens, so the merged version needs its own playtest.",
+     "Handovers can jam at the midline if both crews arrive at the same pad."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "dodge",
+     "social": "together",
+     "route": "lanes"
+    },
+    "spectator_view": "Friends see two crews face each other, wait, step in together and hand over. The midline meets the middle of their side, so the simultaneous handovers happen in front of them, and they can cheer each crew on.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Every handover is a small moment of tension shared by two crews.",
+     "mr_fit": "It uses the full 15 m well, but the midline needs careful spacing.",
+     "players_fit": "Six splits neatly into three and three. Smaller groups lose part of the idea.",
+     "buildability": "Two sides, changing needs and timed sweeps are more logic to build and balance."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "The brief asks for demanding teamwork, and here no one can win their half alone. Splitting the crew keeps six people from crowding one spot and turns the handover into the key moment. The drones block by timing as well as by attack, which feels different from a defence game.",
+    "sources": [
+     "cs-office-team-building",
+     "pu-team-mixed-fitness",
+     "sp-players-adults"
+    ]
+   },
+   {
+    "title": "The Last Cooling Run",
+    "pitch": "The whole crew crosses a failing plant together, stage by stage, to restart its cooling line before the final lockdown. Nobody moves on until the team has done its part.",
+    "core_loop": "Find the stage's parts, carry them past patrol drones into position, hold the valves together, then gather and move on.",
+    "mechanics": "An experience in 3 stages of 170 s, each ending when its goal is met or its time is up. Stage 1, Intake: find and carry 12 pipe pieces into 6 sockets, 2 per socket. Stage 2, Pump room: three players hold valve zones, which keeps paths open, while three carry parts through. Roles swap halfway. Stage 3, Control: all bring the last parts back to the start wall, then most of the team stands in one marked zone for the last 20 s while the rest bring in the final fuses. Patrol drones move along marked floor lines, and a touch makes a player drop the part. Nothing attacks and nothing has to be beaten. Item and spot numbers scale to the players, so there is always enough for everyone. Time: 10 s countdown, 3 stages of 170 s, 2 breaks of 20 s, 40 s results = 600 s. One team score, an MVP and a title for everyone.",
+    "feelings": [
+     "fellowship",
+     "challenge"
+    ],
+    "feelings_how": "Fellowship comes from moving on only as a group and swapping roles. Challenge comes from stage timers and patrols that must be read together.",
+    "environment_fit": "Stages fill the 15 m length in turn: one end, the middle, the far end, then back to the start for the finish. Paths stay 1.5 m clear and stations stay 1 m from the edge. Seeing real teammates in passthrough makes the hold-and-carry timing easy to call.",
+    "players_fit": "Every player has a socket, valve or part in each stage. Regular players may want more pressure than patrols provide, so the timers and role swap carry the difficulty.",
+    "theme": "An abandoned cooling plant: pipes, valve wheels, warning stripes, lights that turn from amber to blue as stages are fixed.",
+    "lighting": "evening",
+    "route": "Out and back: along the length of the field, then a return to the start wall for the finish.",
+    "risks": [
+     "Without foes to fight, experienced players may find it less demanding than the other two.",
+     "Valve holders stand still, so the role swap must come on time or someone feels idle."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "escape",
+     "social": "together",
+     "route": "out-and-back"
+    },
+    "spectator_view": "Friends watch the group move along the field and come back, then gather for the final hold. They can count down the last 20 s aloud and cheer the final carriers.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Strong shared rhythm and a clear finish, but fewer surprises than a drone fight.",
+     "mr_fit": "Walking-pace stages that use the whole field, with clear paths.",
+     "players_fit": "Good teamwork, though regular XR players may want more action.",
+     "buildability": "Stages, zones, carrying and timers are simple parts with no boss to balance."
+    },
+    "confidence": "medium",
+    "genre": "experience",
+    "why": "It answers the same idea as a shared journey with stages, so the group's coordination is the challenge rather than fighting. Valves and parts need different people at once, and the role swap keeps everyone active. It is the calmest choice and the easiest to balance.",
+    "sources": [
+     "pu-team-mixed-fitness",
+     "cs-office-team-building",
+     "sp-players-adults"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Core Six fits best: carrying under escort makes all six depend on each other, the drones truly get in the way, and the paired deliveries against the Warden give the tense finish you asked for."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Core Six",
+  "logline": "You are one of six technicians carrying coolant cells by hand into an overheating reactor. Carriers cannot fight and guards must clear their way, so every delivery is earned together, right up to the last pair that cracks the Warden's shield.",
+  "pillars": [
+   "Carriers need guards: full hands cannot fight, so every cell gets home because a teammate cleared the line",
+   "More to juggle, never faster: heat, colours, pairs and drone numbers rise while everyone stays at walking pace",
+   "Finish as a pair: the hardest moments open only when two people arrive at the core together"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a reactor hall of steel racks, glowing cells and a tall core standing on the real field",
+   "mood": "Focused and urgent, with growing tension and a loud shared relief at the end",
+   "prompt_style": "stylized low-poly flat-shaded industrial reactor, dark navy floor, cyan and amber glowing coolant cells, red-pink danger accents, tense neon mood, mixed reality in a real indoor hall",
+   "palette": [
+    "#0a0a1a",
+    "#16213e",
+    "#00d4ff",
+    "#ffb020",
+    "#ff0055",
+    "#00ff9f"
+   ],
+   "palette_names": [
+    "Reactor black",
+    "Deck navy",
+    "Cyan cell",
+    "Amber cell",
+    "Danger red-pink",
+    "Ready green"
+   ]
+  },
+  "key_art": {
+   "caption": "Two carriers reach the core together while their guards hold off the drones and the Warden's shield starts to crack.",
+   "prompt": "View through a mixed reality headset at eye height from the near side of a real indoor hall, real walls and ceiling visible, only the floor replaced by a dark navy low-poly reactor deck. In the centre stands a tall steel reactor core with a red-pink heat ring low on its side. Two young adult players wearing headsets walk up to opposite sides of the core, one holding a cyan glowing cylinder cell at waist height, the other an amber glowing box cell. Two teammates face outwards holding small pulse tools towards low-poly drones hovering at chest height. Behind the core a large drone boss floats inside a cracking translucent shield. Steady indoor light with neon accents, flat shaded, wide walking space between everyone, no text, no logos."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "First cells in",
+    "caption": "Phase 1. The heat ring begins to climb. Cells light up on the four corner racks, and the first few drones drift in from outside the field after a clear warning.",
+    "player_does": "Carriers pick up a cell and walk about 5-6 m to a slot on the core. Guards walk beside them and take down drones in 2-3 hits each."
+   },
+   {
+    "beat": "middle",
+    "title": "Two colours, then pairs",
+    "caption": "Phase 2 splits the cells into cyan cylinders and amber boxes, each with its own slots. Phase 3 asks for pairs: when one cell goes in, the second must follow within 8 s. More drones arrive, at the same speed.",
+    "player_does": "Teammates call out colours, agree who carries and who guards, pick up dropped cells and stand next to downed friends to revive them."
+   },
+   {
+    "beat": "climax",
+    "title": "Crack the Warden",
+    "caption": "The Warden, a large drone, enters from the far side and stops where the friends watching can see the team face it. Its shield holds until a pair of cells is slotted. Then it opens for 10 s and everyone strikes before it closes.",
+    "player_does": "Two carriers match their arrival and the guards hold their lines, then all six turn on the Warden. They repeat with new carriers until it falls or the boss phase ends."
+   },
+   {
+    "beat": "end",
+    "title": "Core secured",
+    "caption": "The core vents its heat while the friends at the side cheer. Results show one team score, an MVP and a title for each of the six players.",
+    "player_does": "The team stops, gathers around the cooled core with space between them, and compares titles for carrying, guarding and reviving."
+   }
+  ],
+  "hud": [
+   "Heat ring low on the core",
+   "Phase name and a clock that counts up, on the floor beside the core",
+   "Team score on the floor beside the core",
+   "Slot markers with the cell's colour and shape, plus a ring for the 8 s pair window",
+   "Warden health and shield state on the floor in front of it",
+   "Revive ring under a downed teammate"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "After practice, staff press Start: 10 s to get ready while the six stand 1.5 m apart on the near side."
+   },
+   {
+    "t": "0:10",
+    "what": "Phase 1 (100 s): one kind of cell, few drones. The team learns to carry and guard, then a 15 s break at 1:50."
+   },
+   {
+    "t": "2:05",
+    "what": "Phase 2 (120 s): cyan and amber cells with their own slots, more drones. A 15 s break follows at 4:05."
+   },
+   {
+    "t": "4:20",
+    "what": "Phase 3 (140 s): cells count only in pairs slotted within 8 s, with the most drones so far. A 15 s break follows at 6:40."
+   },
+   {
+    "t": "6:55",
+    "what": "Boss (150 s): the Warden. Slot a pair to open its shield for 10 s, strike together, and repeat while friends cheer the carriers."
+   },
+   {
+    "t": "9:25",
+    "what": "Results (35 s): team score, MVP and a title for everyone. They come even if the Warden still stands, with a lower score."
+   },
+   {
+    "t": "10:00",
+    "what": "The session ends and staff guide the team off the field."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Start line: six spots 1.5 m apart",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.1,
+     "kind": "start"
+    },
+    {
+     "name": "Reactor core with four slots around it",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.08,
+     "kind": "goal"
+    },
+    {
+     "name": "Rack A",
+     "x": 0.133,
+     "y": 0.25,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Rack B",
+     "x": 0.867,
+     "y": 0.25,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Rack C",
+     "x": 0.133,
+     "y": 0.75,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Rack D",
+     "x": 0.867,
+     "y": 0.75,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Where the Warden stops",
+     "x": 0.5,
+     "y": 0.2,
+     "r": 0.06,
+     "kind": "boss"
+    },
+    {
+     "name": "Friends watching, outside the field",
+     "x": 0.5,
+     "y": 0.98,
+     "r": 0.04,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "In phases 2 and 3, does any of the six go more than 10 s with nothing useful to do?",
+   "Can two carriers hit the 8 s pair window at walking pace, without anyone starting to run?",
+   "Do players keep about 1.5 m apart when they meet at the four slots, and when all six turn on the Warden?",
+   "Do different people carry and call the pairs, or does one voice run the whole team?"
+  ],
+  "decisions": [
+   {
+    "what": "What the team does",
+    "choice": "Carry coolant cells from four corner racks to the core while drones get in the way.",
+    "by": "creator",
+    "quote": "cools a reactor by carrying parts while drones get in the way"
+   },
+   {
+    "what": "How hard the teamwork is",
+    "choice": "Carriers cannot fight, and from phase 3 cells only count in pairs, so players must rely on each other.",
+    "by": "creator",
+    "quote": "demanding teamwork",
+    "conflict": "Six people meeting at one core is tight. The four slots sit about 1.5 m apart around it to keep lines clear. A safer alternative is to have two separate cores. Keep one core?"
+   },
+   {
+    "what": "Phases and timing",
+    "choice": "Three phases of 100, 120 and 140 s, then a boss phase of 150 s. With the start, breaks and results this makes 600 s. Beating the Warden early brings results sooner.",
+    "by": "option"
+   },
+   {
+    "what": "The climax moment",
+    "choice": "A pair of cells opens the Warden's shield, then everyone strikes: two people prepare and the whole team finishes.",
+    "by": "card",
+    "card": "th-earned-cooperative-climax"
+   },
+   {
+    "what": "How a pair delivery reads",
+    "choice": "The first cell lights the matching slot and starts the 8 s pair window there. The second cell completes it with an instant result.",
+    "by": "card",
+    "card": "th-make-cooperation-a-visible-two-step"
+   },
+   {
+    "what": "Colours",
+    "choice": "Dark navy with cyan, and red-pink kept for heat and danger. Amber is added for the second cell, which also has its own shape, so glow is never the only clue.",
+    "by": "card",
+    "card": "pt-high-contrast-neon-versus-palette"
+   },
+   {
+    "what": "What the friends watching see",
+    "choice": "Pairs walking in, guards facing outwards and the final turn on the Warden. No extra screen is needed.",
+    "by": "card",
+    "card": "sp-spec-bodies-not-game"
+   },
+   {
+    "what": "How players hit drones",
+    "choice": "A small pulse tool aimed with the controller, so nobody swings an arm near a teammate. The tool switches off while carrying.",
+    "by": "default"
+   },
+   {
+    "what": "How long the Warden stays open, and where it stops",
+    "choice": "10 s per slotted pair, 1.6 m in from the far edge, so the team can reach it safely.",
+    "by": "default"
+   },
+   {
+    "what": "What happens when things go wrong",
+    "choice": "No game over. A teammate nearby revives a downed player, and if all are down everyone gets up after 10 s. Full heat only costs team score, and drones always warn for 1.2 s.",
+    "by": "engine"
+   },
+   {
+    "what": "The clock",
+    "choice": "No time limit on the game: the clock counts up. Friends cheer the carriers instead of counting the last seconds, as the option first suggested. The tense finish comes from the pair deliveries and the short shield openings.",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 3,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "neon",
+   "players_at_once": 6
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "middle",
+    "how": "Rising heat, two colours, paired arrivals and more drones must all be juggled at once at walking pace."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "Two carriers open the shield under their guards' protection, then all six strike together in a short window."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Each 10 s opening must be earned again with a new pair while the drones keep coming."
+   }
+  ]
+ },
+ "build": {
+  "name": "Core Six",
+  "description": "Six technicians carry coolant cells into an overheating reactor, guard each other from drones and finish together against the Warden.",
+  "game": {
+   "title": "Core Six",
+   "goal": "Cool the core together and bring down the Warden",
+   "story": "The reactor is overheating and its drones have turned on the crew. You are one of six technicians who must walk coolant cells in by hand while teammates clear the way. The cells go in one by one, then by colour, then in pairs. The last pairs bring the Warden out from behind its shield.",
+   "rules": [
+    "Pick up a cell from a corner rack and walk it to the core. You can carry one at a time.",
+    "Carriers should not fight: if you beat a drone while carrying, your cell goes back to the racks. Let guards clear the way.",
+    "Phase 2 on: slot cyan cells on the left of the core and amber boxes on the right. The wrong side sends the cell back.",
+    "Phase 3 and the Warden: a cyan and an amber cell must go in within 8 s, carried by two people. Playing alone, you get 25 s.",
+    "The first pair draws out the Warden. It comes out by itself after 50 s. Each pair marks a 10 s opening: beat the Warden in one for a bonus.",
+    "If a drone reaches a carrier, the cell drops. Stand next to a downed teammate to revive them.",
+    "Full heat costs team score and never ends the game. If everyone is down, all get up after 10 s.",
+    "Walk, never run. Keep about 1.5 m apart."
+   ]
+  },
+  "gdd": {
+   "pitch": "A demanding co-op reactor rescue for six experienced players. Carriers need guards, the hardest deliveries need two people, and the whole team finishes on the Warden. It gets harder through more things to juggle, never faster foes.",
+   "players": "Experienced XR players aged 18 to 30, six at once, playing together. The usual split is 3 carriers and 3 guards, swapping freely. It also works for 1 to 5: the engine scales foes and the Warden, heat scales with the number of players, and a lone player gets 25 s to complete a pair.",
+   "space": "The 15 x 8 m Happitat MR field. The core stands at the centre (0, 0). Four floor-marked racks stand at (-5.5, -2), (5.5, -2), (-5.5, 2) and (5.5, 2), 2 m in from every edge, so each carry is about 5 to 6 m. Four slot markers stand around the core at (±1.3, ±0.8), at least 1.6 m apart: cyan on the left, amber on the right. Drones and the Warden come from outside the field at spots the engine picks. The engine starts players along z = 0, so staff check that nobody begins inside the core. The floor between racks and core stays clear.",
+   "core_loop": "Fetch a cell, walk it in under guard, slot it on the right side, swap jobs and go again while the heat climbs.",
+   "session_flow": "Practice (60 s, or until staff press Start): try carrying and slotting. Countdown (10 s): spread out. First engine phase (235 s), which holds the approved phases 1 and 2: Phase 1 (100 s), one kind of cell and few drones; a 15 s break with no new drones, no cells and no heat rise; Phase 2 (120 s), cyan cells left, amber boxes right, more drones. Break (15 s). Phase 3 (140 s): one cyan and one amber within 8 s from two people, most drones. Break (15 s). Boss (150 s): the first pair draws out the Warden, or it comes by itself after 50 s. Each pair cools the core and marks a 10 s opening with a floor ring. Results (35 s): team score, MVP and a title for everyone. Countdown to results is 600 s, and beating the Warden early brings results sooner.",
+   "roles": "Carriers bring cells and match their arrival. Guards clear lines and earn help points for beating a drone within about 2.5 m of a carrier. Anyone can revive, pick up a dropped cell or call colours. Roles are not locked, so nobody has to wait.",
+   "scoring": "One team score. A cell slotted in phases 1 and 2 gives its carrier 20 found points. A pair gives each carrier 40 found and 20 help points. A guard's clear near a carrier gives 5 help points. The engine scores hits and revives. At full heat the team loses 20 points every 5 s. Beating the Warden in a marked opening adds 300. Results show an MVP and a title for every player.",
+   "safety": "Foes appear outside the field, at least 4 m from players, after a 1.2 s warning. All tasks are done at walking pace. Cells sit at fixed racks 2 m from the edge, and dropped cells are placed at least 1 m inside it. Nothing flies at heads, and there is no shake and no full-view flash. Opposite-side slots keep pair carriers apart. Staff watch for crowding at the core, the main risk with six people.",
+   "staff": "Staff fit the headsets, run practice, spread the six about 1.5 m apart and press Start on the staff page. They can skip, end or reset with a 1 s hold, see every headset, call a walking-pace reminder, and help a stuck player. Skipping the first engine phase skips both phase 1 and phase 2.",
+   "spectators": "Friends stand outside the near long side. They see carriers walking in step, guards facing outwards, and the whole team turning on the Warden. They cheer carriers and the final strike. No extra screen is needed.",
+   "test_plan": "Bot test: the session runs from start to results with 1 and 6 players without script errors, phase 1 changes to phase 2 at the right time, cells restock, and the Warden appears even if no pair is made. First play test: do six people keep clear of each other at the core, is 8 s tight but fair, do guards stay busy, are the sides and the 10 s opening understood, is the first 15 s break noticed, can one loud player take over, and does the finish still feel tense without a hit-blocking shield? Also check where the Warden stops, whether the hit tool is off while carrying, and that no starting spot overlaps the core.",
+   "standard": [
+    {
+     "rule": "space-venue",
+     "how": "Built for the 15 x 8 m field and six players walking in passthrough."
+    },
+    {
+     "rule": "space-clear-lines",
+     "how": "Racks are 2 m from the edges and slot markers at least 1.6 m apart, with open floor between."
+    },
+    {
+     "rule": "space-safe-spawns",
+     "how": "The script only asks for drones and the boss. The engine places them outside the field after a 1.2 s warning."
+    },
+    {
+     "rule": "space-safe-landing",
+     "how": "The game uses no flying or falling objects. Cells are placed on racks or dropped on the floor."
+    },
+    {
+     "rule": "comfort-no-shake-flash",
+     "how": "Heat, pair and opening cues are floor rings and small effects, with no shake or full-view flash."
+    },
+    {
+     "rule": "comfort-no-run",
+     "how": "Carries are 5 to 6 m at walking pace, and all drones share one modest speed."
+    },
+    {
+     "rule": "ui-hold-to-confirm",
+     "how": "Skip, end and reset on the staff page need a 1 s hold."
+    },
+    {
+     "rule": "game-phases",
+     "how": "Practice, countdown, phases that get harder with breaks between them, the Warden, then results. The break between phases 1 and 2 runs inside one engine phase."
+    },
+    {
+     "rule": "game-no-game-over",
+     "how": "Full heat only costs score. Teammates revive, and a fully downed team gets up after 10 s."
+    },
+    {
+     "rule": "game-difficulty-by-count",
+     "how": "More drones, colours and pairs are added. Drones take 2 to 3 hits and never speed up."
+    },
+    {
+     "rule": "game-scale-by-players",
+     "how": "The engine scales foes and the Warden. The script scales heat and gives a lone player longer to complete a pair."
+    },
+    {
+     "rule": "game-team-score",
+     "how": "One team score, an MVP and a title for everyone across help, found and hit."
+    },
+    {
+     "rule": "game-roles",
+     "how": "Carriers need guards, and pairs need two carriers, so every player has a job."
+    },
+    {
+     "rule": "staff-page",
+     "how": "Staff start, skip, end and reset from the page and see every headset."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "No phase needs a goal to end, and a 50 s fallback brings the Warden, so bots can reach results."
+    },
+    {
+     "rule": "session-length",
+     "how": "Countdown to results is 600 s, inside the 15 min limit."
+    }
+   ]
+  },
+  "config": {
+   "type": "game",
+   "scene": "lab",
+   "light": "night",
+   "players": 6,
+   "phases": [
+    {
+     "id": "practice",
+     "title": "Practice",
+     "kind": "wait",
+     "seconds": 60,
+     "line": "Try it: pick up a cell and walk it to the core."
+    },
+    {
+     "id": "ready",
+     "title": "Get ready",
+     "kind": "countdown",
+     "seconds": 10,
+     "line": "Spread out, 1.5 m apart."
+    },
+    {
+     "id": "cells",
+     "title": "First cells, then colours",
+     "kind": "play",
+     "seconds": 235,
+     "line": "Carry cells to the core. Guards, clear the way!"
+    },
+    {
+     "id": "break2",
+     "title": "Find a partner",
+     "kind": "break",
+     "seconds": 15,
+     "line": "Next: one cyan and one amber, together."
+    },
+    {
+     "id": "pairs",
+     "title": "In pairs",
+     "kind": "play",
+     "seconds": 140,
+     "line": "A cyan and an amber must go in close together, from two people."
+    },
+    {
+     "id": "break3",
+     "title": "Last breath",
+     "kind": "break",
+     "seconds": 15,
+     "line": "The Warden is coming. Choose your first pair."
+    },
+    {
+     "id": "warden",
+     "title": "Crack the Warden",
+     "kind": "boss",
+     "seconds": 150,
+     "line": "Slot a pair to draw out the Warden!"
+    },
+    {
+     "id": "results",
+     "title": "Core report",
+     "kind": "results",
+     "seconds": 35,
+     "line": "Well done, technicians. Gather with space between you."
+    }
+   ],
+   "foes": [
+    {
+     "id": "scout",
+     "name": "Scout drone",
+     "look": "robot",
+     "hits": 2,
+     "speed": 0.7
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy drone",
+     "look": "robot",
+     "hits": 3,
+     "speed": 0.7
+    }
+   ],
+   "boss": {
+    "name": "The Warden",
+    "look": "robot",
+    "hits": 24,
+    "intro": "The Warden is out. Strike together!"
+   },
+   "items": [
+    {
+     "id": "cyan_cell",
+     "name": "Cyan cell",
+     "shape": "potion",
+     "color": "#00d4ff"
+    },
+    {
+     "id": "amber_cell",
+     "name": "Amber box",
+     "shape": "crate",
+     "color": "#ffb020"
+    }
+   ],
+   "stations": [
+    {
+     "id": "core",
+     "name": "Reactor core",
+     "look": "core",
+     "x": 0,
+     "z": 0
+    }
+   ],
+   "titles": [
+    {
+     "name": "Line Keeper",
+     "stat": "help"
+    },
+    {
+     "name": "Steady Partner",
+     "stat": "help"
+    },
+    {
+     "name": "Coolant Courier",
+     "stat": "found"
+    },
+    {
+     "name": "Core Saver",
+     "stat": "found"
+    },
+    {
+     "name": "Drone Breaker",
+     "stat": "hit"
+    },
+    {
+     "name": "Sharp Guard",
+     "stat": "hit"
+    }
+   ],
+   "script": "var v = game.vars, C = 'cyan_cell', A = 'amber_cell';\nvar CY = '#00d4ff', AM = '#ffb020', GR = '#00ff9f';\nvar R = [{x:-5.5,z:-2,k:C},{x:5.5,z:-2,k:A},{x:-5.5,z:2,k:A},{x:5.5,z:2,k:C}];\nv.all = []; v.rack = [null,null,null,null]; v.wait = [0,0,0,0]; v.held = {};\nv.heat = 20; v.mode = 0; v.kind = 'wait'; v.id = ''; v.pair = null; v.open = 0; v.wave = 0; v.full = 0; v.clock = 0; v.band = -1; v.boss = false; v.ready = false;\nfunction who(id) { var i, p = game.players(); for (i = 0; i < p.length; i++) { if (p[i].id === id) return p[i]; } return null; }\nfunction clamp(n, m) { return Math.max(-m, Math.min(m, n)); }\nfunction forget(item) { var i = v.all.indexOf(item); if (i >= 0) v.all.splice(i, 1); }\nfunction put(kind, x, z) { var id = game.item(kind, {x: x, z: z}); v.all.push(id); return id; }\nfunction stock(i) { v.rack[i] = put(v.mode < 2 ? C : R[i].k, R[i].x, R[i].z); }\nfunction loseCell(pl) { game.take(pl); if (v.held[pl]) { forget(v.held[pl]); delete v.held[pl]; } }\nfunction clear() {\nvar i, p = game.players(), old = v.all.slice();\nfor (i = 0; i < p.length; i++) { if (game.carry(p[i].id)) game.take(p[i].id); }\nfor (i = 0; i < old.length; i++) game.remove(old[i]);\nv.all = []; v.held = {}; v.wait = [0,0,0,0]; v.rack = [null,null,null,null];\n}\nfunction fill() { clear(); for (var i = 0; i < 4; i++) stock(i); }\nfunction marks() {\nif (v.ready) return;\nv.ready = true;\nfor (var i = 0; i < 4; i++) {\ngame.zone('rack' + i, {x: R[i].x, z: R[i].z, r: 0.6, color: '#16213e', label: 'Rack ' + 'ABCD'.charAt(i)});\ngame.zone('slot' + i, {x: i % 2 ? 1.3 : -1.3, z: i < 2 ? -0.8 : 0.8, r: 0.5, color: i % 2 ? AM : CY, label: i % 2 ? 'Amber' : 'Cyan'});\n}\n}\nfunction closePair() { if (v.pair) { game.remove('pairring'); v.pair = null; } }\nfunction closeOpen() { if (v.open > 0) { game.remove('opening'); v.open = 0; } }\nfunction callBoss() { if (v.kind === 'boss' && !v.boss) { v.boss = true; game.boss(); } }\nfunction cool(n) { v.heat = Math.max(0, v.heat - n); game.fx('ring', {x: 0, z: 0}); }\nfunction begin(m) { v.mode = m; v.heat = 20; v.wave = 4; v.full = 0; fill(); game.hud('stage', ['', 'Phase 1', 'Phase 2', 'Phase 3', 'Warden'][m]); }\ngame.on('start', function () { marks(); if (!v.all.length) fill(); });\ngame.on('phase', function (e) {\nmarks(); closePair(); closeOpen();\nv.kind = e.kind; v.id = e.id; v.mode = 0;\nif (e.kind === 'wait') fill();\nif (e.id === 'cells') { begin(1); game.timer(100, 'rest'); game.timer(115, 'two'); }\nif (e.id === 'pairs') begin(3);\nif (e.kind === 'boss') { begin(4); v.boss = false; game.timer(50, 'warden'); }\n});\ngame.on('tick', function (e) {\nvar i, b, n = Math.max(1, game.players().length), dt = e.dt;\nif (!v.mode && v.kind !== 'wait') return;\nfor (i = 0; i < 4; i++) {\nif (!v.rack[i]) { v.wait[i] += dt; if (v.wait[i] > 4 && v.all.length < 12) { v.wait[i] = 0; stock(i); } }\n}\nif (!v.mode) return;\nv.clock += dt;\ngame.hud('clock', 'Time ' + Math.floor(v.clock) + ' s');\nv.heat = Math.min(100, v.heat + dt * n * [0, 0.18, 0.2, 0.16, 0.14][v.mode]);\ngame.hud('heat', 'Heat ' + Math.round(v.heat) + '%');\nb = v.heat < 45 ? 0 : v.heat < 80 ? 1 : 2;\nif (b !== v.band) { v.band = b; game.remove('heatring'); game.zone('heatring', {x: 0, z: 0, r: 0.8, color: [GR, AM, '#ff0055'][b], label: ['Heat low', 'Heat rising', 'Heat high'][b]}); }\nif (v.heat >= 100) { v.full += dt; if (v.full >= 5) { v.full = 0; game.score('team', -20, 'found'); game.say('Full heat! Slot cells now.'); } } else v.full = 0;\nv.wave -= dt;\nif (v.wave <= 0) { v.wave = 14; game.foe('scout', {n: [0, 2, 3, 4, 2][v.mode]}); if (v.mode === 2 || v.mode === 3) game.foe('heavy', {n: v.mode - 1}); }\nif (v.pair) { v.pair.left -= dt; if (v.pair.left <= 0) { closePair(); game.say('Too late. Start a new pair.'); } }\nif (v.open > 0) { v.open -= dt; if (v.open <= 0) { v.open = 0; game.remove('opening'); } }\ngame.hud('pair', v.pair ? 'Pair ' + Math.ceil(v.pair.left) + ' s' : v.open > 0 ? 'Opening ' + Math.ceil(v.open) + ' s' : '');\n});\ngame.on('pickup', function (e) {\nvar i = v.rack.indexOf(e.item);\nif (i >= 0) { v.rack[i] = null; v.wait[i] = 0; }\nv.held[e.player] = e.item;\n});\ngame.on('deliver', function (e) {\nvar p = who(e.player), solo = game.players().length < 2, left = e.kind === C, f = v.pair;\nforget(e.item); delete v.held[e.player];\nif (!v.mode || !p) return;\nif (v.mode > 1 && (p.x < 0) !== left) { game.say('Wrong side: cyan left, amber right.'); return; }\nif (v.mode < 3) { game.score(e.player, 20, 'found'); cool(8); return; }\nif (f && f.kind !== e.kind && (solo || f.player !== e.player)) {\nclosePair(); cool(22);\ngame.score(f.player, 40, 'found'); game.score(e.player, 40, 'found');\nif (!solo) { game.score(f.player, 20, 'help'); game.score(e.player, 20, 'help'); }\nif (v.mode < 4) { game.say('Pair slotted!'); return; }\ncallBoss(); closeOpen(); v.open = 10;\ngame.zone('opening', {x: 0, z: -2.4, r: 0.9, color: GR, label: 'Strike now!'});\ngame.say('Opening! Strike the Warden together!');\nreturn;\n}\nclosePair();\nv.pair = {player: e.player, kind: e.kind, left: solo ? 25 : 8};\ngame.zone('pairring', {x: left ? 1.3 : -1.3, z: 0, r: 0.7, color: left ? AM : CY, label: left ? 'Amber next!' : 'Cyan next!'});\n});\ngame.on('defeat', function (e) {\nvar i, p = game.players(), me = e.by ? who(e.by) : null;\nif (e.kind !== 'scout' && e.kind !== 'heavy') {\nif (v.open > 0) { game.score('team', 300, 'hit'); game.say('Together! The core is secured.'); }\nreturn;\n}\nif (!me) return;\nif (game.carry(me.id)) { loseCell(me.id); game.say('Carriers do not fight! That cell went back.'); return; }\nfor (i = 0; i < p.length; i++) {\nif (p[i].id !== me.id && p[i].carry && Math.abs(p[i].x - me.x) + Math.abs(p[i].z - me.z) < 2.5) { game.score(me.id, 5, 'help'); break; }\n}\n});\ngame.on('down', function (e) {\nvar p = who(e.player), k = game.carry(e.player);\nif (k && p) { loseCell(e.player); put(k, clamp(p.x, 6.5), clamp(p.z, 3)); }\nelse delete v.held[e.player];\n});\ngame.on('timer', function (e) {\nif (e.tag === 'warden') callBoss();\nif (v.id !== 'cells') return;\nif (e.tag === 'rest') { v.mode = 0; clear(); game.hud('stage', 'Break'); game.say('Break: swap jobs. Next: cyan left, amber right.'); }\nif (e.tag === 'two') { begin(2); game.say('Phase 2: cyan left, amber right!'); }\n});\ngame.on('results', function () { closePair(); closeOpen(); game.fx('confetti', {x: 0, z: 0}); });"
+  },
+  "followed": [
+   {
+    "what": "What the team does",
+    "how": "Cells appear on four corner racks, players carry them to the central core, and drone waves get in the way. Racks are floor markers, so a cell is never delivered back into its own rack."
+   },
+   {
+    "what": "How hard the teamwork is",
+    "how": "One core is kept. Beating a drone while carrying sends the cell back. Phase 3 and the boss count only pairs from two different players. Slots are at least 1.6 m apart."
+   },
+   {
+    "what": "Phases and timing",
+    "how": "All approved times are kept: 10 + (100 + 15 + 120) + 15 + 140 + 15 + 150 + 35 = 600 s. The plan's 3 units count the boss, so phases 1 and 2 and the break between them share one 235 s engine phase that the script divides."
+   },
+   {
+    "what": "The climax moment",
+    "how": "Changed by an engine limit: the script cannot block hits on a boss. The first pair draws the Warden out (or it comes after 50 s), hits always count after that, and beating it in a pair's opening gives 300 bonus points."
+   },
+   {
+    "what": "How a pair delivery reads",
+    "how": "The first cell lights the other colour's side of the core and starts 8 s. The second completes it with an instant ring and score. A pair is one cyan and one amber, so carriers arrive on opposite sides."
+   },
+   {
+    "what": "Colours",
+    "how": "Navy racks, cyan and amber cells in different shapes, red-pink only for high heat and green for low heat and openings. The engine has no cylinder, so the cyan cell is a potion shape. The neon look uses the lab scene at night."
+   },
+   {
+    "what": "What the friends watching see",
+    "how": "Carriers walk in together, guards turn outwards and the team turns on the Warden. No extra screen is used."
+   },
+   {
+    "what": "How players hit drones",
+    "how": "The engine's own hit tool is used and its form cannot be set here. Switching it off while carrying is not a script function, so the cell goes back if a carrier beats a drone."
+   },
+   {
+    "what": "How long the Warden stays open, and where it stops",
+    "how": "Each pair marks a 10 s opening with a floor ring at z = -2.4, 1.6 m in from the far edge. The engine decides where the Warden itself enters and stops."
+   },
+   {
+    "what": "What happens when things go wrong",
+    "how": "Full heat costs 20 points every 5 s. Downed carriers drop the cell, teammates revive, all get up after 10 s, and drones warn for 1.2 s."
+   },
+   {
+    "what": "The clock",
+    "how": "The HUD clock counts up during play and pauses in breaks. Phases still end by their own length, and there is no game over or overall time limit."
+   }
+  ],
+  "sources": [
+   {
+    "field": "phases",
+    "value": "3 play or boss phases, 600 s",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "rules from prototype; heat, scores and waves guessed",
+    "by": "default"
+   },
+   {
+    "field": "players",
+    "value": "6 together",
+    "by": "creator"
+   },
+   {
+    "field": "pair rule",
+    "value": "cyan + amber in 8 s, two people",
+    "by": "card",
+    "card": "th-make-cooperation-a-visible-two-step"
+   },
+   {
+    "field": "solo pair time and Warden fallback",
+    "value": "25 s and 50 s",
+    "by": "default"
+   },
+   {
+    "field": "Warden shield",
+    "value": "entry gate and bonus, cannot block hits",
+    "by": "engine"
+   },
+   {
+    "field": "carrier rule",
+    "value": "beating a drone returns the cell",
+    "by": "default"
+   },
+   {
+    "field": "stations",
+    "value": "one core, racks as floor zones",
+    "by": "default"
+   },
+   {
+    "field": "start spots",
+    "value": "along z = 0, not the near side",
+    "by": "engine"
+   },
+   {
+    "field": "spectators",
+    "value": "visible body moments",
+    "by": "card",
+    "card": "sp-spec-bodies-not-game"
+   }
+  ]
+ },
+ "tries": 1
+}

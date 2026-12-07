@@ -1,0 +1,571 @@
+{
+ "id": "night-train",
+ "set": "tactics",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 35.175,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12274,
+    "output": 3181,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 30.09,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13724,
+    "output": 3083,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 17.576,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15371,
+    "output": 1922,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Night Express Gambit",
+    "pitch": "A spy is hidden aboard the midnight train, and you are the chess piece sent to find them. Cross six carriages, take the suspects in the right order, and let each capture turn the story.",
+    "core_loop": "Read the carriage, plan a safe path in your piece's moves, capture the targets in order, read the next twist.",
+    "mechanics": "Tactics, 6 boards of 6 x 8 squares, about 2 minutes each for a 12-minute play. Each board is one carriage with one story line: luggage van (rook), second class (bishop), dining car (knight), sleeping car (bishop), mail car (knight), locomotive (queen). Targets are captured in a set order that follows the trail of clues. Guards move on a beat and their attacked squares must be avoided; tables block the way like seats and cracked squares act as weak floor. Difficulty rises gently to medium, with every board proven solvable by code. No time limit: the clock only counts up for the leaderboard.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "One story line per board moves the spy hunt forward, while ordered captures and moving guards give a fair planning challenge.",
+    "environment_fit": "Made for one person at a computer: the whole board fits on one screen, and the long 6 x 8 shape reads naturally as a train carriage. It avoids any need for fast reactions.",
+    "players_fit": "Adults who like mysteries get a quiet puzzle that rewards thinking ahead, in six short steps for a single sitting.",
+    "theme": "Vintage night train told through board names, tables and story lines, using the kit's own board look",
+    "lighting": "night",
+    "route": "Zigzag across each board, from one end of the carriage towards the other",
+    "risks": [
+     "The train is carried by text and tables: the kit cannot add custom carriage models or suspect characters.",
+     "The capture order is fixed, so players follow the spy trail rather than deduce or accuse freely."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "story",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Anyone glancing at the screen can follow the whole board and suggest a move.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Six puzzles with a twist each should hold attention for 12 minutes, though there is no free accusation.",
+     "mr_fit": "Judged as fit to the PC: one screen shows everything and calm play suits a mouse and keyboard.",
+     "players_fit": "The brief asks for story and challenge for adult mystery fans, and for chess pieces.",
+     "buildability": "Pieces, guards, tables and story lines are all in the kit; only the train look is limited."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "The concept is literally chess pieces moving through carriages, and this is the only genre where the player is a chess piece. One board per carriage with one story line each directly meets the request that the story moves on every board. Six boards at about two minutes fill the 12 minutes at medium difficulty.",
+    "sources": []
+   },
+   {
+    "title": "Black Queen at the Last Stop",
+    "pitch": "The train has halted at a dark village station and the spy's agents are closing in. Fight through five chapters, secure the stolen papers and unmask the Black Queen.",
+    "core_loop": "Meet the chapter's goal, strike and dash through a wave of agents, earn the next clue.",
+    "mechanics": "Battle, 5 chapters of about 2 minutes, then the boss in the last 2 minutes. Chapter goals: clear the platform, collect coded papers, defend the signal post, capture the ticket hall zone, survive the ambush. Third-person sword combo and dash against grunts, shields, swarms, archers and one beast. Its own rule: carry collected papers to a marked zone to decode them and gain a short strength boost. Medium difficulty, and no time limit: the clock only counts up for the leaderboard.",
+    "feelings": [
+     "challenge",
+     "narrative",
+     "sensation"
+    ],
+    "feelings_how": "Varied goals and a boss test skill, and a story line in each chapter brings the spy's identity closer.",
+    "environment_fit": "Third-person mouse and keyboard action suits a computer, and the dark village scene at night gives a moody station stop without needing a real space.",
+    "players_fit": "For adults in the age range who want their spy story with action, with chapters short enough to retry.",
+    "theme": "Dark theme in the village scene at night, told as a remote railway stop",
+    "lighting": "night",
+    "route": "Moves around a central arena between zones, returning to the middle",
+    "risks": [
+     "Players are no longer chess pieces and the fight happens outside the train, so it drifts from the concept.",
+     "Action may put off mystery fans who prefer thinking to reflexes; enemies also keep their standard looks."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Someone passing the screen would see sword fights, warning rings and the boss clearly.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Five different goals plus a boss keep the action fresh.",
+     "mr_fit": "Judged as fit to the PC: third-person sword and dash work well with mouse and keyboard.",
+     "players_fit": "The brief describes mystery lovers and chess pieces, not action players.",
+     "buildability": "Goals, zones, carrying and boosts are in the kit, but no train scene exists."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "This option serves the challenge feeling most strongly, through reflexes instead of planning. Each chapter still pushes the story forward and ends with the spy revealed as the boss. It gives up the chess idea, so choose it only if excitement matters more than deduction.",
+    "sources": []
+   },
+   {
+    "title": "Carriage Thirteen",
+    "pitch": "Walk the length of a sleeping night train, gathering evidence carriage by carriage. Avoid the guards' watch spots, reach the last compartment and learn who the spy is.",
+    "core_loop": "Walk to the next clue, step around the watched spots, read what it reveals.",
+    "mechanics": "Runner with 8 checkpoints in order, each a clue that tells the story: Find the torn ticket, Check the luggage tag, Read the dinner menu, Follow the perfume, Open the mail sack, Match the cipher, Take the cabin key, Name the spy. 5 hazards are red circles for watched spots and loose floor; stepping on one sends you back to the last checkpoint and costs 25 points. The portal is the final compartment. Time limit 720 s, score from checkpoints, finish and time left. Walked with WASD.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "Clue labels build the mystery in order, while hazards and the clock add a moderate challenge.",
+    "environment_fit": "On a computer the course can be a long, night-lit row of carriage rooms built from scenery models, the fullest view of the train setting of the three options.",
+    "players_fit": "Mystery fans get atmosphere and an easy-to-learn walk, with no chess or combat skill needed.",
+    "theme": "Vintage railway at night: lamps, luggage, dining tables, and chess-like ornaments where the library has them",
+    "lighting": "night",
+    "route": "One way through the train and back along the corridor to the final compartment",
+    "risks": [
+     "The player walks as a person instead of moving as a chess piece, and there are carriages and checkpoints rather than boards.",
+     "The challenge is light: clues come in a fixed order, so there is little to solve."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "explore",
+     "social": "solo",
+     "route": "out-and-back"
+    },
+    "spectator_view": "No spectators are planned. Anyone watching the screen would see a moody walk through the train and can spot clues.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Good atmosphere, but walking between ordered clues is simple for 12 minutes.",
+     "mr_fit": "Judged as fit to the PC: WASD walking works, though the view is the main reward.",
+     "players_fit": "The mystery suits these adults, but the brief also asks for challenge and chess.",
+     "buildability": "Checkpoints, hazards and portal are standard; train interiors depend on available models."
+    },
+    "confidence": "low",
+    "genre": "runner",
+    "why": "This option puts the train and its mood first, letting the player see the carriages rather than read about them. Eight clues move the story steadily across the 12-minute limit. It trades the chess puzzle and some difficulty for atmosphere.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Night Express Gambit is the only option where the player truly is a chess piece, and its six carriage boards move the story on every board within about 12 minutes."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Night Express Gambit",
+  "logline": "You are the chess piece sent aboard a midnight train to unmask a spy: cross six carriages, capture the suspects in the order the clues demand, and watch each board overturn what you believed.",
+  "pillars": [
+   "Every board moves the story: one carriage, one story line, one new turn in the hunt",
+   "Think before you move: calm planning around guards, with no need for quick reactions",
+   "Fair medium difficulty: rules stay visible and every board can be solved"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a 6 x 8 chess board read as a train carriage, with plain chess pieces and tables",
+   "mood": "Quiet, tense and elegant, like a midnight mystery novel",
+   "prompt_style": "stylized low-poly 3D, flat shaded, vintage night train mystery mood, deep navy shadows, warm brass light, chess pieces on a 6 by 8 board",
+   "palette": [
+    "#141B2E",
+    "#2F3E5C",
+    "#C9A45C",
+    "#F1E6D0",
+    "#8C2F39"
+   ],
+   "palette_names": [
+    "Midnight navy",
+    "Steel blue",
+    "Lamp brass",
+    "Ivory",
+    "Signal red"
+   ]
+  },
+  "key_art": {
+   "caption": "The locomotive, last board: your queen has one clear line to the spy, if the guards move as you expect.",
+   "prompt": "High three-quarter camera view of a computer game, one long 6 by 8 chess board filling the frame, stylized low-poly 3D, flat shaded. An ivory queen chess piece stands near the close end of the board. Dark guard chess pieces stand between her and a single target chess piece at the far end. A few simple tables block squares, some squares are cracked, and the squares the guards attack are tinted red. Plain dark background, deep navy shadows and warm brass light, tense midnight mood."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Board 1: The luggage van",
+    "caption": "Midnight. Your chief's order is short: a spy is aboard, find them before dawn. As a rook among the trunks, you learn that one suitcase carries a false name.",
+    "player_does": "Moves the rook in straight lines, captures the first targets in order and learns to stay off the squares a guard attacks."
+   },
+   {
+    "beat": "middle",
+    "title": "Boards 2 to 4: Three false trails",
+    "caption": "Second class: the false name belongs to a passenger who never boarded. Dining car: two were seated at his table. Sleeping car: his berth is unused, but a page of your own orders lies on the pillow.",
+    "player_does": "Plays bishop, knight and bishop again, plans around guards, tables and cracked squares, and reads one new turn of the story per board."
+   },
+   {
+    "beat": "climax",
+    "title": "Boards 5 and 6: The letter and the locomotive",
+    "caption": "In the mail car a letter reveals the spy's handwriting: it is your chief's. The hunt was staged to make you take the blame. Now a queen, you enter the locomotive, where the chief is the last target.",
+    "player_does": "Plays the knight through the mail car, then uses the queen's full reach to time the guards' beat and capture the chief last in the order."
+   },
+   {
+    "beat": "end",
+    "title": "Dawn at the terminus",
+    "caption": "The last capture closes the case. The closing story line clears your name, and your total time goes on the leaderboard.",
+    "player_does": "Reads the ending, checks the time and decides whether to replay for a faster run."
+   }
+  ],
+  "hud": [
+   "Board number and carriage name (1 of 6)",
+   "Story line for this carriage",
+   "Your current piece",
+   "Next target in the capture order",
+   "Clock counting up"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Short opening, then board 1, the luggage van (rook): learn captures in order and guards"
+   },
+   {
+    "t": "2:00",
+    "what": "Board 2, second class (bishop): the false name leads to a passenger who never boarded"
+   },
+   {
+    "t": "4:00",
+    "what": "Board 3, dining car (knight): two people were seated at his table"
+   },
+   {
+    "t": "6:00",
+    "what": "Board 4, sleeping car (bishop): a page of your own orders lies on the pillow"
+   },
+   {
+    "t": "8:00",
+    "what": "Board 5, mail car (knight): the letter shows your chief's handwriting"
+   },
+   {
+    "t": "10:00",
+    "what": "Board 6, locomotive (queen): the hardest board, with the chief as the last target"
+   },
+   {
+    "t": "12:00",
+    "what": "Closing story line, total time and leaderboard"
+   }
+  ],
+  "sketch": {
+   "shape": "board",
+   "zones": [
+    {
+     "name": "Your piece enters the carriage",
+     "x": 0.5,
+     "y": 0.92,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "First target: opening clue",
+     "x": 0.22,
+     "y": 0.65,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Second target: the trail turns",
+     "x": 0.78,
+     "y": 0.42,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Last target: the carriage's secret",
+     "x": 0.4,
+     "y": 0.1,
+     "r": 0.07,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "After each board, can players say in one sentence what changed in the spy hunt?",
+   "Do first-time players finish the six boards in about 12 minutes, and which board takes longest?",
+   "Can players who rarely play chess understand each piece's moves and the squares guards attack?",
+   "Does the chief's betrayal feel surprising but fair after the clue in the sleeping car?"
+  ],
+  "decisions": [
+   {
+    "what": "Who the player is",
+    "choice": "A chess piece crossing the carriages of a night train to find a spy",
+    "by": "creator",
+    "quote": "chess pieces move through the carriages of a night train to find a spy"
+   },
+   {
+    "what": "How the story is told",
+    "choice": "One story line per board, each with a new turn",
+    "by": "creator",
+    "quote": "the story moves on every board"
+   },
+   {
+    "what": "Difficulty",
+    "choice": "Medium overall",
+    "by": "creator",
+    "quote": "medium difficulty"
+   },
+   {
+    "what": "Boards and pieces",
+    "choice": "Six boards: rook, bishop, knight, bishop, knight, queen, about 2 minutes each",
+    "by": "option"
+   },
+   {
+    "what": "Who the spy is",
+    "choice": "The chief who sent you, hinted at on board 4 and revealed on board 5",
+    "by": "default"
+   },
+   {
+    "what": "Climax and difficulty curve",
+    "choice": "A gentle first board, a steady rise, and the hardest board last with the queen",
+    "by": "default"
+   },
+   {
+    "what": "Capture order",
+    "choice": "Targets fall in a set order on each board, so players follow the trail and cannot accuse freely",
+    "by": "engine"
+   },
+   {
+    "what": "Guards and solvability",
+    "choice": "Guards move on a beat, their attacked squares must be avoided, and code proves each board can be solved",
+    "by": "engine"
+   },
+   {
+    "what": "Clock",
+    "choice": "No time limit: the clock only counts up for the leaderboard, and 12 minutes is the expected length",
+    "by": "engine"
+   },
+   {
+    "what": "Train look and colours",
+    "choice": "The palette and picture set the mood only. The game uses the kit's own board look, with no custom carriages, palette or suspect characters; names, tables and story lines suggest the train",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 0,
+   "time_limit_s": null,
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "narrative",
+    "beat": "climax",
+    "how": "The letter names your own chief as the spy, and the last capture resolves the story."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The queen's board asks for the longest plan, combining capture order, guard timing and blocked squares."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Night Express Gambit",
+  "description": "A solo chess-piece mystery: cross six carriages of a midnight train and unmask the spy before dawn.",
+  "game": {
+   "title": "The Night Express Gambit",
+   "goal": "Capture the targets in order in all six carriages and unmask the spy",
+   "story": "Midnight. Your chief sends you aboard the night express with one short order: a spy is on this train, find them before dawn. You are the chess piece on the case, and you change shape from carriage to carriage. Follow the trail in order, and be ready to doubt what you believed.",
+   "rules": [
+    "Move as the chess piece you are on this board; your piece changes from carriage to carriage.",
+    "Capture the targets in the set order: the trail decides who comes next.",
+    "Guards move on a beat. Stay off every square they attack.",
+    "Tables block the way, and cracked squares are weak floor: plan around both.",
+    "There is no time limit. The clock only counts up for the leaderboard.",
+    "Every board can be solved, so take your time and plan ahead."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The luggage van. Your chief's order is short: find the spy before dawn. Among the trunks, one suitcase carries a false name.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.2,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "Second class. You follow the false name from seat to seat, and it leads to a passenger who never boarded.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "The dining car. The missing passenger's table was laid for one, yet two people were seated there tonight.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 2.8,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The sleeping car. His berth is unused, but a page of your own orders lies on the pillow. Who else has read them?",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.7,
+     "king": false,
+     "target_piece": "knight"
+    },
+    {
+     "piece": "knight",
+     "story": "The mail car. A letter shows the spy's handwriting, and it is your chief's. The hunt was staged so that you would take the blame.",
+     "targets": 5,
+     "guards": 2,
+     "tables": 3,
+     "cracks": 2,
+     "beat": 2.6,
+     "king": false,
+     "target_piece": "bishop"
+    },
+    {
+     "piece": "queen",
+     "story": "The locomotive. Dawn is close and your chief is the last target, the king on this board. Capture him and the case is closed: your name is cleared.",
+     "targets": 6,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 2.4,
+     "king": true,
+     "target_piece": "rook"
+    }
+   ]
+  },
+  "art_change": "The kit's own board look is used. The navy, brass and ivory palette and the key art set the mood only; there are no custom carriages or suspect characters. Carriage names, tables and story lines suggest the train, and the chief appears as the king piece.",
+  "followed": [
+   {
+    "what": "Who the player is",
+    "how": "The story card makes the player the chess piece sent aboard to find the spy, and each board gives them a piece to move."
+   },
+   {
+    "what": "How the story is told",
+    "how": "Each of the six boards has its own story text, with a new turn in the hunt."
+   },
+   {
+    "what": "Difficulty",
+    "how": "Medium overall: 1 to 3 guards, 3 to 6 targets and beats from 3.2 s down to 2.4 s, never the fastest or the fullest settings."
+   },
+   {
+    "what": "Boards and pieces",
+    "how": "Six boards in the approved order: rook, bishop, knight, bishop, knight, queen, planned at about 2 minutes each, which playtesting should confirm."
+   },
+   {
+    "what": "Who the spy is",
+    "how": "Board 4 hints at it with a page of your own orders, board 5 reveals the chief's handwriting, and board 6 makes the chief the last target."
+   },
+   {
+    "what": "Climax and difficulty curve",
+    "how": "Board 1 is gentle with one guard and no cracked squares; the numbers rise steadily to board 6, the queen's, with the most targets and guards and the fastest beat."
+   },
+   {
+    "what": "Capture order",
+    "how": "A rule says targets are captured in the set order; nothing promises a free accusation."
+   },
+   {
+    "what": "Guards and solvability",
+    "how": "Rules cover the guards' beat and attacked squares, and say every board can be solved; code places the pieces and proves it."
+   },
+   {
+    "what": "Clock",
+    "how": "No time limit is set, and a rule says the clock only counts up for the leaderboard."
+   },
+   {
+    "what": "Train look and colours",
+    "how": "The game keeps the kit's board look; only carriage names, tables and story lines suggest the train, as art_change states."
+   }
+  ],
+  "sources": [
+   {
+    "field": "number of boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, knight, bishop, knight, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "story lines",
+    "value": "one per board, chief is the spy",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "difficulty",
+    "value": "medium",
+    "by": "creator"
+   },
+   {
+    "field": "beat",
+    "value": "3.2 s down to 2.4 s",
+    "by": "default"
+   },
+   {
+    "field": "targets",
+    "value": "3, 3, 4, 4, 5, 6",
+    "by": "default"
+   },
+   {
+    "field": "guards",
+    "value": "1, 1, 2, 2, 2, 3",
+    "by": "default"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "tables 2 to 3, cracks 0 to 3",
+    "by": "default"
+   },
+   {
+    "field": "king and target pieces",
+    "value": "king last on board 6; pawns, then knight, bishop, rook",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

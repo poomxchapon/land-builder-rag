@@ -1,0 +1,607 @@
+{
+ "id": "balcony-herbs",
+ "set": "mr",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 45.557,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15353,
+    "output": 4580,
+    "thinking": 0
+   },
+   "rag": [
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "cs-solo-relaxation",
+    "cs-seniors-centre",
+    "cs-rooftop-sunset",
+    "th-mda-submission",
+    "gn-runner-calm-tour",
+    "sp-use-short-solo-turns-for-a",
+    "sp-gentle-first-mr-for-young-child"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 40.526,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16861,
+    "output": 4079,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-key-art-ui-text",
+    "st-label-safe-verbs",
+    "st-pitfall-label-promises-mechanic",
+    "cs-solo-relaxation",
+    "cs-seniors-centre",
+    "cs-rooftop-sunset",
+    "pu-calm-tour-route",
+    "gn-runner-calm-tour",
+    "st-feel-submission-words"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 80.58,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.game.rules: a rule gives a time in seconds but timeLimit is null: set timeLimit or remove the time from the rule"
+    ]
+   ],
+   "usage": {
+    "input": 38964,
+    "output": 9440,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-too-many-checkpoints-small",
+    "cs-time-limit-range",
+    "gn-runner-checkpoints-by-size",
+    "cs-route-crowded-corner",
+    "cs-solo-relaxation",
+    "cs-seniors-centre"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "One Breath at a Time",
+    "pitch": "After work, step off your living-room floor onto a quiet rooftop and stroll past five herb beds, each with its own colour and its own remembered smell. Nothing can go wrong and nothing is waiting for you.",
+    "core_loop": "Walk a few slow steps to the next bed, stop, breathe in, enjoy its colour, then move on.",
+    "mechanics": "Runner with 5 checkpoints in order: 'Breathe in the mint' (green), 'Warm up by the calendula' (orange), 'Brush past the rosemary' (blue), 'Slow down by the lavender' (violet), 'Rest with the thyme' (pink), then a portal in the middle of the garden. No hazards, no time limit, solo. Each stop asks for a different small gesture: breathe, warm the hands, brush, slow down, rest. Suggested spots in metres from the centre: start (1.0, 1.6), stops (-0.6, 1.5), (-1.0, 0.0), (-0.8, -1.5), (0.8, -1.5), (1.0, 0.1), portal (0, 0). Stops are about 1.5 to 1.6 m apart. About 40 s at each stop and an unhurried finish fill the 4 minutes.",
+    "feelings": [
+     "submission",
+     "sensation"
+    ],
+    "feelings_how": "With nothing to fail, the walk stays restful, and one strong colour per stop gives the senses a single thing to enjoy at a time.",
+    "environment_fit": "The loop fits the 2.8 x 3.8 m that stays clear inside your 4 x 5 m room. Low planters keep the room open, and your soft evening light suits the warm evening preset. The real walls become the edge of the rooftop. The bench keeps its wall: turn the layout so no stop sits beside it, and shift the route inward if it reaches more than 0.6 m into the room.",
+    "players_fit": "Tired adults, some new to headsets, only need to walk slowly. The level floor and short steps suit socks.",
+    "theme": "Rooftop herb garden at dusk: wooden planters, clay pots, warm lanterns and one colour for each bed",
+    "lighting": "evening",
+    "route": "A gentle loop around the room that ends in the middle of the garden",
+    "risks": [
+     "A headset cannot make smells, and the beds do not bloom when touched: each colour is met by walking to it. Real pots of mint or lavender outside the walking area could add scent.",
+     "Someone who does not pause will finish in about a minute, because the game cannot hold them at a stop."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "tour",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No audience is planned. Anyone passing by would see a person walking slowly and pausing, and nobody needs to help or watch.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Restful and pretty, though its pleasure depends on the player choosing to linger.",
+     "mr_fit": "Slow walking on a 2.8 x 3.8 m clear area, with light that matches the soft evening room.",
+     "players_fit": "No hurry, nothing to fail and safe in socks, as the brief asks.",
+     "buildability": "Five stops and a portal fit the floor, but a bed cannot come to life on touch."
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "Your concept is a walk, and this is the one game type that is simply a walk. Taking away hazards and the clock protects the calm, while one gesture and one colour per stop keep each step different.",
+    "sources": [
+     "cs-solo-relaxation",
+     "th-mda-submission",
+     "gn-runner-calm-tour",
+     "sp-light-preset-by-venue"
+    ]
+   },
+   {
+    "title": "The Gardener's Squares",
+    "pitch": "The rooftop is laid out in square tiles, and you are the evening gardener choosing a quiet path from one herb to the next. It is a slow puzzle for a mind that wants to let go of work.",
+    "core_loop": "Look over the tiles, choose a line, walk it, and visit the next herb in order.",
+    "mechanics": "Tactics with 3 boards of 6 x 8 squares and no guards or cracked squares. Board 1: a rook, which walks straight lines, and 2 targets named as mint and calendula. Board 2: a bishop, which walks diagonals, and 2 targets named as rosemary and lavender. Board 3: a rook again, 3 targets and 2 tables that block lines, so the path has to bend. Solo, about 80 s a board at an easy pace, with no limit.",
+    "feelings": [
+     "submission",
+     "sensation"
+    ],
+    "feelings_how": "Gentle thinking with no threat pushes the working day aside, and the feel of each straight or diagonal walk gives the body a slow rhythm.",
+    "environment_fit": "The board fits the 2.8 x 3.8 m clear area with squares of about 0.46 m, so each move is a few short steps. The room's soft light keeps tiles readable, and the bench stays outside the board against its wall.",
+    "players_fit": "Adults who unwind with a crossword will like it. No quick reactions are needed and it can be walked in socks.",
+    "theme": "A tiled rooftop terrace told through the story lines, with the herbs named as the targets",
+    "lighting": "studio",
+    "route": "Straight and diagonal lines that zigzag across the board",
+    "risks": [
+     "Planning moves may feel like more work after a long day, especially for people who do not know chess pieces.",
+     "The board keeps its own chess look, so the garden lives mostly in the story lines, and a clock that counts up may still run."
+    ],
+    "axes": {
+     "aesthetic": "submission",
+     "loop": "explore",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No audience is planned. A passer-by would see someone stand, think, and walk a few careful steps in a line.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "A pleasant puzzle, with less colour than the garden walk.",
+     "mr_fit": "The whole board fits the room, though squares of about 0.46 m are small.",
+     "players_fit": "Calm and unhurried, but it asks tired people to think.",
+     "buildability": "Three boards with no guards sit well inside the engine's limits."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Some people relax by occupying the mind rather than emptying it. With no guards, nothing forces a move, and each board changes one thing: straight lines, then diagonals, then a path that bends.",
+    "sources": [
+     "cs-solo-relaxation",
+     "th-mda-submission",
+     "cs-seniors-centre"
+    ]
+   },
+   {
+    "title": "Sweeping Out the Day",
+    "pitch": "The worries of the day have drifted onto your rooftop orchard. Gather the evening's scents and brush the worries away with slow, easy strokes until the garden is quiet. This is the energetic choice of the three.",
+    "core_loop": "Gather a scent, brush away a slow worry when it comes near, and return to the middle.",
+    "mechanics": "Battle with 3 chapters and only the basic enemy, at the slowest speed of 0.6, with no falling rings. Chapter 1: collect 4 scents, 1 enemy. Chapter 2: beat every enemy, 3 of them, named as the day's worries. Chapter 3: collect 6 scents, 2 enemies. Then the boss, named 'The Last Thought of Work'. The player stands in the room, the right controller is the sword, and they step out of red rings. No timed goals, solo, about a minute each for the chapters and the boss.",
+    "feelings": [
+     "sensation",
+     "submission"
+    ],
+    "feelings_how": "Sweeping strokes and gathering give a physical release, and the small number of slow foes keeps it as light as this game type allows.",
+    "environment_fit": "Foes walk in from the edges of the 2.8 x 3.8 m clear area while the player stays near the middle, away from the walls and the bench. The forest theme with the orchard at dusk echoes the soft evening light. Arms need room, so move lamps and shelves away from the edges.",
+    "players_fit": "For the adult who unwinds by moving rather than strolling. Socks call for small steps only, never lunges.",
+    "theme": "Forest colours in the orchard scene at dusk",
+    "lighting": "evening",
+    "route": "Short steps out from the middle of the room and back",
+    "risks": [
+     "Enemies, red rings and a boss pull against 'no hurry'. The walk is the safer choice for that wish.",
+     "Stepping out of rings and swinging in socks can slip on a smooth floor, and a swing could reach a wall or lamp. A mat or bare feet would help."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "collect",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No audience is planned. Anyone entering would see arm sweeps and small steps, and should stay outside the play area.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Satisfying for some, but not the quiet walk that was asked for.",
+     "mr_fit": "It fits the floor, but swings near walls in a 4 x 5 m room need care.",
+     "players_fit": "Fights and rings strain 'no hurry' and 'safe in socks'.",
+     "buildability": "Made from standard chapters, though enemies keep their own look."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "It offers a real contrast: letting go of the day through movement instead of stillness. Few slow enemies and gathering goals soften it, but it remains the least faithful to your calm brief, and it is shown so you can choose knowingly.",
+    "sources": [
+     "cs-solo-relaxation",
+     "th-mda-submission"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "'One Breath at a Time' is the one that is truly a walk through a herb garden, with one colour at a time, no hurry, nothing to fail and an easy pace for socks."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "One Breath at a Time",
+  "logline": "After work you step onto a quiet rooftop garden in your own living room and stroll past five herb beds, meeting one colour and one remembered smell at a time, with nothing to fail and nobody waiting.",
+  "pillars": [
+   "One sense at a time: each bed has one colour and one small gesture",
+   "Nothing to fail: no clock, no hazards, no hurry",
+   "Easy steps: level floor, short distances, safe in socks"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: low wooden planters, clay pots and lanterns",
+   "mood": "Warm, quiet and unhurried, like the first minutes home after work",
+   "prompt_style": "stylized low-poly 3D, flat shaded, rooftop herb garden at dusk, low wooden planters, clay pots, warm lanterns, calm mood, soft evening light",
+   "palette": [
+    "#7fbf8e",
+    "#f0a04b",
+    "#6f8fd6",
+    "#9a7bc8",
+    "#e59ab5",
+    "#b98b63"
+   ],
+   "palette_names": [
+    "Mint green",
+    "Calendula orange",
+    "Rosemary blue",
+    "Lavender violet",
+    "Thyme pink",
+    "Planter wood"
+   ]
+  },
+  "key_art": {
+   "caption": "At the lavender bed, the whole garden lies open across your living room.",
+   "prompt": "First-person eye-level view through a mixed reality headset, standing beside a low wooden planter of violet low-poly lavender in a softly lit real living room in the evening. The real walls and a low bench against the far wall stay visible. Only the floor is changed, into warm wooden rooftop decking. Across it, in a gentle loop, sit other low planters of green mint, orange calendula, blue rosemary and pink thyme, with clay pots, small warm lanterns and a softly glowing portal in the middle. Stylized low-poly, flat shaded, wide clear walking space, calm dusk light. No text, logos or interface."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Green, and a deep breath",
+    "caption": "Your floor is now a rooftop deck at dusk. The first bed is a short walk away: 'Breathe in the mint'.",
+    "player_does": "Looks around, walks 1.6 m to the green bed, stands still and takes a slow breath, remembering the smell of mint."
+   },
+   {
+    "beat": "middle",
+    "title": "Orange, then blue",
+    "caption": "Two beds along one side of the garden: 'Warm up by the calendula', then 'Brush past the rosemary'. The colour changes from warm to cool.",
+    "player_does": "Holds both hands toward the orange bed as if to warm them, then walks on and sweeps a hand through the air beside the blue one."
+   },
+   {
+    "beat": "climax",
+    "title": "Violet, and the whole garden",
+    "caption": "'Slow down by the lavender' is the far corner of the loop. From here, every colour you have met can be seen at once across the room.",
+    "player_does": "Takes the last steps at half pace, stops, turns around slowly and takes in the whole garden."
+   },
+   {
+    "beat": "end",
+    "title": "Pink, and home again",
+    "caption": "'Rest with the thyme' is the last bed. The portal waits in the middle of the garden for as long as you like.",
+    "player_does": "Stands quietly with shoulders loose, then walks 1.2 m to the portal whenever it feels right."
+   }
+  ],
+  "hud": [
+   "The label of the next bed, floating above it",
+   "A soft marker showing where to walk next"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card invites a slow walk. Look around the rooftop from the start."
+   },
+   {
+    "t": "0:20",
+    "what": "Stop 1, 'Breathe in the mint' (green): one slow breath, then another."
+   },
+   {
+    "t": "1:00",
+    "what": "Stop 2, 'Warm up by the calendula' (orange): hands held out to the warm colour."
+   },
+   {
+    "t": "1:40",
+    "what": "Stop 3, 'Brush past the rosemary' (blue): a hand sweeps the air beside the bed."
+   },
+   {
+    "t": "2:20",
+    "what": "Stop 4, 'Slow down by the lavender' (violet): half-pace steps, then a slow turn to see the whole garden."
+   },
+   {
+    "t": "3:00",
+    "what": "Stop 5, 'Rest with the thyme' (pink): stand still and let the shoulders drop."
+   },
+   {
+    "t": "3:40",
+    "what": "Walk to the portal in the middle of the garden, with one last look around."
+   },
+   {
+    "t": "4:00",
+    "what": "Step through the portal. The walk ends, and you are back in your living room."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.75,
+     0.82
+    ],
+    [
+     0.35,
+     0.8
+    ],
+    [
+     0.2,
+     0.5
+    ],
+    [
+     0.3,
+     0.2
+    ],
+    [
+     0.7,
+     0.2
+    ],
+    [
+     0.8,
+     0.52
+    ],
+    [
+     0.5,
+     0.5
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Start",
+     "x": 0.75,
+     "y": 0.82,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "1 Mint (green)",
+     "x": 0.35,
+     "y": 0.8,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "2 Calendula (orange)",
+     "x": 0.2,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "3 Rosemary (blue)",
+     "x": 0.3,
+     "y": 0.2,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "4 Lavender (violet)",
+     "x": 0.7,
+     "y": 0.2,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "5 Thyme (pink)",
+     "x": 0.8,
+     "y": 0.52,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Portal",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do tired adults linger about 40 s at each bed, or do they walk straight through in a minute?",
+   "Does each label make people try its gesture without any explanation?",
+   "Do the colours and labels bring a smell to mind even though there is none?",
+   "Does the route feel safe in socks and stay clear of the real bench?"
+  ],
+  "decisions": [
+   {
+    "what": "Pressure",
+    "choice": "No time limit, and nothing the player reads mentions points or results. Four minutes is the suggested pace.",
+    "by": "creator",
+    "quote": "no score, no hurry"
+   },
+   {
+    "what": "Beds and route",
+    "choice": "Five herb beds on a gentle loop, each with one colour and one gesture, ending at a portal in the middle.",
+    "by": "option"
+   },
+   {
+    "what": "Hazards",
+    "choice": "None. A relaxing walk needs nothing to avoid.",
+    "by": "card",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "what": "Smell and waking up",
+    "choice": "The headset makes no scent and beds do not bloom when reached. Labels call the smells to mind, and you wake the garden by walking to each colour.",
+    "by": "engine"
+   },
+   {
+    "what": "Gestures at the stops",
+    "choice": "Arriving is all the game notices. Breathing, warming, brushing, slowing and resting are invitations that nothing checks.",
+    "by": "engine"
+   },
+   {
+    "what": "Silent counting",
+    "choice": "The engine still counts points in the background. The player's texts and the planned display never mention them.",
+    "by": "engine"
+   },
+   {
+    "what": "Distances on the floor",
+    "choice": "Legs of 1.55 to 1.65 m, then 1.2 m to the portal. Stops 2 and 5 moved to 1.2 m left and right of the centre, so the portal is not crowded.",
+    "by": "default"
+   },
+   {
+    "what": "Bench position",
+    "choice": "Assumed against the short wall behind the start and no more than 0.6 m deep. If it is on another wall, tell us and the route will be turned or moved inward.",
+    "by": "default"
+   },
+   {
+    "what": "Safe walking in socks",
+    "choice": "Short, slow steps on a level floor, with low props off the path and no bottomless floor. A dry, clear, non-slip real floor is still needed.",
+    "by": "creator",
+    "quote": "safe in socks"
+   },
+   {
+    "what": "The climax",
+    "choice": "The slow turn at the lavender, where the far corner shows all the colours at once.",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "submission",
+    "beat": "end",
+    "how": "Resting by the thyme with no clock lets the player choose when the walk is over."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "climax",
+    "how": "After meeting the beds one by one, the slow turn at the lavender shows all five colours together in soft dusk light."
+   }
+  ]
+ },
+ "build": {
+  "name": "One Breath at a Time",
+  "description": "A slow evening walk past five herb beds on a rooftop garden in your own living room, one colour and one remembered smell at a time.",
+  "game": {
+   "title": "One Breath at a Time",
+   "goal": "Stroll past the five herb beds, meet each colour, and step through the portal in the middle whenever you like.",
+   "story": "The working day is over, and your living-room floor has become a quiet rooftop deck at dusk. Five herb beds wait around it, each with its own colour and a smell you may remember. Walk to them one at a time and wake the garden in your own way. Nobody is waiting, and the way home stays open for as long as you want.",
+   "rules": [
+    "Walk slowly to the 5 beds in order: mint, calendula, rosemary, lavender, thyme.",
+    "Stay at each bed for a few slow breaths, or as long as you like. Nothing hurries you.",
+    "The labels suggest small gestures: breathe, warm your hands, brush the air, slow down, rest. Do them or simply stand.",
+    "The garden has no scent of its own: let each colour remind you of the smell.",
+    "At the lavender, stop and turn around slowly to see all five colours together.",
+    "After the thyme, walk to the portal in the middle whenever it feels right.",
+    "In socks, use a dry, clear, non-slip floor and keep away from the bench."
+   ],
+   "timeLimit": null
+  },
+  "lighting": "evening",
+  "spectator_plan": "No spectators are planned. Anyone passing by would see one person walking slowly, pausing and turning at the lavender; they stay outside the walking area and have nothing to do.",
+  "layout_brief": "OVERVIEW. MR walking course (runner) for Quest 3 passthrough, one adult aged 30 to 60 walking alone, in socks. Venue: a 4 x 5 m indoor living room in soft evening light. The real walls and furniture stay visible; only the floor becomes a rooftop deck. Lighting preset: evening. 5 checkpoints, 0 hazards, no time limit, no moving floor, no void floor. Suggested pace is 4 minutes. Nothing the player reads mentions points, results or rankings.\n\nCOORDINATES. Metres from the room centre, x right, z toward the wall behind the start. The room is x -2.0 to 2.0, z -2.5 to 2.5. Walkable points stay within x -1.4 to 1.4 and z -1.9 to 1.9.\n\nROUTE. A gentle loop through all four quarters of the room, ending in the middle:\n- Spawn (1.0, 1.6), facing the mint at -x.\n- Checkpoint 1 (-0.6, 1.5), green, label 'Breathe in the mint'. Leg from spawn 1.60 m.\n- Checkpoint 2 (-1.2, 0.0), orange, label 'Warm up by the calendula'. Leg 1.62 m.\n- Checkpoint 3 (-0.8, -1.5), blue, label 'Brush past the rosemary'. Leg 1.55 m.\n- Checkpoint 4 (0.8, -1.5), violet, label 'Slow down by the lavender'. Leg 1.60 m.\n- Checkpoint 5 (1.2, 0.1), pink, label 'Rest with the thyme'. Leg 1.65 m.\n- Portal (0.0, 0.0). Last leg 1.20 m.\n\nHAZARDS. None on any segment.\n\nBEDS. Each bed stands beyond its stop, on the wall side, outside the 1.2 m lane (0.6 m each side of the walking line). Low wooden planters, flat and at most 0.4 m tall, with plants up to 0.6 m in total, each with one dominant colour:\n- Mint planter: centre (-1.65, 1.55), 0.5 x 0.5 m, green #7fbf8e, full leafy clumps.\n- Calendula planter: centre (-1.9, 0.0), 0.2 deep in x, 1.0 m long in z, orange #f0a04b, round flowers. It must not come inside x = -1.8.\n- Rosemary planter: centre (-0.8, -2.3), 1.0 m wide in x, 0.35 deep in z, blue #6f8fd6, upright spiky stems.\n- Lavender planter: centre (0.8, -2.3), 1.0 m wide, 0.35 deep, violet #9a7bc8, tall soft spikes.\n- Thyme planter: centre (1.9, 0.1), 0.2 deep in x, 1.0 m long in z, pink #e59ab5, low cushion of small flowers. It must not come inside x = 1.8.\nUse planter wood #b98b63 for every box and for the deck. If an exact herb model is missing, use the closest low plant in that colour. Colours are always present: beds do not bloom, light up or change when reached.\n\nSMALL PROPS. Warm lanterns with clay pots, under 0.6 m tall, in the two far corners near (-1.75, -2.25) and (1.75, -2.25). One more small clay pot can stand near (-1.8, -1.2). No trees, arches, tall walls or rides. Keep the decor to these pieces so one colour leads at each stop.\n\nBENCH. The real low bench is assumed to be against the wall at z = 2.5, up to 0.6 m deep, so it may occupy z 1.9 to 2.5. Place no model in that strip. At that full depth the bench front is 0.3 m from the spawn point and 0.4 m from checkpoint 1, so the lane is narrower on that side. Before play, measure the bench. If it is deeper than 0.3 m, the creator should approve moving the spawn to (1.0, 1.3) and checkpoint 1 to (-0.6, 1.3): the first two legs become 1.60 m and 1.43 m, and the lane edge at z = 1.9 clears a 0.6 m bench. If the bench is on another wall, turn the layout or move it inward, then check every distance again.\n\nKEEP CLEAR. Keep the whole 1.2 m lane free of models from spawn to portal, and the centre of the room empty except for the portal. The portal should be slim and softly lit, easy to see past, so the sight lines across the room stay open. Keep the floor flat and even, with no steps, gaps or glare. Labels float at about 1.3 m, above each bed, readable without looking up while walking; a soft marker shows the next stop.\n\nVIEW FROM THE SPAWN. The player sees a warm wood deck with the green mint ahead across the near side, orange beyond it to the right, blue and violet along the far wall, and the pink bed on the right-hand side of the room. The real walls form the edge of the rooftop.\n\nKEY MOMENTS. Start: a short first walk and a breath at the mint. Middle: warm orange, then cool blue, with hands held out and then a sweep of the air. Climax: at checkpoint 4, the far corner, a slow turn shows all five colours, so nothing tall may block the view from (0.8, -1.5). End: rest by the thyme, then 1.20 m to the portal at any time. The gestures are invitations that the game does not detect.\n\nSPECTATORS. None planned, so there is no audience side. The climax at (0.8, -1.5) and the finish at (0, 0) need no outside help.",
+  "followed": [
+   {
+    "what": "Pressure",
+    "how": "The time limit is null, and the goal, rules and story mention no points or results. The rules invite a few slow breaths at each bed and give no times; four minutes stays a suggested pace in the layout brief."
+   },
+   {
+    "what": "Beds and route",
+    "how": "Five beds, one colour and one gesture each, on a gentle loop from mint to thyme with the portal at (0, 0)."
+   },
+   {
+    "what": "Hazards",
+    "how": "The count is 0 and the layout places none on any segment."
+   },
+   {
+    "what": "Smell and waking up",
+    "how": "A rule says the garden has no scent of its own, and the layout keeps the bed colours constant, with no blooming. Walking to each colour wakes the garden."
+   },
+   {
+    "what": "Gestures at the stops",
+    "how": "The rules offer the gestures as suggestions, and the layout says the game does not detect them."
+   },
+   {
+    "what": "Silent counting",
+    "how": "No text the player reads, and no planned display, mentions the engine's background count."
+   },
+   {
+    "what": "Distances on the floor",
+    "how": "Legs are 1.60, 1.62, 1.55, 1.60 and 1.65 m, then 1.20 m to the portal. Stops 2 and 5 are 1.2 m left and right of the centre."
+   },
+   {
+    "what": "Bench position",
+    "how": "The bench strip behind the start stays empty of models. The layout gives an inward position to approve if the bench is deeper than 0.3 m, and asks for a turn or a move inward if it is on another wall."
+   },
+   {
+    "what": "Safe walking in socks",
+    "how": "Short legs, a flat floor, low props outside the lane and no void floor. A rule asks for a dry, clear, non-slip floor."
+   },
+   {
+    "what": "The climax",
+    "how": "Checkpoint 4 is in the far corner at (0.8, -1.5), with low planters and an open centre so the slow turn shows all five colours."
+   }
+  ],
+  "counts": {
+   "checkpoints": 5,
+   "hazards": 0
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "null",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "evening",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "0",
+    "by": "prototype"
+   },
+   {
+    "field": "positions and legs",
+    "value": "1.20 to 1.65 m",
+    "by": "prototype"
+   },
+   {
+    "field": "walkable area and lane",
+    "value": "2.8 x 3.8 m, 1.2 m lane",
+    "by": "engine"
+   },
+   {
+    "field": "route spread",
+    "value": "all four quarters",
+    "by": "card",
+    "card": "cs-route-crowded-corner"
+   },
+   {
+    "field": "planter sizes and places",
+    "value": "low, outside the lane",
+    "by": "default"
+   },
+   {
+    "field": "label height",
+    "value": "about 1.3 m",
+    "by": "default"
+   },
+   {
+    "field": "bench fallback",
+    "value": "start and stop 1 at z 1.3",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

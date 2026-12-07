@@ -8,23 +8,16 @@
 import { retrieve, knowledgeBlock } from './rag.mjs';
 import { factMatches } from './rag2.mjs';
 import { floorOf } from './space.mjs';
+import { timingFacts } from './timing.mjs';
 
 const PLAT = p => p === 'fortal' || p === 'lane' ? 'mr' : p;
 /** the players are experienced at games, or the creator wants real difficulty (not the same as "has worn a headset") */
 export const isSkilled = (b = {}) => { const t = [b.players, b.constraints, b.concept].filter(Boolean).join(' . ');
   return /\b(experienced|expert|skilled|veteran|advanced|competitive|regular players?|club (?:chess )?players?|hard but fair|real difficulty|hardcore|speedrun)/i.test(t) && !/\b(not|in|never|less) ?-?(?:very )?experienced|inexperienced|\b(?:un|low[- ])skilled|beginners?\b/i.test(t); };
 
-// Timing (review round 2): the length of a match, the length of a turn and a cutoff are different things. A cutoff is the
-// moment play can end before the player finishes (a time limit, a buzzer, a turn that ends on the clock); a stopwatch that only
-// records the time is not one, and neither is the session length on its own.
-const NO_CUT = /\b(no|without (?:a |any )?)(?:time limit|timer|countdown|clock|cutoff|hurry|rush)|\buntimed\b|\bstopwatch\b|\bcounts? up\b|\btake your time\b|ไม่จับเวลา|ไม่มีเวลาจำกัด|ไม่ต้องรีบ/i;
-const CUT = /\btime limit\b|\bcount ?down\b|\bbuzzer\b|\btime runs? out\b|\bbefore (?:the )?(?:time|timer|clock|bell|buzzer)\b|\b(?:beat|against|race) the (?:clock|timer)\b|\btimed (?:race|run|round|lap|turn)s?\b|\b\d+[- ]?(?:s|secs?|seconds?|min(?:ute)?s?)[- ](?:turns?|rounds?|runs?|heats?)\b|\b(?:turns?|rounds?|runs?|heats?) (?:of|last(?:ing|s)?) \d+ ?(?:s|secs?|seconds?|min(?:ute)?s?)\b|หมดเวลา|ภายในเวลา/i;
-/** 'yes' | 'no' | 'unknown': can play end before the player finishes? The build step reads the approved plan; earlier steps read the creator's own words, never the AI's option titles */
-export function cutoffState(q) {
-  const p = q.prototype?.plan; if (q.phase === 'build' && p && 'time_limit_s' in p) return p.time_limit_s != null ? 'yes' : 'no';
-  const b = q.brief || {}, t = [b.concept, b.constraints, b.players, b.group_size, q.note, ...(q.history || []).filter(x => x.who !== 'ai').map(x => x.text)].filter(Boolean).join(' . ');
-  return CUT.test(t) && !NO_CUT.test(t.replace(CUT, '')) ? 'yes' : NO_CUT.test(t) && !CUT.test(t) ? 'no' : CUT.test(t) ? 'yes' : 'unknown';
-}
+// Timing (review rounds 2 and 3): match length, turn length and cutoff are different things, see timing.mjs.
+/** 'yes' | 'no' | 'unknown': can play end before the player finishes? */
+export const cutoffState = q => timingFacts(q).cutoff;
 
 /** @returns { state: 'applies' | 'unknown' | 'no', why, ask } for one rule and one step */
 export function factState(f, q) {
@@ -34,7 +27,8 @@ export function factState(f, q) {
   if (f.genre?.length && q.option?.genre && !f.genre.includes(q.option.genre)) return no;
   if (!plat && f.platform?.length === 1) ask.push('platform');
   if (f.genre?.length && !q.option?.genre) ask.push('genre');
-  if (f.cutoff) { const c = cutoffState(q); return c === 'yes' ? (ask.length ? { state: 'unknown', ask, why: 'play can end before the finish' } : { state: 'applies', why: 'play can end before the finish' }) : c === 'no' ? no : { state: 'unknown', ask: [...ask, 'timing'], why: '' }; }
+  if (f.cutoff) { const T = timingFacts(q), why = `play can end before the finish (${T.from === 'words' ? 'the creator said "' + T.evidence[0] + '"' : T.evidence[0]})`;
+    return T.cutoff === 'yes' ? (ask.length ? { state: 'unknown', ask, why } : { state: 'applies', why }) : T.cutoff === 'no' ? no : { state: 'unknown', ask: [...ask, 'timing'], why: '' }; }
   const sized = f.side_max_m != null || f.side_min_m != null, real = !['pc', 'fortal', 'lane'].includes(b.platform), floor = real ? floorOf(b) : null;
   const lit = f.dark != null, darkKnown = !!(b.time_of_day || b.environment);
   // the conditions the brief can answer, checked by v2's matcher on the measured floor only
@@ -59,7 +53,13 @@ export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 
   const early = x => x.state === 'unknown' && x.ask.length === 1 && x.ask[0] === 'genre';
   const ap = all.filter(x => x.state === 'applies' || early(x) && (q.phase === 'review' && x.why || q.phase === 'options' && /said "/.test(x.why) && x.f.priority >= 3)).sort(rank);
   const open = all.filter(x => x.state === 'unknown' && !early(x) && ((x.f.priority || 1) >= 3 || x.f.cutoff)).sort(rank);
-  return { applies: ap.slice(0, max).map(x => ({ card: byId.get(x.f.id), why: x.why })), cut: ap.slice(max).map(x => ({ id: x.f.id, priority: x.f.priority })),
+  // Review round 3: several warnings about the same wish ("talk to an NPC" has two) must not use up every slot. One rule per topic
+  // is sent; the next of that topic waits in "cut". A rule that rests on a measured fact of this brief (a cutoff) is never
+  // crowded out: when it does not fit, it gets one extra slot beside the warnings (the search then sends one card fewer).
+  const seen = new Set(), uniq = [], dup = [];
+  for (const x of ap) { const k = x.f.topic; if (k && seen.has(k)) dup.push(x); else { if (k) seen.add(k); uniq.push(x); } }
+  const top = uniq.slice(0, max), rest = uniq.slice(max), keep = rest.filter(x => x.f.cutoff).slice(0, 1);
+  return { applies: [...top, ...keep].map(x => ({ card: byId.get(x.f.id), why: x.why })), cut: [...rest.filter(x => !keep.includes(x)).map(x => ({ id: x.f.id, priority: x.f.priority })), ...dup.map(x => ({ id: x.f.id, priority: x.f.priority, same_topic: x.f.topic }))],
     unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre') })) };
 }
 

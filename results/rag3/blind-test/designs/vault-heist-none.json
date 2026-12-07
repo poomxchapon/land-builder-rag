@@ -1,0 +1,614 @@
+{
+ "id": "vault-heist",
+ "set": "mr",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 37.63,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12342,
+    "output": 3798,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 55.178,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13926,
+    "output": 5826,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 55.229,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15757,
+    "output": 6005,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Midnight Diamond",
+    "pitch": "You are the thief who walks into the vault alone. Thread a narrow line between red alarm circles, take the diamond, and reach the exit before the 4-minute lockdown.",
+    "core_loop": "Read the gap, walk the line past an alarm circle, touch the next checkpoint, repeat under the clock.",
+    "mechanics": "Walking course with 6 checkpoints in order: Slip past the door, Cut the power, Crack dial one, Crack dial two, Open the case, Take the diamond. 4 red hazard circles are the vault alarms: stepping on one costs 25 points and sends you back to the last checkpoint. The portal is the getaway door. Time limit 240 s, solo. A checkpoint gives 100 points, the finish gives 300 plus a time bonus. The alarm circles stay in fixed places, and the sweeping feel comes from a route that doubles back between them. The diamond is story and scenery: you touch its checkpoint and do not carry it.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from precise footwork against the clock with a short setback for each mistake. Fantasy comes from crossing a vault alone to take the diamond.",
+    "environment_fit": "The 5 x 6 m floor leaves about 3.8 x 4.8 m of walking space after the 0.6 m safety edge. The zigzag uses that depth, with low props kept off the 1.2 m route. The dim arcade room suits the night heist and keeps the red circles vivid, and the real walls act as the vault walls.",
+    "players_fit": "Regular adult VR players can handle tight footwork and a visible clock, and the rules are readable in seconds.",
+    "theme": "Bank vault at night: steel-toned floor, low safes and gold stacks along the edges, a display case for the diamond",
+    "lighting": "night",
+    "route": "Zigzag from the vault door to the display case, then a short last leg to the getaway portal",
+    "risks": [
+     "The engine's hazard circles do not move, so nothing literally sweeps: the danger comes from where they are placed.",
+     "Experienced players may finish well before 240 s, and the time bonus may tempt them to hurry, so a walking-only rule must be stated on the intro card.",
+     "Very low light can weaken headset tracking, so test the room and raise the light a little if needed."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "Friends in the queue see a careful zigzag, sudden stops and the walk back after an alarm. They can cheer from outside the floor, and the diamond and final exit are placed on their side.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Clear tension and a good retry pull, but the circles are static.",
+     "mr_fit": "Real walking on a 5 x 6 m empty indoor floor, with dim light that suits the theme.",
+     "players_fit": "Hard but fair suits experienced adults, though the best may master it quickly.",
+     "buildability": "Uses only checkpoints, hazards, a portal and a time limit."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This is the most direct match to the creator's wish: cross a vault floor of danger circles and leave with the diamond. It is the only one of the three genres that can carry a real 240 s limit. Returning to the last checkpoint makes mistakes costly without ending the run.",
+    "sources": []
+   },
+   {
+    "title": "Vault Grid",
+    "pitch": "The vault floor is a chessboard and you are the piece. Capture the locks in order, stay off the squares the guards watch, and plan your way to the diamond.",
+    "core_loop": "Study the guards' beat, choose a legal move, walk onto the square, capture the next target.",
+    "mechanics": "Chess-piece game with 4 boards of 6 x 8 squares: knight, bishop, rook, then queen. Targets in a set order stand for the vault locks, and the last target on board 4 stands for the diamond. Guards move on a beat of 3 s or slower, and the squares they attack are the danger. Cracked squares and tables block easy lines. Code proves every board can be solved. There is no time limit: the clock counts up for the leaderboard, and the boards are planned for about 4 minutes in total.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from planning around moving danger. Fantasy comes from being the mastermind who outthinks the guards one move at a time.",
+    "environment_fit": "Inside the 0.6 m safety edge, 3.8 x 4.8 m fits a 6 x 8 board with squares of about 0.6 m (3.6 x 4.8 m). The empty floor needs nothing moved, and the board stays readable in the low indoor light.",
+    "players_fit": "Suits adults who like puzzles and already trust a headset, with one player having the whole board.",
+    "theme": "Vault heist told through the story lines of each board, using the chess game's own look",
+    "lighting": "night",
+    "route": "Straight lanes of squares across the board, crossed by jumps and diagonals as the piece changes",
+    "risks": [
+     "Squares of about 0.6 m are tight, and long bishop, rook or queen moves mean walking carefully across several squares.",
+     "Players who do not know how chess pieces move will need a moment to learn, and a hard board may run past 4 minutes because no time limit can stop it."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "escape",
+     "social": "solo",
+     "route": "lanes"
+    },
+    "spectator_view": "Friends see the player pause, think, then walk a decisive line or a knight's corner. They can cheer each bold move from outside the floor.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Moving guards bring timing and planning together, but the pace is calmer.",
+     "mr_fit": "The board fits the floor exactly, but with small squares.",
+     "players_fit": "The brief does not say whether these players know chess moves.",
+     "buildability": "Boards are built and proven by code, but vault models are not part of the kit."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "The guards' attacked squares move on a beat, so the danger really shifts across the floor, close to the sweeping the creator described. It is fair because every board is proven solvable. It trades quick footwork for planning.",
+    "sources": []
+   },
+   {
+    "title": "Break the Vault",
+    "pitch": "The alarm is already ringing. Sword in hand, step out of the red rings, grab the diamond, and carry it out past the beast that guards the vault.",
+    "core_loop": "Step out of the warning ring, strike the guards, grab the loot, carry it back to the safe zone.",
+    "mechanics": "Sword action with 3 chapters, then a boss. Chapter 1 (collect): pick up 3 key shapes while small enemies walk in. Chapter 2 (survive): warning rings rain onto the floor while archers shoot from far. Chapter 3 (capture): hold the zone by the case to free the diamond. The boss is the vault's guardian. The game's own script lets the player pick up a simple gem shape after the boss and carry it to the exit zone to win. Enemies come in slowly, so no running is needed. There is no time limit: the clock counts up, with chapters planned for about 4 minutes.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Fantasy comes from being the thief who fights the way out with the diamond. Challenge comes from reading rings and enemies at the same time.",
+    "environment_fit": "The 5 x 6 m floor allows short steps out of rings with enemies arriving from all edges. Dim indoor light suits the dark theme, and the empty floor leaves room for the sword arm when zones stay near the middle.",
+    "players_fit": "Regular VR players will find the sword natural, and one at a time keeps the arm swing safe.",
+    "theme": "Dark theme in the ruined keep at night, told as an old vault",
+    "lighting": "night",
+    "route": "Out from the exit zone to the case in the middle, then back to the exit with the diamond",
+    "risks": [
+     "The scene kit has no bank vault, so the ruined keep stands in for it and the diamond is a simple gem shape.",
+     "Fighting moves the focus away from crossing the floor unseen, and swinging near the edge needs the queue kept well back."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "collect",
+     "social": "solo",
+     "route": "out-and-back"
+    },
+    "spectator_view": "Friends see sword swings, side-steps and the final walk to the exit. They can cheer from well outside the floor, clear of the sword arm.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "The most action and a strong finale, but less of a stealthy heist.",
+     "mr_fit": "5 x 6 m is enough, but sword swings and dodging need care near the edges.",
+     "players_fit": "Experienced adults will enjoy the mix of dodging and fighting.",
+     "buildability": "Needs a script for carrying the gem, and the scene is only a stand-in for a vault."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "The raining warning rings are the most active danger circles of the three, appearing and forcing the player to step away in time. The script also lets the player really pick up and carry the diamond out. The price is a looser match to the vault look and to the quiet crossing the creator described.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Midnight Diamond is the closest to the request: a walking-only vault crossing with danger circles, a fair setback and a real 240 s limit, as long as fixed circles are acceptable."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Midnight Diamond",
+  "logline": "You are a thief alone in a bank vault at midnight: walk a careful line around red alarm circles, reach the diamond and get out before the 4-minute lockdown.",
+  "pillars": [
+   "Every step is a choice: read the line, then walk it",
+   "Hard but fair: every alarm circle is visible and stays in place",
+   "You are the lone thief: every checkpoint is one move in the heist"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: steel vault floor, low safes and gold stacks along the edges",
+   "mood": "Quiet, tense, midnight heist",
+   "prompt_style": "stylized low-poly 3D, flat shaded, midnight bank vault, steel blue floor, vivid red alarm circles, warm gold accents, dim night light, tense and quiet",
+   "palette": [
+    "#141C2B",
+    "#3D4C63",
+    "#8C9BB0",
+    "#E0283C",
+    "#F2B83A",
+    "#A8ECFF"
+   ],
+   "palette_names": [
+    "Midnight blue",
+    "Vault steel",
+    "Brushed metal",
+    "Alarm red",
+    "Stacked gold",
+    "Diamond ice"
+   ]
+  },
+  "key_art": {
+   "caption": "One red circle left between you and the diamond.",
+   "prompt": "First-person view through a mixed reality headset at standing eye height in a dim real arcade room at night, real walls and a few friends visible outside the play area. Only the real floor is replaced by a steel blue low-poly vault floor. One flat red alarm circle about 0.4 metres wide lies ahead, with a clear walkway curving around it toward a low display case holding a large ice-blue diamond. A glowing getaway doorway stands just to the right of the case. Low safes and gold stacks line the far edge. Stylized low-poly, flat shaded, night lighting, tense mood, no text."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Inside at midnight",
+    "caption": "The arcade room's walls become the edge of the vault, and steel spreads under your feet. You slip past the door and cut the power on a safe first stretch.",
+    "player_does": "Walks to checkpoint 1 (Slip past the door) and checkpoint 2 (Cut the power), with no alarm circle on the way."
+   },
+   {
+    "beat": "middle",
+    "title": "Two dials, two alarms",
+    "caption": "The route doubles back across the vault. One red circle guards the way to each dial, and a wrong step costs 25 points and your progress since the last checkpoint.",
+    "player_does": "Curves around alarm 1 to checkpoint 3 (Crack dial one), then around alarm 2 to checkpoint 4 (Crack dial two)."
+   },
+   {
+    "beat": "climax",
+    "title": "The last line",
+    "caption": "Alarm 3 guards the case and alarm 4 guards the diamond. Your friends watch you walk the final curve with the clock running down.",
+    "player_does": "Passes alarm 3 to checkpoint 5 (Open the case), then alarm 4 to checkpoint 6 (Take the diamond)."
+   },
+   {
+    "beat": "end",
+    "title": "The getaway",
+    "caption": "The job is done and the getaway door is a step or two away. You leave beside the friends waiting in the queue.",
+    "player_does": "Walks through the portal for 300 points plus the time bonus."
+   }
+  ],
+  "hud": [
+   "Time left, from 4:00",
+   "Score",
+   "Checkpoints reached, out of 6",
+   "Name of the next checkpoint"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Start after the intro card, which states the story and the walking-only rule. The 240 s clock begins."
+   },
+   {
+    "t": "0:15",
+    "what": "Checkpoint 1, Slip past the door: a safe warm-up stretch."
+   },
+   {
+    "t": "0:30",
+    "what": "Checkpoint 2, Cut the power: the alarm circles ahead are in view."
+   },
+   {
+    "t": "1:10",
+    "what": "Past alarm 1 to checkpoint 3, Crack dial one."
+   },
+   {
+    "t": "1:50",
+    "what": "Past alarm 2 to checkpoint 4, Crack dial two."
+   },
+   {
+    "t": "2:35",
+    "what": "Past alarm 3 to checkpoint 5, Open the case."
+   },
+   {
+    "t": "3:20",
+    "what": "Climax: past alarm 4 to checkpoint 6, Take the diamond."
+   },
+   {
+    "t": "4:00",
+    "what": "Lockdown: the latest moment to reach the getaway portal. These times are estimates with retries, and a clean run ends much sooner."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.16,
+     0.86
+    ],
+    [
+     0.5,
+     0.86
+    ],
+    [
+     0.84,
+     0.86
+    ],
+    [
+     0.54,
+     0.68
+    ],
+    [
+     0.84,
+     0.5
+    ],
+    [
+     0.5,
+     0.66
+    ],
+    [
+     0.16,
+     0.5
+    ],
+    [
+     0.46,
+     0.32
+    ],
+    [
+     0.16,
+     0.14
+    ],
+    [
+     0.44,
+     0.31
+    ],
+    [
+     0.72,
+     0.14
+    ],
+    [
+     0.86,
+     0.14
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Vault door (start)",
+     "x": 0.16,
+     "y": 0.86,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Cut the power (2)",
+     "x": 0.84,
+     "y": 0.86,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Alarm 1",
+     "x": 0.82,
+     "y": 0.68,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Alarm 2",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Crack dial two (4)",
+     "x": 0.16,
+     "y": 0.5,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Alarm 3",
+     "x": 0.18,
+     "y": 0.32,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Alarm 4",
+     "x": 0.44,
+     "y": 0.14,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Take the diamond (6)",
+     "x": 0.72,
+     "y": 0.14,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Getaway portal",
+     "x": 0.86,
+     "y": 0.14,
+     "r": 0.05,
+     "kind": "goal"
+    },
+    {
+     "name": "Friends in the queue (outside the floor)",
+     "x": 0.98,
+     "y": 0.32,
+     "r": 0.05,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do fixed alarm circles feel tense enough to a player who expected sweeping ones?",
+   "Is the 240 s limit a real threat to experienced players, or do most finish with minutes to spare?",
+   "Does the time bonus make anyone run or cut corners, despite the walking-only rule?",
+   "Is the room's low light bright enough for steady headset tracking?"
+  ],
+  "decisions": [
+   {
+    "what": "Moving or fixed danger circles",
+    "choice": "4 fixed red circles. The route doubles back around them to suggest the sweep.",
+    "by": "engine",
+    "conflict": "You asked for sweeping danger circles, but hazard circles in a walking course cannot move. The closest buildable version is fixed circles with a winding route. Keep this version?"
+   },
+   {
+    "what": "Difficulty and movement",
+    "choice": "Every circle is in plain view, the setback is short, and the intro card says to walk, never run.",
+    "by": "creator",
+    "quote": "hard but fair, walking only",
+    "conflict": "The time bonus rewards speed and the engine cannot detect running. A spoken reminder before each play is safer."
+   },
+   {
+    "what": "Length and time limit",
+    "choice": "240 s countdown, shown as the vault lockdown.",
+    "by": "option",
+    "conflict": "The route is only about 20 m, so a clean run should end well before 240 s. The pressure comes mostly from retries and the time bonus."
+   },
+   {
+    "what": "Checkpoints and order",
+    "choice": "6: Slip past the door, Cut the power, Crack dial one, Crack dial two, Open the case, Take the diamond.",
+    "by": "option"
+   },
+   {
+    "what": "What happens on an alarm circle",
+    "choice": "You lose 25 points and go back to the last checkpoint.",
+    "by": "engine"
+   },
+   {
+    "what": "How the diamond is taken",
+    "choice": "Touching checkpoint 6 counts as taking it. It is scenery and is not carried to the exit.",
+    "by": "engine"
+   },
+   {
+    "what": "Score",
+    "choice": "100 points per checkpoint, 300 for the finish, plus a time bonus.",
+    "by": "engine"
+   },
+   {
+    "what": "Circle size and clear route",
+    "choice": "Circles about 0.4 m wide. The route curves around each, leaving about 1.2 m clear, with everything at least 0.6 m from the edge.",
+    "by": "default"
+   },
+   {
+    "what": "Where friends watch from",
+    "choice": "Outside the right edge, next to the diamond and the portal.",
+    "by": "default"
+   },
+   {
+    "what": "Light and colours",
+    "choice": "Night lighting from the option, with steel blue, gold and alarm red as assumed colours.",
+    "by": "default",
+    "conflict": "Low room light can weaken headset tracking. Raise the real light a little if it drifts."
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 4,
+   "time_limit_s": 240,
+   "lighting": "night",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The last two alarms demand careful footwork with the clock running, and a slip sends you back one checkpoint."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "The real floor turns to vault steel and the first two checkpoints make you the thief: slip past the door, cut the power."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "end",
+    "how": "With the diamond taken, you step through the getaway door in front of your friends as the thief who made it out."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Midnight Diamond",
+  "description": "A solo MR heist walk: pass 4 fixed alarm circles, take the diamond and leave the vault within 240 s.",
+  "game": {
+   "title": "The Midnight Diamond",
+   "goal": "Touch 6 checkpoints in order, avoid 4 red alarm circles and reach the getaway portal within 240 seconds.",
+   "story": "It is midnight and you are alone inside the bank vault. Slip past the door, cut the power and crack two dials to reach the diamond. Every red circle is a live alarm, and lockdown comes in 4 minutes. Walk your line, take the diamond and get out.",
+   "rules": [
+    "Walk only. Never run, even when the clock is low.",
+    "Touch the 6 checkpoints in order, then step onto the getaway portal and stop there.",
+    "4 red alarm circles stay in fixed places. Walk around them.",
+    "Stepping on an alarm costs 25 points and sends you back to your last checkpoint.",
+    "Each checkpoint gives 100 points. The finish gives 300 plus a time bonus.",
+    "You have 240 seconds before lockdown.",
+    "Touching checkpoint 6 takes the diamond. You do not carry it."
+   ],
+   "timeLimit": 240
+  },
+  "lighting": "night",
+  "spectator_plan": "Friends in the queue stand outside the right edge of the floor, beside the diamond and the getaway portal. They see the curve around alarm 4, the diamond and the exit up close, and can cheer without entering the floor.",
+  "layout_brief": "GAME AND VENUE. The Midnight Diamond is a solo MR walking course for Quest 3 passthrough, one adult player at a time, in a dim indoor arcade room at night. The real walls stay visible and act as the vault's edge; only the floor is replaced. The empty floor is 5 m wide x 6 m deep with no obstacles. Plan numbers: 6 checkpoints, 4 hazards, time limit 240 s, lighting night, 1 player at once.\n\nCOORDINATES. Metres from the back-left corner: x runs right 0 to 5, y runs toward the front 0 to 6. Everything the player walks on or that stands on the floor stays inside the 0.6 m safety margin: x 0.6 to 4.4, y 0.6 to 5.4. Usable space is 3.8 x 4.8 m.\n\nROUTE SHAPE. Zigzag from front-left to back-right, about 19 m, doubling back so the fixed circles suggest a sweep. Walking line in order: spawn (0.80, 5.16), CP1 (2.50, 5.16), CP2 (4.20, 5.16), bend A (2.70, 4.08), CP3 (4.20, 3.00), bend B (2.50, 3.96), CP4 (0.80, 3.00), bend C (2.30, 1.92), CP5 (0.80, 0.84), bend D (2.20, 1.86), CP6 (3.60, 0.84), portal (4.30, 0.84). Bends are not checkpoints; mark them with a faint brushed-metal floor line if possible. Length: 1.70 + 1.70 + 3.70 + 3.90 + 3.70 + 3.46 + 0.70 = 18.86 m.\n\nCHECKPOINTS, with exact labels.\n1. 'Slip past the door' at (2.50, 5.16): safe warm-up.\n2. 'Cut the power' at (4.20, 5.16): safe, with the alarms ahead in view.\n3. 'Crack dial one' at (4.20, 3.00).\n4. 'Crack dial two' at (0.80, 3.00).\n5. 'Open the case' at (0.80, 0.84).\n6. 'Take the diamond' at (3.60, 0.84): the climax.\nThen the getaway portal at (4.30, 0.84), 0.70 m after CP6.\n\nHAZARDS. 4 fixed, flat red circles, each 0.4 m wide (radius 0.2 m), always in plain view. They never move.\nAlarm 1 at (4.10, 4.08), on the direct segment CP2 to CP3; the route curves left through bend A.\nAlarm 2 at (2.50, 3.00), on the direct segment CP3 to CP4; the route curves toward the front through bend B.\nAlarm 3 at (0.90, 1.92), on the direct segment CP4 to CP5; the route curves right through bend C.\nAlarm 4 at (2.20, 0.84), on the direct segment CP5 to CP6; the route curves toward the front through bend D. This is the key spectator hazard.\nThe walking line stays at least 0.81 m from each circle centre, so at least 0.6 m beyond its edge, giving a clear corridor of about 1.2 m centred on the line. No hazard sits on a checkpoint, the spawn or the portal. The setback is to the last checkpoint with -25 points.\n\nHERO PIECES. Low-poly, flat shaded, no moving parts, all clear of the 1.2 m corridor.\n- Diamond display case: round, 0.4 m wide, up to 1.1 m tall, at (3.95, 1.65), 0.88 m from CP6, with an ice-coloured diamond inside. It is scenery: touching CP6 counts as taking the diamond, nothing is carried and the model stays in place.\n- Low safe: 0.4 x 0.4 m, at most 0.5 m tall, at (0.95, 4.15), with a small stack of gold bars on top.\n- Vault door: flat round steel decal under the spawn, about 0.4 m across, so nothing blocks the start.\n- Dials: flat dial decals under CP3 and CP4. A flat switch-plate decal under CP2.\n- Getaway portal: small and thin, about 0.48 m wide and 0.1 m deep, facing the arriving player. The player stops on its centre, which is 0.70 m from the right edge and 0.84 m from the back edge.\nAny further safes or gold stacks along the vault edges are decor marked VR only, hidden in MR, so the real edge band stays empty.\n\nLOOK. Vault steel floor #3D4C63 with midnight blue #141C2B panel seams and brushed metal #8C9BB0 lines, stacked gold #F2B83A accents, diamond ice #A8ECFF, and alarm red #E0283C used only for the 4 hazards. Do not use the void floor. No guards or characters.\n\nFROM THE SPAWN. The player starts at (0.80, 5.16) facing right (+x) along the safe first stretch to CP1. Turning toward the back, they see the red circles and the diamond case in the far right. Nothing taller than 0.5 m stands between spawn and the case.\n\nKEEP CLEAR. The 1.2 m corridor along the whole line, all checkpoint and portal centres, all four circles, and the 0.6 m edge band. No looking-up tasks and no sudden scares.\n\nSPECTATORS. Friends in the queue stand outside the right edge (x greater than 5), near y 1.9. Key moments on their side: the curve around alarm 4 to CP6, and the finish portal. They have no task inside the play area. Staff may raise the real light slightly if headset tracking drifts.",
+  "followed": [
+   {
+    "what": "Moving or fixed danger circles",
+    "how": "4 fixed red circles, and the zigzag doubles back around them. No text promises moving circles."
+   },
+   {
+    "what": "Difficulty and movement",
+    "how": "All circles are in plain view, the setback is one checkpoint, and the first rule says to walk only and never run."
+   },
+   {
+    "what": "Length and time limit",
+    "how": "The time limit is 240 s, told as the vault lockdown in the story and the rules."
+   },
+   {
+    "what": "Checkpoints and order",
+    "how": "The same 6 labels in the same order, each with a position in the layout brief."
+   },
+   {
+    "what": "What happens on an alarm circle",
+    "how": "The rules state -25 points and a return to the last checkpoint."
+   },
+   {
+    "what": "How the diamond is taken",
+    "how": "Touching checkpoint 6 takes it. The diamond is scenery in a case 0.88 m away and is not carried."
+   },
+   {
+    "what": "Score",
+    "how": "The rules give 100 per checkpoint and 300 for the finish plus a time bonus."
+   },
+   {
+    "what": "Circle size and clear route",
+    "how": "Circles are 0.4 m wide, with a corridor of about 1.2 m around the line and everything at least 0.6 m from the edge."
+   },
+   {
+    "what": "Where friends watch from",
+    "how": "Outside the right edge, next to the diamond case, checkpoint 6 and the portal."
+   },
+   {
+    "what": "Light and colours",
+    "how": "Night lighting with the approved steel blue, gold and alarm red. The brief allows a slightly brighter real room if tracking drifts."
+   }
+  ],
+  "counts": {
+   "checkpoints": 6,
+   "hazards": 4
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "240",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "night",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "4 fixed circles",
+    "by": "prototype"
+   },
+   {
+    "field": "score and setback",
+    "value": "+100, -25, +300 plus time bonus",
+    "by": "engine"
+   },
+   {
+    "field": "walking only",
+    "value": "walk, never run",
+    "by": "creator"
+   },
+   {
+    "field": "route coordinates",
+    "value": "sketch scaled to 5 x 6 m",
+    "by": "prototype"
+   },
+   {
+    "field": "circle size and clearance",
+    "value": "0.4 m wide, 1.2 m corridor",
+    "by": "prototype"
+   },
+   {
+    "field": "prop sizes and positions",
+    "value": "case, safe, decals, small portal",
+    "by": "default"
+   },
+   {
+    "field": "stop on the portal",
+    "value": "0.70 m from the right edge",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}
