@@ -1,4 +1,4 @@
-# Five games, with and without the knowledge base, before and after the review loop (8 Dec 2026)
+# Five games, with and without the knowledge base, before and after the review loop (7 Dec 2026)
 
 Poom's question for this night: design the same games with RAG and without, loop the RAG ones through review and repair, and compare.
 
@@ -63,6 +63,10 @@ By game, overall in pass 3 (no base / first pass / after the loop): g1 8.5 / 6.0
 
 - Five games, two reviewers, one design per arm: no statistics, a pattern.
 - Passes 2 and 3 were designed after pass 1, and pass 3's wording comes from the designer of the RAG arm. They favour what the loop worked on. Pass 1 is the only planned measure, and on it the loop shows no gain.
+- Claude B's own reading of pass 3: the truth score rewards designs that state their changes, which is what four rounds of the loop trained its finals to do, and the scoring wording is its own. "The arm, the loop and the measure share one author's idea of a good design. 8.1 against 3.4 is partly agreement with myself."
+- Passes 2 and 3 give the reviewers the limits text. The final designs were written with that same text in front of the designer; the designs without the base were not. Scoring agreement with the limits therefore favours the final by construction: fair as a measure of buildability, not as a measure of design quality.
+- g1, the game outside the engines, goes to the design without the base in every pass.
+- The wording of pass 3 is now fixed. It should be the planned measure of the next test, on new briefs, with a designer that has not been through this loop.
 - The designs without the base were made by a Claude subagent in one pass; the RAG designs by one Claude session that made all five and learned across them. The two RAG arms differ in rounds of discussion as well as in the state of the base, so "the loop" here is repair of the base and three or four more passes by the designer together.
 - Both designers and one reviewer are Claude; the base was built and repaired by Claude.
 - Nobody has built or played any of these games.

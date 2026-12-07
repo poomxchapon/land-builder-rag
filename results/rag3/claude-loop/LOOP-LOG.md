@@ -92,7 +92,7 @@ Checks: `node eval/rules-test.mjs` 34 passed, `node eval/timing-test.mjs` 38 pas
 ### Between rounds: interview cards whose question is already answered
 Claude B's suggestion from round 3. `pipeline/asks.mjs`: two separate model calls looked at the 280 cards that can arrive at the interview and named the brief slot each exists to get asked; 17 cards were named by both (`data/asks.json`). At the interview such a card is left out once every one of its slots is filled (on PC the room slots count as filled). Same run, with and without: precision 0.823 to 0.841, essential recall 0.622 to 0.614.
 
-### Round 4 (8 Dec 2026): all four games re-run on one pinned commit; 8 problems, two caused by round 3's fixes
+### Round 4 (7 Dec 2026): all four games re-run on one pinned commit; 8 problems, two caused by round 3's fixes
 Claude B re-ran every step on a clean copy (app commit b2fe915) with the new brief fields and saved `rag-round1.md` for each game. **The loop changed the design in all four games:**
 - **g2:** the new PC runner limits showed that the creator's own rule cannot work. The longest course is 11 legs of 9 m, about 41 s at 2.4 m/s, so a 90 s turn is finished by both players and the horn never decides. Round 0 did not know. Round 1 tells the creator and offers 40 s turns, or the score.
 - **g3:** the route changed from four stops with three sharp turns to three stops in a straight line, and the helper has a stated path outside the lane.
@@ -117,7 +117,7 @@ Checks: `node eval/rules-test.mjs` 39 passed, `node eval/timing-test.mjs` 38 pas
 
 State: g1 closed at 3 rounds. g2, g3, g5 at 2 rounds with the design changed in round 1. g4 at 2 rounds, one more re-run before it closes.
 
-### Round 5 (8 Dec 2026): the blocks stop changing the designs; 5 more problems
+### Round 5 (7 Dec 2026): the blocks stop changing the designs; 5 more problems
 Claude B re-ran all 16 steps on the pinned copy (c930e41) and wrote each game's final design as one self-contained file. In g2 and g4 nothing changed in the design, so both are closed at 3 rounds. g3 and g5 changed a little (15 to 20 s of standing still at the start for a first time in a headset; the boss's time planned from its health instead of a guess). It answered the four over-correction questions: the safety slots did not crowd the searched cards out (blocks of 11 to 12 cards, still usable), the budget of 5 added no noise, and the 41 s sentence does not fire for a stopwatch race or a 30 s turn.
 
 | Point from Claude B | Checked | Done |
@@ -138,7 +138,7 @@ Checks: `node eval/rules-test.mjs` 44 passed, `node eval/timing-test.mjs` 38 pas
 
 All five games are closed: **g1 3 rounds, g2 3, g3 4, g4 3, g5 4.** The last re-run of each changed no decision.
 
-### Round 6 (8 Dec 2026): two new angles
+### Round 6 (7 Dec 2026): two new angles
 **6a. The designs made without the knowledge base.** After the first blind comparison (`COMPARISON.md`) showed that reviewers found those the better games, Claude B read them and sorted what they give the players that its own designs do not: impossible in the engines, possible and not thought of, or possible and a card talked it out of it. The last group is five cards:
 
 | Card | What it did | Done |
