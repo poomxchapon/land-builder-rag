@@ -421,7 +421,7 @@
   "cat": "uncertainty",
   "kind": "heuristic",
   "title": "List five or six game shapes, then keep the three that differ most",
-  "text": "Three slots handed out one per genre get filled and the search stops there. Before writing the options, list five or six candidate shapes for this brief, then keep the three that differ most. Inside the engines a shape is a genre with a goal structure (battle: clear, collect, survive, defend or capture; runner: the route shape and whether a clock can end the run; tactics: the order of pieces and what each board adds), a way of playing with others (alone, a race with the live board, turns, a friend who watches and calls hints) and a kind of time (a cutoff, a stopwatch, or none). Any two options kept must differ on at least two of these. Each option names the unclear word in the brief that it settles, and says how. One option breaks the most obvious assumption in the brief.",
+  "text": "Three slots handed out one per genre get filled and the search stops there. Before writing the options, list five or six candidate shapes for this brief, then keep the three that differ most. Inside the engines a shape is a genre with a goal structure (battle: clear, collect, survive, defend or capture; runner: the route shape and whether a clock can end the run; tactics: the order of pieces and what each board adds), a way of playing with others (alone, a race with the live board, turns, a friend who watches and calls hints) and a kind of time (a cutoff, a stopwatch, or none). Any two options kept must differ on at least two of these. Each option names the unclear word in the brief that it settles, and says how. One option breaks the most obvious assumption in the brief. A genre the brief rules out is named in ruled_out with the creator's reason, and its slot goes to a second shape of a genre that fits.",
   "use_when": "Writing the three options, before choosing genres.",
   "do": [
    "List more shapes than you keep",
@@ -446,5 +446,109 @@
    "players": []
   },
   "source": "Review loop with a second Claude session, 7 Dec 2026 (round 2): the rule the designer said it would have wanted at the options step"
+ },
+ {
+  "id": "rv-stopped-from-outside",
+  "cat": "genre",
+  "kind": "pitfall",
+  "title": "A battle or tactics game that is stopped from outside: plan the ending yourself",
+  "text": "A battle and a tactics game have no time limit: their clock counts up and the engine never ends the game on time. When play is stopped from outside (staff at a booth, a queue, a lesson that ends), the engine does not know. So design the game to end before the stop: fewer or smaller chapters or boards, and the boss or last board reached with time to spare. Then decide what a player who is stopped anyway sees and whether their result counts, because a result is posted only when the game ends: a prize or a ranking that depends on it needs a rule for the stopped player, said to the creator in plain words.",
+  "use_when": "A battle or tactics game where someone or something outside the game ends a player's go after a set time.",
+  "do": [
+   "Plan the last chapter or board to end well before the stop",
+   "Say what a stopped player sees",
+   "Say whether a stopped player's result counts for the ranking or prize"
+  ],
+  "avoid": [
+   "Writing a time limit into a battle or tactics plan",
+   "Leaving the ranking rule for stopped players unsaid"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "feelings": [],
+   "players": []
+  },
+  "source": "Review loop with a second Claude session, 7 Dec 2026 (round 3)"
+ },
+ {
+  "id": "rv-furthest-at-cutoff",
+  "cat": "genre",
+  "kind": "pitfall",
+  "title": "\"Whoever gets furthest when time runs out\" needs a course nobody finishes, and a tie rule",
+  "text": "When a run is cut off and the winner is whoever got furthest, the rule only works if the best player cannot reach the portal before the cutoff: work out the clean-run time from the route length and the walking speed and make it longer than a turn. A course has at most 10 checkpoints, so \"furthest\" has few values and good players will often tie: say what breaks a tie (the time at the last checkpoint reached, or the fewest hazard steps). The engine's score takes 25 points off for every hazard step, so a player who got further can score lower: say whether the winner is decided by checkpoints reached or by the score, and keep to it.",
+  "use_when": "A runner where a clock, buzzer or turn length ends the run and progress decides the winner.",
+  "do": [
+   "Make the clean-run time longer than one turn",
+   "Name the tie-break",
+   "Say whether checkpoints reached or the score decides"
+  ],
+  "avoid": [
+   "A course the best player finishes before the cutoff",
+   "Leaving ties to chance"
+  ],
+  "tags": {
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [
+    "challenge"
+   ],
+   "players": []
+  },
+  "source": "Review loop with a second Claude session, 7 Dec 2026 (round 3)"
+ },
+ {
+  "id": "rv-unsteady-fewer-turns",
+  "cat": "space",
+  "kind": "heuristic",
+  "title": "For an unsteady walker, fewer turns matter more than more stops",
+  "text": "More stops make a richer walk, and on a small floor they also force a zigzag with sharp turns. For a player who is unsteady on their feet a turn is the risky moment, so weigh the two: prefer a route with few gentle turns (a straight line, a slow curve, or out and back) even if it has fewer stops, and put the content into what each stop shows. If the richer route is kept, say so as a risk and let the creator choose. This is a lesson from a design review, not from a test with players.",
+  "use_when": "A walking route for an older or unsteady player, especially on a small floor.",
+  "do": [
+   "Count the sharp turns of each route",
+   "Prefer the route with fewer turns for an unsteady player",
+   "Put the richness into each stop, not into more stops"
+  ],
+  "avoid": [
+   "Choosing the route with more stops because it looks like the better design",
+   "A zigzag on a narrow floor for an unsteady walker"
+  ],
+  "tags": {
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "feelings": [],
+   "players": [
+    "seniors"
+   ]
+  },
+  "source": "Review loop with a second Claude session, 7 Dec 2026 (round 3b)"
  }
 ]

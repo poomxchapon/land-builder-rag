@@ -31,7 +31,10 @@ export function factState(f, q) {
   if (plat && f.platform?.length && !f.platform.includes(plat)) return no;
   if (f.genre?.length && q.option?.genre && !f.genre.includes(q.option.genre)) return no;
   if (!plat && f.platform?.length === 1) ask.push('platform');
-  if (f.genre?.length && !q.option?.genre) ask.push('genre');
+  if (f.skip_if_method && customMode(q)) return no;                                              // the creator kept the wish this card warns against (round 3b)
+  // a rule that decides whether a genre fits the floor is needed BEFORE the genre is picked (F24): at the options step it is sent for every genre still possible
+  const fitNow = f.fit && f.genre?.length && !q.option?.genre && q.phase === 'options';
+  if (f.genre?.length && !q.option?.genre && !fitNow) ask.push('genre');
   // A scope gate (a device or a kind of playing together the engines lack) is a fact only when the interview wrote it down with the
   // creator's words (brief.outside). A trigger word alone only raises a question: on 20 unseen pairs the words caught 11 of 20 real
   // cases and fired on 8 of 20 near misses ("find your lost smartphone"), a model with a checked quote got 40 of 40 (Claude review round 1).
@@ -60,7 +63,7 @@ export function factState(f, q) {
   else state = why != null ? 'applies' : missing.length ? 'unknown' : 'no';                                         // any one is enough
   if (state === 'no') return no;
   const all = [...ask, ...(state === 'unknown' ? missing : [])];
-  return all.length ? { state: 'unknown', ask: all, why: why || '' } : { state: 'applies', why };
+  return all.length ? { state: 'unknown', ask: all, why: why || '' } : { state: 'applies', why: fitNow ? `if the game is a ${f.genre.join(' or ')}: ${why}` : why };
 }
 export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 4) {
   q = knownPlatform(q);
@@ -76,7 +79,7 @@ export function routeFacts3(facts, byId, q, max = q.phase === 'interview' ? 3 : 
   // crowded out: when it does not fit, it gets one extra slot beside the warnings (the search then sends one card fewer).
   const seen = new Set(), uniq = [], dup = [];
   for (const x of ap) { const k = x.f.topic; if (k && seen.has(k)) dup.push(x); else { if (k) seen.add(k); uniq.push(x); } }
-  const top = uniq.slice(0, max), rest = uniq.slice(max), keep = rest.filter(x => x.f.cutoff).slice(0, 1);
+  const top = uniq.slice(0, max), rest = uniq.slice(max), keep = rest.filter(x => x.f.cutoff || x.f.keep).slice(0, 2);   // keep: the step's own method card (the options rule), which a crowd of wish warnings must not push out
   return { applies: [...top, ...keep].map(x => ({ card: byId.get(x.f.id), why: x.why })), cut: [...rest.filter(x => !keep.includes(x)).map(x => ({ id: x.f.id, priority: x.f.priority })), ...dup.map(x => ({ id: x.f.id, priority: x.f.priority, same_topic: x.f.topic }))],
     unknown: open.slice(0, 3).map(x => ({ card: byId.get(x.f.id), ask: x.ask.filter(a => a !== 'genre'), ...(x.note ? { note: x.note } : {}), ...(x.f.gate ? { gate: x.f.gate } : {}) })) };
 }
@@ -116,9 +119,13 @@ export function knowledgeBlock3(kb, phase, prov = {}, opts = {}) {
   const unknown = kb.unknown?.length ? `## Rules that cannot be settled yet\nThe brief does not say enough to know whether these apply. Do not treat them as facts: ${phase === 'interview' ? 'ask for what is missing' : 'say what is assumed, or make the choice safe either way'}.\n${kb.unknown.map(x => `- ${x.card.title} (depends on ${x.ask.map(a => WORD[a]).join(' and ')}${x.note ? ': ' + x.note : ''})${x.gate ? ' If that is what they want: ' + x.card.text : ''}`).join('\n')}` : '';
   if (!s) return unknown;
   // how a card was found (a rule or a search) says nothing about how much it weighs: that comes from what it rests on (review round 2)
-  const tag = h => ({ engine: opts.custom ? 'engine example' : 'RULE', document: 'sourced', named: 'sourced', session: 'from our design reviews' })[prov[h.card.id]?.kind] || 'advice';
+  // Claude review round 3 (F18): a worked example or a flow template that describes the engine is not a rule. Two cards labelled RULE gave opposite
+  // guard beats in one block, and the right one had the weaker label. RULE needs engine evidence AND a card that states a rule, not a case.
+  const CASE = ['example', 'palette', 'style'], ofEngine = h => /FortalLand engine|engine README|tactics engine|battle engine|runner engine/i.test(h.card.source || '');
+  const tag = h => { const k = prov[h.card.id]?.kind; if (k === 'engine' || (opts.custom && ofEngine(h))) return CASE.includes(h.card.kind) ? 'worked example for another brief' : opts.custom ? 'engine example' : 'RULE';
+    return { document: 'sourced', named: 'sourced', session: 'from our design reviews' }[k] || 'advice'; };
   for (const h of kb.hits) s = s.replace(`\n[${h.card.id}] `, `\n[${h.card.id}] (${tag(h)}) `);
   if (opts.custom) { s = `This game is outside the engines: the creator kept a wish that cannot be built here and uses the design steps as a method. Nothing below is checked for buildability. Cards marked "engine example" show how the engines do it and are examples, not rules; say for each decision whether a card covered it.\n\n` + s + `\n\nHow to weigh them: "engine example" is how the engines work, not a rule for this game. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief overrules all of them.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`; return unknown ? s + '\n\n' + unknown : s; }
-  s += `\n\nHow to weigh them: RULE is how the engines or the space work, follow it. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief and the engine limits overrule all of them; the others help decide what the brief leaves open, and only where they fit these players.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`;
+  s += `\n\nHow to weigh them: RULE is how the engines or the space work, follow it. "worked example for another brief" shows one design that fitted other players: take its shape, never its numbers. "sourced" rests on a document. "from our design reviews" is a lesson from earlier AI design sessions. "advice" has no source behind it. The creator's brief and the engine limits overrule all of them; the others help decide what the brief leaves open, and only where they fit these players.\nDo not let a card make the game flatter: a card about gentle starts or beginners never removes the variety, the central decision or the difficulty the creator asked for. Every stage asks for something the one before it did not.`;
   return unknown ? s + '\n\n' + unknown : s;
 }

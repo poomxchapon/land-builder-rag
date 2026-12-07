@@ -69,6 +69,12 @@ export function factMatches(f, q, strict = false) {
   if (f.words?.length && strict) { const mine = said(q), theirs = optionSays(q), w = f.words.find(x => x && wordHit(mine, x)), o = w ? null : f.words.find(x => x && wordHit(theirs, x));
     res.push(!!(w || o)); if (w) why.push(`said "${w}"`); else if (o) why.push(`the option text says "${o}"`); }
   else if (f.words?.length) { const w = f.words.find(x => x && text.includes(x.toLowerCase())); res.push(!!w); if (w) why.push(`said "${w}"`); }
+  // conditions on what the brief records, not on words (Claude review round 3): a feeling the creator picked, older players
+  if (f.feeling) { const ok = (b.feelings || []).includes(f.feeling); res.push(ok); if (ok) why.push(`feeling ${f.feeling}`); }
+  if (f.seniors) { const ok = (b.player_groups || []).some(g => g === 'seniors' || g === 'unsteady') || /\bseniors?\b|\belderly\b|\bolder (?:adults?|people|players?|woman|man)\b|\bgrand(?:ma|pa|mother|father|parents?)\b|\bretire(?:d|es)\b|\b(?:6[5-9]|[7-9]\d)[- ]?(?:years?|yo\b|year-olds?)|\bage[ds]? (?:6[5-9]|[7-9]\d)\b|\bunsteady\b|\bbalance problems?\b|สูงอายุ|ผู้สูงวัย|คุณยาย|คุณย่า|คุณปู่|คุณตา|ทรงตัวไม่ดี/i.test(`${b.players || ''} ${b.constraints || ''}`); res.push(ok); if (ok) why.push('older or unsteady players'); }
+  // an age stated by the creator below a platform's minimum (F23): "from about 8 years old", "ages 6 to 9", "อายุ 8 ขวบ"
+  if (f.age_under) { const s = `${b.players || ''} ${b.constraints || ''} ${b.concept || ''}`, ages = [...s.matchAll(/\b(?:ages?|aged|from(?: about)?|as young as|อายุ)\s*(\d{1,2})\b|\b(\d{1,2})\s*(?:-|to|ถึง)\s*\d{1,2}\s*(?:years?|yrs?|ปี|ขวบ)|\b(\d{1,2})[- ]?(?:years?[- ]olds?|yrs?[- ]olds?|years? old|yo\b|ขวบ|ปี)/gi)].map(m => +(m[1] || m[2] || m[3])).filter(n => n >= 2 && n <= 99);
+    const ok = ages.length > 0 && Math.min(...ages) < f.age_under; res.push(ok); if (ok) why.push(`players from age ${Math.min(...ages)}`); }
   if (f.missing) { const ok = !(b[f.missing] ?? null); res.push(ok); if (ok) why.push(`${f.missing} unknown`); }
   const trig = res.length && (f.all ? res.every(Boolean) : res.some(Boolean));
   return trig ? why.join(', ') || 'always' : null;

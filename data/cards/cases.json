@@ -1126,7 +1126,7 @@
   "id": "cs-time-limit-range",
   "kind": "pitfall",
   "title": "Time limits outside 30-3600 seconds or written in minutes",
-  "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. When the brief gives a session length, a walking course's limit must be within 10% of that length in seconds or be null, so do not set it from route length. For submission or relaxing games use null so no one is rushed.",
+  "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. When players take turns, a walking course's limit is the length of one turn, never the length of the whole match. Otherwise, when the brief gives a session length, the limit must be within 10% of that length in seconds or be null, so do not set it from route length. A battle or a tactics game has no time limit at all. For submission or relaxing games use null so no one is rushed.",
   "use_when": "filling game.timeLimit in the build step",
   "do": [
    "Convert the session minutes to seconds (3 min = 180)",

@@ -1,7 +1,7 @@
 {
  "built": "2026-11-13T11:01:28.306Z",
  "method": "engine fact cards (pitfall, default, genre-rule, question); tags give platform/genre/phase; Kimi wrote the triggers, code-checked",
- "n": 96,
+ "n": 103,
  "facts": [
   {
    "id": "cs-shooting-wish",
@@ -85,15 +85,20 @@
     "talk",
     "dialogue",
     "npc",
-    "quest",
     "speak",
     "พูด",
     "คุย",
     "บทสนทนา",
-    "เควส"
+    "เควส",
+    "a quest",
+    "side quest",
+    "main quest",
+    "quests",
+    "quest giver"
    ],
    "priority": 3,
-   "topic": "wish-npc"
+   "topic": "wish-npc",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F15: \"Quest\" is the headset's name; only \"a quest\", \"side quest\", \"quests\" and the like trigger now"
   },
   {
    "id": "cs-voice-chat-wish",
@@ -257,7 +262,8 @@
     "build"
    ],
    "always": true,
-   "priority": 3
+   "priority": 3,
+   "topic": "battle-chapter1"
   },
   {
    "id": "cs-guard-beat-fast-mr",
@@ -384,12 +390,15 @@
     "mr",
     "pc"
    ],
-   "genre": [],
+   "genre": [
+    "runner"
+   ],
    "phase": [
     "build"
    ],
    "always": true,
-   "priority": 3
+   "priority": 3,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F22): only the runner has a time limit; the rule was sent to battle and tactics builds too"
   },
   {
    "id": "gn-battle-chapter1-grunts-only",
@@ -406,7 +415,8 @@
     "build"
    ],
    "always": true,
-   "priority": 3
+   "priority": 3,
+   "topic": "battle-chapter1"
   },
   {
    "id": "gn-battle-mr-six-cap",
@@ -501,8 +511,10 @@
    "phase": [
     "options"
    ],
-   "always": true,
-   "priority": 3
+   "priority": 3,
+   "side_max_m": 4,
+   "fit": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F24: sent at the options step before a genre is chosen, when the smaller side of the floor is 4 m or less"
   },
   {
    "id": "gn-battle-mr-no-running",
@@ -907,19 +919,9 @@
     "options",
     "prototype"
    ],
-   "words": [
-    "layout",
-    "arena",
-    "room-scale",
-    "pc sword",
-    "headset",
-    "เลย์เอาต์",
-    "สนาม",
-    "ห้อง",
-    "ชุดหูฟัง",
-    "ดาบพีซี"
-   ],
-   "priority": 3
+   "priority": 3,
+   "always": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F15: its words (headset, layout, arena, room) are in nearly every MR interview; it is now sent when the genre is battle, without words"
   },
   {
    "id": "gn-start-desktop-melee-movement-at-5",
@@ -1493,17 +1495,14 @@
     "build"
    ],
    "words": [
-    "fellowship",
-    "together",
     "teamwork",
     "cooperat",
-    "shared",
-    "ร่วมกัน",
-    "ด้วยกัน",
-    "ทีม",
     "ความสามัคคี"
    ],
-   "priority": 2
+   "priority": 2,
+   "feeling": "fellowship",
+   "skip_if_method": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F20: \"together\" and \"shared\" are ordinary words; it now fires on the fellowship feeling the creator picked, or on teamwork words, and not in a custom game where the creator kept the wish"
   },
   {
    "id": "st-env-vr-only-decor",
@@ -2167,8 +2166,151 @@
    "always": true,
    "priority": 2,
    "topic": "options-differ",
-   "edited": "by hand, 7 Dec 2026 (Claude review round 2): always on at the options step"
+   "edited": "by hand, 7 Dec 2026 (Claude review round 2): always on at the options step",
+   "keep": true
+  },
+  {
+   "id": "rv-stopped-from-outside",
+   "title": "A battle or tactics game that is stopped from outside: plan the ending yourself",
+   "kind": "pitfall",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "cutoff": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F21): the cutoff lesson existed only for the runner"
+  },
+  {
+   "id": "rv-furthest-at-cutoff",
+   "title": "\"Whoever gets furthest when time runs out\" needs a course nobody finishes, and a tie rule",
+   "kind": "pitfall",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "priority": 2,
+   "cutoff": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F14)"
+  },
+  {
+   "id": "rv-seniors-rest-prompt",
+   "title": "Older players: build rest into the route as a story stop",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "seniors": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is"
+  },
+  {
+   "id": "sp-players-seniors",
+   "title": "Seniors: steady floor, slow pace, large clear text",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "seniors": true,
+   "topic": "seniors-general",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is"
+  },
+  {
+   "id": "rv-unsteady-fewer-turns",
+   "title": "For an unsteady walker, fewer turns matter more than more stops",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "seniors": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is"
+  },
+  {
+   "id": "sp-quest-minimum-age-10",
+   "title": "A Quest headset is for players aged 10 and over",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "priority": 3,
+   "age_under": 10,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F23): an age limit of the headset is a fact about the platform; sourced from Meta pages read that day"
+  },
+  {
+   "id": "sp-helper-is-a-spotter-outside-the-route",
+   "title": "A helper beside the player is a spotter: give them a place that is not on the route",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "words": [
+    "stand next to",
+    "stands next to",
+    "beside her",
+    "beside him",
+    "next to her",
+    "next to him",
+    "helper",
+    "carer",
+    "caregiver",
+    "nurse",
+    "spotter",
+    "hold her hand",
+    "hold his hand",
+    "ผู้ช่วย",
+    "ผู้ดูแล",
+    "พยาบาล",
+    "ยืนข้าง"
+   ],
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F17)"
   }
  ],
- "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807)."
+ "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807). 7 Dec 2026, Claude review round 3: the designer named three more pairs as saying one thing. battle-chapter1 is grouped (no loss on the 36 steps). The label-verbs pair and the checkpoint-count pair were tried and left alone: grouping them cost essential recall in the same run (0.616 to 0.592 and to 0.582), because the grader counts both cards of each pair as essential."
 }
