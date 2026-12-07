@@ -69,11 +69,12 @@ Plan fixed before any design was made (`results/rag3/PROTOCOL.md`); full result 
 
 ## 7. Review loop with ChatGPT (2 to 7 Dec)
 
-ChatGPT reads this branch, redesigns one test game with it and reviews the knowledge base; Claude checks every point before changing anything (`results/rag3/REVIEW-LOG.md`). Three rounds so far. What they changed:
+ChatGPT reads this branch, redesigns one test game with it and reviews the knowledge base; Claude checks every point before changing anything (`results/rag3/REVIEW-LOG.md`). Four rounds so far. What they changed:
 
 - A lesson from our own design reviews (what happens when time runs out before the player finishes) was in the index but never retrieved; it is now a rule.
 - The rule first fired on race words, then on a word list for cutoffs, and is now decided by **timing facts** (`src/timing.mjs`): match length, turn length and cutoff are three things; the creator's structured answer goes first, then the approved plan, then word patterns as a fallback.
 - The fallback was measured on briefs it had never seen (`eval/timing/README.md`): 43% right before round 3, 77% after; a model that must quote the creator's words got 90 of 90. So the structured answer, filled by the interview model with a quote that code checks, is the first source.
+- Round 4 asked whether the timed thing really ends the run (a bonus deadline, lights that dim for atmosphere). On 30 unseen pairs the patterns got 24 of 60 even after the fix, a model with a checked quote 57 of 60. When sources disagree the creator's words win and the disagreement is reported: a plan can no longer add a cutoff the creator ruled out.
 - A card's label in the prompt (RULE, sourced, from our design reviews, advice) comes from what it rests on, not from how it was found.
 - Rules that say nearly the same thing share a topic and take one slot; a rule that rests on a fact of the brief is not crowded out.
 - The design check no longer confuses match length with turn length.

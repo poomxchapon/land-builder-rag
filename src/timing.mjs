@@ -27,8 +27,12 @@ const NEG = [
   /\b(?:nobody|no one|none|nothing|never)\b[^.;!?]{0,40}\b(?:tim(?:es|ed|ing)\b|cut off\b|cuts? \w+ off\b|cut short\b|kicked out\b|interrupts?\b|expires?\b|runs? out\b|ends? early\b|on a schedule\b|(?:eye on|watch(?:es|ing)?|looks? at) the (?:time|clock)\b)/gi,
   /\bno (?:fixed|set|maximum|max) (?:duration|length|time)\b|\b(?:don'?t|doesn'?t|do not|does not) have a (?:length|duration|time limit)\b|\b(?:can'?t|cannot) (?:fail|lose) by being (?:slow|late)\b|\bhas no effect on when (?:play|the game|it) ends\b/gi,
   /\b(?:cannot|can'?t|can not|never|doesn'?t|does not|won'?t|will not) (?:expire|time out|run out|(?:stops?|ends?) (?:on its own|by itself|early))\b|\bonly (?:finishing|quitting|winning|losing)\b[^.;!?]{0,30}\bends? (?:it|the run|the game|play)\b/gi,
-  // play that runs until something in the game happens, not until a clock: "keeps going until every runner has finished"
-  re(`\\b(?:continues?|keeps? going|keep going|runs?|goes on|go on|lasts?|plays? on|carr(?:y|ies) on|fights? on) (?:\\w+ )?until (?!(?:the )?(?:time|timer|clock|count ?down|${SIGNAL}|\\d))[^.;!?]{3,60}`, 'gi'),
+  // play that runs until the players themselves are done: "keeps going until every runner has finished". "Until the tide sweeps
+  // the riders off the trail" is the opposite: the event after "until" is the cutoff, so it is left for step 3 (review round 4)
+  /\b(?:continues?|keeps? going|keep going|runs?|goes on|go on|lasts?|plays? on|carr(?:y|ies) on|fights? on|search(?:es)?|plays?) (?:\w+ )?until (?:you|they|we|he|she|everyone|everybody|every \w+|all(?: \w+)?|each \w+|one \w+|the last \w+|someone|somebody|both|the team|players?)\b[^.;!?]{0,50}?\b(?:reach(?:es|ed)?|finish(?:es|ed)?|finds?|found|done|completed?|completes|los(?:e|es|t)|wins?|won|gone|sorted|solved|ready|escaped?|escapes|arrives?|arrived)\b/gi,
+  // a cutoff that was taken back, or a penalty that is ruled out
+  /\b(?:deadlines?|time[- ]?limits?|timers?|count ?downs?|cut-?offs?|buzzers?)\b[^.;!?]{0,50}\b(?:removed|dropped|scrapped|abandoned|taken out|took (?:it|that|them) out|got rid of|no longer|cut it)\b[^.;!?]{0,12}|\b(?:removed|dropped|scrapped|abandoned|got rid of|took out) the (?:deadline|time[- ]?limit|timer|count ?down|cut-?off|buzzer)\b/gi,
+  /\b(?:never|nobody is|no one is|not|isn'?t|aren'?t) (?:ever )?(?:disqualified|eliminated|kicked out|cut off|sent back)\b/gi,
   /ไม่(?:มีการ)?จับเวลา|ไม่มี(?:การ)?(?:จำกัดเวลา|กำหนดเวลา|เวลาจำกัด|นับถอยหลัง|หมดเวลา|เส้นตาย)|ไม่จำกัดเวลา|ไม่ต้องรีบ|ไม่รีบ|ไม่มีเวลากดดัน|เล่นได้เรื่อย ?ๆ|นานแค่ไหนก็ได้|นานเท่าไ(?:ร|หร่)ก็ได้|จับเวลา(?:ไว้)?(?:เฉย ?ๆ|อย่างเดียว|เพื่อ(?:ดู|บันทึก|เทียบ)สถิติ)|แค่(?:จับ|บันทึก)เวลา|นาฬิกาจับเวลา/g,
   /ไม่มี(?:เสียง)?(?:ออด|กริ่ง|ระฆัง|นกหวีด|สัญญาณ)[^ ]{0,20}|จนกว่า(?!เวลา|เพลง|เสียง|นาฬิกา)[^ .]{2,40}/g,
 ];
@@ -56,14 +60,18 @@ const END = [
   re(`\\b(?:ends?|closes?|locks?|shuts?|expires?|go(?:es)? out|burns? (?:out|down)|go(?:es)? dark|stops?|returns?|comes? (?:in|back)|collapses?|floods?|sinks?|leaves?|departs?)\\b (?:[\\w']+ ){0,3}(?:after|in|at|every) ${NUM}[- ]?${U}\\b|\\b(?:after|once) ${NUM}[- ]?${U}\\b[^.;!?]{0,60}\\b(?:ends?|is over|are out|is out|sent back|locks?|closes?|not counted|stops?|fails?|loses?|eliminated|kicked|caught|too late)\\b`),
   // being stopped while still playing: "whether or not you have finished", "no matter who is mid-throw", "anyone still running"
   /\b(?:finished|done|found|ready|solved|complete) or not\b|\bwhether [^.;!?]{0,40} or not\b|\b(?:whether or not|even if|even though|no matter (?:who|what|where|how))\b[^.;!?]{0,50}\b(?:finish(?:ed)?|done|mid-?\w+|still|scored|completed?|ready)\b|\b(?:anyone|everyone|whoever|players?|those|all|who) (?:who (?:is|are) |is |are )?still (?:running|inside|playing|walking|moving|standing|on the course|on the floor|in the maze|out there)\b/i,
-  /หมดเวลา|เวลาหมด|ภายในเวลา|ภายใน ?\d+ ?(?:วิ(?:นาที)?|นาที)|จำกัดเวลา|นับถอยหลัง|ก่อนเวลา|ให้เวลา(?:คนละ|ทีมละ|ตาละ|รอบละ)? ?\d+ ?(?:วิ(?:นาที)?|นาที)|(?:ตา|คน|รอบ|ทีม)ละ ?\d+ ?(?:วิ(?:นาที)?|นาที)|\d+ ?(?:วิ(?:นาที)?|นาที)ต่อ(?:ตา|รอบ|คน|ทีม)|มีเวลา(?:แค่|เพียง)? ?\d+ ?(?:วิ(?:นาที)?|นาที)|เส้นตาย|เป็นศูนย์/,
+  /หมดเวลา|เวลาหมด|ภายในเวลา|ภายใน ?\d+ ?(?:วิ(?:นาที)?|นาที)|จำกัดเวลา|นับถอยหลัง|ก่อนเวลา|ให้เวลา(?:คนละ|ทีมละ|ตาละ|รอบละ)? ?\d+ ?(?:วิ(?:นาที)?|นาที)|(?:ตา|คน|รอบ|ทีม)ละ ?\d+ ?(?:วิ(?:นาที)?|นาที)|\d+ ?(?:วิ(?:นาที)?|นาที)ต่อ(?:ตา|คน|ทีม)|มีเวลา(?:แค่|เพียง)? ?\d+ ?(?:วิ(?:นาที)?|นาที)|เส้นตาย|เป็นศูนย์/,
   /ก่อน(?:เสียง)?(?:ออด|กริ่ง|ระฆัง|นกหวีด|เพลง)(?:ดัง|จบ|หยุด)?|(?:พอ|เมื่อ|ตอน)(?:เสียง)?(?:เพลง|ออด|กริ่ง|ระฆัง|นกหวีด)(?:หยุด|จบ|ดัง)|ยังไม่(?:เสร็จ|ถึง)(?:ก็)?(?:ต้อง|ถูก|จะ)/,
 ];
+// play is said to go on after the timed event: the event governs a reward or the scenery, not the run (review round 4)
+const RELEASE = /\b(?:can|may|could|are allowed to|is allowed to|are free to|is free to) (?:still|always|continue|keep|carry on|go on|then)\b|\bstill (?:finish|complete|make every|deliver|count|counts)\b|\b(?:finish|finishes|continue|continues|complete|completes) (?:afterward|afterwards|later|anyway|regardless|after that)\b|\bafter that (?:you|they|players?|guests?|everyone) (?:can|may|still)\b|\b(?:for atmosphere|for show|purely visual|only visual|just visual|only decoration|just decoration|purely cosmetic|only cosmetic)\b/i;
+// play is said to stop, in words that cannot mean finishing
+const STOP = /\bdisqualified\b|\beliminated\b|\b(?:controls?|movement) (?:are |is |get |gets )?(?:disabled|locks?|locked|frozen|freezes?)\b|\bends? (?:their|your|the|his|her|a|that) (?:run|turn|game|attempt|dive|visit|lap|hunt)s? (?:even|whether|no matter|wherever|there|immediately|early)\b|\b(?:ends|is over|are over) (?:there|immediately)\b|\bsweeps? (?:\w+ ){1,3}off\b/i;
 // the length of one go, when the creator gave it
 const TURN = [
   re(`\\b(${NUM})[- ]?(${U})[- ]${GO}\\b`), re(`\\b${GO} (?:of|last(?:ing|s)?|is|are|takes?|runs? for|each last(?:s|ing)?) (?:only |just |exactly |about )?(${NUM}) ?(${U})\\b`),
   re(`\\b(${NUM})[- ]?(${U}) (?:per|each|a|every) (?:${GO}|${WHO})\\b`), re(`\\b(?:each|every) ${WHO} (?:gets?|has|have|is given|are given) (?:only |just |exactly |about )?(${NUM})[- ]?(${U})\\b`),
-  /(?:ตา|คน|รอบ|ทีม)ละ ?(\d+) ?(วิ(?:นาที)?|นาที)/, /(\d+) ?(วิ(?:นาที)?|นาที)ต่อ(?:ตา|รอบ|คน|ทีม)/,
+  /(?:ตา|คน|รอบ|ทีม)ละ ?(\d+) ?(วิ(?:นาที)?|นาที)/, /(\d+) ?(วิ(?:นาที)?|นาที)ต่อ(?:ตา|คน|ทีม)/,
 ];
 const secs = (n, u) => { const v = WORDS[String(n).toLowerCase().replace(/\s+/g, ' ')] ?? parseFloat(n); return Math.round(v * (/^(?:m|นาที)/i.test(u) ? 60 : 1)); };
 const EXACT = /\bexact(?:ly)?\b|\bprecisely\b|\bsharp\b|\bon the dot\b|\bno more,? no less\b|พอดี|เป๊ะ/i;
@@ -77,6 +85,11 @@ export function timingOf(text = '') {
   for (const r of NEG) t = t.replace(r, m => { neg.push(m.trim()); return ' ~ '; });
   for (const r of START) t = t.replace(r, ' ~ ');
   for (const r of END) { const m = t.match(r); if (m) end.push(m[0].trim()); }
+  const stop = t.match(STOP), release = t.match(RELEASE); if (stop) end.push(stop[0].trim());
+  // A timed event after which play goes on is not a cutoff (a bonus deadline, lights that dim for atmosphere). When the same brief
+  // also says play stops, the two disagree, so the answer is unknown and the question goes to the designer (review round 4)
+  if (end.length && release) return stop ? { cutoff: 'unknown', evidence: [release[0].trim(), stop[0].trim()], turnS: null, exact: EXACT.test(text), conflict: 'the brief says both that play goes on and that it stops' }
+    : { cutoff: 'no', evidence: [release[0].trim()], turnS: null, exact: EXACT.test(text) };
   let turnS = null; for (const r of TURN) { const m = t.match(r); if (m) { turnS = secs(m[1], m[2]); break; } }
   // a cutoff stated anywhere wins over a stopwatch stated elsewhere ("a stopwatch shows your lap, and each turn ends at 60 seconds")
   return { cutoff: end.length ? 'yes' : neg.length ? 'no' : 'unknown', evidence: end.length ? end : neg, turnS, exact: EXACT.test(text) };
@@ -88,10 +101,19 @@ export function timingFacts(q = {}) {
   const b = q.brief || {}, w = timingOf(creatorText(q)), p = q.prototype?.plan, turn = p && (p.turn_limit_s ?? p.turn_seconds);
   const out = { ...w, matchS: +b.session_minutes > 0 ? Math.round(+b.session_minutes * 60) : null, from: 'words' };
   // the creator's own answer, taken down by the interview with their words as evidence, overrules the word patterns
-  if (b.turn_seconds > 0) out.turnS = +b.turn_seconds;
-  if (b.cutoff === 'yes' || b.cutoff === 'no') Object.assign(out, { cutoff: b.cutoff, evidence: [b.cutoff_quote || `brief: cutoff ${b.cutoff}`], from: 'brief' });
-  else if (b.turn_seconds > 0 && out.cutoff === 'unknown') Object.assign(out, { cutoff: 'yes', evidence: [`brief: turns of ${b.turn_seconds} s`], from: 'brief' });
+  // Review round 4: a quote being the creator's does not make it support the answer. When the quote itself reads as the opposite
+  // ("There is no time limit" given for cutoff yes), the structured answer is dropped, the creator's words stand, and the conflict is reported.
+  const quoted = b.cutoff_quote ? timingOf(b.cutoff_quote).cutoff : 'unknown', set = b.cutoff === 'yes' || b.cutoff === 'no';
+  // The patterns that read the quote are weak on scope (set D: 24 of 60), so they only win when the whole of the creator's words
+  // reads the same way as the quote; otherwise two readers disagree and the answer is unknown: the designer asks.
+  if (set && quoted === (b.cutoff === 'yes' ? 'no' : 'yes')) { out.conflict = `brief.cutoff is "${b.cutoff}" but its quote says the opposite: "${b.cutoff_quote}"`; if (out.cutoff !== quoted) Object.assign(out, { cutoff: 'unknown', evidence: [b.cutoff_quote] }); }
+  else if (set) Object.assign(out, { cutoff: b.cutoff, evidence: [b.cutoff_quote || `brief: cutoff ${b.cutoff}`], from: 'brief' });
+  // a turn length only counts when the creator did not rule a cutoff out
+  if (b.turn_seconds > 0 && out.cutoff === 'no') out.conflict = out.conflict || `brief.turn_seconds is ${b.turn_seconds} but the creator said there is no cutoff ("${out.evidence[0]}")`;
+  else if (b.turn_seconds > 0) { out.turnS = +b.turn_seconds; if (out.cutoff === 'unknown') Object.assign(out, { cutoff: 'yes', evidence: [`brief: turns of ${b.turn_seconds} s`], from: 'brief' }); }
   if (q.phase === 'build' && p && ('time_limit_s' in p || turn != null)) {
+    // the creator ruled a cutoff out and the plan adds one: the creator's words stand until they approve the change (review round 4)
+    if (out.cutoff === 'no' && (p.time_limit_s != null || turn > 0)) return { ...out, conflict: `the plan has a ${p.time_limit_s != null ? 'time limit of ' + p.time_limit_s : 'turn cutoff of ' + turn} s, but the creator said there is no cutoff ("${out.evidence[0]}")` };
     if (p.time_limit_s != null) return { ...out, cutoff: 'yes', evidence: [`plan: time limit ${p.time_limit_s} s`], from: 'plan' };
     if (turn > 0) return { ...out, cutoff: 'yes', turnS: +turn, evidence: [`plan: turns end at ${turn} s`], from: 'plan' };
     return out.cutoff === 'yes' ? out : { ...out, cutoff: 'no', evidence: ['plan: no time limit and no turn cutoff'], from: 'plan' };

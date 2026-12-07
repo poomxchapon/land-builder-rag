@@ -1,6 +1,6 @@
-// Offline regression test for the timeout card and the timing facts (review rounds 1 to 3). No keys, no network.  node eval/timing-test.mjs
+// Offline regression test for the timeout card and the timing facts (review rounds 1 to 4). No keys, no network.  node eval/timing-test.mjs
 import fs from 'node:fs'; import assert from 'node:assert/strict';
-import { routeFacts3, cutoffState, knowledgeBlock3 } from '../src/rag3.mjs'; import { timingOf, timingFacts } from '../src/timing.mjs'; import { briefErrors, briefFacts } from '../src/space.mjs';
+import { routeFacts3, cutoffState, knowledgeBlock3 } from '../src/rag3.mjs'; import { timingOf, timingFacts } from '../src/timing.mjs'; import { briefErrors, briefFacts } from '../src/space.mjs'; import { CASES } from './timing/round4-cases.mjs';
 const J = f => JSON.parse(fs.readFileSync(new URL(f, import.meta.url))), facts = J('../data/facts.json').facts, by = new Map(facts.map(f => [f.id, f])), ID = 'rv-race-not-finished';
 // neutral option titles, so only the brief can cause the match
 const race = (concept, o = {}) => ({ phase: 'prototype', brief: { platform: 'pc', concept, players: 'two friends', session_minutes: 5, ...o }, option: { genre: 'runner', title: 'Option A', pitch: 'a game' } });
@@ -42,6 +42,17 @@ const five = (concept, o = {}) => ({ platform: 'pc', concept, session_minutes: 5
 t('a five-minute match with 60-second turns takes a 60 s limit', () => { const b = five('a five-minute match, take turns, each turn lasts 60 seconds'); assert.equal(lim(b, 60), 0); assert.equal(lim(b, 400), 1); assert.equal(lim(b, 300), 0); assert.equal(briefFacts(b).turnS, 60); });
 t('"exactly five minutes" allows no slack: 330 s fails', () => { assert.equal(lim(five('one race of exactly five minutes'), 330), 1); assert.equal(lim(five('a match of exactly five minutes, take turns, each turn lasts 60 seconds'), 330), 1); assert.equal(lim(five('one race of about five minutes'), 330), 0); });
 t('turns without a stated length allow a shorter limit, never a longer one', () => { const b = five('two friends take turns racing a raccoon'); assert.equal(lim(b, 60), 0); assert.equal(lim(b, 400), 1); assert.equal(lim(five('one solo race'), 60), 1); });
+// round 4: does the timed thing end the run? Each brief ChatGPT reported, with a paired variant (eval/timing/round4-cases.mjs)
+for (const [name, text, want] of CASES) t('r4 ' + name, () => assert.equal(timingOf(text).cutoff, want, text));
+t('r4 a brief that says both that play goes on and that it stops is unknown, with the conflict', () => { const T = timingOf('Lights go out after four minutes for atmosphere, and at that moment the driver is disqualified.'); assert.equal(T.cutoff, 'unknown'); assert.ok(T.conflict); });
+const lap = { platform: 'pc', concept: 'Our stage clock is just for lap stats. There is no time limit; everyone finishes their lap.', session_minutes: 5 };
+t('r4 F3 a quote that says the opposite does not support the answer; the creator\'s words stand and the card is not sent', () => { const T = timingFacts({ phase: 'prototype', brief: { ...lap, cutoff: 'yes', cutoff_quote: 'There is no time limit', turn_seconds: 60 } });
+  assert.equal(T.cutoff, 'no'); assert.equal(T.turnS, null); assert.match(T.conflict, /opposite/);
+  assert.ok(!routeFacts3(facts, by, race(lap.concept, { cutoff: 'yes', cutoff_quote: 'There is no time limit', turn_seconds: 60 })).applies.some(x => x.card.id === ID)); });
+t('r4 F3 a plan cannot add a cutoff the creator ruled out', () => { const T = timingFacts({ phase: 'build', brief: { ...lap, cutoff: 'no', cutoff_quote: 'There is no time limit' }, prototype: { plan: { time_limit_s: null, turn_limit_s: 60 } } });
+  assert.equal(T.cutoff, 'no'); assert.match(T.conflict, /plan has a turn cutoff/); assert.equal(briefErrors(lap, { time_limit_s: null, turn_limit_s: 60 }).length, 1); assert.equal(briefErrors(lap, { time_limit_s: 300 }).length, 1); assert.equal(briefErrors(lap, { time_limit_s: null }).length, 0); });
+t('r4 F4 the turn cutoff is checked against the stated turn and the match', () => { const m = five('a match of exactly five minutes, take turns, each turn lasts 60 seconds'), tl = (b, s) => briefErrors(b, { time_limit_s: null, turn_limit_s: s }).length;
+  assert.equal(tl(m, 60), 0); assert.equal(tl(m, 90), 1); assert.equal(tl(m, 330), 1); const u = five('two friends take turns racing a raccoon'); assert.equal(tl(u, 45), 0); assert.equal(tl(u, 300), 1); });
 // the unseen benchmark must not get worse (eval/timing-bench.mjs)
 t('set C (unseen when scored): at least 69 of 90 right, at most 6 wrong and certain', () => { let ok = 0, hard = 0; for (const x of J('./timing/set-c.json')) { const g = timingOf(x.text).cutoff; if (g === x.label) ok++; else if (g !== 'unknown') hard++; } assert.ok(ok >= 69, 'correct ' + ok); assert.ok(hard <= 6, 'wrong and certain ' + hard); });
 console.log(n, 'passed');

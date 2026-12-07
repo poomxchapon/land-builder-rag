@@ -17,7 +17,7 @@ Overall score, 1 to 10, mean of the two reviewers:
 | v3 minus no cards | +0.75 [-0.037, 1.537], p = 0.0607, 12 better / 6 worse / 2 equal | 0.1214 |
 | v3 minus old cards | +0.42 [-0.394, 1.244], p = 0.2908, 11 better / 7 worse / 2 equal | 0.2908 |
 
-**Neither difference is significant at 0.05.** v3 has the highest mean, and the interval for v3 against no cards runs from about zero to +1.5 points, so this test cannot tell a real gain from chance. With the spread seen here (effect size 0.45), about 42 briefs would be needed for 80% power.
+**Overall gains were inconclusive: neither difference is significant at 0.05.** v3 has the highest mean, and the interval for v3 against no cards runs from about zero to +1.5 points, so this test cannot tell a real gain from chance. With the spread seen here (effect size 0.45), about 42 briefs would be needed for 80% power.
 
 ## Exploratory (not corrected, read as hints)
 
@@ -28,6 +28,7 @@ Overall score, 1 to 10, mean of the two reviewers:
 | brief | 7 | 7.4 | 7.47 | +0.47 (p = 0.1353) | +0.07 (p = 0.8453) |
 | coherence | 6.2 | 6.83 | 6.85 | +0.65 (p = 0.1691) | +0.03 (p = 0.9586) |
 
+- **Both reviewers scored v3 higher on challenge and variety, an exploratory result.** By reviewer, v3 minus no cards and v3 minus old cards: Claude +1.80 and +1.85 (better in 17 and 17 of 20 briefs), ChatGPT +1.25 and +1.45 (16 and 17). ChatGPT recomputed these from the 40 review files in review round 4.
 - **Challenge and variety is where v3 differs**: +1.5 against no cards and +1.65 against the old cards, better in 16 and 17 of 20 briefs. v3's prompt tells the designer that a card never removes variety or difficulty, and ranks beginner cards lower for skilled players, so this is the change it was built for. It is one of four exploratory scores, not the planned measure.
 - Fit to the players, following the brief and coherence do not differ between the old cards and v3.
 - **The reviewers disagree on size.** Claude alone: v3 minus none +1.10 [0.242, 1.958], p = 0.0147, 14 better / 6 worse / 0 equal. ChatGPT alone: +0.40 [-0.464, 1.264], p = 0.3449, 11 better / 8 worse / 1 equal. Claude would build the v3 design in 11 of 20 briefs (old 5, none 4); ChatGPT in 6 (old 8, none 6). They picked the same design in 14 of 20 briefs; their overall scores correlate at r = 0.71. The designer is also Claude, so Claude's larger preference may be a taste it shares with the designer.
@@ -73,6 +74,9 @@ A design was the single best of its brief 7 times for v3, 6 for the old cards, 4
 
 ## Limits
 
+- The v3 tested here is commit `8c34170`, before review rounds 1 to 4; later fixes are not in this result.
+- No timed PC runner was among the briefs (the PC briefs were battles and tactics), so the test says nothing about the timeout card the review loop worked on.
+- "Challenge and variety" was scored the same way for every brief, so a calm game may have been marked down for being calm. The next plan (`../PROTOCOL-NEXT.md`) scores it against what the brief asked for.
 - 20 briefs, one design per brief and arm. Not significant; see above.
 - The designer and one reviewer are Claude. The briefs were written by the assistant that built v3.
 - v3 changes several things at once (corrected cards, new cards, rules, engine limits, prompt text), so a difference cannot be credited to one of them.

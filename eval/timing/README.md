@@ -7,6 +7,9 @@ The timeout card (`rv-race-not-finished`) is sent only when the answer is yes. `
 | `set-a.json` | 72 briefs (24 yes, 24 no, 24 unknown, 12 in Thai), written and labelled by Claude Sonnet 5.5 without seeing any code |
 | `set-b.json` | 90 briefs (30 each, 18 in Thai), by Claude Opus 5.5, asked to make a third of each label hard |
 | `set-c.json` | 90 briefs (30 each, 18 in Thai), by Claude Opus 5.5, asked to write what real creators type: 57 plain, 33 hard (`hard` field) |
+| `set-d.json` | 60 briefs in 30 pairs (6 pairs in Thai), by Claude Opus 5.5: the scope set, see below |
+| `timing-round3.mjs` | the reader as pushed after round 3, kept for the comparison on set D |
+| `round4-cases.mjs` | the briefs ChatGPT reported in round 4, each with a paired variant |
 | `score-*.json` | the scores below as saved at the time |
 | `llm-c-*.json` | what a model answers on set C when it must copy the creator's words as evidence |
 
@@ -28,10 +31,24 @@ On set C: 48 of 57 plain briefs and 21 of 33 hard ones; 12 of 18 Thai briefs.
 
 **A model reading the same set C** (texts only, labels hidden, quote checked by code): Claude Haiku 5.5 90 / 90, Claude Opus 5.5 90 / 90, every quote found in the brief.
 
+## Set D: scope (review round 4)
+
+ChatGPT showed that a timed phrase was read as a cutoff even when it only decides a bonus, changes the scenery or was withdrawn. The reader was fixed for its five briefs, then measured on `set-d.json`: 30 pairs written by Claude Opus 5.5 without seeing any code. In each pair the same kind of timed event ends the run in one brief and does not in the other, so a reader that only spots timing words gets half. Run: `node eval/timing-scope.mjs`
+
+| Reader | Briefs right | Pairs with both right | Wrong and certain | Answered unknown |
+|---|---|---|---|---|
+| Patterns after round 3 | 28 / 60 | 3 / 30 | 9 | 23 |
+| Patterns after round 4 | 24 / 60 | 2 / 30 | 7 | 29 |
+| Claude Haiku 5.5, quote checked | 57 / 60 | | 1 | 2 |
+| Claude Opus 5.5, quote checked | 53 / 60 | | 0 | 7 |
+
+**The round 4 pattern fix did not generalise.** It passes the five reported briefs and their pairs and is no better than before on new ones (it is a little more careful: fewer wrong and certain, more unknown). Scope is a question of meaning, and the patterns cannot answer it. A model can.
+
 ## What this means
 
 - Word patterns went from 43% to 77% on briefs they had never seen, and the tuned score (99%) says nothing: only steps 1, 3 and 5 are fair numbers.
 - Patterns cannot read a clock told through the story ("the oxygen meter drains", "the ice cream van leaves"). They mostly answer "unknown" there, which is the safe side.
+- After set D the patterns are trusted even less: when a structured answer and the patterns disagree about its quote, the patterns win only if the whole of the creator's words reads the same way; otherwise the answer is unknown and the designer asks.
 - So the patterns are the fallback. The first source is now a structured answer in the brief (`cutoff`, `cutoff_quote`, `turn_seconds`), filled by the interview model from the creator's words; code checks that the quote is in what the creator typed. In the build step the approved plan (`time_limit_s`, `turn_limit_s`) goes first.
 
 ## Limits
