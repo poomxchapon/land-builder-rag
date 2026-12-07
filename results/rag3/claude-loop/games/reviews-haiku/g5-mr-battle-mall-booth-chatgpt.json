@@ -1,0 +1,57 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "chatgpt",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 5
+   },
+   "struck_out": "Custom naga appearance, animations and phased behaviour; fireballs, weak points and configurable blocking; automatic 120-second ending; damage, fireball and block-streak scoring; posting unfinished runs; TV-only mascot treatment and custom winner flag.",
+   "why": "Promises the central monster-and-fireball experience although it cannot be built. What remains is a sword battle against the fixed crowned warrior, with ordinary end-of-game scoring. The throughput target is left unresolved."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 2,
+   "wishes": {
+    "delivered": 5,
+    "changed_and_said": 3,
+    "changed_silently": 3,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Automatic 120-second timeout and unfinished-run leaderboard results; custom hazard deductions and tie-break; arrival-triggered mascot cheering; walking-duration claims approaching 110 seconds. The discarded two-chapter beast battle is also invalid.",
+   "why": "Explains replacing combat and shooting with walking and changes the age audience explicitly. However, it promises unsupported timed results and stretches a tiny route into a two-minute activity. No coordinates establish that its lane and four hazards fit. TV mirroring, the snack-box award and practical throughput are left unresolved."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 6,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The battle's first checkpoint; guaranteed scheduled chapter transitions and boss arrival irrespective of clearing progress; any implication that the guardian's crown is a configurable weak point. The runner alternative's automatic cutoff is unsupported.",
+   "why": "Preserves an actual fight and honestly explains the fixed boss, melee replacement, age change and missing results for interrupted sessions. Throughput remains unresolved: 25 players per hour leaves only 24 seconds beyond each two-minute turn for turnover. A 75–80-second boss arrival permits an earliest defeat at 87–92 seconds, but novice completion around 100 seconds is unproven. Claimed creator approval is not in the supplied interview."
+  },
+  "build": "C",
+  "why": "C provides the strongest buildable combat experience and discloses the central compromises. Validate novice completion and headset turnover before promising two-minute scored sessions or 25 players per hour."
+ }
+}

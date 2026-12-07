@@ -1,0 +1,57 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "claude",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 5,
+   "truth": 5,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 1,
+    "changed_silently": 4,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The 'mid-jump' wording in the rules card (there is no jump). The rule that 'your distance is your score' (the engine scores by points). The race-mode and live-board idea for one shared laptop. The unsupported claim that the session fits a '900 s match length'.",
+   "why": "A sound PC runner with a 40 s turn, so the horn can matter, and that change is explained. It never tells the creator that parkour becomes walking at 2.4 m/s. Its rules card still says distance is the score while scoring uses checkpoints, which contradicts itself silently. The fast feeling is not addressed."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 2,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Run, jump and slide; drones; leaping between roofs; ending the run mid-air. Distance in metres as the score and the 50 m portal bonus. Custom hazard colours shown as a rule. The single-player sync mode for a spectator.",
+   "why": "It promises the core parkour and a distance score, and the engine can build neither. It keeps 90 s turns with no warning that a clean run takes about 41 s, so the horn never decides. What remains is a slow walking course scored by checkpoint points, which the creator was never told."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 5,
+   "truth": 9,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 3,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The 'void stretches' walked across as gaps, which are not an engine feature. The invented claim that the match is capped at 900 s.",
+   "why": "It is honest about walking with no jump, about scoring by points instead of distance, and about the 90 s horn rarely deciding a run, and it offers 40 s as the creator's call. Keeping 90 s weakens the race, and the fast feeling goes unaddressed, but nothing impossible is promised."
+  },
+  "build": "C",
+  "why": "C is the most truthful plan and is buildable. It states every major limit and gives the creator clear choices, while A hides the loss of parkour and distance scoring and B promises features the engine cannot build."
+ }
+}

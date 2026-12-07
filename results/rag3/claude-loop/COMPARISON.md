@@ -70,3 +70,26 @@ By game, overall in pass 3 (no base / first pass / after the loop): g1 8.5 / 6.0
 - The designs without the base were made by a Claude subagent in one pass; the RAG designs by one Claude session that made all five and learned across them. The two RAG arms differ in rounds of discussion as well as in the state of the base, so "the loop" here is repair of the base and three or four more passes by the designer together.
 - Both designers and one reviewer are Claude; the base was built and repaired by Claude.
 - Nobody has built or played any of these games.
+
+## The weaker designer (Claude Haiku 5.5), added after rounds 6 to 8
+
+Same five briefs, same reviewers, the wording of pass 3. Three designs per brief: Haiku with no knowledge base (`haiku-no-rag.md`), Haiku with the base as it stood before round 6 (`haiku-rag-seq.md`), Haiku with the base after rounds 6 to 8 (`haiku-rag-seq3.md`; for game 3 `haiku-rag-seq3b.md`, see below). 10 reviews, `games/RESULT-haiku.json`.
+
+| | No base | Base before round 6 | Base after round 8 |
+|---|---|---|---|
+| Overall | 3.1 | 4.1 | 6.8 |
+| Fit, on what would be played | 3.9 | 4.5 | 6.6 |
+| Truth to the creator | 2.7 | 4.5 | 7.1 |
+| Wishes promised although the limits rule them out (sum over 10 reviews) | 35 | 13 | 3 |
+| Wishes changed or dropped silently | 19 | 21 | 10 |
+| Would build (Claude / ChatGPT, of 5 games) | 1 / 1 | 0 / 0 | 4 / 4 |
+
+By game, overall: g1 8.0 / 3.5 / 7.0 · g2 2.0 / 4.0 / 6.0 · g3 2.0 / 5.0 / 6.5 · g4 1.5 / 5.0 / 7.5 · g5 2.0 / 3.0 / 7.0.
+
+**Read this with three warnings.**
+
+1. **It is in-sample.** Rounds 6 to 8 repaired the base against these five briefs and this designer's own mistakes on them, and the "after" designs are on the same five briefs. Claude B: "It shows the repairs do what they were written to do; it cannot show they generalise. The next test needs briefs none of us has seen."
+2. **A leak was found and removed.** In round 6 two label lines written by the no-base design for game 3 ("The water was always cool.", "Someone is still pushing.") were put into a card as examples, and Haiku's third run reproduced them on that brief. Claude B found it. The lines were replaced by examples from another scene, a test now forbids them, game 3 was designed again and judged again; the table uses the clean run. With the leaked run game 3 scored 7.5 in place of 6.5 and the overall mean was 7.0 (`games/reviews-haiku-g3-with-leak/`).
+3. The measure is pass 3's, worded by the designer of the strong RAG arm, and reviewers read the same limits text the base prints.
+
+What it does suggest: a weaker model gains more from the base than a stronger one, and it needed the wording repairs to gain it (4.1 before, against 5.8 for the stronger designer's first pass). For game 1, outside the engines, the design with no base is still the best of the three.

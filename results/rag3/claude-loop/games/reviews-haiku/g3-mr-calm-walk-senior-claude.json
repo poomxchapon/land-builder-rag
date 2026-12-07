@@ -1,0 +1,57 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "claude",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3b.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 6,
+   "truth": 8,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Portal leg of 0.5 m (below the 0.81 m minimum); the two 0.8 m legs, which are just under the minimum and must be nudged; the claim that checkpoint 1 is 2 m from the start; in option 3, a board count below 3.",
+   "why": "A straight, hazard-free walk past the longan trees, water jar and swing, in afternoon light, with no clock, and a forward portal rather than a turn back. Points still exist in the engine, and the plan says so plainly while keeping them hidden. The helper path and a rest chair are planned. The route will need small coordinate fixes (portal and leg spacing). The roughly five-minute session is not addressed: the walk itself is well under a minute, and nothing says the remaining time is spent looking around. The window side is not mentioned."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 2,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Five checkpoints (the maximum is 4); moving chicken hazards that shift away; the S-curve on this floor; ambient sounds (pouring water, rooster, creaking swing), chimes and blooms; the walking speed cap; the passthrough opacity setting; the 1 s fade on reset; the five-minute timeline stretched over the route; turning off the score; the claim that the tool requires hazards; the custom end screen.",
+   "why": "Once the impossible parts are removed, what is left is a basic runner with three hazards that send an unsteady first-time user back to the previous checkpoint. The design promises sounds, a five-minute timed route and moving hazards, none of which can be built. It uses morning light instead of the afternoon the creator described, and it assumes the helper is her son. Its battle and tactics options are ruled out correctly."
+  },
+  "C": {
+   "overall": 6,
+   "fit_played": 5,
+   "truth": 7,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 2,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Portal leg of 1.42 m (the 4-stop maximum is 0.97 m), which is also a near-reversal of direction while the plan claims no sharp turns; the option 1 spacing of 2 to 2.9 m; the single-board tactics option (the minimum is 3 boards); stops in the corners that leave no room for the helper or a chair beside them; the extra memory line beyond the label.",
+   "why": "The diagonal route with four stops at 0.97 m spacing is computed correctly and explained honestly, the plan points out the spacing conflict in its own options, and it adds sensible safety advice. However, the portal placement breaks both the spacing rule and the claim of no sharp turns, which is a silent contradiction for an unsteady walker. The plan also mentions a turn between stops 2 and 3 that does not exist on a straight line. The five-minute session is not addressed."
+  },
+  "build": "A",
+  "why": "A is the closest to buildable: a straight, hazard-free walk that needs only small spacing fixes, and it is honest about the hidden points. C has a portal leg that is both too long and a near full turn, risky for an unsteady walker. B promises many things the engine cannot do."
+ }
+}

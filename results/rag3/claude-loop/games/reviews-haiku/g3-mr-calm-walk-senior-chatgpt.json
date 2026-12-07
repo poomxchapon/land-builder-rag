@@ -1,0 +1,57 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "chatgpt",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3b.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 6,
+   "truth": 3,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Original 2–2.9 m spacing; zero-sharp-turn claim; guaranteed helper clearance at corner stops; unsupported suppression of scoring and custom intro/end behavior.",
+   "why": "The remaining hazard-free garden walk includes all five memories. However, the portal leg is about 1.42 m and turns roughly 138 degrees, making the complete route about 4.34 m, not 2.92 m. Corner stops cannot accommodate the promised adjacent helper. Wishes 5, 6 and 10 contain impossible promises; wish 13 is silently dropped. Acknowledging the original spacing error is appropriate but does not resolve these remaining problems."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 2,
+   "wishes": {
+    "delivered": 5,
+    "changed_and_said": 0,
+    "changed_silently": 4,
+    "promised_but_impossible": 5
+   },
+   "struck_out": "Five checkpoints; 0.5 m edge margin; arrival-triggered blooms and scenery; custom ambient sounds and drums; chicken exceptions to hazard resets; configurable reset fades, walking-speed cap and passthrough opacity; five-minute walking route; guaranteed disabled scoring and custom ending.",
+   "why": "What remains is a garden checkpoint walk with unnecessary setbacks. Hazards are optional, contrary to the justification. Wishes 2, 3, 4, 12 and 14 survive; 1, 5, 8 and 9 are silently compromised or unaddressed; 6, 7, 10, 11 and 13 rely on unsupported promises. The timeline stretches a tiny floor into minutes of walking without allocating voluntary looking or conversation."
+  },
+  "C": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "All three specified route legs, which fall below 0.81 m; the incompatible 2 m approach with zero turns; guaranteed invisible scoring and the unsupported exact point award; custom intro timing and guaranteed floor-only rendering; tactics configurations below three boards.",
+   "why": "The strongest surviving experience is a solo, hazard-free garden walk with all requested objects, built-in tones and room beside the central lane for a helper. However, 0.8, 0.8 and 0.5 m are invalid distances: checking only the maximum misses the minimum. Wishes 6 and 10 contain impossible or unsupported promises; wish 13 is silently omitted. Admitting internal points does not establish that their display can be suppressed."
+  },
+  "build": "C",
+  "why": "C provides the best foundation, but requires valid checkpoint-to-portal geometry and an honest resolution of visible scoring before building. Five minutes should be optional pauses and remembering, not a promised walking duration."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "claude",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 4,
+    "changed_silently": 2,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "First checkpoint 2-3 m ahead (a runner element in a battle); the boss adding grunts; Prik acting as a greeter and cheerleader at start and finish; a separate daily leaderboard. Note: the boss at about 1:20 with a target finish near 1:40 is optimistic, since real boss fights take several times the 12 s minimum, so many runs will be stopped unposted.",
+   "why": "A buildable three-chapter battle with no beast that fits the 3 x 4 m floor and gives a hero fight and a score. It openly states each change: sword instead of fireballs, a fixed crowned boss instead of a Thai monster look, Quest age 10 and up, and no posted score if staff stop the run. The two silent gaps are small (Prik's role, the TV feed). The weak point is the boss timeline: many players will hit the 2:00 stop before the boss falls, which hurts the score-to-beat goal, though the design says so honestly."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 5,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 8
+   },
+   "struck_out": "Fireballs and the trigger; the naga boss look and its behaviours (coils, lunges, glowing weak spot); blocking and the 0.4 s block window; custom scoring (fireball points, block streaks, a 500-point finish bonus); the engine 120 s hard timer; posting at the staff stop; Prik on the TV feed only; the snack-box flag; a dim night temple look in a bright mall.",
+   "why": "It promises the main asks (fireballs, a Thai naga, a damage-based score at the two-minute stop) though the limits rule each of these out, and it ignores the engine's real scoring and enemies. What is left is an unspecified sword battle with a crowned boss."
+  },
+  "C": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 3,
+   "wishes": {
+    "delivered": 6,
+    "changed_and_said": 3,
+    "changed_silently": 3,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Checkpoint 1 at 2.0 m (3 stops on this floor are at most 1.66 m apart); the engine 120 s time limit and cutoff scoring; the minus 25 hazard penalty and the custom tie-break; a timeline stretched to 1:50 over a route that takes well under a minute; the floor misstated as 1.8 x 2.8 m and 3 x 3 m; Prik's spoken intro story.",
+   "why": "It drops the monster fight, the core wish, without saying so clearly. It also breaks the spacing limits and invents a timer and scoring. What is left is a short, safe walk with no hero feeling."
+  },
+  "build": "A",
+  "why": "A is the only design that delivers a buildable monster fight with a score on this floor and states its limits honestly. B promises impossible fireballs and a custom boss, and C drops the fight and breaks the spacing and timer rules."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "claude",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 15,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Keyboard input on PC (boards are played with the mouse). The claim that all players see 'five boards' when six are planned. The creator message's promise of a guard beat of at least 3 s, which the plan contradicts with 2.5 s and 2.0 s beats.",
+   "why": "A solid tactics ladder from rook to queen with ordered targets, same boards for everyone and no cutoff, which fits club night. It makes later boards harder by shortening the beat, against the engine guidance. The last board does not use the top counts (5 targets, 3 guards). It silently swaps the creator's ranking of fewest mistakes first, then time, for 'fastest clean run' and boards cleared then time. It also tells the creator a beat floor that the plan breaks and mixes up five versus six boards."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 2,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 5
+   },
+   "struck_out": "King piece and the reach-a-portal-square goal. Fixed hand-stored starting positions and a 6 to 9 move solution. 5 guards on one board. Guard beats of 1.0 s and 0.7 s. Guards stepping in a fixed order shown on the board. Reset counting as a mistake. A leaderboard ranked by mistakes first. An algebraic move list at the end. Story beats tied to these mechanics. The runner 'dash' and the battle parry and boss telegraphs in the options.",
+   "why": "Almost the whole design is a different chess game that the engine cannot build: fixed positions, a king, out-of-range beats, mistake-first ranking and move-list replay. Once those are struck out, little specific remains beyond 'some tactics boards with a dark look'. It promises the creator's ranking rule and the line-replay argument as if they can be built."
+  },
+  "C": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 15,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The reference to story lines 'as given in the prototype' (none are given). The minor unverified details in the options and plan: cracked squares giving way only if used twice, and a hit returning the piece to the last safe square.",
+   "why": "Correct mouse input and beats of 3.0 to 3.5 s. Difficulty is ramped by counts and the piece, peaking at 6 targets, 4 guards, 4 tables and 4 cracks on the queen board, as the engine advises. Boards are the same for every player and nothing cuts a run off. It tells the creator plainly that the ranking is boards cleared then time with 5 s per hit, not fewest mistakes first. The final summary blurs this slightly but the change is stated. Dark, classy look with projector readability."
+  },
+  "build": "C",
+  "why": "C is the only design that stays inside the engine limits, makes it hard the right way and is honest about the ranking change. A is buildable but slips on input, beat pacing and the ranking without saying so. B mostly describes a game the engine cannot make."
+ }
+}

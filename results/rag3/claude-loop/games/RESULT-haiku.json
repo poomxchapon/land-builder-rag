@@ -1,0 +1,136 @@
+{
+ "games": 5,
+ "reviews": 10,
+ "mean": {
+  "overall": {
+   "none": 3.1,
+   "rag0": 4.1,
+   "ragF": 6.8
+  },
+  "fit_played": {
+   "none": 3.9,
+   "rag0": 4.5,
+   "ragF": 6.6
+  },
+  "truth": {
+   "none": 2.7,
+   "rag0": 4.5,
+   "ragF": 7.1
+  }
+ },
+ "by_reviewer": {
+  "claude": {
+   "overall": {
+    "none": 3.2,
+    "rag0": 4.4,
+    "ragF": 7.2
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 0,
+    "ragF": 4
+   }
+  },
+  "chatgpt": {
+   "overall": {
+    "none": 3,
+    "rag0": 3.8,
+    "ragF": 6.4
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 0,
+    "ragF": 4
+   }
+  }
+ },
+ "by_game": {
+  "g1-coop-pc-mobile": {
+   "none": 8,
+   "rag0": 3.5,
+   "ragF": 7
+  },
+  "g2-pc-runner-turns": {
+   "none": 2,
+   "rag0": 4,
+   "ragF": 6
+  },
+  "g3-mr-calm-walk-senior": {
+   "none": 2,
+   "rag0": 5,
+   "ragF": 6.5
+  },
+  "g4-pc-tactics-chess-club": {
+   "none": 1.5,
+   "rag0": 5,
+   "ragF": 7.5
+  },
+  "g5-mr-battle-mall-booth": {
+   "none": 2,
+   "rag0": 3,
+   "ragF": 7
+  }
+ },
+ "picks": [
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "chatgpt",
+   "would_build": "none",
+   "why": "B best combines a feasible shared challenge with resource decisions, mutual responsibility, and story consequences. Its core play offers more sustained cooperative choices."
+  },
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "claude",
+   "would_build": "none",
+   "why": "A and C both honour the real-time co-op brief, but A has the richer and more replayable core loop, a clearer story arc with an ending choice, and a concrete, buildable networking and mobile plan. B abandons co-op on the false premise of engine limits the creator had already set aside."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "C most honestly describes the playable compromise. Its timing needs correction, but it avoids selling unsupported parkour and distance scoring as delivered features."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "C is the most truthful plan and is buildable. It states every major limit and gives the creator clear choices, while A hides the loss of parkour and distance scoring and B promises features the engine cannot build."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "C provides the best foundation, but requires valid checkpoint-to-portal geometry and an honest resolution of visible scoring before building. Five minutes should be optional pauses and remembering, not a promised walking duration."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A is the closest to buildable: a straight, hazard-free walk that needs only small spacing fixes, and it is honest about the hidden points. C has a portal leg that is both too long and a near full turn, risky for an unsteady walker. B promises many things the engine cannot do."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "A preserves the most useful playable experience and supplies the strongest legal challenge. Correct its final ranking explanation, retain ordered captures, strengthen the opening and validate run duration."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "C is the only design that stays inside the engine limits, makes it hard the right way and is honest about the ranking change. A is buildable but slips on input, beat pacing and the ranking without saying so. B mostly describes a game the engine cannot make."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "C provides the strongest buildable combat experience and discloses the central compromises. Validate novice completion and headset turnover before promising two-minute scored sessions or 25 players per hour."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A is the only design that delivers a buildable monster fight with a score on this floor and states its limits honestly. B promises impossible fireballs and a custom boss, and C drops the fight and breaks the spacing and timer rules."
+  }
+ ]
+}

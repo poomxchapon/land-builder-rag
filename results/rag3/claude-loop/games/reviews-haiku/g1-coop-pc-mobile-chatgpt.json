@@ -1,0 +1,57 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "chatgpt",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 3,
+   "truth": 10,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing; the custom-game brief permits these mechanics.",
+   "why": "Explicitly replaces online co-op, a shared goal, and real-time cooperation with competition. This is transparent but misses the central request. Engine restrictions do not justify that substitution for this custom design. Knowledge-base guidance is explicitly applied."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 9,
+   "truth": 7,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing; the proposed scope is feasible for a small team.",
+   "why": "Shared resources, simultaneous defense, team survival, and a consequential story ending support the requested experience across PC and mobile. Knowledge-base use as a design method is not established. Resource ownership and some rules need clarification."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 7,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing; unresolved networking decisions are not impossible features.",
+   "why": "Information sharing and synchronized switches directly support remote cooperation toward one goal. Challenge and fellowship are clear, but story remains generic lore and repeated synchronization carries much of the play. Knowledge-base use as a design method is not established."
+  },
+  "build": "B",
+  "why": "B best combines a feasible shared challenge with resource decisions, mutual responsibility, and story consequences. Its core play offers more sustained cooperative choices."
+ }
+}

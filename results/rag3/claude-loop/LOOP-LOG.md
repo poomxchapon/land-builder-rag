@@ -196,3 +196,14 @@ Not done, and why:
 - A check that one attempt fits what the creator said ("a few minutes").
 
 Checks: rules 54 passed, timing 38, the app's tests 53.
+
+### Round 8 (7 Dec 2026): the weaker designer's third run, and a leak
+Claude B read `haiku-rag-seq3.md` (made on 7947ea2). Gone: H2, H6, H7, H11, N1 (board 6 now has "6 targets, 4 guards, 4 tables, 4 cracks, 3.0 s beat"). Smaller: H8 (the template's ladder is still the skeleton), N2 (the beast is decided, but counts are left as ranges: "grunts only (2 to 4)"), N3 (one question asked twice). Game 1 is now a custom game with a rule of its own ("each holds a half of a lantern that reveals only part of the room"); Claude B rates it the best of the weaker designer's five.
+
+**The leak.** Two label lines from the no-base design of game 3, which Claude B had quoted in round 6a as better labels, had been written into `st-label-safe-verbs` as examples, and Haiku reproduced them on the same brief. Removed (examples from another scene), a test forbids them (`eval/rules-test.mjs`, "round 8"), game 3 re-run and re-judged. See `COMPARISON.md`.
+
+**Claude B's wider point, recorded as a limit of the whole loop:** every card written in this loop was written from these five briefs, and the later runs are on the same five. Before against after on these briefs is in-sample.
+
+**Is another round on this designer worth it?** Claude B: "No. Wording has done what it can here." What is left needs building: flow templates without clock times and counts, a check that one attempt fits what the creator said, a plan schema that refuses a range, the catalogue of models, and custom mode with method cards only. The loop stops here.
+
+Checks: rules 55 passed, timing 38, the app's tests 53.

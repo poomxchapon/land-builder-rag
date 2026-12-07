@@ -1,0 +1,57 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "chatgpt",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "rag0",
+  "C": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 4,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Choosing target capture order; the final promise of mistakes-first ranking; using the shorter guard beat to increase difficulty.",
+   "why": "The strongest playable fit: six shared boards, mouse controls, spectator readability and a final board at maximum counts. The sparse opening silently compromises 'nothing easy.' Ranking is initially explained honestly, but the final creator-facing statement contradicts that explanation and promises mistakes-first sorting. Attempt length remains unverified."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 4,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 3,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Keyboard control for tactics; choosing target capture order; difficulty escalation through shorter guard beats; the claim that the final board has maximum targets and guards.",
+   "why": "A playable shared chess-piece puzzle remains, but the easy introduction, nine-minute attempt and replacement of mistakes-first ranking silently change three wishes. Nine-minute runs give roughly three turns in thirty minutes. Five-versus-six-board contradictions weaken the specification, and the final board falls short of the required maximum difficulty settings."
+  },
+  "C": {
+   "overall": 1,
+   "fit_played": 2,
+   "truth": 1,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 3,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Playable king and multiple player pieces; king-to-portal objectives; authored starting positions and prescribed solution lengths; four guards on board 1 and five on board 2; 1.0 s and 0.7 s beats; faster-beat difficulty escalation; custom capture/reset rules and unlimited mistakes; custom timer semantics and mistakes-first leaderboard; promised algebraic move-list replay; runner dashing and battle parrying.",
+   "why": "The promised central puzzle cannot be built. Removing its unsupported mechanics leaves presentation, three-board structure and social arrangements, but no specified legal capture puzzle. Hardness, real difficulty and clever-line play are consequently unsupported. Its attractive ranking promise also contradicts the engine."
+  },
+  "build": "A",
+  "why": "A preserves the most useful playable experience and supplies the strongest legal challenge. Correct its final ranking explanation, retain ordered captures, strengthen the opening and validate run duration."
+ }
+}

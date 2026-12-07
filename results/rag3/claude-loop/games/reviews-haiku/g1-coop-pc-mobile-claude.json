@@ -1,0 +1,57 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "claude",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing. A web canvas with WebSocket sync, a 100 ms authoritative server, room codes and touch UI are all within reach of a small team.",
+   "why": "Delivers real-time online co-op toward one shared goal (keep the lanterns lit) on PC and mobile browsers, with a two-keep split that makes both players matter. It offers three distinct theme options, a nightly story spine and a final ending choice, plus concrete numbers and playtest questions. Weak spots: it never shows the knowledge base being used as a method, and the light budget is described as both per player and shared."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 5,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 3,
+    "changed_silently": 3,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing is technically impossible. The wall screen and in-room spectators are irrelevant to two remote friends.",
+   "why": "It replaces co-op with a parallel race and justifies this with the engines' lack of real-time co-op, even though the creator explicitly chose a custom game outside the engines. That stated reason is false for this brief, and the custom-game wish is effectively ignored. The shared goal and real-time cooperation are dropped openly, and fellowship is thinned to a leaderboard. It also brings in an invented 12-minute length and a spectator wall screen nobody asked for. The three options are all fantasy, so they barely work as theme options."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing. A split-vision lantern sync over an online link is buildable, and the networking details are left open honestly.",
+   "why": "It delivers real interdependent co-op toward a shared goal: each player sees half the room and both must hit a timed sync to open the gate, playable on PC and mobile. It covers challenge, fellowship, fantasy and story, and it flags latency and disconnect behaviour as open. Its weaknesses: the core verb is thin (scout, call out, tap together), it imports a 720 s plan the creator never asked for, it carries odd leftovers such as 'turn limit none', and it does not show the knowledge base as a method."
+  },
+  "build": "A",
+  "why": "A and C both honour the real-time co-op brief, but A has the richer and more replayable core loop, a clearer story arc with an ending choice, and a concrete, buildable networking and mobile plan. B abandons co-op on the false premise of engine limits the creator had already set aside."
+ }
+}
