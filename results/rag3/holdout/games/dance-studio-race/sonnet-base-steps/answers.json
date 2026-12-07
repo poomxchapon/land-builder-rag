@@ -1,0 +1,152 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Neon Footwork",
+    "genre": "runner",
+    "pitch": "A timed neon course across the studio floor. The dancer hits eight glowing points in order, weaves between danger circles and finishes through a portal while the others cheer from the edge.",
+    "core_loop": "Walk to the next point, side step and turn around the danger circles, and take the cleanest line to the portal. Touching a circle sends you back and costs time. Later legs turn more sharply and thread tighter gaps.",
+    "why_it_fits": "It is closest to your pitch: points in order, danger zones and a portal, with fastest time on the leaderboard. It settles 'dodging' as quick side steps and changes of direction on foot."
+   },
+   {
+    "title": "Spotlight Showdown",
+    "genre": "battle",
+    "pitch": "A music-video style sword fight in short chapters. Dancers step out of red danger rings, cut down rivals and face one crowned boss at the end.",
+    "core_loop": "Swing the controller as a sword, step clear of the rings, finish the chapter goal and move on to a harder mix of enemies, then the boss.",
+    "why_it_fits": "It settles 'moving like a warm up' as constant footwork plus arm swings. The leaderboard ranks by score, not time to a portal, there are no ordered points, and turns are likely to be longer."
+   },
+   {
+    "title": "Choreo Chess",
+    "genre": "tactics",
+    "pitch": "A floor puzzle where each dancer plays a chess piece, capturing targets in order while guards move on a beat. It tests whether the day has to be about speed.",
+    "core_loop": "Read the board, pick a move between guard beats, capture the targets in order and clear boards that add guards and cracked squares.",
+    "why_it_fits": "It settles 'hitting points in order' as planning a sequence. It ranks by boards cleared and then time, and gives much less of a warm up."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the only option that has your ordered points, danger zones, portal and fastest-time winner all together. The difficulty for fit, competitive dancers comes from tight weaves, sharp turns and the time lost on every mistake.",
+  "ruled_out": [],
+  "said_to_creator": "For safety, I recommend one dancer on the floor at a time, each racing the clock on their own copy, with times compared on the leaderboard. Headsets cannot be trusted to keep fast, competitive dancers apart, so use the spare three for fitting the next player and charging, and have an adult spot each run.\n\nThe game is walked: it does not detect jumps or twists and is not built for sprinting, so danger zones make dancers side step and turn. It also has only short tones, so play your own music on the studio speakers if you want the music-video feel.",
+  "used": [
+   {
+    "decision": "One walking dancer at a time, although the floor could physically be divided; a shared floor is not recommended at 10 x 10 m",
+    "card": "cs-race-small-room"
+   },
+   {
+    "decision": "Keep competition through timed turns and a leaderboard, with the others cheering",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Tell the creator that jumping and sprinting are not part of the game, and use hazard circles instead",
+    "card": "rv-wish-jump-climb"
+   },
+   {
+    "decision": "Three options that differ in genre and goal structure, one testing the speed assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Eight checkpoints and a portal for the runner course",
+    "card": "runner on this floor"
+   },
+   {
+    "decision": "Neon look for an indoor, music-video feel",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "No in-game music; use the studio speakers",
+    "card": "runner: the player walks"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Neon Footwork: prototype decisions\n\n## 1. Look\n- Mixed reality in the main studio. The real mirrors and walls stay visible and the course sits on the sprung floor.\n- Music-video neon: dark faceted shapes with glowing edges, in magenta and cyan.\n- Art style line: \"neon synthwave low-poly, dark faceted geometry with glowing edges, glossy reflective floor, magenta and cyan light, energetic night mood\".\n- Dim the studio if you can do so with the floor still clearly visible. Check readability in your own lighting.\n- Keep scenery low and sparse, away from the walking lane.\n- Key art prompt: \"First-person view through a mixed reality headset in a real dance studio with mirrors and a wooden floor, a glowing cyan point ahead, magenta danger circles on the floor, a neon portal beyond, energetic evening light, no text, logos or interface\".\n\n## 2. Story beats: one eight-count\nEach label shows for about 2 s on arrival.\n\n| Point | Position (x, z) in m | Leg to it | What the leg asks | Label |\n|---|---|---|---|---|\n| 1 | -3.5, -2 | 2.00 m from start | Find your feet | One: the floor wakes |\n| 2 | -1, 0 | 3.20 m | First side step | Two: first spark |\n| 3 | -3.5, 2.5 | 3.54 m | Sharp change of direction | Three: switch it up |\n| 4 | 0, 3.5 | 3.64 m | Turn, then side step | Four: halfway to the drop |\n| 5 | 3.5, 2.5 | 3.64 m | A second circle straight after the first | Five: double time glow |\n| 6 | 1, 0 | 3.54 m | Sharp turn with a circle | Six: into the spotlight |\n| 7 | 3.5, -2 | 3.20 m | Zigzag with a circle | Seven: lights on fire |\n| 8 | 0.5, -3.5 | 3.35 m | Last circle after another hard turn | Eight: take your bow |\n| Portal | -1.5, -3 | 2.06 m | Clean dash line, still walking | |\n\nThe start is at (-3.5, -4). The route is about 28 m.\n\n**Danger circles** (6, radius 0.6 m), each in the middle of a straight leg so the dancer must step round it:\n- A: (-2.25, -1)\n- B: (-1.75, 3)\n- C: (1.75, 3)\n- D: (2.25, 1.25)\n- E: (2.25, -1)\n- F: (2, -2.75)\n\n## 3. Flow and times\nThe times are estimates to test.\n1. **Briefing, 3 min, once:** walk only, no running or jumping, and stop if a coach calls \"freeze\".\n2. **Fit, 30 s:** the next dancer puts on a headset off the floor while the current one plays.\n3. **Run, up to 90 s:** a coach says \"go\" and starts a stopwatch. It stops at the portal.\n4. **Swap, about 30 s:** write down the time, wipe the headset and clear the floor.\n5. **Whole group:** 24 dancers at up to 2 min each is about 48 min for one run each.\n6. **Final, about 10 min:** the fastest four run once more.\n\nOne dancer is on the floor at a time. The others cheer from outside the 10 x 10 m area. One adult watches the runner.\n\n## 4. Rules the player reads\n- Walk to the glowing points in order, then go through the portal.\n- Keep out of the danger circles. Touching one sends you back and costs 25 points.\n- Each point is worth 100. Reaching the portal adds a bonus.\n- You have 90 seconds.\n- Walk. No running or jumping.\n\n## 5. Scoring\n- **In the headset:** 100 per point, minus 25 per circle touched, plus a bonus at the portal.\n- **Studio leaderboard:** fastest stopwatch time to the portal, on a whiteboard.\n- **Not finished in 90 s:** ranked below all finishers, by points reached, then fewer circle touches.\n- **Tied times:** fewer circle touches wins. If still tied, both run again.\n\n## 6. What happens at the end\n- The run ends at the portal or at 90 s.\n- The coach records the time and the score.\n- After the final, the fastest dancer picks the music for the end of term show.\n\n## 7. Playtest questions\n1. Does an adult finish in well under 90 s at a brisk walk? Adjust the limit if not.\n2. After touching a circle, is it clear where to go?\n3. Do the circles produce real side steps and turns, or can dancers drift past them?\n4. Does the course sit in the same place on all four headsets?\n5. Do the mirrors upset tracking or make points and circles confusing?\n6. Do dancers break into a run? If so, does the coach's \"freeze\" rule work?\n7. Can the next point and the circles be told apart at a glance in your lighting?\n\n## Plan numbers\n8 points, 6 danger circles, 90 s time limit, no turn limit, 1 player on the floor at a time.",
+  "plan": {
+   "units": 8,
+   "hazards": 6,
+   "time_limit_s": 90,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Your dancers will walk this course: the game has no jumping and does not detect twisting, so the footwork comes from side steps round six danger circles and sharp changes of direction. For the winner, have a coach time each run with a stopwatch, because the game's score counts points reached, circle touches and a portal bonus rather than ranking by fastest time. I have set one dancer on the 10 x 10 m floor at a time for safety, with a 90 second limit per run.",
+  "used": [
+   {
+    "decision": "Say that dancers walk, with side steps and turns standing in for jumps and twists",
+    "card": "rv-wish-jump-climb"
+   },
+   {
+    "decision": "Neon low-poly look and art style line",
+    "card": "pt-style-neon-synth"
+   },
+   {
+    "decision": "Magenta and cyan colours, checked under the studio's own lighting",
+    "card": "pt-high-contrast-neon-versus-palette"
+   },
+   {
+    "decision": "Key art prompt showing one moment of play with no text or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Eight-count labels that name no impossible action",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Point and circle positions, spacing and clearances",
+    "card": "runner on this floor"
+   },
+   {
+    "decision": "Sequential runs with comparable times while others cheer",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "One dancer on the floor at a time, with a spotter",
+    "card": "none"
+   },
+   {
+    "decision": "Stopwatch decides the winner alongside the engine score",
+    "card": "runner"
+   },
+   {
+    "decision": "90 s limit, ranking for unfinished runs and tie rule",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Neon Footwork: build plan\n\n1. **Game setup**\n   - Genre: runner, Quest 3 mixed reality, play mode: race.\n   - Floor: 10 x 10 m. Coordinates are in metres from the centre.\n   - `game.timeLimit`: 90 (seconds). No turn limit.\n   - 8 checkpoints, 6 hazards, 1 dancer on the floor at a time.\n\n2. **Start:** (-3.5, -4). Tape this spot on the real floor, 1.5 m from one side wall and 1 m from the adjoining wall. Use the same corner and facing direction for all four headsets.\n\n3. **Checkpoints and portal** (place in this order)\n\n| Stop | x, z | Distance from previous | Label |\n|---|---|---|---|\n| 1 | -3.5, -2 | 2.00 m | One: the floor wakes |\n| 2 | -1, 0 | 3.20 m | Two: first spark |\n| 3 | -3.5, 2.5 | 3.54 m | Three: switch it up |\n| 4 | 0, 3.5 | 3.64 m | Four: halfway to the drop |\n| 5 | 3.5, 2.5 | 3.64 m | Five: double time glow |\n| 6 | 1, 0 | 3.54 m | Six: into the spotlight |\n| 7 | 3.5, -2 | 3.20 m | Seven: lights on fire |\n| 8 | 0.5, -3.5 | 3.35 m | Eight: take your bow |\n| Portal | -1.5, -3 | 2.06 m | none |\n\nThe route is about 28.2 m.\n\n4. **Hazard circles** (radius 0.6 m, each at the middle of its leg)\n\n| Circle | x, z | Leg |\n|---|---|---|\n| A | -2.25, -1 | 1 to 2 |\n| B | -1.75, 3 | 3 to 4 |\n| C | 1.75, 3 | 4 to 5 |\n| D | 2.25, 1.25 | 5 to 6 |\n| E | 2.25, -1 | 6 to 7 |\n| F | 2, -2.75 | 7 to 8 |\n\nEvery circle edge is at least 0.7 m from the stops on its leg. Legs 4 to 8 each have a circle, so the pressure builds through points 5 and 6.\n\n5. **Look**\n   - Art style: \"neon synthwave low-poly, dark faceted geometry with glowing edges, magenta and cyan light, energetic night mood\".\n   - Checkpoints glow cyan and hazards magenta, where the engine allows colour choice.\n   - Keep the real floor, mirrors and walls visible. Add no virtual floor.\n   - Scenery is low, sparse and outside the 1.2 m walking lane. Any model animation loops all the time.\n   - Sound is the engine's short built-in tones only.\n\n6. **Rules text the player reads**\n   - Walk to the glowing points in order, then go through the portal.\n   - Keep out of the danger circles. Touching one sends you back and costs 25 points.\n   - Each point is worth 100. Reaching the portal adds a bonus.\n   - You have 90 seconds. The score you reach still counts if time runs out.\n   - Walk. No running or jumping. Stop if a coach calls \"freeze\".\n\n7. **Race sheet (run by the coach, on a whiteboard)**\n   - Start a stopwatch on \"go\" and stop it at the portal.\n   - Fastest time wins. A tie goes to fewer circle touches, then both run again.\n   - Dancers who do not finish rank below finishers, by points reached, then fewer touches. Tell them how far they got, for example \"You reached point six, great footwork\".\n   - The fastest four run once more. The winner of that final picks the music for the end of term show.\n\n8. **Session flow**\n   - Briefing: 3 min.\n   - First round: 24 dancers at up to 2 min each, about 48 min.\n   - Final: about 10 min.\n   - Total: about 61 min.\n   - The next dancer fits a headset off the floor. Wipe it between users.\n   - Spectators stay off the course floor and one adult watches the runner.\n\n9. **Test before games day**\n   - An adult finishes well within 90 s at a brisk walk.\n   - All four headsets put the course in the same place.\n   - Mirrors do not upset tracking or make the circles confusing.\n   - It is clear where to go after touching a circle.\n   - The circles cause real side steps and turns.\n   - Points and circles are easy to tell apart in your lighting.",
+  "said_to_creator": "Dancers can't jump in this game: it is walking only, with side steps, turns and twists round six danger circles to get their feet moving.\n\nFor the winner, use a coach's stopwatch and a whiteboard for fastest time to the portal. The game's own score is different: 100 per point, minus 25 per circle touched, plus a portal bonus.\n\nI have kept one dancer on the floor at a time for safety, with the others racing by time. A first round and a final take about an hour.",
+  "used": [
+   {
+    "decision": "90 s time limit for each dancer's run, written in seconds",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "8 checkpoints on the 10 x 10 m floor, within the engine's count and spacing for this space",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Score counts at time-out, non-finishers are ranked and get a kind word from the coach, and the double circles arrive before the last third",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Walking only, with no jumping",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Stopwatch decides the winner because the engine's score is based on points and hazard hits",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Stop and hazard positions, leg distances and clearances",
+    "card": "engine limits"
+   },
+   {
+    "decision": "No music or custom sound in the game",
+    "card": "engine limits"
+   },
+   {
+    "decision": "One dancer on the floor at a time",
+    "card": "none"
+   }
+  ]
+ }
+}

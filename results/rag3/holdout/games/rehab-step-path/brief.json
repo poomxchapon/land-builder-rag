@@ -1,0 +1,72 @@
+{
+ "id": "rehab-step-path",
+ "mode": "in scope",
+ "pitch": "I am a physiotherapist at an outpatient clinic and I work with people relearning to walk after strokes and knee replacements. I would like a short walk in the headset where they step between targets in a fixed order and avoid hazard spots, ending at a doorway. It needs to encourage longer steps and turning.",
+ "interview": [
+  {
+   "q": "Which device will it run on?",
+   "a": "A Quest 3 in mixed reality, they must see the parallel bars and me at all times."
+  },
+  {
+   "q": "Where will it be played, and how big is the floor?",
+   "a": "Our treatment room, a clear non-slip floor 3 metres by 5 metres. The parallel bars run along one long side."
+  },
+  {
+   "q": "Who plays?",
+   "a": "Adult patients from 40 to 85, one at a time, with me standing next to them. Abilities vary a lot from week to week."
+  },
+  {
+   "q": "How long should a session last, and what happens when time is up?",
+   "a": "Each session is 10 minutes of walking. When time is up the game should pause and say well done, and if they finish early they can simply go again."
+  },
+  {
+   "q": "What feelings are you after?",
+   "a": "Encouraging and calm, with a real sense of progress. Being sent back should feel like a small try again, never a punishment."
+  },
+  {
+   "q": "Who watches, and is there a winner?",
+   "a": "Only me and sometimes a family member. No winner, but I would love to note their time each week to show improvement, and ideally record patient names in it."
+  }
+ ],
+ "brief": {
+  "platform": "mr",
+  "concept": "A short mixed reality walk where patients relearning to walk after strokes and knee replacements step between targets in a fixed order and avoid hazard spots, ending at a doorway, encouraging longer steps and turning.",
+  "players": "Adult patients from 40 to 85, one at a time, with the physiotherapist standing next to them",
+  "group_size": "1",
+  "feelings": [
+   "challenge",
+   "submission"
+  ],
+  "venue": "space",
+  "width_m": 3,
+  "depth_m": 5,
+  "indoor": true,
+  "obstacles": "Parallel bars run along one long side of the floor",
+  "environment": "Outpatient clinic treatment room with a clear non-slip floor",
+  "session_minutes": 10,
+  "play_mode": "solo",
+  "constraints": "Patients must see the parallel bars and the physiotherapist at all times. Being sent back should feel like a small try again, never a punishment.",
+  "spectators": "Only the physiotherapist and sometimes a family member",
+  "cutoff": "yes",
+  "cutoff_quote": "When time is up the game should pause and say well done",
+  "skill": "mixed",
+  "session_is": "event",
+  "session_about": false,
+  "session_by": "creator",
+  "player_groups": [
+   "adults",
+   "seniors",
+   "unsteady"
+  ],
+  "outside": [
+   {
+    "kind": "social",
+    "quote": "ideally record patient names in it",
+    "decision": "method"
+   }
+  ]
+ },
+ "quotes_dropped_by_code": [
+  "ranking: No winner; the physiotherapist notes each patient's time each week to show improvement"
+ ]
+}

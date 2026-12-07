@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Sneaky Pieces",
+    "genre": "tactics",
+    "pitch": "A table of four slips a chess piece past guards, capturing targets in order, and sees how many of 5 boards it can crack.",
+    "core_loop": "Read the guards' pattern, argue out the next few squares, click to move, capture the next target. Board 1: rook, no guards, 2 targets. Board 2: rook, 1 guard, 3 targets. Board 3: bishop, 2 guards and tables that block lines. Board 4: knight, 3 guards, cracked squares. Board 5: queen, 4 guards, 6 targets, cracked squares.",
+    "why_it_fits": "Settles \"think a few moves ahead\" as planning a capture order around guard patterns. Guards move every 3.5 s, the gentlest beat, and the first board has none. One child controls while three advise. The game has no time limit, so your own 5 minute timer ends the turn. It needs mouse-style clicking."
+   },
+   {
+    "title": "Knight School Relay",
+    "genre": "tactics",
+    "pitch": "Only the knight, over 6 boards, with a new child taking control on every board.",
+    "core_loop": "The driver plans the L-shaped jumps while the table advises, clears the board, then hands over. Each board adds something: more targets, then a first guard, tables, cracked squares and finally 4 guards.",
+    "why_it_fits": "Settles \"clever\" as mastering one tricky piece deeply, with turns by board instead of one driver. The stopwatch counts up and nothing cuts off by itself. It is harder early on than the first option because knight moves take more working out."
+   },
+   {
+    "title": "Shadow Corridor",
+    "genre": "runner",
+    "pitch": "No chess: steer a sneak with the keyboard past hazard circles, reaching checkpoints in order to escape through a portal.",
+    "core_loop": "Look at the next stretch, agree a path, walk it with W A S D, get sent back if you step in a hazard, reach the portal.",
+    "why_it_fits": "Tests whether keyboard control matters more to you than chess. Settles \"sneak\" as careful movement and has a 300 s limit built in. A clean run of even the longest course takes only about 41 s, so the limit will rarely matter. A turn of about 40 s or less, or comparing scores, would change that, but only if you want it. It loses most of the logic puzzle."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps your main wish, chess pieces sneaking past guards with planning ahead, and gives a safe first board with a real challenge by board 5. Every group gets the same boards, so \"we reached board 3\" means the same for everyone.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "A sword fight with a boss is not the chess logic puzzle you described, and it has no way to sneak past guards."
+   }
+  ],
+  "said_to_creator": "1. The chess puzzle is played by clicking squares, not with the keyboard. Without a mouse, try a touchpad if you have one, or turn on Windows Mouse Keys (the number pad moves the pointer and 5 clicks). It needs a number pad and can be slow, so test it before club, especially as guards keep moving.\n2. The chess puzzle cannot stop itself at 5 minutes. Use a kitchen timer, and have each group say which board they are on when it rings.\n\nAlso: there is a leaderboard that ranks by boards cleared and then time, so leave it off the projector if you want no winner. Waiting tables will see the same boards they are about to play.",
+  "used": [
+   {
+    "decision": "Chess-piece guard puzzle as the pick",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Board 1 has no guards, no cracked squares and 2 targets",
+    "card": "gn-tactics-opening-board-no-guards"
+   },
+   {
+    "decision": "One child controls while the table plans aloud, and the relay option rotates drivers",
+    "card": "pu-family-pc-home"
+   },
+   {
+    "decision": "Rook first, then knight and queen later for ages 10 and 11",
+    "card": "pu-edu-age-bands"
+   },
+   {
+    "decision": "Guard beat of 3.5 s, up to 4 guards and 6 targets on the last board, no time limit in tactics, mouse clicking",
+    "card": "Engine limits: tactics"
+   },
+   {
+    "decision": "Runner option with a 300 s limit and the note about the 41 s course",
+    "card": "Facts of this brief"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Sneaky Pieces: prototype decisions\n\n**Before anything else:** the boards are played by clicking squares with a mouse. Keyboard-only will not work.\n\n## 1. Look\n- Theme: a sneaky night in the school library (ow-library).\n- Palette: chalk green #2f5d50 (floor), paper white #fbfaf5 (small props), pencil yellow #ffcf33 (next target), ink blue #2d5bd1 (player piece), hazard red #e5262f (danger only).\n- Guards are \"night watchers\". The engine chooses which chess pieces they are and how they patrol.\n- Words stay few: big numbers on targets and small pictures where the tool allows.\n- Key art prompt: \"A view looking down at a small 6 by 8 chess-style board in a cosy school library at night, a blue rook sliding past a watchful guard piece, yellow target pieces ahead, a few small tables on the board, one red danger square, warm lamp light, playful and sneaky mood, no text, logos or interface.\"\n\n## 2. Story beats and boards\n| Board | Story line | Piece | Targets | Guards | Tables | Cracked | Guard beat | New thing |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Sneak in. | Rook | 2 | 0 | 0 | 0 | none (no guards) | Straight moves, number order |\n| 2 | Someone's awake. | Rook | 3 | 1 | 0 | 0 | 3.5 s | Timing past a guard |\n| 3 | Slip between desks. | Bishop | 3 | 2 | 2 | 0 | 3.5 s | Diagonals and blocked lines |\n| 4 | Creaky floor. | Knight | 4 | 3 | 1 | 2 | 3.5 s | L-shaped jumps and cracks |\n| 5 | The great escape. | Queen | 6 | 4 | 2 | 3 | 3.5 s | Many choices, longest plan |\n\n## 3. Flow (one 5 minute go)\nThese are target times, not limits. The engine does not move a group on.\n- 0:00 Start the kitchen timer. Rules card.\n- 0:15 Board 1.\n- 0:35 Board 2.\n- 1:10 Board 3.\n- 2:00 Board 4.\n- 3:05 Board 5.\n- 4:15 Target finish.\n- 5:00 Timer rings: hands off, say the board, swap.\n\nOne child clicks and three advise. Pass the mouse at each new board, so all four get a turn if the group gets far enough. Other tables watch on the projector.\n\n## 4. Rules the player reads\nShow each line beside a picture.\n1. **Click to move.**\n2. **Eat 1, then 2, then 3.**\n3. **Don't stop where guards can get you.**\n4. **Caught = lose a heart. 3 hearts.**\n\nThe piece picture on each board shows how it moves: straight (rook), diagonal (bishop), L (knight), any line (queen).\n\n## 5. Scoring\n- For the club: the only thing a group reports is **the board it reached**.\n- The engine also counts time, adds 5 s per hit, shows hits at the end, and ranks by boards cleared and then time. It cannot be described as having no ranking, so keep the leaderboard off the projector.\n\n## 6. The end\n- **Timer rings first:** the game does not stop or show a summary. The adult says \"hands off\", the group notes the board it was on, and the game is restarted for the next group. A stopped go posts no result to the leaderboard. The board reached still counts for the club.\n- **Wall chart:** five board pictures. Each group puts a sticker on the board it reached (being on board 4 means they reached board 4).\n- **All 5 cleared early:** the engine ends the game and shows its result. The group can explain its cleverest move to the table.\n- **Hearts run out:** the go can end before 5 minutes. The group records the board it was on.\n- Every group gets the same boards, so watching tables may learn some moves.\n\n## 7. Playtest questions\n1. Can a group clear board 1 in about 20 s without adult help?\n2. How far do groups get in 5 minutes? Is reaching board 5 by about 3:05 realistic?\n3. Can children tell which squares are dangerous before they move?\n4. Do they understand cracked squares from what they see?\n5. Do the three advisers talk about two or more moves ahead?\n6. Can pupils with dyslexia play without having the rules read aloud?\n7. Does losing all hearts upset anyone, especially on board 2?\n8. Is the current board number easy to see when the timer rings?\n\n## Plan numbers\n5 boards, 10 guards in total (0, 1, 2, 3, 4), 18 targets in total, no game time limit, 300 s turn kept by an adult, 4 children per go with 1 at the mouse.",
+  "plan": {
+   "units": 5,
+   "hazards": 10,
+   "time_limit_s": null,
+   "turn_limit_s": 300,
+   "players_at_once": 4
+  },
+  "said_to_creator": "1. This puzzle cannot be played with the keyboard: children click a square with a mouse. Can you keep one working mouse (or a laptop-style touchpad) on each of the two PCs? The design depends on it.\n2. The game cannot stop itself at 5 minutes or show a \"how far you got\" screen. Use your own timer, have the group note its board and put a sticker on a wall chart, and keep the game's leaderboard (boards cleared, then time) off the projector since you want no winner.",
+  "used": [
+   {
+    "decision": "Mouse needed despite the keyboard-only classroom PCs",
+    "card": "none"
+   },
+   {
+    "decision": "Classroom palette, library theme, red kept for danger",
+    "card": "pt-pal-classroom-learning"
+   },
+   {
+    "decision": "Key art shows one moment of play with no text or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Guards named by story role, not chess piece",
+    "card": "gn-tactics-guard-kinds-auto"
+   },
+   {
+    "decision": "Five boards, each adding a new piece or rule, with ordered captures",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Difficulty set by counts and piece choice, no hand-placed squares",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "No guards on board 1 and a 3.5 s beat wherever there are guards",
+    "card": "none"
+   },
+   {
+    "decision": "Target finish at 4:15, adult stops the go, stopped result is not posted",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "One child controls, three advise, mouse passes each board",
+    "card": "cs-pc-classroom-lab"
+   },
+   {
+    "decision": "Report only the board reached and keep the leaderboard off the projector",
+    "card": "none"
+   },
+   {
+    "decision": "Very short rules with pictures for pupils with dyslexia",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Sneaky Pieces: build plan\n\n1. **Game:** genre tactics, PC, played with the mouse (click a square). 5 boards of 6 x 8 squares, 3 hearts, no time limit in the game.\n2. **Players:** mode \"together\", 4 per go. One child clicks and three advise. Pass the mouse at each new board.\n3. **Theme:** a sneaky night in the school library (ow-library). Floor chalk green #2f5d50, small props paper white #fbfaf5, next target pencil yellow #ffcf33, player piece ink blue #2d5bd1, danger only hazard red #e5262f. Guards are \"night watchers\".\n4. **Boards** (the engine places everything):\n\n| Board | Story line | Piece | Targets | Guards | Tables | Cracked | Guard beat |\n|---|---|---|---|---|---|---|---|\n| 1 | Sneak in. | Rook | 2 | 0 | 0 | 0 | 3.5 s (no guards) |\n| 2 | Someone's awake. | Rook | 3 | 1 | 0 | 0 | 3.5 s |\n| 3 | Slip between desks. | Bishop | 3 | 2 | 2 | 0 | 3.5 s |\n| 4 | Creaky floor. | Knight | 4 | 3 | 1 | 2 | 3.5 s |\n| 5 | The great escape. | Queen | 6 | 4 | 2 | 3 | 3.5 s |\n\n5. **Totals:** 18 targets and 10 guards.\n6. **Rules card** (each line beside a picture, where the tool allows):\n   1. Click to move.\n   2. Eat 1, then 2, then 3.\n   3. Don't stop where guards can get you.\n   4. Caught = lose a heart. 3 hearts.\n7. **On-screen words:** keep to the rules card and the short story lines. Use large target numbers and a movement picture for each piece (straight, diagonal, L, any line), where the tool allows.\n8. **Pacing targets** (not limits): rules 0 to 15 s, board 1 15 to 35 s, board 2 35 to 70 s, board 3 70 to 120 s, board 4 120 to 185 s, board 5 185 to 255 s. This leaves 45 s spare in a 300 s go.\n9. **Turn end:** an adult runs a 300 s timer. When it rings, say \"hands off\", note the board the group is on, and restart for the next group. A stopped go posts no result, but the board reached still counts for the club.\n10. **Early end:** clearing all 5 boards or losing all 3 hearts ends the game. The group records the board it reached.\n11. **Projector:** show play to the waiting tables and keep the leaderboard off it. Each group puts a sticker on a five-board wall chart.\n12. **Key art prompt:** \"A view looking down at a small 6 by 8 chess-style board in a cosy school library at night, a blue rook sliding past a watchful guard piece, yellow target pieces ahead, a few small tables on the board, one red danger square, warm lamp light, playful and sneaky mood, no text, logos or interface.\"\n13. **Playtest checks:** board 1 cleared in about 20 s without help; board 5 reachable by about 185 s; children can spot dangerous and cracked squares; the current board number is easy to see when the timer rings; pupils with dyslexia can follow the rules; losing hearts does not upset anyone.",
+  "said_to_creator": "- **Keyboard only will not work:** the boards are played by clicking squares. Can you keep one working mouse for each of the two PCs? Please test this before club day.\n- **The 5 minutes and the winner:** the game cannot stop itself or show a summary when your time is up, so an adult says \"hands off\" and the group names its board. The game still ranks finished goes (boards cleared, then time, plus 5 s per hit) and ends early if all 3 hearts are lost, so keep the leaderboard off the projector.",
+  "used": [
+   {
+    "decision": "Mouse control instead of keyboard, raised with the creator",
+    "card": "none"
+   },
+   {
+    "decision": "5 boards of 6 x 8 with counts inside the engine ranges, placed by the engine",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Guard ramp 0, 1, 2, 3, 4 with no guards on board 1",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Ordered captures, safe squares, a new piece or obstacle as boards progress, and a short story line per board",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Last board planned to finish by 255 s, adult stops the go, stopped result not posted but board still counts",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "One child clicks while three advise, with play shown on the projector and the leaderboard kept off it",
+    "card": "none"
+   },
+   {
+    "decision": "Guard beat of 3.5 s, the gentlest the engine allows",
+    "card": "none"
+   },
+   {
+    "decision": "Few words, pictures and large numbers for pupils with dyslexia",
+    "card": "none"
+   }
+  ]
+ }
+}

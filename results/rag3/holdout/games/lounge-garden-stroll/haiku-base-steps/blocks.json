@@ -1,0 +1,185 @@
+{
+ "options": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-space-min",
+    "via": "rule: if the game is a battle: space 4 m <= 4",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"carer\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-seniors-centre",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-runner-calm-tour",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pu-team-mixed-fitness",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pu-calm-tour-route",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "sp-floor-art-keeps-feet-visible",
+    "via": "dense",
+    "rests_on": "document"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-ka-mr-no-fake-walls",
+    "via": "rule: said \"space\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"carer\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-seniors-centre",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pu-calm-tour-route",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pu-team-mixed-fitness",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "sp-floor-art-keeps-feet-visible",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "pu-family-day-cross-gen",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-too-many-checkpoints-small",
+    "via": "rule: space 4 m <= 6.2",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-route-crowded-corner",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"carer\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-seniors-centre",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-runner-calm-tour",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ }
+}

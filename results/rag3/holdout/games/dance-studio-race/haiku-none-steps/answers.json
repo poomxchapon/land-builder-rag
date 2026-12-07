@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Checkpoint Dash",
+    "genre": "runner",
+    "pitch": "Dancers sprint through a sequence of glowing checkpoints across the studio, hitting each in order while dodging hazard circles that send them back to the last checkpoint. A portal at the end closes the run and posts the time to the leaderboard.",
+    "core_loop": "Read the next checkpoint, move to it with footwork, twist, side-step or jump around hazard circles, reach the portal, see your time, race again.",
+    "why_it_fits": "Runner is the only genre built around walking a route on a floor and avoiding zones, which matches the warm-up movement goal. Mixed reality on Quest 3 lets dancers see the studio's mirrors and walls. Fastest time to the portal gives the leaderboard the competitive race they want."
+   },
+   {
+    "title": "Chapter Battle",
+    "genre": "battle",
+    "pitch": "Dancers take turns fighting one fixed boss in sword chapters, swinging to attack and dodging its strikes.",
+    "core_loads": "Swing, block, dodge, repeat through chapters until the boss falls.",
+    "why_it_fits": "Gives strong energetic action but centres on arm swings and a single fixed target rather than moving the whole body around a room, so it weakly serves the foot-movement warm-up."
+   },
+   {
+    "title": "Beat Guards",
+    "genre": "tactics",
+    "pitch": "Dancers move chess-style pieces across a 6 by 8 board while guards step on each beat, planning routes to the goal.",
+    "core_loop": "Wait for the beat, plan a move, step the piece, avoid guard reach, reach goal.",
+    "why_it_fits": "Rhythm link is appealing, but the board is small and turn-based, so it gives little whole-body movement and cannot use the 10 by 10 metre floor."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Checkpoint Dash is the only option that makes dancers travel across the full floor, dodge zones with twists, side steps and jumps, and race on a timed leaderboard, which covers the warm-up, the flash, and the winner-picks-music prize.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Centres on arm swings and one fixed boss, so it works the upper body and leaves the feet largely still."
+   },
+   {
+    "genre": "tactics",
+    "why": "Turn-based on a small 6 by 8 board, so it cannot use the 10 by 10 metre floor or produce the movement the studio wants."
+   }
+  ],
+  "said_to_creator": "Pick Checkpoint Dash (runner). Before building, confirm with the studio that the sprung floor is safe for fast sprints and jumps, and that hazard zones can be placed with clear space between headsets. Splitting into groups on the floor is only advisable with a staff spotter and marked lanes. Racing on separate copies with a shared leaderboard fits the plan."
+ },
+ "r2": {
+  "prototype_md": "# Checkpoint Dash: Prototype Decisions\n\n1. **Look**\n   - Runner genre, mixed reality on Quest 3, shown over the real 10 m x 10 m sprung wooden studio floor.\n   - Checkpoints are glowing rings on the floor, lit in a bright accent colour. The next checkpoint is brighter with a light beam pointing to it.\n   - Hazard circles are pulsing red discs on the floor, drawn with a warning flicker so they read as danger from a distance.\n   - The portal is a tall shimmering arch at the far wall, with a flash when a run closes.\n   - Music-video energy: strobing edges, bright colour pulses on each checkpoint hit, and a short celebration burst at the portal.\n\n2. **Story beats**\n   - A light-hearted framing: dancers are sprinting through a glowing circuit to reach a portal before the beat drops.\n   - Beat 1 (start): a countdown and a short intro cue.\n   - Beat 2 (mid-route): the route gets tougher, with more hazard circles appearing near the later checkpoints.\n   - Beat 3 (finish): the portal opens and the run ends with a result card.\n\n3. **The flow, with times**\n   - 0 to 5 s: countdown (3, 2, 1, go) with the first checkpoint lit.\n   - 5 s onward: the player moves to each checkpoint in order. The next checkpoint is always the only one that counts.\n   - Each hazard hit sends the player back to the last checkpoint reached, with a 1 s reset and a flash.\n   - On the final checkpoint, the portal opens. Reaching it stops the timer.\n   - 0 to 10 s after finish: result card shows the time and leaderboard position. Then the player can race again.\n\n4. **Rules the player reads**\n   - Hit the glowing checkpoints in order.\n   - Stay out of the red hazard circles. Touching one sends you back to the last checkpoint.\n   - Reach the portal to finish. Fastest time wins.\n   - Use footwork, twists, side-steps and jumps to move around hazards.\n\n5. **Scoring**\n   - No points. The score is the finish time in seconds, with one decimal place.\n   - Each hazard reset adds a 1 s penalty to the run's time.\n   - The leaderboard ranks runs by lowest adjusted time. Ties go to the earlier finish.\n\n6. **What happens at the end**\n   - Reaching the portal closes the run, plays the celebration, and posts the adjusted time to the leaderboard.\n   - The top finisher is shown on the leaderboard screen. The studio winner picks the end-of-term show music.\n\n7. **Playtest questions**\n   - Is the hazard spacing safe for a sprung floor with 24 dancers, and do players stop and start the way we want?\n   - Do dancers see the hazards and checkpoints clearly through the mixed reality view?\n   - Is a 1 s reset penalty enough to feel fair without slowing the flow?\n   - Do the warm-up movements (twists, side-steps, jumps) feel natural in short runs?\n   - Do players need a rest between runs, and how long should the gap be?\n   - Are the four headsets enough to keep the queue short for 24 dancers?",
+  "plan": {
+   "units": 12,
+   "hazards": 10,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've written the Checkpoint Dash prototype decisions: look, story beats, the timed flow, the rules, scoring, the end-of-run result, and playtest questions. The plan uses 12 checkpoints, 10 hazard circles, no time limit, no turn limit, and one player at a time, which keeps each headset's run safe on the 10 m x 10 m floor. Each hazard hit adds a 1 second penalty, and the leaderboard ranks by adjusted finish time. Before the games day, test the hazard spacing and reset feel with a few dancers."
+ },
+ "r3": {
+  "build_md": "1. Genre: runner. Platform: Meta Quest 3, mixed reality passthrough, with PC keyboard as a fallback.\n2. Play space: 10 m x 10 m sprung wooden studio floor. Map the floor to real-world coordinates at setup.\n3. Players at once: 1. Quest sessions run one dancer at a time, with four headsets shared across a queue.\n4. Route: 12 checkpoints, in order, laid out across the floor so the route covers the full studio.\n5. Checkpoint visuals: glowing accent-coloured rings on the floor. The next checkpoint is brighter and has a light beam pointing to it. Only the next checkpoint counts.\n6. Checkpoint hit: colour pulse and a short sound. Advance the target index.\n7. Hazards: 10 pulsing red floor discs with a warning flicker. Place them between checkpoints, with more of them near the later checkpoints (beat 2 ramp).\n8. Hazard spacing: keep a clear gap between hazards and walls, and between hazards and other hazards, so dancers can side-step and jump without collisions on the sprung floor.\n9. Hazard hit: 1 s reset with a flash. Return the player to the last checkpoint reached. Add 1 s to the run's penalty total.\n10. Countdown: 0 to 5 s, showing 3, 2, 1, go. First checkpoint is lit at the start of the countdown.\n11. Timer: starts at go (5 s). Runs until the portal is reached.\n12. Portal: a tall shimmering arch at the far wall. It opens when the final checkpoint is hit. Reaching it stops the timer and closes the run.\n13. Finish: play the celebration burst and flash. Compute adjusted time = finish time + penalties, to one decimal place.\n14. Result card: show 0 to 10 s after finish, with the adjusted time and leaderboard position. Then allow an immediate restart.\n15. Leaderboard: rank by lowest adjusted time. Ties go to the earlier finish timestamp.\n16. Scoring: no points. Display finish time in seconds with one decimal.\n17. Rules screen: show the four rules (hit checkpoints in order, avoid red discs, reach portal, use footwork, twists, side-steps and jumps).\n18. Safety: confirm the play area is clear before each run. Do not allow two dancers on the floor at once.\n19. Playtest logging: record hazard hits, resets, queue wait time, and per-run rest gap so the playtest questions can be answered.\n20. Queue: plan for four headsets serving 24 dancers. Log queue length during the event.",
+  "said_to_creator": "The build plan for Checkpoint Dash is ready. It covers a 12-checkpoint route, 10 hazard discs, a 1 s reset penalty, and a portal finish, all for Quest 3 mixed reality on your 10 m x 10 m sprung floor. It runs one dancer at a time, with the extra logging needed to answer the playtest questions."
+ }
+}

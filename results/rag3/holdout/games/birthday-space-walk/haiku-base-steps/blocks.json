@@ -1,0 +1,170 @@
+{
+ "options": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-shooting-wish",
+    "via": "rule: said \"arrow\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"key\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-party-birthday-star",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cu-space",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "th-ask-for-feelings-as-playable-verbs",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-edu-solar-system",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "th-target-feelings-guide-design-options",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "th-party-game-seconds-to-understand",
+    "via": "dense",
+    "rests_on": "document"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"key\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-rev-impossible-ask",
+    "via": "rule: said \"key\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cu-space",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pu-party-birthday-star",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pu-edu-solar-system",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-5min",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: brief.cutoff is \"no\" but its quote says the opposite: \"Please no timer at all, he gets upset when a clock runs out.\". Do not pick one silently: say what is assumed and let the creator decide"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: brief.cutoff is \"no\" but its quote says the opposite: \"Please no timer at all, he gets upset when a clock runs out.\". Do not pick one silently: say what is assumed and let the creator decide"
+   }
+  ]
+ },
+ "build": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"key\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-scoring",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-pc",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cu-space",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pu-edu-solar-system",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: the plan has no time limit and no turn cutoff, but the creator's words suggest a cutoff (\"Please no timer at all, he gets upset when a clock runs out\"). Do not pick one silently: say what is assumed and let the creator decide"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: the plan has no time limit and no turn cutoff, but the creator's words suggest a cutoff (\"Please no timer at all, he gets upset when a clock runs out\"). Do not pick one silently: say what is assumed and let the creator decide"
+   }
+  ]
+ }
+}

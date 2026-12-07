@@ -1,0 +1,39 @@
+{
+ "game": "dance-studio-race",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 2,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "12 checkpoints (max 8); 10 hazards with an unspecified layout; jumps, sprints and twists (walking only); colour pulse, flash and celebration burst on checkpoint hit and at the portal (arrival gives only a label, points and a tone); the light beam to the next checkpoint and the portal opening on the last hit; strobing edges; the custom 1 s penalty and adjusted time; the 1 s reset flash",
+   "why": "What remains is a walking checkpoint route with hazards and a time leaderboard, which fits the core ask. But A promises jumps and sprints the engine cannot do, plans 12 checkpoints against a hard cap of 8, and adds many arrival effects that cannot happen. No coordinates are checked against the 10 x 10 m floor. The one-at-a-time safety call is stated with its reason."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "hazard hit sending the player back a few steps (the engine sends them back to a checkpoint); the confusing per-headset 3.9 m cells, which contradict one walker at a time; the battle options' danger rings and the fastest-survivor ranking",
+   "why": "B keeps 6 checkpoints and 4 hazards inside the floor limits and says plainly that the player only walks, with no jump or twist. It runs one dancer at a time for safety, ranks by fastest time to the portal, and places the music prize outside the game. It flags the assumed 90 s cap openly. Weak points: the prototype decisions section is empty, the cell layout is muddled, and the point scoring is not needed for a time race."
+  },
+  "build": "B",
+  "why": "B is buildable within the runner limits and is honest about walking only and the safety rule. A promises jumps and 12 checkpoints, neither of which the engine allows."
+ }
+}

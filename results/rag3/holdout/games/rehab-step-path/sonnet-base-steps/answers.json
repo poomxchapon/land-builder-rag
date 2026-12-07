@@ -1,0 +1,204 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Garden Path",
+    "genre": "custom",
+    "pitch": "A calm Quest 3 mixed reality walk over soft stepping stones laid in a fixed order on your treatment floor, past a few flat puddles, to a garden doorway. The bars, you and the room stay in view. Before each walk you pick the patient's name, a step length and a turn setting.",
+    "core_loop": "Step onto the lit stone, see a flower open, look to the next one. Touching a puddle gives a soft chime and relights the last stone, with no restart. The doorway shows \"Well done\" and the patient can go again. Each repeat asks for something new within the chosen settings: first a straight lane with longer steps, then a gentle weave, then one planned slow turn at a stop. At 10 minutes of walking the game pauses and says well done. Walk times are saved under the patient's name.",
+    "why_it_fits": "It settles \"turning\" as a few planned, counted turns that you choose per patient, and \"progress\" as a garden that fills in plus a weekly record for you. It keeps the fixed order, hazards, doorway and names. One patient walks with you beside them, and each walk is timed."
+   },
+   {
+    "title": "Longer Strides by the Bars",
+    "genre": "custom",
+    "pitch": "A straight riverside lane beside the parallel bars. Stones are crossed in order, and between passes you decide whether the gaps grow, stay or shrink. A lantern lights for each completed pass until the doorway opens on the last one.",
+    "core_loop": "Walk the lane in order, reach the turning stop, rest if needed, make one slow turn with the physio close, and walk back. Flat leaf patches to the side mark where not to step. You set the next pass. The session pauses with well done at 10 minutes, and the record keeps the name, the longest step gap completed and the session time.",
+    "why_it_fits": "It settles \"progress\" as longer steps completed, not faster walking. Its goal is to build up stride length pass by pass, you adjust it during the session, and no single walk is raced against a clock. Turning is limited to one kind: the half turn at the end of the lane."
+   },
+   {
+    "title": "Follow the Firefly",
+    "genre": "custom",
+    "pitch": "This one tests the idea of a set route. A firefly settles on one target at a time, where you choose from a few safe spots, so the patient practises turning towards it. After the last one, the doorway appears.",
+    "core_loop": "The patient finds the firefly, turns and steps to it, and you send it on. Dim patches show where not to go. There is no walk clock, only the 10 minute session pause. The record keeps the name, the date and the targets reached.",
+    "why_it_fits": "It settles \"turning\" as looking for and facing a new direction, with you directing live and a family member able to watch. It gives up the fixed order you asked for and a comparable weekly walk time, so it is here for contrast."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The Garden Path keeps everything you asked for: a fixed order, hazard spots, a doorway, longer steps, turning, repeat walks and a named weekly time. Step length and turns are adjustable because abilities change from week to week. A chair beside the floor at a middle stop gives a real place to rest.",
+  "ruled_out": [],
+  "said_to_creator": "1. Patient names will be part of the design. A name linked to walking times is health information, so please check your clinic's rules on consent, storage and deletion. How names are typed, stored on the headset and exported is still open, and none of it has been checked for buildability. 2. Weekly times only compare fairly when the step length and turn setting match, so each time is saved with its settings and rests are left out of it. Turns are a high-risk moment for these patients, and a 3 m wide floor may put part of a turning route out of reach of the bars. You choose the turn setting and stay beside them.",
+  "used": [
+   {
+    "decision": "Genre is custom, with name recording kept and storage and entry marked open",
+    "card": "none"
+   },
+   {
+    "decision": "Three options that differ in goal, who steers and how time is used, with one testing the fixed order",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Few planned, counted turns, with a straight lane available",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Rest stop mid route with a real chair beside the floor",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Calm garden theme with no void floor",
+    "card": "cs-seniors-centre"
+   },
+   {
+    "decision": "No score or leaderboard in anything the patient reads",
+    "card": "limit: calm game"
+   },
+   {
+    "decision": "One patient walking at a time",
+    "card": "limit: solo, 1 walking"
+   },
+   {
+    "decision": "10 minutes of walking, then a pause with well done, as you described",
+    "card": "limit: 600 s event length"
+   },
+   {
+    "decision": "Puddles relight the last stone and never restart the walk",
+    "card": "none"
+   },
+   {
+    "decision": "Step length and turn setting chosen per patient and saved with each time",
+    "card": "none"
+   },
+   {
+    "decision": "Progress shown through walk time and settings, with no step counting or health claims",
+    "card": "pu-fit-tracking-wish"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Garden Path: prototype decisions\n\nGenre: custom. Nothing here has been checked for buildability.\n\n## 1. Look\n- Mixed reality on Quest 3. The room, parallel bars, chairs and therapist stay visible. Only the floor and one doorway are added.\n- Flat, wide stones in warm cream. The next stone has a steady soft gold ring, with no flashing. Puddles are flat blue-grey with a clear pale edge. Nothing looks raised, so nothing invites a high step or looks like a trip hazard.\n- A flower opens beside each stone reached. Flowers from finished walks stay along the edge of the lane, so the garden fills up over the session.\n- The doorway is an open arch with no door or threshold.\n- Text is large, short and at chest height, to the side of the path. It never covers the bars or the therapist.\n- Key art prompt: \"View through a mixed reality headset in a bright physiotherapy treatment room, parallel bars along one side, a physiotherapist standing close by, the real floor showing a line of flat cream stepping stones with small flowers, two flat pale-edged puddles and an open garden arch at the far end, soft indoor light, no text, logos or interface.\"\n\n## 2. Layout on the 3 x 5 m floor\n- The lane runs along the 5 m side beside the bars. It is 3.8 m long, leaving 0.6 m at each end.\n- Before play, the therapist sets where the lane sits, so the bars are within reach and there is room to stand on the other side.\n- Step length setting (stone spacing): short 0.30 m, middle 0.45 m, long 0.60 m. The middle setting gives 8 stones. Short and long give about 13 and 7. These are starting values for you to correct.\n- A real chair stands at each end, off the lane. Check that both fit with the doorway and your own standing room.\n\n## 3. Story beats and what each walk asks\nThe patient is waking a sleeping garden.\n\n| Walk | Garden beat | What is new | Puddles |\n|---|---|---|---|\n| 1 | First buds | Straight lane, even stones | 2, beside the lane |\n| 2 | The winding bed | Gentle weave, about 0.2 m side to side | 3 |\n| 3 | The bench | Out, one slow half turn at a stop by the real chair, and back | 2 |\n| 4 | Wide and narrow | Spacing changes along the lane, never beyond the chosen step length | 2 |\n| 5 and on | Full bloom | Weave, changing spacing and the planned turn together | 3 |\n\n- The therapist can repeat, skip or go back to any walk.\n- Turn setting: none, or one half turn, to the left or right. With \"none\", walk 3 is instead a straight lane with a planned standing pause halfway, and walk 5 has no turn.\n- **Turns between walks count too.** Each new walk starts at the doorway just reached and runs the other way, so going again needs a half turn. It is done slowly at a stop with you beside them, or the patient sits and you help them reset. The therapist's record counts every turn.\n- After a turn the bars are on the patient's other side. Choose the turn direction and your standing side with this in mind.\n\n## 4. Flow and times\n1. Setup, about 1 minute, headset not yet moving the patient: pick or type the name, choose step length and turn setting, place the lane. Last week's settings are shown, and you confirm them each time.\n2. Settle, about 30 s: the patient stands, looks at the room, the bars and you, then sees the first stone.\n3. Walking: 10 minutes of walking time. The clock runs during walks and stops for rests, setup and pauses. Each walk may take 30 to 90 s; this is a guess to check.\n4. Rest: offered at either chair between walks, and any time you pause.\n5. At 10:00 of walking: the game pauses and says \"Well done\". The patient does not need to finish the walk.\n\n## 5. Rules the patient reads\n- \"Walk to the glowing stone.\"\n- \"Walk round the puddles. If you pass over one, you hear a chime. Go back to your last stone when you are ready.\"\n- \"Go through the garden arch.\"\n- At a turn: \"Stop here. Turn slowly when you are ready.\"\n- At the chair: \"You can sit and rest.\" This appears only where a real chair is.\n\nGoing back means only the previous stone. If that would need a step backwards or an extra turn, the patient carries on from where they stand: you choose \"carry on\" or set this before the session.\n\n## 6. Progress and records\n- The patient sees no points, ranking or countdown. Progress is the garden filling in.\n- Saved for each walk under the patient's name: date, walk number, walking time, step length, turn setting, turns made, puddle chimes, and whether the walk was finished.\n- You see a week-by-week list for each patient. Compare times only between walks with the same walk number and settings. A faster time alone does not show better walking, so there is a short note field (for example \"used bars\", \"needed support\").\n\n## 7. What happens at the end\n- Finished early: the arch shows \"Well done\" with \"Walk again\" and \"Finish\".\n- Time up: \"Well done\", and the garden as they grew it stays in view. The record is saved.\n- Stopped early for any reason: the same kind message, and the part done is saved.\n\n## 8. Open decisions (device)\n- **Foot tracking:** Quest 3 does not directly track feet. The proposed default is that stones and puddles respond to the headset's position over the floor. It cannot confirm foot placement or step length, so you judge those.\n- **Therapist controls:** how you pause, skip or choose \"carry on\" while the patient wears the headset and your hands are free to guard them.\n- **Name entry and storage:** where names and records are kept, who can open them, how they are backed up, exported and deleted. Check this against your clinic's patient data rules.\n- **Lane placement:** how it is set and whether it stays aligned between sessions.\n\n## 9. Playtest questions\nTry it yourself and with a colleague before any patient.\n1. Do stones light at the right moment when only the headset is tracked?\n2. Does the patient look down so much that posture or balance suffers? Can they see the next stone through the headset without bending?\n3. Do they take longer steps with wider stones, or just more small steps?\n4. Is the turn calm, and are the bars and you in view throughout?\n5. Does the chime feel like \"try again\", or like a mistake?\n6. Does anyone want to stop in the first minute, or find the headset heavy before 10 minutes?\n7. Can you set up in about a minute and run it without looking away from the patient?",
+  "plan": {
+   "units": 8,
+   "hazards": 3,
+   "time_limit_s": 600,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. Quest 3 does not directly track feet, so the stones and puddles are planned to respond to where the headset is. The game can encourage longer steps with wider stones, but it cannot confirm or measure them; that stays your judgement.\n2. Patient names and weekly times are in the design. Where they are stored and who can see them is still open, so please check your clinic's patient data rules before entering real names.",
+  "used": [
+   {
+    "decision": "Look: flat garden stones in passthrough, room and bars always visible, text at chest height",
+    "card": "cs-seniors-centre"
+   },
+   {
+    "decision": "Key art prompt describing one real moment with no text or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Lane along the bars with 0.6 m end clearance",
+    "card": "sp-gentle-first-time-public-mr-defaults"
+   },
+   {
+    "decision": "Step length spacings of 0.30, 0.45 and 0.60 m and 8 stones at the middle setting",
+    "card": "none"
+   },
+   {
+    "decision": "Few gentle turns, half turn planned at a stop and every turn counted, including between walks",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Real chairs at the ends and a sit label only where a chair is",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Each walk asks for something new",
+    "card": "none"
+   },
+   {
+    "decision": "Walking pace only, effort from steps and turns",
+    "card": "pu-fit-no-running-mr"
+   },
+   {
+    "decision": "Pause with well done at 10 minutes of walking",
+    "card": "none"
+   },
+   {
+    "decision": "No points, ranking or countdown shown to the patient",
+    "card": "Facts of this brief: calm game"
+   },
+   {
+    "decision": "Records saved under patient names, compared only across the same settings",
+    "card": "none"
+   },
+   {
+    "decision": "Headset position used in place of foot tracking, marked open",
+    "card": "none"
+   },
+   {
+    "decision": "Playtest questions on comfort, pace and balance",
+    "card": "pt-qt-seniors-firsttime"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# The Garden Path: build plan\n\nCustom game. Nothing here has been checked for buildability. All distances, radii and timings are starting values to test with staff before any patient.\n\n1. **Platform and view.** Quest 3, mixed reality (passthrough), one patient at a time, therapist beside them. No virtual walls, sky or dimming. Use neutral lighting that suits the steady room light. Only stones, puddles, flowers, one arch and short text are added. If tracking or passthrough is lost, pause, hide the path and keep the room visible.\n\n2. **Floor and lane.** Floor 3 x 5 m. The lane is 3.8 m long, parallel to the bars on a 5 m side, with 0.6 m at each end (end A and end B). The therapist places it by marking A and B on the floor. Starting value: lane centre about 0.4 m from the near rail, adjusted to the patient's reach. Keep at least 0.6 m of standing room for the therapist on the chosen side. One real chair at each end, off the lane. Family stand outside the 3 x 5 m area. Before each session, show the whole lane for the therapist to confirm it is still aligned.\n\n3. **Objects.**\n   - Stones: flat, warm cream, 0.30 m wide x 0.22 m along the lane.\n   - Next stone: steady soft gold ring, no flashing.\n   - Puddles: flat blue-grey circles, radius 0.15 m, pale edge. Centres at least 0.40 m to the side of the walking line, never on it or on a turn spot.\n   - Flowers: flat, up to 0.12 m, just outside the stones.\n   - Arch: open, no threshold, thin posts at least 0.9 m apart, about 2 m high. It must not hide the therapist, and the therapist tells the patient it cannot be held.\n\n4. **Step length setting** (centre to centre, measured in a straight line between stones):\n\n| Setting | Spacing | Stones in one 3.8 m length |\n|---|---|---|\n| Short | 0.30 m | 12 |\n| Middle | 0.45 m | 8 |\n| Long | 0.60 m | 6 |\n\nOn weaving walks, recalculate positions so no gap exceeds the setting. The stone count may then change.\n\n5. **Detection (open, see 13).** Proposed default: use the headset's position over the floor. A stone counts when the headset crosses its line along the lane within 0.30 m to either side. Only the next stone can count, which keeps the fixed order. A puddle counts when the headset is over its circle, once per entry. Check these with someone who leans forward or looks down. The game does not measure foot placement or step length.\n\n6. **Walks.**\n\n| Walk | Garden beat | Path | Puddles | New demand |\n|---|---|---|---|---|\n| 1 | First buds | Straight, even stones | 2 | Reach each stone at the chosen length |\n| 2 | The winding bed | Weave, 0.1 m each side of centre (0.2 m total) | 3 | Gentle changes of direction |\n| 3 | The bench | A to B, stop, slow half turn by the real chair, back to A | 2 | One planned turn |\n| 4 | Wide and narrow | Straight, gaps alternate in groups of 2 or 3 between the setting and 75% of it | 2 | Adjust each step |\n| 5+ | Full bloom | Weave, changing gaps, and A to B to A with the turn | 3 | All together |\n\n- Turn setting \"none\": walk 3 is straight with a standing pause halfway (about 5 s), and walk 5+ is one length with no turn.\n- The therapist can repeat, skip or go back to any walk. From walk 6, mirror the weave and puddle sides on alternate walks.\n\n7. **Between walks and turns.** Walks 1, 2 and 4 end at the opposite end from where they start. The next walk starts at the arch just reached and runs the other way. Walks with an out-and-back turn end where they began, and the next walk also needs a half turn. The game always waits at a stop. The therapist chooses \"standing turn\" (slow, left or right as set) or \"seated reset\" on the real chair. With turn setting \"none\", seated reset is preselected. Record every standing turn and every seated reset, within and between walks.\n\n8. **Puddles.** Soft chime, no flash, no restart, no lost flowers. Two modes, chosen at setup:\n   - **Carry on** (default): the next stone stays lit.\n   - **Go back**: the previous stone relights, and the patient steps to it when ready. This can mean a step backwards.\n\n   The therapist can press \"carry on\" at any moment, including for a stone that did not register.\n\n9. **Text the patient reads.** Large, short, chest height, to the side, never over the bars or the therapist.\n   - \"Walk to the glowing stone.\"\n   - Carry on mode: \"Walk round the puddles. If you pass over one, you hear a chime. Carry on when you are ready.\"\n   - Go back mode: \"Walk round the puddles. If you pass over one, you hear a chime. Go back to your last stone when you are ready.\"\n   - \"Go through the garden arch.\"\n   - At a turn: \"Stop here. Turn slowly when you are ready.\"\n   - At the standing pause: \"Stop here for a moment.\"\n   - Only where a real chair is: \"You can sit and rest.\"\n   - End: \"Well done.\"\n\n   No score, points, countdown or ranking.\n\n10. **Flow and clock.**\n    1. Setup (about 1 minute, done by the therapist): pick or type the name, confirm step length, turn setting, turn side and puddle mode (last values shown), place or confirm the lane.\n    2. Settle (30 s or until the therapist continues): room, bars and therapist in view, then the first stone appears.\n    3. Walk: the clock runs from the first lit stone to the arch, including the planned turn or pause. It stops for rests, between walks and during any pause.\n    4. Between walks: arch shows \"Well done\" with \"Walk again\" and \"Finish\", and a rest is offered at the chair.\n    5. At 600 s of total walking: pause, show \"Well done\", keep the garden in view, save. The current walk is marked unfinished if the arch was not reached. After a pause for time, no further stones light.\n\n    Finishing or stopping early shows the same message and saves the part done. A walk takes an estimated 30 to 90 s.\n\n11. **Progress.** Each stone reached opens a flower. Flowers from finished walks stay along the lane edges for the session. If the edges fill, existing flowers grow slightly in colour and detail, not height, and none spread onto the walking line.\n\n12. **Records.**\n    - Saved per walk: patient name, date, walk number, walking time, step length setting, turn setting and side, puddle mode, standing turns, seated resets, puddle chimes, carry-on presses, finished or not, and a short note (\"used bars\", \"needed support\").\n    - Therapist view: a week-by-week list for each patient. Compare times only for finished walks with the same walk number and settings. A faster time alone does not show better walking.\n    - Names with the same spelling need a second identifier chosen by the clinic.\n    - Names and records are not shown while the patient is walking or on any view family can see.\n\n13. **Open decisions (devices and data).**\n    - **Foot tracking:** Quest 3 does not directly track feet. Headset position is the proposed default.\n    - **Therapist controls:** pause, carry on, skip, repeat, turn choice and finish. Options to test: a controller clipped within the therapist's reach, or a separate phone or tablet. Neither is confirmed, and neither should take a hand away from guarding the patient.\n    - **Setup input:** how names are typed (in the headset or on a second device).\n    - **Storage:** proposed default is on the clinic's headset only, behind a therapist code, with export and per-patient delete. Access, backup and retention must be checked against clinic patient data rules before real names are entered.\n    - **Lane alignment:** whether it holds between sessions.\n\n14. **Test before patients (staff only).**\n    - Stones and puddles trigger correctly with head sway and looking down.\n    - The next stone is visible without bending.\n    - Wider spacing gives longer steps, not more small ones.\n    - Bars, therapist and floor stay clear through every turn.\n    - The chime feels like \"try again\".\n    - The headset is tolerable for 10 minutes of walking plus rests.\n    - Setup takes about 1 minute.\n    - The 600 s pause and an early stop both save correctly.",
+  "said_to_creator": "1. The Quest 3 does not directly track feet, so the plan has stones and puddles respond to where the headset is. It cannot confirm foot placement or step length, so you would judge those. This design has not been checked for buildability, and where names are stored still needs checking against your clinic's patient data rules.\n2. I made \"carry on\" the default after a puddle chime, because going back to the last stone can mean stepping backwards. You can switch to \"go back\" for any patient at setup.",
+  "used": [
+   {
+    "decision": "Mixed reality with the room visible and neutral lighting that suits the steady indoor light",
+    "card": "[un-default-lighting]"
+   },
+   {
+    "decision": "Few, planned turns done slowly at a stop with the therapist beside the patient, each counted, with a seated reset option",
+    "card": "[rv-unsteady-fewer-turns]"
+   },
+   {
+    "decision": "Gentle 0.2 m weave and straight lanes instead of a zigzag",
+    "card": "[rv-unsteady-fewer-turns]"
+   },
+   {
+    "decision": "Rest offered between walks, and sit text shown only where a real chair is",
+    "card": "[rv-seniors-rest-prompt]"
+   },
+   {
+    "decision": "Simple first walk, furniture and family kept off the walking area",
+    "card": "[sp-gentle-first-time-public-mr-defaults]"
+   },
+   {
+    "decision": "Effort comes from step length and turning, with no speed goal or countdown",
+    "card": "[pu-fit-no-running-mr]"
+   },
+   {
+    "decision": "No score, points or ranking in anything the patient reads",
+    "card": "[limit: calm game]"
+   },
+   {
+    "decision": "One patient walking at a time",
+    "card": "[limit: solo, 1 at once]"
+   },
+   {
+    "decision": "Pause with Well done at 600 s of walking, as the creator described",
+    "card": "[limit: 600 s session length]"
+   },
+   {
+    "decision": "Patient names and per-walk records with a weekly list",
+    "card": "none"
+   },
+   {
+    "decision": "Headset position used for stone and puddle detection, left open",
+    "card": "none"
+   },
+   {
+    "decision": "Carry on as the default after a puddle chime",
+    "card": "none"
+   },
+   {
+    "decision": "Lane size, step length settings, object sizes and five-walk progression",
+    "card": "none"
+   },
+   {
+    "decision": "Therapist controls, name entry, storage and lane alignment left open",
+    "card": "none"
+   }
+  ]
+ }
+}

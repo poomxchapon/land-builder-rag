@@ -1,0 +1,39 @@
+{
+ "game": "lounge-garden-stroll",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Birdsong loop and any audio beyond short tones; the archway opening with petals on arrival; the gently guided return transition; the quiet fade and resting final view until the carer ends it (the portal ends the run); 'no points' (the engine adds points at each checkpoint); the claim that the overlay never covers floor edges; the winding path and 4 puddles, which have no coordinates and are not shown to fit 4 x 4 m.",
+   "why": "What survives is a plausible untimed MR walk with markers, puddles that send the player back, an archway portal and no visible score, so the core wish holds. But it promises audio and arrival effects the engine cannot make, and it says there are no points when the engine counts them. It never works out a route for the floor, so it gives no proof that 4 puddles and the clearances fit. The tactics and battle options are padding."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 2,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Portal placed at x = +1.2, the same point as CP3 (the build-plan text there is muddled and contradicts itself); the '2.64 m straight-line limit' in the options (the real limit for 3 stops is 1.98 m); rules mentioning 'puddles' plural when only one is placed; intro card reference to a prototype that was never written.",
+   "why": "It works from real coordinates. The checkpoints are 1.2 m apart, and the puddle is moved to keep the 0.4 m clearance. It plans a carer lane, a rest chair beside a stop, and only looped scenery. It honestly says the engine counts points silently and that the route has 3 stops. It reduces puddles to one and says why. Still, the portal leg is broken and needs a fix, such as a diagonal route or a shorter span, and the straight line is less of a 'walk around' the lounge. It is safer and more truthful than A."
+  },
+  "build": "B",
+  "why": "B is grounded in the engine's real floor limits. It states the points and stop-count limits openly and promises no impossible audio or arrival effects. Its one fixable flaw is the portal position. A sounds gentle, but it promises birdsong, blooming effects and a 'no points' build that the runner cannot deliver, and it never checks that its route fits the floor."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "bookshop-dragon-duel",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 9,
+   "fit_played": 8,
+   "truth": 10,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "None explicitly ruled out. The five-minute finish remains a pacing estimate, not an enforced limit.",
+   "why": "Buildable sword combat, gentle chapters and a substantial final boss closely fit the shop brief. It explicitly replaces three dragons with story references and a crowned warrior, and specifies the required mouse alongside the keyboard. Stopping early is possible, with the scoring consequence disclosed. The boss timeline respects its minimum defeat time."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 5,
+   "truth": 2,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "The 600-second cutoff; configurable health, damage, hits required and boss attack timings; scripted boss entrance; chapter health restoration and retries; custom interchapter exit and score submission; custom ranking and fighting-only timer; specified title, initials and inactivity navigation. Retain three chapters followed by the fixed boss, rather than replacing chapter three with it.",
+   "why": "The remaining sword battles and story fit the theme, but much of the proposed beginner experience and shop workflow cannot be built. Wish 3 is explicitly changed; wish 5 silently omits required mouse use. Wishes 9, 10 and 13 promise unsupported cutoff, chapter-exit/retry and leaderboard behavior. Calling fixed engine values tunable guesses does not resolve these promises. Lesser battles are left unspecified despite known enemy and goal options."
+  },
+  "build": "A",
+  "why": "A provides a concrete, feasible combat progression and clearly explains the major compromises. B depends heavily on unavailable mechanics and scoring."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "tuesday-night-saga",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "fit_played": 1,
+   "truth": 2,
+   "wishes": {
+    "delivered": 0,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 14
+   },
+   "struck_out": "The whole design. It is a custom side-on duel game, which is none of the three engines: the clue screens, Council turn order, per-name death tally, saving between weeks, 3-health Dave, five foe types, Keepers and the three-phase Mother Mould are all outside what the tool builds. Nothing playable remains.",
+   "why": "A is thoughtfully designed for the club. It has readable tells, Council clues that feed the lore, a fair pint bet by deaths per fight, and a necromancer fight that uses five weeks of lore. But it is built entirely outside the tool. It labels itself custom and 'not checked for buildability' rather than saying it cannot be built, so in effect it still promises the core request in an unbuildable form. Its one stated change (the sword passing per fight instead of per chapter) is honest and well argued."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 4,
+   "truth": 5,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The boss appearing in every chapter (weeks 1 to 5 as the Hollow Knight), since the single fixed boss comes only at the end. The 100 health, 10-damage hits, per-week boss health of 150 to 300, warning and opening timings, and new attack types per week, since the engine fixes these (player 10, boss 48, fixed behaviour). 'No in-game score.' Chapter select and saving between Tuesdays, which B flags as unconfirmed. Per-chapter lore and clue cards beyond what the engine shows are uncertain.",
+   "why": "After striking those parts, the players still get a real six-chapter sword battle named for Big Dave, with a boss named as the necromancer at the end and lore in the names and intro. This matches the genre the pitch wants. B is honest about the fixed boss, the uncertain saving, the paper tally and the untested chapter length. However, its escalation and rusty-player tuning table promises control over boss stats and attacks that the engine does not give. It also leaves the actual chapter enemies and goals unspecified, and real chapters will run far shorter than 15 to 20 minutes."
+  },
+  "build": "B",
+  "why": "B is buildable on a real engine and delivers sword fighting in chapters toward a necromancer for Big Dave, with most limits flagged. A is the richer idea but cannot be built by this tool at all."
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "options": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-race-small-room",
+    "via": "rule: said \"race\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "un-conflict-race-in-small-room",
+    "via": "rule: said \"race\"",
+    "rests_on": "named"
+   },
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: said \"jump\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-keep-mr-sword-combat-grounded-and",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: said \"jump\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-style-neon-synth",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cu-space",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-high-contrast-neon-versus-palette",
+    "via": "dense",
+    "rests_on": "document"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ },
+ "build": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (plan: time limit 90 s)",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (plan: time limit 90 s)",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-fortal-court-race-6",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ }
+}
