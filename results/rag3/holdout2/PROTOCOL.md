@@ -28,3 +28,19 @@
 **If something fails.** A design or review call that fails is retried up to three times by the script. A brief that still lacks any of its four designs or four reviews is reported as missing and left out of the test; nothing is re-run because of its score.
 
 **Known limits, stated before the result.** As before: reviewers and designers are AI models, three of the four are Claude models, and Claude built the base. The reviewers read the same limits text that the base prints, which favours the base arm on buildability by construction. Nobody builds or plays the games. The creators are invented by a model, and the interview is one pass of written answers, not the live back-and-forth of the real tool. Round 9 was made after seeing the first test's failures, so this test is also a test of whether those repairs hold on new briefs.
+
+## Addendum (8 Dec 2026, 23:20 UTC): a check that needs no reviewer
+
+Written while the designs were being made, before any design of this test was opened, reviewed or scored. Committed before the reviews start.
+
+Every limit above ends with "nobody builds or plays the games", and both reviewers are models. One part of buildability can be checked by code alone, so it is added as a **secondary** measure (`mech.mjs`): for each of the 120 designs, the genre of the option the designer picked and the numbers of its plan are checked against the engine at the pinned commit, with the app's own checks:
+
+- the picked option is one of the three kinds of game the tool builds (otherwise it is counted as a custom game);
+- the number of checkpoints, chapters or boards is in the engine's range (for a mixed reality walk, the range for that floor);
+- the number of hazards is in the engine's range;
+- a guard beat written in the prototype is in the engine's range; coordinates written in the build plan are inside the floor's margin;
+- the plan's time limit and turn cutoff do not go against the structured brief.
+
+Reported per arm and per designer: designs that are a custom game, designs with at least one break, and the number of breaks. No test of significance.
+
+**What this check is not.** It reads a handful of numbers, not the design: a design can pass it and still be a poor game, or promise in its text something the engine lacks. It favours the base arm by construction, because the base prints these ranges and the other arm is told only the five-line description of the tool. A design without the base may also have meant something else by "units". So it answers one narrow question: without the base, how often does a designer hand the tool a plan it cannot take? The same script was run on the first test's designs after the fact (`MECH-first-test.json`): 12 of 24 designs without the base had a break, and with the base 5 of 24 had a break and 3 of 24 were a custom game. That figure was seen before this addendum was written.
