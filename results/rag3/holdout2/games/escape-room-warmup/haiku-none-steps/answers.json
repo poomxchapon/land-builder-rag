@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Guard Beat Chess Escape",
+    "genre": "tactics",
+    "pitch": "A 6 x 8 chess-piece puzzle where the player moves pieces across the board to reach a goal square while guards step on a steady beat. Each guard's move is fixed to the rhythm, so the player must read the pattern, time moves, and avoid being caught. Solving it within five minutes yields a clue code shown on the leaderboard screen.",
+    "core_loop": "Read the guards' beat pattern, plan a route for the pieces, move on the beat to avoid capture, reach the goal before the timer hits zero.",
+    "why_it_fits": "Tactics is the only available genre built around chess pieces, boards, and guards that move on a beat, matching the pitch directly. The grid size and timed structure suit a five-minute kiosk session and a group that can shout advice."
+   },
+   {
+    "title": "Runner Route to the Portal",
+    "genre": "runner",
+    "pitch": "Players walk an ordered set of checkpoints while avoiding hazard circles that send them back. Reaching the portal ends the run. Keyboard controls work on the lobby PC.",
+    "core_loop": "Move through checkpoints, dodge hazards, reach the portal before time runs out.",
+    "why_it_fits": "Runner supports keyboard play and timed leaderboard ranking, but its movement and hazard model does not express chess pieces or beat-based guards, so it misses the core concept of the pitch."
+   },
+   {
+    "title": "Sword Battle Chapters",
+    "genre": "battle",
+    "pitch": "A chaptered sword fight against one fixed boss with a five-minute limit. Players fight through chapters and defeat the boss to win.",
+    "core_loop": "Attack and defend against the boss across chapters until it falls or time expires.",
+    "why_it_fits": "Battle can use keyboard input and a timed leaderboard, but it has no puzzle logic, no chess pieces, and no guard pattern, so it does not match the clever, tense escape-room mood the owner described."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Tactics is the only genre that can represent chess pieces on a 6 x 8 board with guards stepping on a beat, which is the core of the owner's teaser. It also fits the five-minute limit, keyboard-only kiosk, and group play, and its puzzle nature matches the escape-room feel.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "Movement through checkpoints and hazard circles does not model chess pieces, grid puzzles, or beat-timed guards."
+   },
+   {
+    "genre": "battle",
+    "why": "A sword fight against one boss lacks puzzle solving and the chess-piece board the pitch depends on."
+   }
+  ],
+  "said_to_creator": "Tactics is the best fit. The unlock of the real room's door is out of reach for this tool, so the teaser can only show a clue code on the leaderboard screen; a physical link to the room would need to be handled by staff outside the game. The five-minute lock with a sad face is supported by the timed structure."
+ },
+ "r2": {
+  "prototype_md": "# Guard Beat Chess Escape: Prototype Decisions\n\n1. **Look**\n   - A 6 x 8 board drawn in dark slate and brass, lit like an escape room's puzzle table.\n   - Player pieces are white chess pieces (a knight, a rook, a bishop). Guards are black pawns with a bright red ring that pulses on each beat.\n   - A goal square glows green. A large on-screen countdown sits at the top.\n   - Each beat shows a visible tick bar so the whole group can see the rhythm.\n\n2. **Story beats**\n   - Opening card: \"The gallery is locked. Move the pieces to the exit before the guards close in.\"\n   - Mid-run card (after the first capture or near-miss): \"Watch the rhythm. They only move on the beat.\"\n   - Win card: \"Clue unlocked: check the leaderboard.\"\n   - Lose card (timer hits zero): sad face and \"The gallery is sealed.\"\n\n3. **The flow, with times**\n   - 0:00 to 0:10: Title and rules card. Players may press Start.\n   - 0:10 to 0:15: One tutorial level with one piece and one guard.\n   - 0:15 to 4:45: Main puzzle. Timer counts down from 5:00 on the wall.\n   - On each beat, guards advance one square along their fixed path. Player moves are made on the beat.\n   - 4:45 to 5:00: Warning state. Timer turns red and the tick speeds up.\n   - At 0:00 on the timer, the board locks and the lose screen shows.\n   - Win at any time before the timer ends moves to the leaderboard screen with the clue code.\n\n4. **Rules the player reads**\n   - Pieces move by normal chess rules for their type.\n   - Guards advance one square per beat along a printed path.\n   - Touching a guard, or stepping onto a square a guard is entering on the same beat, is a capture. A captured piece returns to its start square.\n   - Only one player at the keys. Others may shout advice.\n   - Reach the green goal square with any piece to finish.\n\n5. **Scoring**\n   - Finish time is the score. Lower is better.\n   - Captures add 5 seconds each to the final time as a penalty.\n   - Leaderboard lists group name and final time, sorted ascending.\n   - Only completed runs appear on the board.\n\n6. **What happens at the end**\n   - On a win: the clue code appears on the leaderboard screen, plus the group's rank.\n   - On a timeout: the board locks, shows the sad face, and offers a Retry button.\n   - Session resets after 30 seconds of no input so the next group can start.\n\n7. **Playtest questions**\n   - Do groups read the beat pattern within the first two minutes, or do they guess?\n   - Is five minutes enough for a group of six to shout advice without the keyboard player freezing?\n   - Do captures feel fair, or do players blame the beat timing?\n   - Does the warning state at 4:45 create the same tension as the real rooms?\n   - Does the clue code feel worth the time, and does it make players book the real room?\n\n**Numbers in the plan**\n   - Units (pieces): 3\n   - Hazards (guards): 4\n   - Time limit: 300 seconds\n   - Turn limit: none (beat-driven, so no turn limit)\n   - Players at once: 1 at the keys",
+  "plan": {
+   "units": 3,
+   "hazards": 4,
+   "time_limit_s": 300,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've written the prototype plan for Guard Beat Chess Escape. It uses 3 player pieces and 4 guards on a 6 x 8 board, with a 300-second timer and one player at the keys. Captures add a 5-second penalty, and finished groups go on a leaderboard that shows the clue code. Unlocking the real room's door is out of scope for this tool, so the clue code is the reward instead. Playtest questions are included to check the beat reading and the five-minute tension."
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics (chess-piece puzzle on a 6 x 8 board).\n2. Board: 6 columns x 8 rows, dark slate and brass styling, lit like an escape room puzzle table.\n3. Player units: 3 white chess pieces (1 knight, 1 rook, 1 bishop), each moving by standard chess rules for its type.\n4. Guards (hazards): 4 black pawns, each with a bright red pulsing ring, moving exactly 1 square per beat along a fixed printed path.\n5. Goal: 1 green-glowing square; reaching it with any piece wins the run.\n6. Capture rule: touching a guard, or entering a square a guard is entering on the same beat, captures the piece; the piece returns to its start square.\n7. Time limit: 300 seconds (5:00) shown as a large countdown at the top of the screen.\n8. Turn limit: none (beat-driven).\n9. Players at once: 1 at the keyboard.\n10. Beat: show a visible tick bar; guards and player moves resolve on the beat.\n11. Tutorial: 0:10 to 0:15, one piece and one guard.\n12. Main puzzle: 0:15 to 4:45.\n13. Warning state: 4:45 to 5:00, timer turns red and the tick speeds up.\n14. Scoring: final time in seconds plus 5 seconds per capture; lower is better.\n15. Leaderboard: group name and final time, sorted ascending; only completed runs listed.\n16. Win screen: clue code and group rank on the leaderboard screen.\n17. Timeout screen: board locks, sad face, Retry button.\n18. Idle reset: session resets after 30 seconds of no input.\n19. Story cards: opening card, mid-run card after first capture or near-miss, win card, lose card, using the approved copy from the prototype.\n20. Input: keyboard only.",
+  "said_to_creator": "The build plan is ready for the Guard Beat Chess Escape kiosk: 3 pieces, 4 guards, a 300-second timer, no turn limit, and one player at the keys. It follows the approved prototype, including the tutorial, warning state, capture penalty, and idle reset."
+ }
+}

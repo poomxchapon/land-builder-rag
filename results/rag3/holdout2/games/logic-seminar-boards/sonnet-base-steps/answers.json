@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Six Lemmas",
+    "genre": "tactics",
+    "pitch": "A six-board ladder, one board per teaching week if you like, where each board asks for something the last one did not. Rook, then bishop, then knight, with a class leaderboard. Settles \"harder\": more to plan, never faster guards.",
+    "core_loop": "Read the board, plan the capture order, click square by square, time each step against the guards' rhythm, clear the board and move to the next.",
+    "why_it_fits": "It keeps your chess pieces, rhythmic guards and rising difficulty. Boards 1 and 2 use the rook (2 then 3 targets, 0 then 1 guard). Boards 3 and 4 use the bishop and add tables, then cracked squares. Boards 5 and 6 use the knight, ending at 6 targets, 4 guards, 4 tables and 4 cracked squares. Every guard moves every 3.5 s, the gentlest beat. Everyone gets the same boards, so students can compare solutions."
+   },
+   {
+    "title": "One Piece, New Axioms",
+    "genre": "tactics",
+    "pitch": "A short four-board problem set using only the knight. Each board adds one constraint, and success means completing it, with the leaderboard left out of the course. Settles \"planning under constraints\": the moves stay the same while the conditions change.",
+    "core_loop": "Study what the new constraint rules out, plan a line through the ordered targets, execute it, and see which earlier habit no longer works.",
+    "why_it_fits": "It is the closest to a logic exercise: ordered targets first, then blocking tables, then cracked squares, then guards. Students work alone and nobody is ranked, which suits thinking over rushing. The knight is demanding for newcomers, so the first board stays at 2 targets with no guards."
+   },
+   {
+    "title": "Argue It First",
+    "genre": "tactics",
+    "pitch": "A pair exercise that tests the idea of students working alone: one clicks while a partner checks the plan and calls objections. The player loses power over five boards, from queen to rook to bishop to knight. Settles \"a proof clicking into place\": the reasoning is said aloud before the move.",
+    "core_loop": "The player proposes a line, the partner looks for a counterexample in the guard rhythm or cracked squares, they agree, and the player clicks it through.",
+    "why_it_fits": "Explaining a plan is good logic practice, and a mixed pair can help a student with little gaming experience. It needs students to meet or share a screen, which is harder to arrange for home study."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the only option that delivers all of your pitch at once: chess pieces, rhythmic guards, a steady rise in difficulty, each student on their own copy, and a class leaderboard.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "You asked for chess pieces on small boards. A walk through checkpoints offers little planning under constraints."
+   },
+   {
+    "genre": "battle",
+    "why": "Sword fighting rewards quick action, and you would rather students think than rush."
+   }
+  ],
+  "said_to_creator": "Your fewest-moves leaderboard is not available: the game ranks by boards cleared, then by total time, with 5 s added per hit. Nothing times out, but speed will affect rank, and guards keep moving while students think. I would not grade on the ranking. Automatic grading into your university system is not something this tool does, so marks would need to be recorded separately.\n\nAlso, these boards are played by clicking with a mouse or trackpad, not the keyboard. One game holds at most six boards, so a course longer than six weeks needs more than this one ladder.",
+  "used": [
+   {
+    "decision": "Tactics for all three options, with runner and battle ruled out",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Options differ in goal structure and way of playing, and the third tests the assumption of working alone",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Difficulty rises through targets, tables, cracked squares and guard count while the beat stays at 3.5 s",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Each board raises a different demand",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "decision": "Board counts, targets, guards, tables and cracked squares kept within range",
+    "card": "gn-tune-tactics-boards-with-small-legible"
+   },
+   {
+    "decision": "Leaderboard ranking, no time limit, same boards for everyone and mouse control",
+    "card": "Engine limits: tactics"
+   },
+   {
+    "decision": "Pair discussion in the third option",
+    "card": "cs-pc-classroom-lab"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Six Lemmas: prototype decisions\n\n## 1. Look\n- A calm lecture hall at night, drawn as a giant chalkboard floor: slate squares in two close shades, chalk-white linework and warm lamp light.\n- Floor colours carry the meaning: **green rings** (you can move here), **orange numbered pieces** (targets, in order), **red** (attacked now), **light orange** (attacked after the next guard step).\n- Scenery stays muted so those colours are the brightest things on screen. Tables look like heavy oak desks. Cracked squares have a clear chalk fracture.\n- Key art prompt: \"High three-quarter view of a 6 by 8 chessboard floor in a dim old lecture hall, a pale knight piece mid-board, dark sentinel chess pieces on patrol, oak desks and cracked squares, a few squares glowing red and soft green rings, warm lamp light, chalk dust, no text, logos or interface.\"\n\n## 2. Story beats\nEach board is a lemma toward a final theorem. Guards are \"the examiners\".\n\n| Board | Piece | Targets | Guards | Tables | Cracks | Story line | What is new |\n|---|---|---|---|---|---|---|---|\n| 1 | Rook | 2 | 0 | 0 | 0 | \"Lemma 1: order matters.\" | Straight lines, ordered captures |\n| 2 | Rook | 3 | 1 | 0 | 0 | \"Lemma 2: someone is watching.\" | A guard and its rhythm |\n| 3 | Bishop | 3 | 1 | 2 | 0 | \"Lemma 3: not every line is open.\" | Diagonals and blocking desks |\n| 4 | Bishop | 4 | 2 | 2 | 2 | \"Lemma 4: some ground will not hold.\" | Cracked squares, two examiners |\n| 5 | Knight | 5 | 3 | 3 | 3 | \"Lemma 5: think in jumps.\" | Knight moves, longer plans |\n| 6 | Knight | 6 | 4 | 4 | 4 | \"Theorem: put it all together.\" | Every constraint at its fullest |\n\nGuards step every **3.5 s** on every board. Difficulty comes from more to plan, never from speed. The engine places the pieces and chooses the guards' kinds and paths.\n\n## 3. Flow (rough estimates, nothing cuts play off)\n- 0:00 Rules card.\n- About 0:30 Boards 1 and 2, rook.\n- About 3:00 Boards 3 and 4, bishop.\n- About 8:00 Boards 5 and 6, knight.\n- About 18:00 End screen and leaderboard. Students who think longer will take longer.\n\n## 4. Rules the player reads\n1. Click a **green ring** to move there.\n2. Capture the **orange numbered** pieces in order: 1, then 2, and so on.\n3. Do not end a move on a **red** square. **Light orange** squares turn dangerous after the guards' next step.\n4. Stay off cracked squares: they hurt.\n5. Desks block your lines.\n6. You have 3 hearts. There is no time limit.\n7. Your time is still recorded, and each hit adds 5 s. The leaderboard ranks boards cleared first, then time.\n\n## 5. Scoring\n- Rank by boards cleared, then by time, with 5 s added per hit.\n- Moves are not the ranking measure.\n- Everyone gets the same six boards, so routes can be compared in class.\n\n## 6. What happens at the end\n- **Win:** \"Q.E.D.\" with boards cleared, hits and final time, then the leaderboard.\n- **Out of hearts:** \"Proof incomplete\" with the board reached, which still counts on the leaderboard.\n\n## 7. Playtest questions\n1. Can a student who has never played chess tell where to move from the colours alone by the end of board 1?\n2. Do students stop and plan on a safe square, or feel pushed to hurry by the recorded time?\n3. Is the jump from board 4 to board 5 fair for inexperienced players?\n4. Can students finish board 6 with 3 hearts, and if not, which board stops them?\n5. After clearing a board, can a student explain why their capture order worked?",
+  "plan": {
+   "units": 6,
+   "hazards": 11,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. The leaderboard cannot rank by fewest moves. It ranks boards cleared, then time, with 5 s added per hit. Nothing cuts play off, but slower thinkers will rank lower among students who clear the same number of boards, so I would not grade on rank. The tool also does not send grades to your university system; you would need to record them yourself.\n2. On PC, students click squares with the mouse (or trackpad), not the keyboard. The six boards form one ladder, and I have not planned any weekly lock: you can assign them week by week, but the game will not enforce it.",
+  "used": [
+   {
+    "decision": "Six boards on 6 x 8, with targets, guards, tables and cracks rising to 6, 4, 4 and 4",
+    "card": "[gn-tune-tactics-boards-with-small-legible]"
+   },
+   {
+    "decision": "Guards held at 3.5 s; difficulty grows through planning",
+    "card": "[gn-tactics-hard-without-fast-beat]"
+   },
+   {
+    "decision": "Rook, bishop, knight, changing every two boards, as in the chosen option",
+    "card": "none"
+   },
+   {
+    "decision": "No guards on board 1 and colour-based rules",
+    "card": "[gn-tactics-colour-language]"
+   },
+   {
+    "decision": "Guards described by story role, with no promised pieces or paths",
+    "card": "[gn-tactics-guard-kinds-auto]"
+   },
+   {
+    "decision": "A short story line on each board tied to its lesson",
+    "card": "[gn-build-tactics-around-ordered-captures-and]"
+   },
+   {
+    "decision": "Key art describes one moment of play and ends with no text, logos or interface",
+    "card": "[cs-key-art-ui-text]"
+   },
+   {
+    "decision": "Ranking by boards cleared, then time with 5 s per hit; end screen shows hits or board reached",
+    "card": "[gn-rank-progress-before-speed-and-make]"
+   },
+   {
+    "decision": "No time limit, mouse control and the same boards for every student",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Six Lemmas: build plan\n\n1. **Setup:** genre tactics, PC, mouse (click a square), solo, 1 player per copy. 6 boards of 6 x 8 squares. No time limit and no turn limit. 3 hearts.\n2. **Guard beat:** 3.5 s on all 6 boards. Difficulty rises through what must be planned, never through speed.\n3. **Boards, in this order:**\n\n| Board | Piece | Targets | Guards | Tables | Cracks | Beat | Story line |\n|---|---|---|---|---|---|---|---|\n| 1 | rook | 2 | 0 | 0 | 0 | 3.5 s | Lemma 1: order matters. |\n| 2 | rook | 3 | 1 | 0 | 0 | 3.5 s | Lemma 2: someone is watching. |\n| 3 | bishop | 3 | 1 | 2 | 0 | 3.5 s | Lemma 3: not every line is open. |\n| 4 | bishop | 4 | 2 | 2 | 2 | 3.5 s | Lemma 4: some ground will not hold. |\n| 5 | knight | 5 | 3 | 3 | 3 | 3.5 s | Lemma 5: think in jumps. |\n| 6 | knight | 6 | 4 | 4 | 4 | 3.5 s | Theorem: put it all together. |\n\n4. **Placement:** the engine places all pieces and picks guard kinds and paths. Call guards only \"the examiners\" and never name their piece type. Every student gets the same six boards.\n5. **Look:** chalkboard floor in two close slate shades, chalk-white lines, warm lamp light, oak desks as tables, clear chalk fractures on cracked squares. Keep scenery muted.\n6. **Signals:** green rings for legal moves, orange numbered pieces for targets, red for squares attacked now, light orange for squares attacked after the next guard step.\n7. **Rules card:**\n   1. Click a green ring to move there.\n   2. Capture the orange numbered pieces in order: 1, then 2, and so on.\n   3. Do not end a move on a red square. Light orange squares turn dangerous after the examiners' next step.\n   4. Stay off cracked squares: they hurt.\n   5. Desks block your lines.\n   6. You have 3 hearts. There is no time limit.\n   7. Your time is still recorded, and each hit adds 5 s. The leaderboard ranks boards cleared first, then time.\n8. **Leaderboard:** boards cleared first, then time with 5 s added per hit. Moves do not affect rank.\n9. **End screens:** win shows \"Q.E.D.\" with boards cleared, hits and final time, then the leaderboard. Losing all 3 hearts shows \"Proof incomplete\" with the board reached, which counts on the leaderboard.\n10. **Expected length (estimate only, nothing cuts play off):** boards 1 and 2 by about 3 min, boards 3 and 4 by about 8 min, boards 5 and 6 by about 18 min.\n11. **Playtest before release:**\n    1. Can a non-chess player read the legal moves from the colours by the end of board 1?\n    2. Do students stop to plan on safe squares, or does the recorded time rush them?\n    3. Is the step from board 4 to board 5 fair for beginners?\n    4. Which board most often ends a run?\n    5. Can students explain why their capture order worked?\n    6. Do scores from separate home PCs appear on one class list?",
+  "said_to_creator": "Two things differ from what you described. First, the boards are played with the mouse (click a square), not the keyboard. Second, the leaderboard cannot rank by fewest moves: it ranks by boards cleared, then time, with 5 s added per hit. Nothing cuts a student off, but slower thinkers will rank lower among those who clear the same number of boards. The plan also includes no automatic grading into your university system, so treat any marks as something you record yourself, and check before release that scores from students' home PCs reach one class list.",
+  "used": [
+   {
+    "decision": "Six boards of 6 x 8, 3 hearts, no time limit, mouse control, same boards for every student",
+    "card": "none"
+   },
+   {
+    "decision": "Guard counts 0, 1, 1, 2, 3, 4 across the six boards",
+    "card": "[gn-tactics-guard-ramp]"
+   },
+   {
+    "decision": "Targets, tables and cracked squares kept within budget and raised to the maximum on board 6",
+    "card": "[gn-tune-tactics-boards-with-small-legible]"
+   },
+   {
+    "decision": "3.5 s beat on every board, with difficulty coming from planning",
+    "card": "[gn-tune-tactics-boards-with-small-legible]"
+   },
+   {
+    "decision": "Ordered captures, safe-square rule and a short story line for each board",
+    "card": "[gn-build-tactics-around-ordered-captures-and]"
+   },
+   {
+    "decision": "Guards described only as examiners, with kinds and paths left to the engine",
+    "card": "[gn-tactics-guard-kinds-auto]"
+   },
+   {
+    "decision": "Ranking by boards cleared then time, 5 s per hit, and board reached shown on a loss",
+    "card": "[gn-rank-progress-before-speed-and-make]"
+   },
+   {
+    "decision": "Chalkboard look and colour signals taken from the approved prototype",
+    "card": "none"
+   }
+  ]
+ }
+}

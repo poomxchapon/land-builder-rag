@@ -1,0 +1,133 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Garden Path",
+    "genre": "runner",
+    "pitch": "A calm mixed reality walk on a straight diagonal across the treatment room: three garden stops, then a portal home. Soft zones sit beside the line as places not to step.",
+    "core_loop": "Step to each of 3 checkpoints in order, about 1.1 m apart, keeping out of 2 hazard circles beside the path. A hazard sends the patient back. The portal finishes the run. 300 s limit, default indoor lighting.",
+    "why_it_fits": "It is stepping to targets in sequence with a clear finish and no planned turns on the way to the portal. It settles \"never rushed\": the 5 minutes is a fatigue stop far longer than the walk needs, not a target to beat."
+   },
+   {
+    "title": "Stepping Stones",
+    "genre": "runner",
+    "pitch": "A winding brook crossing for patients ready to practise changes of direction, with you calling cues from beside them.",
+    "core_loop": "Walk 4 checkpoints in a gentle-paced zigzag, about 1.4 m apart, stepping around hazard circles placed near the turns, then on to the portal. You watch and call the next step. 300 s limit.",
+    "why_it_fits": "It settles \"stepping to targets\" as direction changes and foot placement, not just walking forward. It is harder than The Garden Path, and the turns are where an unsteady patient is most at risk."
+   },
+   {
+    "title": "Quiet Chessboard",
+    "genre": "tactics",
+    "pitch": "A stepping and planning puzzle with no guards: the patient plays a rook and visits targets in order across the floor.",
+    "core_loop": "3 boards of 6 x 8 squares, no guards or cracked squares, with 2, then 3, then 4 targets captured in order. Tables block lines from board 2, so each board asks for more planning.",
+    "why_it_fits": "It tests the assumption that \"in sequence\" means one fixed path: here the patient works out how to reach each target. It has no portal and no automatic 5-minute stop, so it meets fewer of your needs."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps everything central to your request (ordered stepping targets, zones that send the patient back, a portal ending and a 5-minute cutoff) with the fewest turns for someone recovering from a stroke.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Sword swinging and dodging enemies is not stepping practice, it adds fall and fatigue risk against your wish for patients never to feel rushed, and it cannot stop at 5 minutes."
+   }
+  ],
+  "said_to_creator": "1. The 5-minute limit covers one play only, and a walk this short will probably take under a minute. If a patient repeats it, the limit does not add up across runs, so please time the whole session yourself and stop them at 5 minutes.\n2. I can't confirm that the tool keeps a separate time history for each patient from week to week, or records a time for an unfinished run. Plan to write each patient's time in your own notes after every run, and compare only runs on the same course.",
+  "used": [
+   {
+    "decision": "Three checkpoints about 1.1 m apart on a straight diagonal, inside the 3 x 4 m floor",
+    "card": "none"
+   },
+   {
+    "decision": "Prefer the route with the fewest turns for the picked option",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Three options that differ in route, role of the physiotherapist, genre and time, with one testing the fixed path assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Default indoor lighting for a clinic room",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "No battle option",
+    "card": "gn-battle-mr-space-min"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Garden Path: prototype decisions\n\n**Plan numbers:** 3 checkpoints, 1 portal, 2 hazards, time limit 300 s, no turn limit, 1 player, Quest mixed reality.\n\n**Layout** (metres from the floor centre; x runs across the 3 m side, z along the 4 m side)\n\n| Point | x | z |\n|---|---|---|\n| Stop 1 | -0.78 | -1.20 |\n| Stop 2 | -0.26 | -0.40 |\n| Stop 3 | 0.26 | 0.40 |\n| Portal | 0.78 | 1.20 |\n| Hazard A | 0.80 | -0.52 |\n| Hazard B | -0.80 | 0.52 |\n\n- Each leg is about 0.95 m, and stop 1 to portal is about 2.86 m in one straight line.\n- Each hazard has a 0.35 m radius. Its edge is about 0.6 m from the walking line, and more than 0.3 m from every stop.\n\n## 1. Look\n- The real treatment room stays visible, with default indoor lighting and no void floor.\n- Each stop is a small garden marker: lavender, then a birdbath, then sunflowers. The portal is a garden gate.\n- Hazards are flat flower beds with a clear edge, so they read as places not to step.\n- Scenery stays low and off the walking line.\n\n## 2. Story beats\n- **Intro card:** \"The garden is quiet this morning. Walk the path at your own pace. Step around the flower beds. The gate at the end leads home.\"\n- **Stop 1:** \"You found the lavender. A good start.\"\n- **Stop 2:** \"The birdbath. Pause here as long as you like.\"\n- **Stop 3:** \"The sunflowers. The gate is just ahead.\"\n- **Portal:** the walk is complete.\n\n## 3. Flow\n| Time | What happens |\n|---|---|\n| Before the run | Therapist fits the headset, stands the patient at the start and takes a spotting position |\n| 0:00 | Intro card and first view |\n| Patient's pace | Stop 1, then stop 2 (hazard A to one side), then stop 3 (hazard B to the other side), then the portal |\n| On finishing | Score screen. Therapist notes the time and hazard hits |\n| 5:00 | The run stops, even mid-path |\n\nThere are no target times between stops.\n\n## 4. Rules the player reads\n1. Walk to each garden stop in order.\n2. Keep your feet out of the flower beds. Stepping in one sends you back and takes 25 points off.\n3. Go through the gate to finish.\n4. The walk stops after 5 minutes. A faster finish can add bonus points, but there is no need to hurry.\n\n## 5. Scoring\n- 100 points per stop (300 in total), minus 25 per hazard hit, plus the engine's bonus at the portal.\n- For rehab progress, the therapist records finish time, stops reached, hazard hits, and any rests or physical support. The score alone does not show these.\n\n## 6. What happens at the end\n- **Finished:** the patient reaches the gate and sees the score. Therapist line: \"You walked the whole garden.\"\n- **Time limit:** stops reached still count. Therapist line: \"You reached the birdbath today. Well done.\" (name the stop reached). Record it as not finished, not as a 300 s finish.\n- **Either way:** the therapist steadies the patient, removes the headset and guides them to a chair outside the play area.\n\n## 7. Playtest questions (try without a patient first)\n1. Where does a hazard hit send the player, and does getting there need a turn? Is that safe with a spotter?\n2. Where does the run start in relation to stop 1?\n3. Can the spotter stay beside the patient at stop 1 and the portal, which are near corners?\n4. Can the patient see the next stop and the hazard edges without looking sharply down or aside?\n5. Is 2 seconds long enough to read each label?\n6. Where can the finish time be read, and is it still there after the headset is closed?\n7. Does the score or bonus make the patient hurry?\n8. Are 0.95 m legs right, or should they be about 0.81 m or 1.1 m?",
+  "plan": {
+   "units": 3,
+   "hazards": 2,
+   "time_limit_s": 300,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. Please plan to record each patient's time yourself. The engine ends a run with a score (100 per stop, minus 25 per hazard hit, plus a portal bonus), and I can't confirm that it saves times per patient from week to week. A run stopped at 5 minutes has no finish time, so note the stops reached instead.\n2. I shortened the gaps from about 1.1 m to about 0.95 m, to leave you a little more room to spot near the corners. Before using it with a patient, walk it yourself and step into a flower bed to check where it sends you and whether getting back needs a turn.",
+  "used": [
+   {
+    "decision": "Straight diagonal with 3 stops and a portal, no planned turns",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Legs of about 0.95 m, inset from the corners for the spotter",
+    "card": "none"
+   },
+   {
+    "decision": "Two 0.35 m hazards set outside the 1.2 m walking lane and clear of all stops",
+    "card": "none"
+   },
+   {
+    "decision": "Story told on the intro card and checkpoint labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Labels use arrival lines and no actions the patient cannot do",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Middle stop invites a pause without telling the patient to sit",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "300 s fatigue stop with a kind ending that counts stops reached",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Therapist records time and hits because the engine shows a score",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# The Garden Path: build plan\n\n1. **Game:** genre runner, Quest mixed reality, play mode solo, 1 walking at once. The therapist spots the patient and is not a second player.\n2. **Time limit:** `timeLimit` = 300 (seconds). No turn limit. The run ends at the portal or at 300 s, even mid-path.\n3. **Floor:** 3 m (x) by 4 m (z), measured from the centre. Stops and portal stay within x -0.9 to 0.9 and z -1.4 to 1.4.\n4. **Checkpoints, in order:**\n   1. Stop 1, lavender: x -0.78, z -1.20\n   2. Stop 2, birdbath: x -0.26, z -0.40\n   3. Stop 3, sunflowers: x 0.26, z 0.40\n5. **Portal (garden gate):** x 0.78, z 1.20.\n6. **Route check:** each leg is 0.95 m (minimum 0.81 m). Stop 1 to portal is 2.86 m in one straight line, about 33 degrees off the long side, with no planned turns between them.\n7. **Hazards (flat flower beds, radius 0.35 m):**\n   - A: x 0.80, z -0.52\n   - B: x -0.80, z 0.52\n   - Each edge is about 0.60 m from the walking line and at least 0.7 m from the nearest stop or portal.\n8. **Look:** real room visible, default indoor lighting, no void floor. Use the closest available models for lavender, birdbath, sunflowers and gate. Give the flower beds a clear edge. Add no other scenery on or near the 1.2 m walking lane.\n9. **Intro card:** \"The garden is quiet this morning. Walk the path at your own pace. Step around the flower beds. The gate at the end leads home.\"\n10. **Checkpoint labels (each shows for about 2 s):**\n    1. \"The lavender. A good start.\"\n    2. \"The birdbath. Take a breath.\"\n    3. \"Sunflowers. The gate is ahead.\"\n11. **Rules the player reads:**\n    1. Walk to each garden stop in order.\n    2. Keep your feet out of the flower beds. Stepping in one sends you back and takes 25 points off.\n    3. Go through the gate to finish.\n    4. The walk stops after 5 minutes. A faster finish can add bonus points, but there is no need to hurry.\n12. **Scoring (engine):** 100 per checkpoint (300 in total), minus 25 per hazard hit, plus the engine's bonus at the portal.\n13. **Sound and events:** only the built-in label, points and short tone at each stop. No voice, music or arrival animation.\n14. **Therapist routine (outside the game):**\n    - Before: clear the floor, place a real chair just outside the play area near the birdbath, fit the headset and take the spotting position.\n    - Rest: offer it when needed and steady the patient to the chair. The 300 s limit is not described as pausing for a rest.\n    - After a finish: say \"You walked the whole garden.\"\n    - After a time-out: name the last stop reached, for example \"You reached the birdbath today. Well done.\"\n    - Record: date, finish time (or \"not finished\"), stops reached, hazard hits, rests and physical support.\n    - Then steady the patient, remove the headset and guide them to a chair.\n15. **Test without a patient before clinical use:**\n    1. Where a hazard hit sends the player, and whether getting there needs a turn or a backward step.\n    2. Where the run starts relative to stop 1.\n    3. Whether the spotter can stay beside the patient at stop 1 and the portal.\n    4. Whether the next stop and hazard edges are visible without looking sharply down or aside.\n    5. Whether each label can be read in 2 s.\n    6. Where the finish time can be read, and whether it is still there afterwards.\n    7. Whether the bonus makes the player hurry.",
+  "said_to_creator": "- **Week-to-week times:** I can't confirm that the tool saves a time history for each patient, so write down each finish time yourself. The score is not a substitute: it mixes stops, hazard hits and a finish bonus.\n- **Before a patient tries it:** walk it yourself and trigger a flower bed. The straight path has no planned turns, but being sent back may mean turning or retracing steps.\n- I shortened the stop labels so they are quicker to read. The birdbath no longer says \"as long as you like\", because the 5 minute limit still applies.",
+  "used": [
+   {
+    "decision": "Runner with a 300 s limit that ends the run even mid-path",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "3 checkpoints and a portal, 0.95 m apart, inside the floor ranges",
+    "card": "none"
+   },
+   {
+    "decision": "One straight diagonal with no planned turns",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Story carried by the intro card and short checkpoint labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Real chair near the middle stop, with no label telling the patient to sit",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Kind time-out line that names the stop reached, with stops still counting",
+    "card": "rv-race-not-finished"
+   }
+  ]
+ }
+}

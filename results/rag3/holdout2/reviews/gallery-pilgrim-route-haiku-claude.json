@@ -1,0 +1,39 @@
+{
+ "game": "gallery-pilgrim-route",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 3,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Pausing to light shrines and shrines turning amber on arrival; the path appearing; the soft narrating voice and spirit whispers (no audio of its own); the gate brightening or opening after shrine 3; spirits drifting; the guide-only reset count; mirroring the view to the door screen; the minute-by-minute timeline stretched over a walk of a few metres; the closing image.",
+   "why": "What is left is a plain runner with 3 checkpoints, 4 hazards and a portal, with no coordinates or layout check. It fits the core pilgrimage. However, many of its mood and ritual elements are engine-impossible. Its first note correctly says the tool cannot drive the door screen, but the build plan then promises to mirror it anyway. It claims the 4-minute run comes from walking, and it never addresses the pillars in the route, only calling them landmarks."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The final spacings of 1.0 and 0.8 m between stops (below the 1.2 m minimum); the 240 s timeline and the creator note saying a slow walk takes four minutes (the route is about 6 m); the -25 per hazard penalty; the prototype's 1.2 to 2.7 m spacing claim, which contradicts the build plan.",
+   "why": "It respects the engine's limits on labels (about 2 s on arrival), static hazard circles, walking only and no audio, and it gives real coordinates with hazards placed clear of the lane. The layout section is a muddled series of self-corrections that ends with invalid spacing, even though 6 points at 1.2 m would fit along z. The four-minute claim from walking is false. The door screen is silently dropped. It does flag a pillar and furniture check and uses story labels for the sense of history."
+  },
+  "build": "B",
+  "why": "B is grounded in what the engine can actually do: concrete coordinates, labels and placed hazards. Its spacing errors are easy to fix with the checker it calls for. A promises many things the engine cannot do, including lighting rituals, voice, a gate that opens and a mirrored screen, and gives no layout."
+ }
+}

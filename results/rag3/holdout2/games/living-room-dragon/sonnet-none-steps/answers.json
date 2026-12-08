@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Two Knights, One Dragon",
+    "genre": "battle",
+    "pitch": "Maya and Leo are each a knight with their own quest through the same sword-fight chapters, ending at the big boss. Brave and bright rather than frightening.",
+    "core_loop": "Take the headset, fight your current chapter for up to five minutes, hand over when the parent's timer rings, and resume from your own chapter next turn.",
+    "why_it_fits": "It gives them chapters, swords and a big finale. Separate progress means Leo can't use up Maya's fights or reach the ending for her. Skip the leaderboard so his skill isn't a running argument."
+   },
+   {
+    "title": "Dragon Relay",
+    "genre": "battle",
+    "pitch": "The siblings are one team on a single quest, swapping the headset every five minutes to wear the boss down together.",
+    "core_loop": "Fight for five minutes, pass the headset, and the other child carries on from where the team has got to.",
+    "why_it_fits": "Cooperation can reduce rivalry. The risk is that Leo does most of the winning, or one child happens to get the final blow."
+   },
+   {
+    "title": "Sneak to the Dragon's Gate",
+    "genre": "runner",
+    "pitch": "Walk the living room floor through checkpoints, dodging circles of dragon fire to reach a portal.",
+    "core_loop": "Walk to each checkpoint in order, avoid the fire circles, go back if caught, and swap after five minutes.",
+    "why_it_fits": "It is the option the tool clearly supports in Quest mixed reality, and it is gentle enough for a 6 year old. It has no sword fights and no dragon battle."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It matches the request for sword-fight chapters and a final boss, and separate quests are the fairest way to handle the gap between a 6 and an 8 year old. This pick depends on the battle genre working on your Quest and on its fixed boss being acceptable as your dragon.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "A chess-piece puzzle with moving guards has no sword fighting and no dragon fight."
+   },
+   {
+    "genre": "custom",
+    "why": "The tool only builds runner, battle and tactics games."
+   }
+  ],
+  "said_to_creator": "Please check these before we go further. 1) Age: Meta rates Quest headsets for ages 10 and up, so both Maya and Leo are below that. Check Meta's current safety guidance and decide whether you want them using it. A PC game is an alternative, though only the runner is confirmed for PC keyboard play here. 2) The boss is fixed. I can't promise it is a dragon or that it can be made less scary, so preview it yourself before Maya sees it. 3) Mixed reality is only confirmed for the runner. I don't know that the sword battle runs that way in your living room. 4) Don't count on the game enforcing five-minute turns or saving two separate quests. Use a kitchen timer, and confirm that each child can keep their own copy and resume it. If not, each turn may need to be one chapter attempt from its start. 5) For sword swinging, clear the whole 3 by 3.5 metre space, set the headset boundary, and keep the waiting child and pets well outside it. Check that casting to your TV works before the first game."
+ },
+ "r2": {
+  "prototype_md": "# Two Knights, One Dragon: prototype decisions\n\n**Check these before building**\n- **Age:** Meta rates Quest headsets for ages 10 and up. Maya (6) and Leo (8) are both below that. Decide this first.\n- **Device:** The tool only states Quest mixed reality support for the walking game, not the sword battle. Confirm the battle runs on your headset.\n- **Dragon:** The battle has one fixed boss. Confirm it is a dragon, and watch it yourself before Maya does.\n\n## 1. Look\n- Bright and storybook: warm colours, daylight, no gore, no darkness, no jump scares. This is the target, subject to what the battle lets us change.\n- Clear a 3 x 3.5 m space. Push back the sofa and remove the coffee table, lamps and anything within sword reach.\n- The player holds only the controller, with the wrist strap on. No toy swords.\n- The other child sits well outside the space and watches on the TV by casting.\n\n## 2. Story beats\nPlanned as 3 chapters:\n1. **The Call:** the knight learns to swing and wins a first easy fight.\n2. **The Road:** a slightly harder fight that builds courage.\n3. **The Dragon:** the big boss and the victory.\n\n## 3. Flow and times\n1. Referee clears the floor and checks the strap (about 1 minute).\n2. Referee opens that child's own quest and sets a 5:00 timer.\n3. The child fights from their current chapter.\n4. At 5:00 the referee calls \"Freeze, knight!\" The child stops swinging, and the headset passes over, even mid-fight.\n5. Referee writes down the chapter reached. The other child starts their turn.\n\nEach child gets the same number of turns in a session. Alternate who goes first each day.\n\nSeparate saved quests still need checking in the tool. If they are not available, the referee uses the written chapter note to restart each child there. An unfinished fight may start over.\n\n## 4. Rules the players read\n- You are a knight. This is your own quest.\n- Swing your sword to fight.\n- Stay inside your space.\n- When the grown-up says \"Freeze, knight!\", stop and hand over.\n- Your chapter waits for you.\n- You can stop any time you like.\n\n## 5. Scoring\nNo points, no timer score and no leaderboard. The only progress is each child's own chapter.\n\n## 6. The end\n- A child who beats the boss gets their own victory moment, and the referee names them a Dragon Knight.\n- The other child carries on at their own pace and gets the same title on winning.\n- A child who finishes early may replay a chapter on their turn or give the turn away by choice.\n\n## 7. Playtest questions\n- Does the battle run in mixed reality in your living room, and does the swing stay inside the space?\n- Is the boss a dragon, and is Maya comfortable seeing it on the TV first?\n- Can Maya win chapter 1 within one turn without help?\n- Is Leo still interested by chapter 3?\n- Does each child resume at the right chapter after a handover?\n- Does the 5 minute call end a turn without an argument?\n- Any discomfort, dizziness or tired eyes? If so, stop.",
+  "plan": {
+   "units": 3,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": 300,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I planned 3 chapters, 5 minute turns that you time and call, a separate quest for each child and no scores. Before we build, please weigh three things. Meta rates Quest for ages 10 and up, and both your children are younger. I can only confirm mixed reality for the walking game, not the sword battle. I also can't confirm that the fixed boss is a dragon. If the headset is out, the battle may still suit another screen, but that needs checking too."
+ },
+ "r3": {
+  "build_md": "1. **Blockers to clear before building**\n   - Age: Meta rates Quest headsets for ages 10 and up. The players are 6 and 8. The parent must decide this first.\n   - Mixed reality: support is only stated for the walking game (runner), not for battle. Confirm that battle runs in mixed reality on this headset. If it does not, stop and ask the parent. Do not switch genre or device without asking.\n   - Boss: battle has 1 fixed boss. Confirm it is a dragon and that the parent has seen it. If it is not a dragon or is too frightening, stop and ask.\n2. **Game setup**\n   - Genre: battle.\n   - Title: Two Knights, One Dragon.\n   - Chapters: 3.\n   - Hazards: 0.\n   - Game time limit: none.\n   - Turn limit: 300 s.\n   - Players at the controls: 1.\n   - Leaderboard, points and score timer: off.\n3. **Chapters** (difficulty targets, to apply only where battle allows changes)\n   - Chapter 1, The Call: teaches the swing, then 1 easy fight. Target: Maya wins within one 300 s turn without help.\n   - Chapter 2, The Road: 1 fight, slightly harder than chapter 1.\n   - Chapter 3, The Dragon: the fixed boss, then a victory moment.\n4. **Look**\n   - Warm colours and daylight.\n   - No gore, darkness or jump scares.\n   - Report any of these that battle does not let you change, especially for the boss.\n5. **Space**\n   - Cleared floor: 3.0 x 3.5 m.\n   - Suggested standing and swinging area: 2.0 x 2.5 m in the middle, leaving 0.5 m on every side. Check actual sword reach in playtest.\n   - Remove the coffee table, lamps and anything within reach. Push back the sofa.\n   - Wrist strap on. No toy swords. The waiting child stays outside the 3.0 x 3.5 m floor.\n6. **Turns and progress**\n   - 2 separate quests, one for Maya and one for Leo, each with its own chapter progress.\n   - The referee runs a 5:00 timer, calls \"Freeze, knight!\" and passes the headset, even mid-fight.\n   - Equal number of turns per session. Alternate who goes first each day.\n   - Check whether the tool saves separate quests. If not, the referee writes down each child's chapter and restarts there. Confirm that a chosen chapter can be started directly. An unfinished fight may start over.\n7. **Rules text shown to players**\n   - You are a knight. This is your own quest.\n   - Swing your sword to fight.\n   - Stay inside your space.\n   - When the grown-up says \"Freeze, knight!\", stop and hand over.\n   - Your chapter waits for you.\n   - You can stop any time you like.\n8. **Ending**\n   - Each child who beats the boss gets their own victory moment, and the referee names them a Dragon Knight.\n   - A child who finishes early may replay a chapter on their turn or give the turn away by choice.\n9. **Watching**\n   - Cast the headset view to the TV. Check that casting works before the first session.\n10. **Playtest (adult first)**\n    - Battle runs in mixed reality and swings stay inside the floor.\n    - The boss is a dragon and is not too scary. The parent decides whether Maya previews it on the TV.\n    - Both quests resume at the right chapter after a handover.\n    - Maya can finish chapter 1 in 300 s, and Leo stays interested through chapter 3.\n    - The 300 s call ends a turn without an argument.\n    - Stop at once for discomfort, dizziness or tired eyes.",
+  "said_to_creator": "Here is the build plan: 3 chapters, 5-minute turns, a separate quest for each child and no leaderboard. Before anything is built, please decide about age: Meta rates Quest for 10 and up, and Maya and Leo are both younger. I also can't promise yet that the sword battle runs in mixed reality, that its one fixed boss is a dragon, or that progress saves separately for each child. If the first two fail, we should talk before changing anything. If saving fails, you can note each child's chapter, as long as a chapter can be started directly."
+ }
+}

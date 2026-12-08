@@ -1,0 +1,39 @@
+{
+ "game": "cafe-floor-patrol",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The 900 s session time limit that ends play (the engine has no time limit). Moving one square per beat in lockstep with the guards (the player moves as a real chess piece; only the guards move on the beat). Reaching the far rank as the goal (the engine uses targets captured in order). A capture ending the attempt (the engine uses 3 hearts and adds 5 s per hit). Scripted guard patterns, the tutorial on a single rank and the far rank opening on the last beat (the engine places pieces and sets patrols). The invented score of a base, a capture penalty and a time bonus (the engine ranks by boards cleared, then time). The calibration walk to set the board origin. The best result saved automatically when the slot ends (a result posts only when the game ends). The Monday reset written as a game feature.",
+   "why": "Tactics is the right genre, but much of the written game is not what the engine runs. After striking those parts, players get engine-made boards with no planned shape. The design promises a 15-minute cutoff and an automatic save at slot end, and the engine cannot do either. It never states the real scoring, hearts or targets. The Monday reset is treated as built in, with only a vague note to the creator."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Item 17's claim that a run cut off when the slot ends is saved as a best result (it contradicts the note to the creator that such a result would not post). The confusing 'rook then bishop' on board 2. The 'Option 0' slip in the pick.",
+   "why": "The boards stay inside the engine limits: a 3.5 s beat, guard counts within range, and difficulty raised through more guards, longer target orders, tables, cracks and stronger pieces. The design states the real hearts, the 5 s hit penalty and the ranking by boards cleared then time. It tells the creator honestly that the 15-minute slot is not a game cutoff, that a cut-off run will not post a result, and that the Monday reset happens outside the game. The only flaw is one line in the build plan that contradicts the save-at-slot-end caveat."
+  },
+  "build": "B",
+  "why": "B is a buildable tactics plan that matches the engine's real rules and is honest about the time limit, saving and the leaderboard reset. A invents mechanics and promises a timed cutoff and an automatic save that the engine cannot do."
+ }
+}

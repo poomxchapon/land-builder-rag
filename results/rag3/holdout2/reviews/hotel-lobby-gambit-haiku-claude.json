@@ -1,0 +1,39 @@
+{
+ "game": "hotel-lobby-gambit",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 2,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 5
+   },
+   "struck_out": "Guards with sweep cones and beats, rising tempo, and the safe-beat green pulse are struck because the runner has no guards. Tile-by-tile steps, the move count and the fewest-moves score are struck because the runner has no moves. The 8 x 6 tile grid logic, the knight piece behaviour and legal-move rules are struck. The concierge voice lines and the checkpoint event that changes guard patterns are struck because there is no voice and nothing can trigger at a checkpoint. The 600 s hard time limit with a soft fade is struck. The 10-minute timeline is struck because the route takes under a minute. The separate tutorial run is struck. The claim that a 6 x 8 board does not fit the room is false.",
+   "why": "What is left is a short walk past a few red circles to a portal with a chess-themed skin. It has no chess play, no guards, no move count and no real ten-minute session. The design promises the core of the pitch (a chess piece, guards on a rhythm, a fewest-moves leaderboard), and the engine cannot build any of it. It also wrongly rules out tactics, the genre that fits."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Little is struck. The faster 3 s beats on boards 5 and 6 are inside the allowed range but go against the advice to stay at 3.5 s and add difficulty another way. The per-board story lines refer to an approved prototype that is not shown. The battle option's core loop is left undefined.",
+   "why": "Tactics fits the chess-piece and rhythmic-guard pitch. The six boards ramp within the limits, and the floor and square size work on the lobby. The design states two changes openly: the leaderboard ranks by boards cleared and then time instead of fewest moves, and the ten-minute end is a pacing target closed by the concierge because tactics has no time limit. The voucher on a full clear, the abbreviated names and the spy tone are all delivered."
+  },
+  "build": "B",
+  "why": "B is a buildable tactics game that matches the pitch, and it is honest about the two things it changes. A promises guards, moves and voice lines that a runner cannot provide, so what guests would actually get is a short walk with no chess and no guards."
+ }
+}

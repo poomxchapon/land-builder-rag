@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Last One Standing",
+    "genre": "battle",
+    "pitch": "A brutal chapter-by-chapter sword gauntlet ending at the huge final boss. Each flatmate gets one life on their own copy, and the lowest on the leaderboard washes up.",
+    "core_loop": "Read the attack, defend, strike back, clear the chapter, push on until you die, then pass the headset.",
+    "why_it_fits": "It gives you swords, chapters, a final boss and sudden death. Everyone faces the same run, so the ranking is fair and every death gets an audience."
+   },
+   {
+    "title": "Boss Relay",
+    "genre": "battle",
+    "pitch": "The five of you share one campaign, one chapter each, with the last player taking the boss. Dying ends the round.",
+    "core_loop": "Fight your chapter, survive, hand the headset to the next flatmate.",
+    "why_it_fits": "It matches your one-chapter-per-person turns and builds drama towards the boss. It is weak for picking a loser, because each person faces a different challenge and later players may never get a turn."
+   },
+   {
+    "title": "Gauntlet to the Portal",
+    "genre": "runner",
+    "pitch": "A mixed reality dash across your lounge floor, through ordered checkpoints and hazard circles, to a final portal.",
+    "core_loop": "Plan a route, walk the checkpoints, dodge hazards, restart from the send-back, race the leaderboard.",
+    "why_it_fits": "It is confirmed to work on a Quest floor and compares players fairly, but it has no sword and no boss."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps the sword, chapters, boss and one-death rule, and gives all five the same test, so the washing up is decided fairly. It depends on the sword battle running on your Quest, which still needs confirming.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "A chess-piece puzzle has no sword fighting and little of the sweaty, physical drama you asked for."
+   },
+   {
+    "genre": "custom",
+    "why": "The tool only builds the runner, sword battle and tactics games."
+   }
+  ],
+  "said_to_creator": "1. Quest support: the tool confirms mixed reality floor play for the runner, but not for the sword battle. Please check that before counting on it in the lounge. 2. The game can't text anyone or send a chore rota. Read the loser off the leaderboard and sort the rota in your group chat. 3. The tool has one fixed boss, so don't expect to design your own. 4. One chapter each doesn't give a fair loser, because chapters differ. My pick changes this: each person plays from chapter one on their own copy until they die or beat the boss. If you would rather keep one chapter each, choose Boss Relay. 5. Agree a tie-break for players who die at the same point, such as a rematch. 6. With one headset and swinging arms, keep the other four well outside the play area and clear anything breakable."
+ },
+ "r2": {
+  "prototype_md": "# Last One Standing: prototype decisions\n\n## 1. Look\n- Your lounge stays visible in mixed reality, with the fight staged in the middle of the cleared 3.5 x 4 m floor.\n- Dramatic and readable: each attack has a clear wind-up before it lands.\n- The final boss is the tool's one fixed boss, saved for the last chapter so its size comes as a moment.\n- Large chapter titles and a clear \"YOU ARE OUT\" call so the watchers can start the trash talk.\n\n## 2. Story beats\nFive chapters, one for each flatmate's worth of nerve.\n1. **The Door**: learn to read and block. It still bites.\n2. **The Hall**: faster attacks, shorter openings.\n3. **The Stairs**: feints that punish early swings.\n4. **The Threshold**: long pressure with few chances to strike.\n5. **The Last One Standing**: the massive final boss.\n\n## 3. Flow and times\n- Before the round: move the beanbags, clear the floor, agree the playing order (1 min).\n- Each turn is one chapter, up to 3 min, then pass the headset (about 30 s).\n- Each of you plays your own copy, so your next turn picks up at your next chapter.\n- Die and your run is over for the round. Run out of the 3 min and it ends too.\n- A full run is at most 15 min of fighting. If all five go the distance, that is about 75 min plus swaps. Expect much less on a hard setting.\n\n## 4. Rules the player reads\n- One life. No retries.\n- Watch the wind-up, defend, then strike.\n- Swinging early gets you hit.\n- Clear the chapter, then pass the headset.\n- Lowest on the leaderboard washes up for a week.\n- Players stay inside the clear floor. Watchers stay well outside it, out of sword reach.\n\n## 5. Scoring\n- First: chapters cleared.\n- Tie: damage dealt in the chapter where you died.\n- Still tied: less total fighting time ranks higher.\n- If two finish all five chapters, less total time wins.\n\n## 6. What happens at the end\n- The leaderboard ranks all five and the bottom name is announced as the week's washer-up.\n- The game does not send texts or manage a chore rota. Screenshot or photograph the board and post it in your flat chat.\n\n## 7. Playtest questions\n1. Does anyone clear chapter 1 without understanding why they were hit? If so, make wind-ups clearer.\n2. Do most good players die around chapters 3 or 4? That is the target.\n3. Has anyone beaten the boss on a first run? If so, make it harder.\n4. Do the watchers stay interested for a whole 3 min turn?\n5. Is 3.5 x 4 m enough for full swings with no near misses with furniture or people?\n6. Does the ranking feel fair, or does going first or last help too much after watching others?",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": 180,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've planned five one-life chapters, ending on the big boss, with up to 3 minutes per turn. You take turns one chapter at a time, each on your own copy, and a death ends your run. The game can't text anyone or run a chore rota, so photograph the leaderboard and post it in your flat chat. Keep watchers well out of sword reach."
+ },
+ "r3": {
+  "build_md": "# Build plan: Last One Standing\n\n1. **Genre and platform:** \"battle\", Quest mixed reality, one player at a time, each flatmate on their own copy. Five copies of the same build with identical settings and no random variation in attack order, so the ranking is fair. All five share one headset, so each copy must keep its own progress between turns.\n2. **Play space:** fight staged within a 3.0 x 3.5 m zone centred on the 3.5 x 4 m floor, leaving a 0.25 m margin on every side. Boss and enemies face the player from one fixed direction. No attack should require stepping more than 1 m from the centre. Watchers stand outside the 3.5 x 4 m floor, beyond sword reach.\n3. **Units:** 5 chapters, 1 per turn, with a 180 s turn limit and no overall time limit. 0 hazard circles. 1 life per round, no retries or checkpoints. Death or timeout ends that player's run.\n4. **Tuning targets** (starting values, adjust in playtest; wind-up is the visible warning before a hit, opening is the window to strike):\n\n| Chapter | Wind-up | Opening | Feints | Hits to kill player | Clean strikes to clear |\n|---|---|---|---|---|---|\n| 1 The Door | 1.0 s | 1.5 s | 0% | 3 | 8 |\n| 2 The Hall | 0.8 s | 1.1 s | 0% | 3 | 10 |\n| 3 The Stairs | 0.7 s | 1.0 s | 30% | 3 | 12 |\n| 4 The Threshold | 0.65 s | 0.8 s | 30% | 2 | 12 |\n| 5 The Last One Standing | 0.7 s | 0.9 s | 25% | 2 | 18 |\n\n5. **Combat rules:** read the wind-up, defend, then strike. Swinging during a feint gets the player hit. \"One life\" means one health bar per chapter, with the hit counts above; health refills at the start of each chapter.\n6. **Boss:** the tool's fixed boss, used only in chapter 5. Show it for 4 s before its first attack, with the turn timer not yet running.\n7. **On-screen text:** chapter title for 3 s at the start of each chapter. Rules before the first turn: \"One life. No retries.\" / \"Watch the wind-up, defend, then strike.\" / \"Swinging early gets you hit.\" / \"Clear the chapter, then pass the headset.\" / \"Lowest on the leaderboard washes up for a week.\" On death or timeout, show \"YOU ARE OUT\" for 4 s. On a clear, show \"PASS THE HEADSET\".\n8. **Leaderboard:** 5 named entries. Rank by (a) chapters cleared, highest first; (b) damage dealt in the chapter where the run ended, highest first; (c) total fighting time, lowest first. Players who clear all 5 rank by lowest total time. Fighting time excludes title cards, the boss reveal and headset swaps.\n9. **End of round:** once all 5 runs have ended, show the ranked board and name the bottom player as the week's washer-up. No texts or chore rota; the flat screenshots or photographs the board.\n10. **Playtest checks:** players can say why they were hit in chapter 1; most good players fall in chapters 3 or 4; nobody beats the boss first time; watchers stay interested for 3 min; no near misses with furniture or people; playing order does not feel unfair.",
+  "said_to_creator": "Your build plan is ready: five chapters, one life, 3 minutes a turn, and the big boss saved for last. The wind-up and hit numbers are starting guesses meant to be hard, so do a practice run and tune them before dishes are on the line (ideally with someone who isn't competing). The game won't text anyone, so screenshot the leaderboard for the flat chat. Keep watchers off the cleared floor."
+ }
+}

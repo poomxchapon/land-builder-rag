@@ -1,0 +1,149 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Five Chapters, Five Blades",
+    "genre": "battle",
+    "pitch": "One shared run in the lounge. Five chapters, one per flatmate in turn, ending at the crowned warrior boss. Grunts, shields, swarms, archers and bombers, with no beast because the floor is 3.5 x 4 m. The player who dies ends their round, and the next flatmate takes the next chapter.",
+    "core_loop": "Each chapter: clear the enemies (goal clear) or hold out until time runs out (goal survive), then pass the headset on. Chapter 5 ends at the boss. The round's score decides the order.",
+    "why_it_fits": "Matches the brief's turn order and 'one chapter per person' rule. Settles 'a turn' by making a turn one chapter. The 3.5 x 4 m floor fits grunts and shields without a beast."
+   },
+   {
+    "title": "Own Copy, Full Gauntlet",
+    "genre": "battle",
+    "pitch": "Each flatmate plays all five chapters on their own copy, one after another, with a live leaderboard by score and then by time. The boss ends every run. The lowest finisher does the washing up.",
+    "core_loop": "Clear all five chapters and the boss, or fall and rank by where you stopped. Each run posts a result when it ends. Chapters escalate from grunts to shields to swarms to bombers, with enemies at speed up to 1.4.",
+    "why_it_fits": "Settles 'worst' with a clear ranking. Matches the brief's own-copy and leaderboard wish. Drops the turn-taking rule, which is the main thing given up here."
+   },
+   {
+    "title": "Three-Chapter Survival Gauntlet",
+    "genre": "battle",
+    "pitch": "A short run of three chapters with timed survive goals of 30 to 60 seconds, then the boss. The clock counts up, so speed and health left decide the result. Each flatmate runs their own copy.",
+    "core_loop": "Survive each timed chapter while bombers and archers press in. Reach the boss at the end, and bring the run down before the score is posted.",
+    "why_it_fits": "Tests the brief's word 'hard' by putting pressure on time instead of kills. It breaks the assumption that the fight must be five long chapters, but it is not the recommended pick."
+   }
+  ],
+  "pick": 1,
+  "pick_why": "Own copies with a leaderboard match the dishes rule and give a clear loser. Five chapters with the boss last fill the brief's chapter structure. The 3.5 x 4 m floor rules out beasts, so the mix stays at grunts, shields, swarms, archers and bombers, with at most 6 enemies per chapter.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "The brief asks for a sword game with chapters and a boss. A checkpoint walk with a portal has no sword and no boss."
+   },
+   {
+    "genre": "tactics",
+    "why": "The brief asks for a sword game with chapters and a boss. Tactics is a chess-piece puzzle with guards and no sword."
+   }
+  ],
+  "said_to_creator": "Option 2 drops the 'one chapter per person' turn rule you asked for, because each flatmate plays a full run on their own copy. If you want turns, option 1 keeps them. The boss's look and behaviour are fixed by the engine (a large crowned warrior), so I can only set its name and intro. The game cannot send texts, so the result appears on the leaderboard.",
+  "used": [
+   {
+    "decision": "Battle as the genre for a sword game with chapters and a boss",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "No beast on the 3.5 x 4 m floor; grunts, shields, swarms, archers and bombers only",
+    "card": "gn-battle-mr-space-min"
+   },
+   {
+    "decision": "Boss intro and story on the intro card, not in dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Indoor default lighting for the lounge",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Own-copy full run ranked by leaderboard for the dishes rule",
+    "card": "none"
+   },
+   {
+    "decision": "Five chapters with the boss in the last chapter",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Prototype: Own Copy, Full Gauntlet (battle, mixed reality, Quest)\n\n## 1. Look\n- Quest 3 mixed reality. The real lounge stays visible through passthrough; only a 3 x 3.5 m play area on the floor is marked, with enemies walking in from the edges.\n- Player is the hero at head height. The right controller is the sword, shown as a plain blade.\n- Enemies are simple shapes: grunts (small, plain), shields (taller, with a visible shield plate), swarms (many small fast units), bombers (round, with a red ring that marks their blast).\n- Boss: a large crowned warrior, fixed look and behaviour. No tall decorative props in the play area; the floor and enemies must read clearly against the room.\n\n## 2. Story beats (one line per chapter)\n- Ch1 Ember Road: \"Grunts test your footwork. Keep your feet moving.\"\n- Ch2 Iron Gate: \"Shields guard the way. Swing past the plates.\"\n- Ch3 Hive Yard: \"The swarm comes in waves. Hold your ground.\"\n- Ch4 Powder Court: \"Bombers are coming. Step out of the red rings before they burst.\" Foreshadow: \"Something huge sleeps under the crown.\"\n- Ch5 Crown Steps: \"The Ash Warden wakes. Break the crown.\"\n- Boss intro (call to action): \"The Ash Warden wakes. Break the crown before the rings close.\"\n\n## 3. Flow with times (per run, no game time limit, clock counts up)\n- 0:00 Start. Ch1 begins after a 3 s countdown.\n- Ch1 about 0:20 to 1:00: 4 grunts.\n- Fixed 2.2 s pause, +2 health.\n- Ch2 about 1:05 to 1:50: 2 shields, 3 grunts.\n- Fixed 2.2 s pause, +2 health.\n- Ch3 about 1:55 to 2:45: 6 enemies in waves (swarm kind), speed up to 1.2.\n- Fixed 2.2 s pause, +2 health.\n- Ch4 about 2:50 to 3:40: 3 bombers, 2 grunts, speed up to 1.4.\n- Fixed 2.2 s pause, +2 health.\n- Ch5 about 3:45 to 4:15: 2 shields, 2 grunts. Keeps below the cap, since the boss adds grunts.\n- Boss arrives about 4:20. It cannot be down before 12 s of clean hits, so the earliest end is about 4:32 plus misses.\n- Result posts when the game ends (win or fall).\n\n## 4. Rules the player reads\n- \"Swing the right controller to attack. A fast swing hits.\"\n- \"Step out of red rings. Your feet only step; do not run.\"\n- \"Clear chapters for +2 health and a short rest.\"\n- \"Fall and your run ends at the chapter you reached.\"\n- No dashes, no shield blocks, no two-handed moves.\n\n## 5. Scoring\n- Kills: grunt 50, shield 80, swarm unit as its kind, bomber as its kind, boss 2000.\n- 200 for each cleared chapter.\n- Win bonus for speed and health left.\n- Leaderboard: score first, then time (the count-up clock). The lowest finisher does the washing up.\n\n## 6. What happens at the end\n- Win: boss down, win bonus added, result posted with score and time.\n- Fall: run ends at the chapter reached, result posted with that chapter and score.\n- Stopped mid-run: the engine posts nothing until the game ends. The group ranks an unfinished run below every finished run, by the chapter reached, and records it by hand.\n\n## 7. Playtest questions\n- Does a 3 x 3.5 m area feel crowded with 6 swarm units and 3 bombers?\n- Do the 2.2 s pauses give each chapter a clear end, or do they feel like dead air?\n- Does the boss, with 48 health, take more than 12 s of clean hits from a flatmate who is tired by ch5?\n- Do bomber rings read clearly against passthrough in a lit room?\n- Is the leaderboard tie-break by time fair when one player is stopped partway?",
+  "plan": {
+   "units": 24,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Your option runs as battle with five chapters and one fixed boss, each flatmate playing their own copy in mixed reality on the Quest, with no turn-taking inside a run; the headset passes round between runs. The floor is 3.5 x 4 m, so the arena is 3 x 3.5 m and I planned no beasts, since their charge needs more room. The game has no time limit, so a run only ends by winning or falling; if someone stops early, the engine posts no result, so the group must rank that run by hand. The game cannot text the chore rota; the leaderboard shows the lowest finisher.",
+  "used": [
+   {
+    "decision": "Mixed reality, swing and step only, no running or dashing",
+    "card": "gn-battle-mr-no-running"
+   },
+   {
+    "decision": "Arena sized to the real floor, head as hero, sword on right controller",
+    "card": "gn-anchor-mr-sword-combat-to-the"
+   },
+   {
+    "decision": "Stopped runs post no result; ranked by hand",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Boss name and intro foreshadowed by chapter lines",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Five chapters with fixed 2.2 s pauses between them, chapter before boss kept under cap",
+    "card": "gn-build-boss-chapters-from-four-waves"
+   },
+   {
+    "decision": "Red rings as the only threat, grounded visuals, no tall props",
+    "card": "gn-keep-mr-sword-combat-grounded-and"
+   },
+   {
+    "decision": "No beast on a 3.5 x 4 m floor; enemy counts capped at 6 per chapter",
+    "card": "engine limits: beast and 6-enemy cap"
+   },
+   {
+    "decision": "No time limit; leaderboard counts up time",
+    "card": "engine limits: battle has no time limit"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle. Play mode: solo, one player at the controls, each flatmate runs their own copy. Device: Quest 3 in mixed reality, right controller as the sword (plain blade).\n2. Play area: mark 3 x 3.5 m on the floor. Keep the area empty of tall props. Enemies enter from the edges. No beast enemies (floor is 3.5 x 4 m, beast warning ring about 2.8 m).\n3. Chapters: 5 in order, goal clear for each. Enemy speed in each chapter is capped by the engine range 0.6 to 1.4.\n   - Ch1 Ember Road: 4 grunts, speed 0.8. Line: \"Grunts test your footwork. Keep your feet moving.\"\n   - Ch2 Iron Gate: 2 shields, 3 grunts, speed 0.9. Line: \"Shields guard the way. Swing past the plates.\"\n   - Ch3 Hive Yard: 6 swarm units in waves, speed 1.2. Line: \"The swarm comes in waves. Hold your ground.\"\n   - Ch4 Powder Court: 3 bombers, 2 grunts, speed 1.4. Line: \"Bombers are coming. Step out of the red rings before they burst.\" Add foreshadow: \"Something huge sleeps under the crown.\"\n   - Ch5 Crown Steps: 2 shields, 2 grunts, speed 1.0. Line: \"The Ash Warden wakes. Break the crown.\"\n4. Between chapters: fixed 2.2 s pause and +2 health after each cleared chapter (4 pauses in total). Do not try to remove this pause. Player health max 10.\n5. Countdown: 3 s before Ch1. Clock counts up from 0:00. No game time limit.\n6. Boss: name \"Ash Warden\". Intro: \"The Ash Warden wakes. Break the crown before the rings close.\" Behaviour is the engine's fixed boss (red rings, grunt calls, faster below half health). Boss health 48.\n7. Timeline check: Ch1 about 0:20 to 1:00, pause, Ch2 about 1:05 to 1:50, pause, Ch3 about 1:55 to 2:45, pause, Ch4 about 2:50 to 3:40, pause, Ch5 about 3:45 to 4:15, boss arrives about 4:20. Boss cannot be down before 12 s of clean hits (earliest about 4:32). Treat that as a floor; expect the real fight to take several times 12 s, so the expected end is well after 4:32.\n8. Scoring: grunt 50, shield 80, boss 2000, 200 per cleared chapter, win bonus for speed and health left (engine). Swarm unit scored as grunt (50). Bomber scored as shield (80). These two kinds have no engine score, so these values are a build decision.\n9. Result posting: post when the game ends. Win: boss down, win bonus added, post score and time. Fall: post chapter reached and score. Stopped mid-run: engine posts nothing; group ranks the unfinished run below every finished run, ordered by chapter reached, and records it by hand.\n10. Leaderboard: sort by score first, then by time (count-up clock). Lowest finisher does the washing up.\n11. Rules shown to the player (engine truth): \"Swing the right controller to attack. A fast swing hits.\" \"Step out of red rings. Your feet only step; do not run.\" \"Clear chapters for +2 health and a short rest.\" \"Fall and your run ends at the chapter you reached.\" No dashes, no shield blocks, no two-handed moves.\n12. Enemy count: all chapters at or below 6. Ch3 is at the cap of 6, as approved; Ch5 stays at 4 because the boss adds grunts.\n13. Playtest flags to log: crowding with 6 swarm units and 3 bombers in 3 x 3.5 m; whether 2.2 s pauses feel like dead air; boss clean-hit time for a tired player in Ch5; ring contrast in a lit room; stopped-run tie-break fairness.",
+  "said_to_creator": "This build follows the approved prototype as a solo run through five chapters and the Ash Warden, on Quest mixed reality, with the lowest finisher on washing up. Two points: first, the earliest possible boss end is about 4:32, but the engine needs several times 12 s of clean hits in practice, so expect the real finish to land well after that and the leaderboard times to spread out accordingly. Second, the engine gives no score for swarm units or bombers, so I scored swarm units as grunts (50) and bombers as shields (80); tell me if you want different values.",
+  "used": [
+   {
+    "decision": "Battle genre, MR on Quest, solo, sword only, no beast, 3 x 3.5 m area",
+    "card": "none"
+   },
+   {
+    "decision": "Five chapters before a single boss, with a fixed 2.2 s pause and +2 health after each",
+    "card": "[gn-build-boss-chapters-from-four-waves]"
+   },
+   {
+    "decision": "No beast enemy anywhere because the floor is 3.5 x 4 m",
+    "card": "[cs-beast-chapter-1]"
+   },
+   {
+    "decision": "Every chapter at 6 enemies or fewer, Ch3 at the cap of 6, Ch5 kept at 4 for the boss",
+    "card": "[gn-battle-mr-six-cap]"
+   },
+   {
+    "decision": "Boss named Ash Warden with a call-to-action intro, foreshadowed in Ch4",
+    "card": "[gn-battle-boss-fixed]"
+   },
+   {
+    "decision": "Stopped-run ranking rule and posting only at game end; no time limit set on the battle",
+    "card": "[rv-stopped-from-outside]"
+   },
+   {
+    "decision": "Swarm scored as grunt and bomber scored as shield because the engine lists no score for them",
+    "card": "none"
+   },
+   {
+    "decision": "Engine limits on chapter count, enemy speed range, and boss health 48 and 12 s minimum",
+    "card": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "gym-agility-course",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The automatic 120-second cutoff, timeout result and whistle-aligned game stop; unsupported exact scoring values and penalties.",
+   "why": "The seven-checkpoint route and portal fit the spacing and floor limits. Walking, hazards and manual timing preserve most of the activity. It clearly explains the reduced exercise, stopwatch leaderboard and class rotation, but repeatedly promises an unsupported automatic stop. Two minutes is a turn allocation, not the likely course duration."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 2,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "The ten-checkpoint, 44 m route as specified: only eight checkpoints are supported and three legs are 7 m, exceeding 6 m. Also the specified 0.4 m hazard radii, custom send-back implementation, automatic 120-second stop, time-ranked leaderboard and custom handover behaviour.",
+   "why": "A generic walking checkpoint activity remains, but its concrete route requires substantial redesign. The prototype contradicts its earlier timer caveat and promises both a hard stop and unsupported time-based scoring. Walking and limited headset availability are explained; the final build specifies one player at a time."
+  },
+  "build": "A",
+  "why": "A supplies a usable route within the physical and checkpoint limits, and an explicit manual leaderboard alternative. B's central route and several promised systems cannot be built as specified."
+ }
+}

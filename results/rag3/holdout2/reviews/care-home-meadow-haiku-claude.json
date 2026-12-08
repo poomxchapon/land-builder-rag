@@ -1,0 +1,39 @@
+{
+ "game": "care-home-meadow",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Six flower stops in one straight line at 1.2 to 1.57 m spacing. The 3.8 m z range holds at most about 3 stops plus a portal in a straight line, so the route must turn. Also struck: the claim to the creator that the stops are spaced about 1.5 m apart, the minus 25 points per puddle hit (no such penalty is described), and puddles at x plus or minus 0.8 that cut into the 1.2 m lane.",
+   "why": "The core still works within the limits: a slow mixed reality walk to flowers, puddles that send the player back, a doorway of light, no time limit and the leaderboard off. However, the build plan contradicts itself on the layout and promises a six-stop straight line that cannot fit. It never mentions the handrails or the residents watching on the TV. Good points are the safety thinking (rest chair, helper path, playtest the helper route) and an honest note that the engine cannot measure the helper's path."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 5,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Eight flowers (the maximum is 6 checkpoints). Six drifting puddles (hazards do not move). Flowers blooming on arrival, the doorway opening over 3 s, the fanfare and the slow 2 s return (arrival only shows a label, adds points and plays a short tone). The closing message and progress display. The carer pause and stop control. No score (the engine adds points). A runner timeline built around a 10 minute crossing.",
+   "why": "The genre choice and the tone fit the residents well, and the design names the handrails, the TV and the carer. But most of the magical and safety promises cannot be built: blooms, fanfare, carer controls, 8 flowers and a scoreless game. After striking these, only a plain flower walk remains, with no layout worked out for the floor."
+  },
+  "build": "A",
+  "why": "A stays closer to what the engine can build and gives concrete safety planning. Its layout error is fixable by using fewer stops or adding gentle turns. B promises many features the engine cannot deliver, including the carer stop control and the bloom effects that the magical feel depends on."
+ }
+}

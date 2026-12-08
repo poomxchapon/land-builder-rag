@@ -1,0 +1,148 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-space-min",
+    "via": "rule: if the game is a battle: space 4 m <= 4",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-couple-date",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-office-team-building",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-tactics-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "gn-tactics-mr-square-size",
+    "via": "rule: space 4 m >= 0.01",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-guard-kinds-auto",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-colour-language",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-tactics-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-story-wrap",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-example-tactics",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "gn-tactics-guard-ramp",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "cs-guard-beat-fast-mr",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-guard-kinds-auto",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-story-wrap",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ }
+}

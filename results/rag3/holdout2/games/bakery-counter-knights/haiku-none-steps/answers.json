@@ -1,0 +1,59 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Croissant Crossing",
+    "genre": "tactics",
+    "pitch": "A small 6 x 8 board where you guide a croissant piece across to the exit while guards (rolling rolling pins, sneaky pigeons) step on a steady beat. Each level is a tidy chess-style puzzle you can solve in a few minutes.",
+    "core_loop": "Study the board, plan a route for your piece, move on the beat so guards pass you by, reach the exit, and get a score based on moves used. Harder boards unlock as you go.",
+    "why_it_fits": "Tactics is built for thinking puzzles with clear rules and a single board, which matches the brainy, cosy feel. Each board is short, so it fits a coffee break and can be paused without losing progress. Move counts give a clean number for the weekly leaderboard."
+   },
+   {
+    "title": "Pastry Dash",
+    "genre": "runner",
+    "pitch": "Walk a path of ordered checkpoints while dodging hazard circles that send you back, ending at a portal. Pastries are the collectibles along the way.",
+    "core_loop": "Move along the route with the keyboard, avoid hazards, hit each checkpoint in order, and reach the portal as fast as possible.",
+    "why_it_fits": "Easy to learn for all ages, but it leans on reflexes and speed more than clever thinking, so it is less of a match for the clever, crossword-like mood the bakery wants."
+   },
+   {
+    "title": "Crumb Duel",
+    "genre": "battle",
+    "pitch": "A sword battle in chapters against one fixed boss, with pastry-themed swordplay.",
+    "core_loop": "Fight the boss in timed exchanges, read its attacks, counter, and advance through chapters.",
+    "why_it_fits": "Fun, but the fast combat and boss focus do not suit the relaxed, puzzle-first tone, and the fixed boss gives less room for varied brainy play."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Croissant Crossing is a tactics puzzle that matches the pitch directly: chess-style pieces, guards on a beat, and a brainy but cosy feel. Short boards suit five to eight minute sessions with no countdown, and a move-based score gives a readable weekly leaderboard for the Saturday pastry prize.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "Relies on reflexes and speed, which conflicts with the clever, crossword-like feel and could frustrate older players."
+   },
+   {
+    "genre": "battle",
+    "why": "Real-time combat and a single boss do not fit the puzzle-focused pitch or the relaxed, interruptible sessions."
+   },
+   {
+    "genre": "custom",
+    "why": "Not needed, since tactics already covers the chess-piece and guard-on-beat concept exactly."
+   }
+  ],
+  "said_to_creator": "Tactics is the best fit: it delivers the chess-piece puzzle and moving guards you described, sessions stay short and pausable, and move-count scores make the Saturday leaderboard easy to read. Croissants can be the playable piece, and guards can be themed as rolling pins or pigeons."
+ },
+ "r2": {
+  "prototype_md": "# Croissant Crossing: Prototype Decisions\n\n1. **Look**\n   - Warm cream and butter-brown palette on a 6 x 8 grid of soft squares, with light flour-dusted edges.\n   - The player piece is a croissant. Exit is a small paper bag marked with a simple portal glow.\n   - Guards: rolling pins (slow sweep) and pigeons (quick hops). Both are drawn at a readable size from across a counter.\n   - Hazard markers are subtle crumb circles that pulse on each beat.\n\n2. **Story beats**\n   - No long text. Each board opens with one line from the bakery, such as \"The morning rush has started. Get the croissant out the back door.\"\n   - After each solved board, a single short line appears (e.g., \"The pigeons are getting bolder.\") to suggest progression.\n   - The final board ends with a warm closing line about the bakery.\n\n3. **The flow, with times**\n   - 0:00 to 0:20: Title and a one-sentence rules card. Player presses a key to start.\n   - 0:20 to 0:40: Board 1, a tutorial puzzle with one guard. Player is shown the beat indicator.\n   - 0:40 to about 6:30: Boards 2 to 5 unlock in order, each solvable in roughly 60 to 120 seconds.\n   - About 6:30 to 7:30: Final board, a more complex puzzle with two guard types.\n   - 7:30 onward: Score screen. Player can pause at any point; progress is saved per board.\n   - No countdown timer. Only the beat is timed.\n\n4. **Rules the player reads**\n   - Move your croissant one square per beat (keyboard arrow keys or WASD).\n   - Guards step on the beat. Do not end your move on a square a guard is about to enter.\n   - Reach the paper bag exit to finish the board.\n   - Each move counts toward your score. Fewer moves is better.\n   - Stepping onto a hazard circle sends you back to the last checkpoint on that board.\n\n5. **Scoring**\n   - Each board gives a score based on moves used, compared to a par value set by the designer.\n   - A perfect board (at or under par) earns the maximum points for that board.\n   - Total score is the sum across all boards.\n   - Weekly leaderboard shows each player's best total, sorted highest first, so the bakery owner can read it each Saturday.\n\n6. **What happens at the end**\n   - After the final board, the total score and the player's best-of-week rank appear.\n   - A short bakery message thanks the player and says the leaderboard resets on Monday.\n   - Player can start again from Board 1 or hand the keyboard to the next person.\n\n7. **Playtest questions**\n   - Is a 5 to 8 minute run long enough for a coffee break without feeling rushed?\n   - Is the beat easy to read from a standing position at the counter?\n   - Do regulars understand the guard rules after the tutorial board?\n   - Are par values fair for people aged 30 to 70, and for children?\n   - Does the leaderboard show clearly enough to read on a Saturday?\n   - Does pausing and resuming feel safe when someone is interrupted?",
+  "plan": {
+   "units": 8,
+   "hazards": 6,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've drafted the prototype for Croissant Crossing: five short boards on a 6 x 8 grid, with a croissant piece, rolling-pin and pigeon guards on a steady beat, and no countdown so interruptions are fine. Each run should take about 5 to 8 minutes, and the weekly leaderboard ranks everyone's best total so you can read it on Saturdays. The plan has 8 units (the croissant plus guards across the boards), 6 hazard circles, no time or turn limit, and one player at the keyboard at a time."
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. One 6 x 8 board per level, rendered on a cream and butter-brown grid with flour-dusted square edges.\n2. Player piece: croissant. Moves one square per beat via arrow keys or WASD.\n3. Exit: paper bag with a portal glow. Reaching it completes the board.\n4. Guard types: rolling pin (slow sweep) and pigeon (quick hop). Board 1 has one guard; final board uses both types.\n5. Hazard markers: 6 crumb circles total across the level set, pulsing on each beat. Stepping on one returns the player to the last checkpoint on that board.\n6. Beat indicator: visible on tutorial board and all boards; guards step on the beat and the player must not end a move on a square a guard is about to enter.\n7. Level structure: title and rules card (0:00 to 0:20), Board 1 tutorial (0:20 to 0:40), Boards 2 to 5 unlocked in order (about 60 to 120 s each), final board (about 6:30 to 7:30).\n8. Timing: no countdown; only the beat is timed. Pause allowed at any point with progress saved per board.\n9. Scoring: per-board score from moves used against a designer-set par; at or under par earns max points; total is the sum across boards.\n10. Leaderboard: weekly, best total per player, sorted highest first, readable on Saturday. Resets Monday.\n11. End screen: total score, best-of-week rank, short bakery thank-you line, options to restart from Board 1 or hand over the keyboard.\n12. Story text: one opening line per board, one short line after each solved board, closing bakery line after the final board.\n13. Players at once: 1. Device: Windows PC with keyboard, no VR or mixed reality needed.\n14. Playtest checks to build in: run length 5 to 8 minutes, beat readability from standing, guard rule comprehension after tutorial, par fairness for ages 30 to 70 and children, leaderboard legibility, pause and resume safety.",
+  "said_to_creator": "I've put together the build plan for Croissant Crossing: a Windows PC tactics game with a croissant piece, paper bag exit, rolling pin and pigeon guards on a steady beat, and boards that unlock in order. Each board is scored on moves against par, and the weekly leaderboard is set up to read easily on Saturdays. The build includes pause-and-resume so interruptions at the counter are safe."
+ }
+}

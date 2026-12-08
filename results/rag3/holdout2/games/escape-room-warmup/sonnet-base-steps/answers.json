@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Vault Gambit",
+    "genre": "tactics",
+    "pitch": "A three-board break-in. The group steers a chess piece past sweeping guards, takes the targets in order, and earns a clue card from your staff.",
+    "core_loop": "Read the guards' beat, argue over the next square, click, and capture the current target. Board 1: knight, 2 targets, 1 guard at 3.5 s. Board 2: bishop, 3 targets, 2 guards at 3 s, tables blocking lines. Board 3: queen, 5 targets, 3 guards at 2.5 s, tables and cracked squares. One person has the mouse and the rest call moves.",
+    "why_it_fits": "Settles 'solve': clearing all three boards. It keeps your chess pieces and guards on a beat, builds tension board by board, and ranks groups by time. Three boards is a planning estimate for about five minutes and needs a playtest. The game itself has no time limit."
+   },
+   {
+    "title": "Pass the Key",
+    "genre": "tactics",
+    "pitch": "A planning heist where the mouse changes hands on every board, so each person gets a turn as the thief while the others advise.",
+    "core_loop": "Swap player, study the board, plan a route around tables and cracked squares, then capture in order. Board 1: rook, 3 targets, 1 guard. Board 2: bishop, 4 targets, 1 guard, more tables. Board 3: knight, 6 targets, 2 guards, 4 tables and 4 cracked squares. Guards stay at 3.5 s.",
+    "why_it_fits": "Settles 'clever': difficulty comes from planning more than quick reactions, and turns involve more of the group. It is less tense than The Vault Gambit, and groups of more than three will not all get a board."
+   },
+   {
+    "title": "Five Minutes in the Corridor",
+    "genre": "runner",
+    "pitch": "This tests the chess idea: a keyboard-only sneak through a guarded vault, walking to clues in order past hazard circles to an exit portal, with a 300 s cutoff.",
+    "core_loop": "Walk with the keys to each of up to 10 checkpoints in order, avoid hazard circles that send you back, and reach the portal. The group shouts warnings.",
+    "why_it_fits": "Settles 'locks at zero': it is the only shape here with keyboard control and a time limit. It drops the chess pieces and moving guards. A clean run of even the longest course takes about 41 s, so the five-minute cutoff would rarely matter. It ranks by score, not purely by time."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps the heart of your pitch, chess pieces against guards on a beat, with a rising challenge that a group can argue over, and a leaderboard by time. The runner gets the keyboard and a cutoff only by dropping the puzzle.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You asked for a clever chess-piece puzzle that avoids guards. A sword battle with a boss is a different game."
+   }
+  ],
+  "said_to_creator": "The chess puzzle I recommend cannot do two things you asked for. It is played by clicking squares with a mouse, not with the keyboard, so the kiosk needs a mouse. It also has no time limit, so it will not lock at five minutes or show a sad face: put a 300 s countdown beside the kiosk and have staff call time. Second, the game cannot unlock your real door, and I would not count on it to display your own clue, so have staff hand over a clue card when they see all three boards cleared. The leaderboard ranks by boards cleared, then time, with 5 s added per hit. Every group gets the same boards, so a returning player could remember a route. The third option does use the keyboard and a 300 s limit, but its course takes about 41 s to run cleanly. If you prefer it, consider a limit of about 40 s or deciding by score; I have kept your five minutes.",
+  "used": [
+   {
+    "decision": "Tactics as the picked genre, with guard beats, targets, tables and cracked squares inside range",
+    "card": "Engine limits: tactics"
+   },
+   {
+    "decision": "Three boards for a five-minute session",
+    "card": "gn-tactics-board-count"
+   },
+   {
+    "decision": "A new piece on each board with rising demands",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Second option gets harder through planning while guards stay at 3.5 s",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "One player at the controls with the group advising, ranked by clear time",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Three options that differ, one testing the chess assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Runner cutoff kept at 300 s and its weakness explained",
+    "card": "Engine limits: runner on PC"
+   },
+   {
+    "decision": "Mouse control, no time limit and leaderboard ranking disclosed",
+    "card": "Engine limits: tactics"
+   },
+   {
+    "decision": "Clue card handed over by staff, no door unlock",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Vault Gambit: prototype decisions\n\n## 1. Look\n- A night-time vault seen as a 6 x 8 board: dark slate squares, brass edges, warm gold on the current target, red on squares the guards attack.\n- The player piece is bright ivory and the guards are dark iron, so shouting teammates can tell them apart from a few steps back.\n- Targets are numbered. Tables read as heavy oak desks.\n- Mood: quiet, tense and clever, like a heist in your rooms.\n\n## 2. Story beats\n1. **The Side Door (knight):** \"Slip past the night watch and take the two seals in order.\"\n2. **The Records Hall (bishop):** \"The desks block your lines. Take three ledgers before the patrol closes in.\"\n3. **The Vault (queen):** \"Five locks, three watchmen, a failing floor. Take the prize.\"\n\n## 3. Flow (target times, to be playtested)\n| Time | What happens |\n|---|---|\n| 0:00 | Staff start the 5-minute timer as the group reads the rules |\n| 0:20 | Board 1: knight, 2 targets, 1 guard, 3.5 s beat, 0 tables, 0 cracked squares |\n| 1:10 | Board 2: bishop, 3 targets, 2 guards, 3 s beat, 2 tables, 0 cracked squares |\n| 2:30 | Board 3: queen, 5 targets, 3 guards, 2.5 s beat, 3 tables, 3 cracked squares |\n| 4:15 | Latest planned finish: final time and leaderboard |\n| 5:00 | Staff stop any group still playing |\n\n## 4. Rules the player reads\n- You are the chess piece. Click a square to move the way that piece moves.\n- Capture the numbered targets in order.\n- Guards move on a beat. Never end up on a square they attack.\n- You have 3 hearts. Each hit adds 5 seconds to your time.\n- Clear all three boards and show the final screen to our staff for your clue.\n- You have 5 minutes on our staff's timer.\n- One person clicks. Everyone else, call the moves.\n\n## 5. Scoring\n- The leaderboard ranks boards cleared first, then time.\n- The time covers all boards, plus 5 s per hit. Hits are shown at the end.\n- A full clear always ranks above a partial run.\n\n## 6. What happens at the end\n- **Win:** the screen shows time and hits, and the result goes on the leaderboard. Staff hand over the clue card.\n- **All hearts lost:** the run ends and shows the board reached. It can appear on the leaderboard below the full clears.\n- **Timer reaches 5:00:** the game does not lock itself. Staff stop play and show a printed sad-face card. The unfinished run is not posted, gets no ranking and earns no clue. Staff then reset the kiosk.\n\n## 7. Playtest questions\n1. Do groups of 2 and groups of 6 finish by 4:15? If most do not, cut board 3 to 4 targets or 2 guards.\n2. Does anyone solve it in under 2 minutes and feel it was too thin?\n3. Can people standing behind the player see the current target and attacked squares?\n4. Does the queen on board 3 still feel clever, or does its freedom make it easier than the bishop board?\n5. Do groups understand cracked squares the first time they meet them?\n6. Every group gets the same boards. Can waiting groups watch and copy the route? If so, turn the screen away from the queue.",
+  "plan": {
+   "units": 3,
+   "hazards": 6,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Two things differ from what you described, so please plan for them at the desk:\n\n1. **Mouse and timer:** this puzzle is played by clicking squares, so the kiosk needs a mouse, not only a keyboard. It also cannot lock at 5 minutes or open your real door. Your staff run the timer, show a printed sad-face card, reset the kiosk and hand out the clue.\n2. **Leaderboard:** it ranks boards cleared first, then time, with 5 seconds added per hit. A group that loses all 3 hearts can still appear below the finishers. A group your staff stop at 5:00 is not posted.\n\nI have aimed the last board to finish by 4:15, but that is an estimate to test with a few real groups.",
+  "used": [
+   {
+    "decision": "Three boards with the chosen pieces, targets, guards and beats, all inside the ranges",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Heist story with one line per board and the vault as the climax",
+    "card": "gn-tactics-story-wrap"
+   },
+   {
+    "decision": "Finish planned by 4:15, with a stated outcome for stopped groups",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Leaderboard by boards cleared, then time with 5 s per hit",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Current target and attacked squares readable for the whole group",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Mouse control in place of the keyboard",
+    "card": "none"
+   },
+   {
+    "decision": "Staff hand out the clue and no door unlock is promised",
+    "card": "gn-tactics-story-wrap"
+   },
+   {
+    "decision": "Difficulty rises through piece, targets, guards, tables and cracked squares",
+    "card": "pt-flow-tactics-5min"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Build plan: The Vault Gambit\n\n1. **Game type:** tactics, 3 boards of 6 x 8 squares, played on the PC kiosk with a **mouse** (click a square). One person clicks and the group of 2 to 6 calls moves. No engine time limit.\n2. **Look:** a night-time vault with dark slate squares and brass edges. The player piece is bright ivory and the guards are dark iron. Targets are numbered, the current target is warm gold, and attacked squares are red. Tables look like heavy oak desks. Gold, red and the numbers must be readable from a few steps behind the player.\n3. **Board 1, The Side Door:** knight, 2 targets (seals), 1 guard, 3.5 s beat, 0 tables, 0 cracked squares. Line: \"Slip past the night watch and take the two seals in order.\" Planned from 0:20 to 1:10.\n4. **Board 2, The Records Hall:** bishop, 3 targets (ledgers), 2 guards, 3.0 s beat, 2 tables, 0 cracked squares. Line: \"The desks block your lines. Take three ledgers before the patrol closes in.\" Planned from 1:10 to 2:30.\n5. **Board 3, The Vault:** queen, 5 targets (four locks, then the prize), 3 guards, 2.5 s beat, 3 tables, 3 cracked squares. Line: \"Four locks, then the prize. Three watchmen and a failing floor.\" Planned from 2:30 to 4:15.\n6. **Rules screen:**\n   - You are the chess piece. Click a square to move the way that piece moves.\n   - Capture the numbered targets in order.\n   - Guards move on a beat. Never end up on a square they attack.\n   - You have 3 hearts. Each hit adds 5 seconds to your time.\n   - Our staff run a 5-minute timer. If it runs out, your run does not count.\n   - Clear all three boards and show the final screen to our staff for your clue.\n   - One person clicks. Everyone else, call the moves.\n7. **Leaderboard:** ranks boards cleared first, then time. Time covers all boards plus 5 s per hit, and hits are shown at the end.\n8. **Win:** the final screen shows time and hits, the result is posted, and staff hand over the clue card.\n9. **All hearts lost:** the run ends, shows the board reached, and can be posted below the full clears. No clue.\n10. **Staff procedure at the kiosk:**\n    - Start a separate 5:00 timer as the group begins reading the rules.\n    - At 5:00, stop play and show a printed sad-face card.\n    - The unfinished run is not posted, ranked or given a clue.\n    - Reset the kiosk without finishing the run.\n11. **Playtest before opening, with groups of 2 and of 6:**\n    - Most groups should finish by 4:15 (255 s). If not, cut board 3 to 4 targets or 2 guards, and update its story line to match.\n    - Check whether any group finishes under 2:00 and finds it too thin.\n    - Check that the queen board still feels harder than the bishop board.\n    - Check that people understand cracked squares on first sight.\n    - Every group gets the same boards, so turn the screen away from the queue if people can copy the route.",
+  "said_to_creator": "Two things differ from what you described:\n\n1. **Controls:** you said keyboard only, but this kind of game is played by clicking squares, so the kiosk needs a mouse.\n2. **Timer and ending:** the game cannot lock at five minutes, show a sad face or open your real door. Your staff run the timer, show a printed sad-face card, reset the kiosk and hand out the clue card. A stopped run is not posted and earns no clue. The leaderboard ranks boards cleared first, then time (plus 5 s per hit), so full clears sit above groups that lost all their hearts.\n\nThe three-board length is an estimate, so playtest it with a small and a large group before opening.",
+  "used": [
+   {
+    "decision": "Mouse controls instead of keyboard",
+    "card": "none"
+   },
+   {
+    "decision": "Three 6 x 8 boards with knight, bishop and queen, within target, table, cracked square and beat limits",
+    "card": "none"
+   },
+   {
+    "decision": "Guards ramp 1, 2, 3 with only one on board 1",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Ordered numbered targets and a different piece and short story line on each board",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Heist wrap with seals, ledgers, locks and prize, ending on the climax",
+    "card": "gn-tactics-story-wrap"
+   },
+   {
+    "decision": "Last board planned to end by 4:15, with staff stopping play and stopped runs not counting",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Current target and attacked squares readable for onlookers",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Leaderboard by boards cleared, then time with 5 s per hit, and 3 hearts",
+    "card": "none"
+   }
+  ]
+ }
+}

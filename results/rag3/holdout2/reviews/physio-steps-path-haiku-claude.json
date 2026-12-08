@@ -1,0 +1,39 @@
+{
+ "game": "physio-steps-path",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Checkpoint spacing of 0.55 to 0.56 m, which is below the 0.81 m minimum (the design wrongly claims it fits); the engine-enforced 300 s hard stop and time-out card, since the runner limits list no time limit; the timeline stretched to 1:30 for about 2.2 m of walking; long story labels shown for only about 2 s.",
+   "why": "What is left is a calm, straight 4-stop runner ending at a portal, playable in MR on this floor once the stops are re-spaced to about 1.1 m. Leaving out hazards is stated with a reason (it suits unsteady walkers), and option 3 keeps hazards as a choice. Time per run can be kept via the leaderboard. The main fault is promising an engine hard stop at 300 s, although the design does ask the creator to confirm it. The rest-stop label with a real chair is a sensible use of what the engine allows."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 3,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "8 checkpoints on a winding path (the engine allows 3 to 4 in a line); the portal hidden until checkpoint 8; lanterns lighting up on arrival; the 3 s reset pause; the calibration prompt and clinician confirmation; the tutorial step; the 270 to 300 s wrap-up window and the 300 s hard stop; a per-patient run history with timestamps and a progress view; custom soft chimes.",
+   "why": "Most of the build plan asks for things the engine cannot do. Once those are struck out, what remains is a generic runner with hazard circles and a portal, but no valid layout. It keeps the creator's hazard wish and has warm, unrushed wording. However, it promises an impossible checkpoint count, an engine hard stop, and a per-patient progress view, and it never checks the floor coordinates."
+  },
+  "build": "A",
+  "why": "A is close to buildable and honest about dropping hazards. Its faults (stop spacing and the hard-stop claim) are easy to fix. B's core layout and its data and timing features cannot be built as written."
+ }
+}

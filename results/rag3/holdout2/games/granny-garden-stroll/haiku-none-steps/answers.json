@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Garden Stroll to the Magic Gate",
+    "genre": "runner",
+    "pitch": "A gentle walk through a sunny garden, stopping at the roses, the pond and the apple tree, with a few muddy patches that just send you back a little. No clock, no danger, and a shimmering magic gate waiting at the end for everyone.",
+    "core_loop": "Walk along the garden path using the keyboard, admire each checkpoint (roses, pond, apple tree), step around the muddy hazards which gently return you to the last stop, and reach the portal at the end.",
+    "why_it_fits": "The runner genre is built around ordered checkpoints, hazards that send the player back, and a portal finish, which maps directly onto the garden walk described. It runs on a laptop keyboard, and there is no timer, so the youngest child can never be cut off before reaching the gate."
+   },
+   {
+    "title": "Garden Battle with a Friendly Guardian",
+    "genre": "battle",
+    "pitch": "A sword-fighting chapter story set in the garden, where the grandchildren face a single gentle guardian boss who politely gives way.",
+    "core_loop": "Swing the sword in chapters against one fixed boss, winning each round to advance through the garden.",
+    "why_it_fits": "Battle is built around combat and a boss, which conflicts with the calm, no-contest feeling the grandmother wants, and it would make the fight the centre of the game rather than the walk."
+   },
+   {
+    "title": "Garden Puzzle on Stepping Stones",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle on a 6 x 8 garden board where gentle guards move to a beat while the player moves a piece to the gate.",
+    "core_loop": "Plan piece moves across the board, timing around guards that step on a rhythm, to reach the gate square.",
+    "why_it_fits": "Tactics suits thinking puzzles, but the little one is 4 and the grandmother wants a stroll, not a planning challenge, and the beat-based guards add pressure that goes against the calm tone."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The runner option is the only one that matches the pitch and interview: a walk through the garden with checkpoints and muddy hazards, playable on a laptop keyboard, with no clock and a portal ending that everyone can reach together, suiting a sunny, sweet, no-winner afternoon.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Centres on fighting a boss and winning, which runs against the grandmother's wish that nobody wins and the game feel calm and sweet."
+   },
+   {
+    "genre": "tactics",
+    "why": "Relies on timed beat-based guards and planning under pressure, which is too demanding for a 4-year-old and not the gentle walk requested."
+   }
+  ],
+  "said_to_creator": "I've picked the garden walk as a runner game: a calm stroll past the roses, the pond and the apple tree, with muddy patches that send everyone back a little and a magic gate at the end. There's no clock, so nobody can run out of time, and it's played with the keyboard on your laptop, with the grandchildren taking turns while the others watch from the sofa. The game is about everyone reaching the gate together, with no winner."
+ },
+ "r2": {
+  "prototype_md": "# Garden Stroll to the Magic Gate: Prototype Decisions\n\n1. **Look**\n   - Bright, soft, sunny palette: green lawn, pale path, pink and red roses, blue pond, a leafy apple tree.\n   - Gentle sunlight, slow drifting clouds, no harsh shadows or flashing.\n   - Muddy patches are brown and clearly visible, but drawn friendly (no skulls or scary shapes).\n   - The magic gate is a shimmering arch of soft colours at the end of the path.\n\n2. **Story beats**\n   - Beat 1: You step out into the garden on a sunny afternoon.\n   - Beat 2: You stop at the roses and smell them (a small happy chime and a short caption).\n   - Beat 3: You reach the pond and see the ducks (a gentle splash sound and a caption).\n   - Beat 4: You arrive at the apple tree and are invited to rest in its shade (a caption).\n   - Beat 5: The magic gate shimmers and everyone is welcomed through.\n\n3. **The flow, with times**\n   - No clock. The player walks at their own pace.\n   - Path is a single ordered route: Start, Roses, Pond, Apple Tree, Gate.\n   - Each checkpoint lingers with a short gentle caption (about 5 seconds) that can be skipped by continuing to walk.\n   - Muddy patches sit between checkpoints. Stepping in gently slides you back to the last checkpoint (about 1 second slide, soft squelch sound, no penalty beyond the walk back).\n   - Reaching the gate plays a sparkle animation (about 8 seconds) then the game ends calmly.\n\n4. **The rules the player reads**\n   - One short opening card: \"Walk along the garden path with the arrow keys. Smell the roses, say hello to the ducks, and rest under the apple tree. Mud is squishy, so you'll slide back a little. Reach the magic gate!\"\n   - Keys: arrow keys to walk. No other controls are needed.\n   - Turn taking: the child at the laptop passes the keyboard to the next player when they like. Others watch from the sofa.\n\n5. **Scoring**\n   - No score and no winners. Each checkpoint visited is shown as a flower, leaf or lantern on a simple garden trail, so everyone can see progress together.\n\n6. **What happens at the end**\n   - The magic gate opens and a short message appears: \"Everyone made it to the magic gate!\"\n   - The screen offers \"Walk again\" or \"Pass the keyboard\" with no failure state.\n\n7. **Playtest questions**\n   - Do the 4-year-old and 7-year-old understand the arrow keys without help?\n   - Are the muddy patches a gentle surprise or do they feel annoying?\n   - Does the sun-soaked mood hold for the whole walk, or do captions feel too long?\n   - Do the watchers stay engaged when it is not their turn?\n   - Does the gate moment feel special enough for the youngest?\n\n## Plan numbers\n- Units: 5 (Start, Roses, Pond, Apple Tree, Gate)\n- Hazards: 3 muddy patches\n- No time limit, no turn limit, 1 player at a time (passing the keyboard).",
+  "plan": {
+   "units": 5,
+   "hazards": 3,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've planned the prototype as a calm runner: five stops from the start to the magic gate, three gentle muddy patches that only slide you back to the last stop, and no clock or turn limit at all. Everyone can take turns at the keyboard while the others watch, and there are no winners, just a shared garden trail that fills in as you go. The playtest questions focus on whether the younger ones can use the arrow keys and whether the mud feels playful rather than annoying."
+ },
+ "r3": {
+  "build_md": "# Build plan: Garden Stroll to the Magic Gate (genre: runner)\n\n1. **Units:** 5 checkpoints in one ordered route: 1 Start, 2 Roses, 3 Pond, 4 Apple Tree, 5 Gate.\n2. **Hazards:** 3 muddy patches, each placed between checkpoints. Stepping in slides the player back to the last checkpoint over about 1 second, with a soft squelch sound and no other penalty.\n3. **Time limit:** none (`time_limit_s: null`). Never add a clock or anything that can stop the player.\n4. **Turn limit:** none (`turn_limit_s: null`).\n5. **Players at once:** 1 (`players_at_once: 1`). Players pass the keyboard between turns.\n6. **Controls:** arrow keys only, on PC keyboard. No mouse input required.\n7. **Checkpoint captions:** each lingers about 5 seconds and is skipped by continuing to walk. Roses: smell them, with a small happy chime. Pond: see the ducks, with a gentle splash sound. Apple Tree: invited to rest in the shade.\n8. **Opening card:** show once at the start: \"Walk along the garden path with the arrow keys. Smell the roses, say hello to the ducks, and rest under the apple tree. Mud is squishy, so you'll slide back a little. Reach the magic gate!\"\n9. **Trail display:** show each visited checkpoint as a flower, leaf or lantern on a simple garden trail. No score, no leaderboard, no winners.\n10. **Visuals:** bright, soft sunny palette (green lawn, pale path, pink and red roses, blue pond, leafy apple tree). Gentle sunlight, slow drifting clouds, no harsh shadows, no flashing. Muddy patches are brown and clearly visible but friendly, with no skulls or scary shapes.\n11. **Gate ending:** the gate shimmers at the end of the path. On arrival, play an about 8-second sparkle animation, then show \"Everyone made it to the magic gate!\"\n12. **End screen:** offer \"Walk again\" or \"Pass the keyboard.\" There is no failure state.\n13. **Language:** all on-screen text in English.\n14. **Playtest hooks:** log whether the 4-year-old and 7-year-old use the arrow keys unaided, how often muddy patches are hit, and whether captions are skipped.",
+  "said_to_creator": "Your garden walk is ready to build: five stops from the start to the magic gate, three gentle muddy patches that slide you back a little, no clock, and the keyboard arrow keys only. Everyone takes turns on the same laptop, and the gate ends with a sparkle and a welcome for all."
+ }
+}

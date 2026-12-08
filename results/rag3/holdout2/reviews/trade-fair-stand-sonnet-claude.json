@@ -1,0 +1,39 @@
+{
+ "game": "trade-fair-stand",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 4,
+   "truth": 8,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 6,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Five checkpoints (the engine allows 3 to 4). Spill radius 0.2 m (the engine uses about 0.35 m), which breaks clearances: spill B sits about 0.25 m from tag 2 and spill D about 0.11 m from the portal, both under the 0.3 m minimum. Spill flash, send-back sound, 'Go back' text, floor arrows, chest-height timer and arrow, 3-2-1 countdown, dim inactive portal, head-projected touch tuning and 0.01 s timing are not engine behaviour.",
+   "why": "The theme and the honesty to the creator are good. It reframes sprint as brisk walking, flags the logo, name entry, the 60 s cut-off and the daily reset as unconfirmed, and moves emails to a separate form with sensible consent advice. But the build plan breaks the checkpoint count and hazard spacing, and it relies on many feedback effects the engine cannot make, so the playable route as written cannot be built."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 6,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The 25-point spill penalty and portal bonus score scheme (not stated as engine behaviour). The time-out end-card line, which B itself flags as possibly staff-spoken. The 60 s limit is set as if certain, although the engine notes do not confirm a runner time limit.",
+   "why": "Four checkpoints with legs of 1.46 to 1.75 m, correctly computed and within the floor ranges. Spills use the engine radius and keep at least 0.3 m from every stop. It handles walking instead of sprinting, the logo banner, staff-run name capture and drone timing, and the email form openly. The narrow spill gap is flagged for testing, with a fix given. Its main weakness is stating the 60 s cut-off and the score penalty as if the engine supports them."
+  },
+  "build": "B",
+  "why": "B's course fits the engine's checkpoint count, spacing and hazard clearances, and its workarounds are clearly stated. A has the more evocative theme but needs a fifth checkpoint, smaller spills that break clearances, and effects the engine cannot produce."
+ }
+}

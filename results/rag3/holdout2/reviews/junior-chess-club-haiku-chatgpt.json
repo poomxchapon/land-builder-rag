@@ -1,0 +1,39 @@
+{
+ "game": "junior-chess-club",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "fit_played": 4,
+   "truth": 1,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Keyboard controls; 600-second countdown and automatic freeze; move-count scoring and tie-breaks; move-triggered guard beats; custom adjacency failures and reset rules; capture-free single-gate puzzles; guaranteed routes and timed puzzle progression.",
+   "why": "The surviving chess-piece movement, guards and planning fit the club, but the design misrepresents controls, round timing, frozen progress comparison and tie-breaks. Its core puzzle rules also require substantial replacement."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Guaranteed display and leaderboard submission of unfinished results when the facilitator stops play; shortening guard beats to increase difficulty; the claim that the final board meets the required maximum difficulty configuration with only three cracked squares.",
+   "why": "Six shared boards, ordered captures, rook-to-knight progression and mostly valid settings deliver a strong planning game. Mouse controls and time-based tie-breaks are disclosed. A facilitator can enforce ten-minute sessions, but the promised stopped-player results are unsupported. Difficulty must increase through board content, with four cracked squares on the final board, rather than faster beats."
+  },
+  "build": "B",
+  "why": "B preserves substantially more of the requested experience within the engine and explains key compromises. Correct its unfinished-result promise and difficulty progression before building."
+ }
+}

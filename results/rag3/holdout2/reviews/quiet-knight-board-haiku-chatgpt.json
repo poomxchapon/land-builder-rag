@@ -1,0 +1,39 @@
+{
+ "game": "quiet-knight-board",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 4,
+   "truth": 3,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Custom 2-second reset and fade; checkpoint ring-fill event; removal of checkpoint points; private per-player records; custom inter-player pause and ending menus; portal completion that never ends play. The rejected battle option also cannot provide chapter-by-chapter boss exchanges.",
+   "why": "Delivers a predictable MR walk, but explicitly replaces chess movement and rhythmic guards with scenery and fixed hazards. Skilled players receive no meaningful chess challenge, without that loss being acknowledged. Wishes 10 and 11 are promised beyond the limits: the portal ends the run. No coordinates establish that the route and four hazards fit."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 7,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "One-square movement regardless of chess piece; unsupported step-registration timing, hit reset, beat pulse and attack preview; guaranteed suppression of recorded rankings and end-of-game hits; guaranteed persistent end card and player-only termination. Remove beat acceleration as a difficulty mechanism. The alternative single-board mode and removal of its stopwatch are unavailable.",
+   "why": "The playable remainder preserves the requested chess pieces, ordered captures, rhythmic guards, repeatable boards and optional spectators. However, three hearts leave loss-related endings unresolved, so wishes 10 and 11 are falsely guaranteed. Wish 14 also depends on an unsupported ranking-hiding capability. Faster beats contradict its stated difficulty policy; the final board does not use the specified upper-range challenge settings."
+  },
+  "build": "B",
+  "why": "B preserves the central requested activity. Before building, resolve loss endings and public ranking with the creator, and use a constant 3.5-second guard beat."
+ }
+}

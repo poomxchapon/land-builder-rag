@@ -1,0 +1,39 @@
+{
+ "game": "dance-studio-steps",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 4,
+   "truth": 6,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Six of eight legs are under the 1.8 m minimum: 2-3 1.61 m, 3-4 1.57 m, 4-5 1.68 m, 5-6 1.70 m, 6-7 1.72 m, mark 8 to portal 1.49 m. Hazard radius 0.4 m instead of about 0.6 m. Hazard C's edge sits 0.54 m from mark 4, under the 0.7 m clearance. Also struck: the guiding ribbon curve, the eye-height arrow, the custom 'Back to mark N' text, the no-retrigger rule, the 90 s dimming and freeze screen, the teacher reset button, and custom mark radius and detection rules.",
+   "why": "A has good safety advice on age, mirrors and casting, and the board is optional. But the coordinates break the engine's spacing and clearance rules, so the course cannot be built as written. The graceful feel rests on a ribbon guide the engine cannot draw, which is a promise the limits rule out. The pick tells the teacher to call the 90 s and the freeze, yet the plan builds an in-game freeze screen, so the plan contradicts itself."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 6,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The minus-25 hit penalty and the custom portal bonus may not be supported, since the engine only adds points on arrival at a checkpoint. Gold-star and curtain styling is hedged with 'where the builder allows'. Nothing else needs striking.",
+   "why": "B uses centred coordinates and the distances are correct: every leg is 2.36 to 5.91 m, hazards are 0.6 m in radius, every stop has at least 0.7 m clearance, and the 0.72 m slip is flagged as below the 1.2 m lane with a wider way round. Labels use only the 2 s arrival text. The age limit, the mirrors not showing the game, casting, no music and no freeze detection are all stated, with a by-hand best-time board offered instead."
+  },
+  "build": "B",
+  "why": "B is a buildable, correctly measured graceful route that is honest about every change. A's layout breaks the spacing and clearance rules and depends on visuals the engine cannot make."
+ }
+}

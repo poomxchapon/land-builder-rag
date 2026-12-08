@@ -1,0 +1,39 @@
+{
+ "game": "warehouse-safety-walk",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 3,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Engine-enforced timeout and timeout cards; custom scoring and leaderboard rules; promised per-trainee logs and certificates. Exact route feasibility remains unverified without coordinates.",
+   "why": "The surviving ordered walking route fits the core brief, with sensible hazard clearances and a separate portal leg. It acknowledges that walking takes under a minute, changing the requested duration openly. However, location labels provide little safety instruction, and automatic supervisor-repeat handling, logging and certification are promised beyond the stated capabilities. Its ranking explanations also contradict each other."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 5,
+   "truth": 2,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Voiceover, custom hazard-triggered haptics, enforced six-minute timeout, custom result screens, per-trainee logging, configurable certification and supervisor dashboard. Portal placement at the final checkpoint violates the required portal-leg spacing. The claimed three-to-four-minute walking phase is unsupported.",
+   "why": "The surviving route supplies ordered checkpoints and reset hazards, but leaves checkpoint count and route geometry unspecified. Six-minute runs, timeout handling, reset-ranked records and certification are unsupported promises. Real safety teaching is silently reduced to avoiding circles; treating pedestrian crossings as forbidden hazards further weakens it. It also incorrectly says tactics cannot run in Quest mixed reality."
+  },
+  "build": "A",
+  "why": "A provides a more concrete, physically informed route and acknowledges its short walking duration. Both require removing unsupported assessment promises and adding meaningful supervisor-led safety teaching."
+ }
+}

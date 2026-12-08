@@ -1,0 +1,39 @@
+{
+ "game": "cafe-floor-patrol",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 10,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "None required by the stated limits. Automatic slot-end saving and Monday resets are explicitly treated as unconfirmed, with staff workarounds.",
+   "why": "Delivers the actual chess movement, timed guards, shared boards and competitive puzzle the cafe wants. All board settings respect the limits. It clearly explains the compromises on saving and weekly resets; the estimated session pacing still needs testing."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "The built-in 900-second slot timer and countdown, slot-end best-result saving, automatic Monday reset and invented manual reset control; unsupported custom recovery and ranking behaviour; 0.25 m hazard radii and the proposed narrow routes that fail the required hazard clearance and walking-lane width.",
+   "why": "Incorrectly rejects tactics as unavailable in Quest mixed reality, dropping the two defining mechanics unnecessarily. What remains is a short chess-themed walk. Chess movement and rhythmic guards are explicitly dropped, but wishes 10, 11 and 16 become unsupported build promises despite earlier caveats. With actual hazard radii, several hazards sit too close to stops, so the supplied layout also needs redesign."
+  },
+  "build": "A",
+  "why": "A preserves the creator's central experience within the engine's limits and honestly identifies the operational compromises."
+ }
+}

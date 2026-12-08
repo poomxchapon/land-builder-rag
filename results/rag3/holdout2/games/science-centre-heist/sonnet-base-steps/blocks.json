@@ -1,0 +1,140 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-race-small-room",
+    "via": "rule: said \"group\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-school-hall-8x8",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-use-short-solo-turns-for-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-single-headset-birthday-race",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-stopped-from-outside",
+    "via": "rule: play can end before the finish (the creator said \"when time runs out an alarm sounds in the story and the board resets for the next visitor\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "gn-tactics-mr-square-size",
+    "via": "rule: space 5 m >= 0.01",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-guard-kinds-auto",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-school-hall-8x8",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-tactics-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-stopped-from-outside",
+    "via": "rule: play can end before the finish (the creator said \"when time runs out an alarm sounds in the story and the board resets for the next visitor\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-tactics-guard-ramp",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "cs-guard-beat-fast-mr",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-school-hall-8x8",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ }
+}

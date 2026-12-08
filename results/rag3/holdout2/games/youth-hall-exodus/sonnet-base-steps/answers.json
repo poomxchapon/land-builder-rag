@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Road to the Light",
+    "genre": "runner",
+    "pitch": "A hopeful walk across the hall through seven story markers in order, around patches of trouble on the floor, to a bright gateway on the watchers' side. Each marker names a moment in one journey, such as setting out, doubt, getting lost, help and hope.",
+    "core_loop": "Walk to the next marker, take in its short title while a leader reads that part of the story aloud, choose a careful line past the hazard circles, and go on. A hazard sends you back. Each leg asks more than the one before: open floor first, then single hazards, then tighter weaving near the end.",
+    "why_it_fits": "It settles \"stories\": one continuous journey told in order. It keeps the walk, the setbacks and the gateway, with one player at a time, no time limit and the others watching on the projector. The setbacks give an opening for talking about what knocks us back."
+   },
+   {
+    "title": "Voices Along the Way",
+    "genre": "runner",
+    "pitch": "A winding walk that crosses back over the middle of the hall, with six markers that each pose a question. Hazards crowd the straight lines, and the watchers help the walker by calling out which way they would go.",
+    "core_loop": "Reach a marker, see its question, listen to friends' advice from the projector view, then decide whose advice to follow around the next hazards.",
+    "why_it_fits": "It settles \"discussion\" by starting it during play: afterwards the group can talk about which voices they listened to. It differs from the first option in route shape and in how the watchers take part. It has no time limit, but it is noisier and less reflective."
+   },
+   {
+    "title": "One Step Ahead",
+    "genre": "tactics",
+    "pitch": "A floor-sized puzzle of four boards where the player moves as a chess piece, reaching goals in order while guards move on a beat. Each board stands for a chapter of a journey.",
+    "core_loop": "Read the guards, plan a line, step to a safe square and capture the next target. Later boards add guards, cracked squares and a different piece.",
+    "why_it_fits": "It tests the assumption that \"obstacles\" must be still circles on a walking route, and gives talk about patience and planning. It loses the story markers and the bright gateway, and it shows a clock, hits and a board ranking, which goes against your wish for no scores."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the closest to what you described: an ordered story walk, obstacles that send you back and a bright gateway. It is calm enough to be thoughtful, with the challenge growing as the walker gets nearer the end. Indoor default lighting suits a lit hall, with the hope carried by the gateway and the scenery.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You asked for a walking journey with story stops and a thoughtful, hopeful mood. A sword fight with a boss and a score does not serve that."
+   }
+  ],
+  "said_to_creator": "I recommend The Road to the Light, with two things to know. First, you asked for no scores, but the walking game still adds points at each marker. It needs no winner or ranking, so I would leave racing and the leaderboard out and not mention points. Second, each marker shows only a short label for about 2 seconds, with no voice, so a leader should read each story aloud while the walker pauses there. If you already have the stories you want to use, send them; otherwise I will write an original journey.",
+  "used": [
+   {
+    "decision": "Three shapes that differ, with one that tests the walking-obstacle assumption, and battle ruled out",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Story carried by marker labels in order, with a leader reading aloud",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "One walker at a time while the others watch",
+    "card": "none"
+   },
+   {
+    "decision": "Default indoor lighting for a lit church hall",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Seven markers in the picked option and six in the second",
+    "card": "Engine limits: runner, 4 to 8 checkpoints"
+   },
+   {
+    "decision": "No time limit, with about three minutes as the expected turn",
+    "card": "Facts of this brief"
+   },
+   {
+    "decision": "Four boards in the tactics option",
+    "card": "Engine limits: tactics, 3 to 6 boards"
+   },
+   {
+    "decision": "Gateway placed on the watchers' side",
+    "card": "cs-school-hall-8x8"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Road to the Light: prototype decisions\n\n## 1. Look\n- Mixed reality: the real church hall and wooden floor stay visible.\n- Warm, soft, early-morning feel. Markers are small warm lights.\n- Hazard circles read as dark, shadowy patches, clearly different from the markers.\n- The bright gateway stands at one short end of the hall. Set up the play area so this is the watchers' end.\n- No jump scares. Any scenery stays still and well off the walking lines and away from the stacked chairs.\n\n## 2. Story beats\n**Intro card:** \"Someone sets out along a road toward a light. The way is not straight, and not every step goes well. Walk to each marker and listen. Watch for the dark patches.\"\n\n| Stop | Label on arrival | What the road asks |\n|---|---|---|\n| 1 | Setting out | Open floor |\n| 2 | Everything feels possible | Open floor |\n| 3 | Is this the right way? | One patch |\n| 4 | Lost | One patch |\n| 5 | Someone notices | One patch |\n| 6 | Walking together | One patch |\n| 7 | Hope | A patch to pass below |\n| Gateway | (portal) | A last patch to pass around |\n\nThe label shows for about 2 seconds. A leader then reads that part of the story aloud (about 15 to 20 seconds) while the player stands still. The game plays no voice or music.\n\n## 3. Layout (metres from the floor centre; x across the 8 m side, z along the 10 m side)\n- Start: (0, -4.4)\n- Stops 1 to 7: (-2.4, -3.6), (0.2, -2.6), (2.4, -1.0), (-0.4, 0.0), (-2.6, 1.4), (0.0, 2.4), (2.8, 2.0)\n- Gateway: (0, 4.2)\n- Hazards (0.6 m radius): (1.3, -1.8), (1.0, -0.5), (-1.5, 0.7), (-1.3, 1.9), (1.4, 2.2), (1.4, 3.1)\n- Legs between stops and on to the gateway are 2.6 to 3.6 m. The whole walk is about 23 m in straight lines, a little more going round patches.\n- The last two patches sit close together, so the player goes below them to reach Hope, then round the far side to the gateway.\n\n## 4. Flow of one turn (about 3 minutes, no time limit)\n| Time | What happens |\n|---|---|\n| 0:00 | Headset on, intro card read aloud |\n| 0:20 | Stops 1 and 2: open floor, learn to walk to a marker |\n| 1:00 | Stops 3 and 4: first patches, doubt and getting lost |\n| 1:45 | Stops 5 and 6: help arrives, patches keep coming |\n| 2:20 | Stop 7: Hope, the tightest weaving |\n| 2:45 | Through the gateway |\n\nThese times are estimates. Most of the turn is the reading, not the walking. A slower player simply finishes later.\n\n## 5. Rules the player reads\n- Walk to the markers in order.\n- Stay out of the dark patches. Stepping into one sends you back.\n- Walk, don't run or jump.\n- There is no time limit. Reach the gateway to finish.\n\n**For the leader:** keep one adult as a spotter near the player, and keep watchers and chairs off the floor.\n\n## 6. Scoring\nThe game gives 100 per marker, minus 25 per patch touched, plus a bonus at the gateway. The group does not compare or record it, and there is no winner.\n\n## 7. The end\nThe player walks into the gateway and the run ends. The game's score appears; the leader does not read it out. Hand over the headset. Hold the discussion after the turns, with these starters:\n- Which marker felt most like real life, and why?\n- What are the dark patches for people your age?\n- When you were sent back, what made you want to go on?\n- Who has \"noticed\" you, and whom could you notice?\n\n## 8. Playtest questions\n- Does one turn take about 3 minutes with the reading?\n- Can the player hear the leader clearly with the headset on?\n- Can watchers follow the walk on the projector?\n- Is it clear what happens after touching a patch, and how to carry on?\n- Do the last two patches feel challenging but fair to a 12-year-old?\n- Do watchers stay interested after several turns?\n- Does anyone start comparing scores?",
+  "plan": {
+   "units": 7,
+   "hazards": 6,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "You asked for no scores, but the game still counts one (100 per marker, minus 25 per patch touched, plus a bonus at the gateway) and will show it. I've planned for nobody to read it out or compare it. Also, twenty turns of about 3 minutes is at least an hour before handovers and discussion, so you may want to spread it over two sessions or have only some of the group walk.",
+  "used": [
+   {
+    "decision": "Mixed reality look with the real hall visible, warm light, still scenery and the gateway on the watchers' side",
+    "card": "none"
+   },
+   {
+    "decision": "Story told through a short intro card and story-line labels, with no characters to talk to",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Labels are lines of the journey, not actions the player cannot do",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Seven stops, six hazards and their positions, kept within the floor, spacing and clearance limits",
+    "card": "runner on this floor"
+   },
+   {
+    "decision": "A leader reads each part aloud because the game has no voice and only shows the label briefly",
+    "card": "runner: the player walks"
+   },
+   {
+    "decision": "Difficulty rises from open floor to single patches to tighter weaving",
+    "card": "pt-flow-runner-5min"
+   },
+   {
+    "decision": "No time limit, about 3 minutes per turn",
+    "card": "none"
+   },
+   {
+    "decision": "Score is shown by the engine but not compared",
+    "card": "none"
+   },
+   {
+    "decision": "Discussion starters and playtest questions",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Build plan: The Road to the Light\n\n1. **Game:** runner, Quest mixed reality, solo, one walker at a time, taking turns. 7 checkpoints, 6 hazards, 1 portal. Time limit: null. Turn limit: null. No leaderboard.\n\n2. **Floor:** 8 m (x) by 10 m (z), origin at the centre. Stops stay within x -3.4 to 3.4 and z -4.4 to 4.4. Put the +z short end toward the watchers. Chairs and watchers stay off the floor.\n\n3. **Start:** (0, -4.4).\n\n4. **Checkpoints, in order:**\n\n| # | Position (x, z) | Label | Leg from previous |\n|---|---|---|---|\n| 1 | (-2.4, -3.6) | Setting out | 2.5 m |\n| 2 | (0.2, -2.6) | Everything feels possible | 2.8 m |\n| 3 | (2.4, -1.0) | Is this the right way? | 2.7 m |\n| 4 | (-0.4, 0.0) | Lost | 3.0 m |\n| 5 | (-2.6, 1.4) | Someone notices | 2.6 m |\n| 6 | (0.0, 2.4) | Walking together | 2.8 m |\n| 7 | (2.8, 2.0) | Hope | 2.8 m |\n\n5. **Portal:** (0, 4.2), bright. The leg from checkpoint 7 is 3.6 m. The whole route is about 23 m in straight lines.\n\n6. **Hazards (radius 0.6 m), each on the middle of its straight leg:**\n\n| Hazard | Position (x, z) | Leg | Intended way round |\n|---|---|---|---|\n| H1 | (1.3, -1.8) | 2 to 3 | Wall side, near (1.9, -2.6) |\n| H2 | (1.0, -0.5) | 3 to 4 | Gateway side, near (1.3, 0.4) |\n| H3 | (-1.5, 0.7) | 4 to 5 | Start side, near (-2.0, -0.1) |\n| H4 | (-1.3, 1.9) | 5 to 6 | Gateway side, near (-1.7, 2.8) |\n| H5 | (1.4, 2.2) | 6 to 7 | Below, near (1.4, 1.1) |\n| H6 | (1.4, 3.1) | 7 to portal | Above, through about (2.4, 3.7) and (1.4, 4.3) |\n\n- H5 and H6 overlap and read as one long patch. This is the hardest part.\n- H3 and H4 almost touch, and H1 and H2 are very close. Do not plan a path between either pair.\n- Every hazard centre is at least 1.3 m from every stop, so there is at least 0.7 m from edge to stop.\n- No hazard before checkpoint 2.\n\n7. **Difficulty by stage:** legs to stops 1 and 2 are open. Legs to stops 3 and 4 each have one patch beside a close neighbour. Legs to stops 5 and 6 switch passing sides. The last two legs go below and then above the long patch.\n\n8. **Intro card:** \"Someone sets out along a road toward a light. The way is not straight, and not every step goes well. Walk to each marker and listen. Watch for the red circles: they are the dark patches on the road.\"\n\n9. **Rules the player reads:**\n- Walk to the markers in order.\n- Stay out of the red circles. Stepping into one sends you back and takes 25 points.\n- Walk, don't run or jump.\n- There is no time limit. Reach the gateway to finish.\n\n10. **At each checkpoint:** the label shows for about 2 s, points are added and a short tone plays. The player then stands still while a leader reads that part aloud (15 to 20 s). The game does not wait for or control the reading.\n\n11. **Scoring (engine):** 100 per checkpoint, minus 25 per hazard hit, plus a portal bonus. The leader does not read it out or record it.\n\n12. **Look and sound:** the real hall stays visible, with a warm, calm feel. No added scenery, so the walking lines stay clear. No voice or music.\n\n13. **Turn length:** about 3 minutes, mostly reading. A slower player finishes later. For 20 players, allow over an hour for turns, plus handovers and discussion.\n\n14. **Leader notes:** keep an adult spotter beside the player, especially near the walls on the last leg. Discussion starters for afterwards:\n- Which marker felt most like real life, and why?\n- What are the dark patches for people your age?\n- When you were sent back, what made you want to go on?\n- Who has \"noticed\" you, and whom could you notice?\n\n15. **Test on the real floor first:**\n- What the headset asks the player to do after a hazard hit.\n- Whether there is comfortable room above H6, away from the chairs.\n- Whether the leader can be heard.\n- Whether the projector view is easy to follow, and whether the score shows on it.\n- The length of one full turn.",
+  "said_to_creator": "The game still counts points even though you want no scores: 100 per marker, minus 25 per circle touched, plus a bonus at the gateway. It may show on the projector, so I suggest telling the group it doesn't matter, and nothing needs to be recorded.\n\nPlan on the obstacles appearing as red circles rather than shadowy patches, so the intro and rules call them red circles that stand for the dark patches in the story.",
+  "used": [
+   {
+    "decision": "Runner with 7 checkpoints and legs of 2.5 to 3.6 m inside the usable floor",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Route zigzags across the whole hall and keeps 0.6 m from the edges",
+    "card": "cs-route-crowded-corner"
+   },
+   {
+    "decision": "No hazard near the start, 0.7 m from hazard edge to every stop, and a passable side for each patch",
+    "card": "cs-hazard-on-spawn"
+   },
+   {
+    "decision": "Story carried by a four-sentence intro card and checkpoint labels, with the leader reading aloud",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Gateway at the watchers' end",
+    "card": "none"
+   },
+   {
+    "decision": "No time limit, and the engine score is disclosed but not compared",
+    "card": "none"
+   },
+   {
+    "decision": "Obstacles described to players as red circles",
+    "card": "cs-hazard-on-spawn"
+   },
+   {
+    "decision": "No voice or music, and only the label, points and tone at each checkpoint",
+    "card": "none"
+   }
+  ]
+ }
+}

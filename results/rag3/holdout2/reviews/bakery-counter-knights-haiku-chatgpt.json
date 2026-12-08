@@ -1,0 +1,39 @@
+{
+ "game": "bakery-counter-knights",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Faster guard beats as difficulty escalation; capture-triggered cheering; the assurance that players can safely pause for coffee. The final piece choice remains unresolved.",
+   "why": "The remaining design delivers ordered chess captures, guards, shared boards and the actual leaderboard ranking. It explicitly substitutes mouse input for keyboard play. Six boards plausibly target a coffee-length session, though duration needs testing. No countdown is supported, but safe interruption is not: guards and the ranking clock continue. Its build also contradicts its promise of 3.5-second guards throughout. The owner can administer the weekly pastry prize from the supported leaderboard."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 6
+   },
+   "struck_out": "Keyboard-controlled one-square-per-beat movement; exit-based board completion; checkpoint-reset hazard circles; custom guard movement behaviours; move-count/par scoring; automatic weekly best-score tracking and Monday resets; pause-and-resume with saved progress.",
+   "why": "The proposed movement replaces chess rules, and its completion condition and scoring cannot be built. Removing those leaves a small, cosy board presentation with moving guards but no specified supported capture loop. Keyboard play, interruption safety and the promised competition system are impossible as described. Its five-board claim also conflicts with its six-board timeline; the stated duration is untested."
+  },
+  "build": "A",
+  "why": "A preserves the requested chess puzzle and usable competition within the engine. It needs corrections to guard pacing and interruption claims; B requires replacing its central movement, objective and scoring."
+ }
+}

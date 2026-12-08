@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Pitch Dash",
+    "genre": "runner",
+    "pitch": "A 60-second dash along checkpoints laid out in the shape of a football pitch, with hazard circles (sliding tackles, puddles, cones) that send the player back to the last checkpoint. The run ends at a goal-shaped portal, and the checkpoint count at time-up is the score.",
+    "core_loop": "Sprint through pitch-shaped checkpoints, dodge hazard circles that reset you to the last checkpoint, reach as many as possible before the 60-second timer ends, then post your score to the leaderboard.",
+    "why_it_fits": "Keyboard runner on a laptop suits a fete table. Sixty seconds matches the one-pound-a-go format, the checkpoint count is an instantly readable score that competitive dads and kids both grasp, and the frantic restarts deliver the cup-final chaos the brief asks for."
+   },
+   {
+    "title": "Penalty Shootout Battle",
+    "genre": "battle",
+    "pitch": "A sword-battle chapter structure where the player fights one fixed boss goalkeeper through rounds, with the score tied to how many rounds are survived.",
+    "core_loop": "Swing at the keeper, read its dive, survive rounds, and log the number of rounds won as the score.",
+    "why_it_fits": "Fits the football theme loosely, but sword combat is a poor match for keyboard play at a fete, the one-boss structure gives no clean checkpoint score, and the round-based pacing does not deliver the rapid dash energy requested."
+   },
+   {
+    "title": "Beat Keeper Tactics",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle on a 6 x 8 board where guards move on a beat and the player must slip pieces past them to a goal square, scored by puzzles solved in a minute.",
+    "core_loop": "Study the beat pattern, move a piece through the gaps, reach the goal, and repeat for as many puzzles as possible in 60 seconds.",
+    "why_it_fits": "Quick puzzles can be scored in a minute, but the brief asks for fast and chaotic play, and the deliberate, reading-heavy rhythm of a beat-timed puzzle runs against that feel and suits a crowd of kids poorly."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The runner genre is the only one that combines a keyboard-friendly control scheme, a visible checkpoint count that works as a score in 60 seconds, a clear pitch-shaped layout that matches the club theme, and the frantic hazard-reset tension the brief asks for. It also fits the one-pound-a-go, beat-the-record format for both children and competitive adults.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Sword combat relies on one fixed boss and chapter pacing, which does not map to a 60-second score based on checkpoints, and keyboard sword play is awkward for a fete audience."
+   },
+   {
+    "genre": "tactics",
+    "why": "Beat-timed chess puzzles reward slow reading rather than the fast, chaotic energy requested, and they are harder for six-year-olds to pick up at a busy table."
+   }
+  ],
+  "said_to_creator": "Going with the runner genre, Pitch Dash: a 60-second keyboard dash through pitch-shaped checkpoints with hazard circles that reset you, ending at a goal portal. Score equals checkpoints reached at time-up. Each player needs their own leaderboard entry, so the system must separate entries that share a surname. The winner is the top score at 4pm and receives a signed ball."
+ },
+ "r2": {
+  "prototype_md": "# Pitch Dash: Prototype Decisions\n\n1. **Look**\n   - A top-down, side-on football pitch layout in green with white line markings.\n   - Checkpoints are white chalk-style rings placed along the pitch lines (halfway line, penalty spots, corners, centre circle).\n   - Hazard circles are drawn as brown sliding-tackle marks, blue puddles, and orange cones.\n   - The goal-shaped portal is a net-backed goal at the far end, flashing when reachable.\n   - Keyboard-only HUD: large checkpoint count top-left, 60-second countdown top-right.\n\n2. **Story beats**\n   - No narrative. A short title card reads \"Kit Fund Dash: 60 seconds to score.\"\n   - Start card: \"Reach the goal. Avoid the tackles.\"\n   - End card: shows checkpoint total and the leaderboard position.\n\n3. **The flow, with times**\n   - 0s: Countdown 3-2-1 (3 seconds), player spawns at the kick-off checkpoint.\n   - 3s to 60s: Player sprints through checkpoints in pitch order. Each hazard hit sends the player back to the last checkpoint with a 1-second respawn pause.\n   - At 60s: Timer ends, input locks, score is shown for 3 seconds.\n   - Goal portal is reached at any point: the run ends early with a bonus of one extra checkpoint count and a goal celebration (2 seconds), then the score screen.\n   - About 10 to 12 seconds to reach the goal on a clean run, so a full clean run is possible but a rare outcome.\n\n4. **The rules the player reads**\n   - Arrow keys or WASD to run. Spacebar to dodge-jump over puddles and cones.\n   - Touch a hazard circle and you are sent back to the last checkpoint.\n   - Checkpoint count at time-up is your score.\n   - Reach the goal to finish early for a bonus checkpoint.\n\n5. **Scoring**\n   - Score = number of checkpoints reached during the 60 seconds.\n   - Goal bonus = +1 checkpoint if the goal is reached early.\n   - Ties broken by fastest time to the last checkpoint.\n   - Each player gets their own leaderboard entry, even with a shared surname.\n\n6. **What happens at the end**\n   - Score screen with checkpoint count, rank, and leaderboard position.\n   - Leaderboard resets at 4pm for the signed-ball prize.\n   - Attract screen returns after 5 seconds of no input.\n\n7. **Playtest questions**\n   - Is 60 seconds long enough for kids aged 6 to 8 to reach at least 3 checkpoints?\n   - Do hazard resets feel fair, or does the respawn pause feel punishing?\n   - Does the checkpoint count read clearly from a distance at the fete table?\n   - Do competitive adults try to exploit a shortcut past checkpoints?\n   - Is the keyboard layout comfortable for a child standing at a laptop?\n\n**Plan numbers:** 12 checkpoint units along the pitch, 8 hazard circles, 60-second time limit, no turn limit, 1 player at a time.",
+  "plan": {
+   "units": 12,
+   "hazards": 8,
+   "time_limit_s": 60,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've written the Pitch Dash prototype plan: a 60-second keyboard runner with 12 pitch-shaped checkpoints, 8 hazard circles, and a goal portal worth a bonus checkpoint. The plan covers the look, flow, rules, scoring, end screen, and playtest questions, set for one player at a time on the fete laptop."
+ },
+ "r3": {
+  "build_md": "1. **Genre:** runner (PC keyboard; Quest mixed-reality walking variant is optional and not required for the fete build).\n2. **Scene:** top-down side-on football pitch, green base, white line markings (halfway line, centre circle, penalty boxes, corner arcs).\n3. **Checkpoints:** 12 units, white chalk-style rings placed in pitch order: kick-off, halfway line, centre circle, penalty spots, corners.\n4. **Hazards:** 8 circles total, distributed as 3 brown sliding-tackle marks, 3 blue puddles, 2 orange cones. Touching any hazard resets the player to the last checkpoint.\n5. **Goal portal:** one net-backed goal at the far end, flashing when reachable; reaching it ends the run early.\n6. **Timer:** 60 seconds total, countdown 3-2-1 before the clock starts (3 s lead-in).\n7. **Respawn pause:** 1 second after each hazard hit before control returns.\n8. **Controls:** Arrow keys or WASD to run; Spacebar to dodge-jump over puddles and cones.\n9. **HUD:** large checkpoint count top-left, 60-second countdown top-right.\n10. **Scoring:** score = checkpoints reached at time-up; goal bonus = +1 checkpoint on early finish; tie-break = fastest time to last checkpoint.\n11. **Goal celebration:** 2-second animation before score screen.\n12. **Score screen:** shown for 3 seconds at time-up with checkpoint total, rank, and leaderboard position.\n13. **Leaderboard:** one entry per player (no shared-surname merging); resets at 16:00 for the prize.\n14. **Attract screen:** title card \"Kit Fund Dash: 60 seconds to score.\" and start card \"Reach the goal. Avoid the tackles.\" Returns after 5 seconds of no input.\n15. **Players at once:** 1. No turn limit.\n16. **Playtest checks:** confirm 6-8 year olds reach at least 3 checkpoints in 60 s; confirm respawn pause feels fair; confirm checkpoint count is legible from a distance; watch for shortcuts past checkpoints; confirm keyboard layout is comfortable for a child.",
+  "said_to_creator": "The build plan is ready: 12 checkpoints, 8 hazards, a 60-second timer, one player at a time, and a leaderboard that resets at 4pm for the signed-ball prize. Next up is building the pitch scene and wiring up the keyboard controls."
+ }
+}

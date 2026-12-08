@@ -1,0 +1,163 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Ruins Runner: The Lantern Walk",
+    "genre": "runner",
+    "pitch": "You are a courier crossing a ruined temple town to deliver the last lantern to the portal. Six to eight checkpoints are labelled in the courier's voice (Light the third lantern) and hazard circles send you back to the last lantern.",
+    "core_loop": "Walk the ordered checkpoints, avoid hazard circles, reach the portal. Each checkpoint lights a lantern and adds points.",
+    "why_it_fits": "Settles 'mysterious' by making the route itself the reveal, and 'epic' by a long route ending at a portal. Solo play on the PC keyboard suits a single walker, and the run is finished well within the 90-minute evening."
+   },
+   {
+    "title": "The Last Knight's Chapters",
+    "genre": "battle",
+    "pitch": "You are the last knight of a fallen temple, fighting through five chapters of ruin guards before facing the crowned guardian. Chapters escalate from grunts to shields, then a beast, then rain, and end with the boss.",
+    "core_loop": "Clear or survive each chapter's wave with sword combos, then face the boss at the end. Score rewards kills, cleared chapters, and a speed and health bonus.",
+    "why_it_fits": "Matches the brief's sword fight through ruins and one final guardian most directly. The chapter structure lets the group pass the keyboard at chapter breaks, and the boss is the epic climax the creator described.",
+    "used": []
+   },
+   {
+    "title": "The Temple Knight's Route",
+    "genre": "tactics",
+    "pitch": "You are a knight piece sent to free captives across a series of 6 x 8 boards. Each board has guards that move on a beat and the knight must capture targets in order.",
+    "core_loop": "Plan the knight's moves across boards while guards sweep attacked squares. Clear boards faster for a better leaderboard rank.",
+    "why_it_fits": "Gives a strong puzzle feeling and a shared time to chase, but the brief asks for swords and a guardian, so this option drops the sword fight.",
+    "used": []
+   }
+  ],
+  "pick": 1,
+  "pick_why": "The creator's main wish is a sword battle through ruins ending at one final guardian, and the battle genre delivers that directly. Its chapters suit passing the keyboard at breaks, and the boss gives the epic finish.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "Ruled out as the pick only because it drops the sword fight; kept as a contrast option."
+   }
+  ],
+  "said_to_creator": "Battle is picked, so the sword fight and final guardian are kept. Chapters are fixed at five, with at most nine enemies each and no beast in chapter one, so the evening stays within the time it has. The score bonus for speed and health is shown in the rules so players know how it works.",
+  "used": [
+   {
+    "decision": "List five or six shapes and keep three that differ",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Choose battle as the pick for the sword and boss wish",
+    "card": "th-formal-players-objectives"
+   },
+   {
+    "decision": "Chapters escalate from grunts to shields, beast, and rain, with the boss last",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "decision": "Combine shield and beast in late chapters and mention score bonus in rules",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "decision": "Role of a last knight matched to sword swing",
+    "card": "th-mda-fantasy"
+   },
+   {
+    "decision": "Teen-appropriate eerie but not gory tone",
+    "card": "cu-thai-ghost-tone-scale"
+   },
+   {
+    "decision": "Keep runner as the first option with labels in courier voice",
+    "card": "th-mda-fantasy"
+   },
+   {
+    "decision": "Battle chapter goals limited to engine goal types",
+    "card": "th-formal-players-objectives"
+   },
+   {
+    "decision": "Tactics kept as contrast with the knight piece and time trial structure",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Solo play mode with one player at the controls, no time limit",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Last Knight's Chapters: prototype\n\n## 1. Look\nHeroic fantasy low-poly: sharp facets, rim light, epic scale. Ruined temple stone, broken columns, warm light cutting through dust. The boss is 2 to 3 times player height in key art. Prompt style: \"heroic fantasy low-poly, sharp angular facets, strong warm rim light, dramatic scale, epic adventure mood\".\n\n## 2. Story beats\nThe last knight of a fallen temple fights through five ruin chapters, then faces the crowned guardian.\n\n- Intro: \"The temple fell in a single night. You are its last knight. Climb through the ruins and face what waits at the top.\"\n- Chapter 1, \"The Broken Stair\": \"Temple bandits crawl out of the rubble. Strike three times to clear them.\" (grunts)\n- Chapter 2, \"The Shield Gate\": \"Stone soldiers lock shields at the gate. Strike them from the side.\" (shields + grunts)\n- Chapter 3, \"The Hound Pit\": \"A stone boar charges the hall. Dash clear of its path.\" (beast + grunts; no beast in chapter 1)\n- Chapter 4, \"Ember Rain\": \"Falling embers drift over the ruins. Keep moving.\" (rain layer over grunts and shields)\n- Chapter 5, \"The Gate Hall\": the last wave before the crown, one kind of foe per line.\n- Boss, \"The Crowned Guardian\": \"The Crowned Guardian wakes on his throne. Break his crown.\"\n\nFlavour foreshadowing: chapter 2 and chapter 3 lines mention the throne and the crown so the boss feels earned.\n\n## 3. Flow with times\nThe game has no game-time limit. The clock counts up and nothing cuts a go off. Approximate times for a teen player:\n\n- 0:00 Hero intro card and PC controls: W A S D to move, mouse to aim, left click for the sword, Space or right click to dash.\n- Chapter 1, about 1 minute: 4 grunts. Teaches the 3-hit combo.\n- Chapter 2, about 1.5 minutes: 2 shields and 3 grunts. Teaches striking from the side and the third hit's reach.\n- Chapter 3, about 2 minutes: 1 beast and up to 4 grunts. Teaches the dash to leave the charge path.\n- Chapter 4, about 2 minutes: rain over grunts and 2 shields. Only one new pressure at a time.\n- Chapter 5, about 2 minutes: up to 6 mixed foes, a clear escalation before the boss.\n- Boss, \"Face The Crowned Guardian\": the fight is fixed (slams, grunts called every few seconds, faster once below half health). It cannot end before about 12 seconds of clean hits; expect several minutes in practice.\n- Result: score and time shown only when the game ends.\n\nChapter breaks are where the keyboard passes to the next teen. Nobody is cut off mid-chapter.\n\n## 4. Rules the player reads\n- Melee only: sword combo and dash. No shooting, no blocking, no jumping, no puzzles.\n- Three hits make a combo. The third hit does double damage and reaches further.\n- The dash briefly dodges attacks.\n- Clear each chapter's wave to move on.\n- Only one player at the controls at a time.\n\n## 5. Scoring\n- Enemy kills: grunt 50, shield 80, beast 400, boss 2000.\n- Each cleared chapter: 200.\n- On a win: bonus for speed and health left.\n- The result is posted only when the game ends (boss defeated or player defeated).\n\n## 6. What happens at the end\nBoss down: the crown falls, the temple is quiet, the win result and score show on the wall. Player down: the run ends and the score so far shows. Either way the next teen takes the keyboard at the next chapter break, or the group starts a fresh run.\n\n## 7. Playtest questions\n1. Does the dash feel clear enough to teach in chapter 3?\n2. Is chapter 2's shield lesson readable from the wall projection?\n3. Do the teens understand that the third hit is the big moment?\n4. Does a 5-chapter run fit inside the 90-minute evening with time for the vote?\n5. Does the boss feel big enough on a projector?\n6. Do the chapter lines make the mix of foes clear without reading ahead?",
+  "plan": {
+   "units": 9,
+   "hazards": 1,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a battle story game: you swing a sword through five ruin chapters to one fixed boss, with no shooting or puzzles. The game has no clock and nothing cuts a go off; the result (score from kills and cleared chapters, plus a speed and health bonus on a win) is posted only when the game ends. Each chapter is capped at 6 foes of each kind, the beast waits until chapter 3, and the boss is the fixed crowned warrior that you name and introduce. Chapter breaks are where the keyboard passes to the next teen.",
+  "used": [
+   {
+    "decision": "Heroic fantasy low-poly look with a 2-3x boss scale in key art",
+    "card": "pt-style-heroic-fantasy"
+   },
+   {
+    "decision": "Five chapters escalating from grunts to shields, a beast, rain, then the boss",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "decision": "Boss named and introduced as a fixed crowned guardian, foreshadowed in chapter lines",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Dash taught in the beast chapter; third hit shown as the big moment",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "One foe meaning per chapter line (bandits, stone soldiers, boar, embers)",
+    "card": "st-battle-foe-meaning"
+   },
+   {
+    "decision": "Chapter order teaches one verb at a time, shields and rain not introduced together",
+    "card": "pt-flow-battle-3min-pc"
+   },
+   {
+    "decision": "Beast kept out of chapter 1; per-kind caps of 9 and no time limit",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle. Mode: solo, 1 player at the controls at a time. Time limit: none (clock counts up). Turn limit: none.\n2. Intro card (0:00): \"The temple fell in a single night. You are its last knight. Climb through the ruins and face what waits at the top.\" Show PC controls: W A S D to move, mouse to aim, left click for the sword, Space or right click to dash.\n3. Chapter count: 5 chapters, then the boss.\n4. Chapter 1, \"The Broken Stair\": line \"Temple bandits crawl out of the rubble. Strike three times to clear them.\" Foes: 3 grunts only (no beast). Goal: clear. Teaches the 3-hit combo.\n5. Chapter 2, \"The Shield Gate\": line \"Stone soldiers lock shields at the gate. Strike them from the side.\" Foes: 2 shields + 3 grunts (5 total). Goal: clear. Teaches side strikes and the third hit's reach.\n6. Chapter 3, \"The Hound Pit\": line \"A stone boar charges the hall. Dash clear of its path.\" Foes: 1 beast + 2 grunts (3 total). Goal: clear. Mention the dash in this line. Beast is first introduced here.\n7. Chapter 4, \"Ember Rain\": line \"Falling embers drift over the ruins. Keep moving.\" Foes: 2 shields + 3 grunts (5 total) under rain. Goal: clear. Rain is the only new pressure in this chapter.\n8. Chapter 5, \"The Gate Hall\": line \"The throne waits beyond these halls. Hold the line.\" Foes: 1 beast + 2 shields + 4 grunts (7 total, 3 foe entries, under the 9 cap). Goal: clear. Foreshadows the crown and throne, and is the escalation before the boss.\n9. Boss: name \"The Crowned Guardian\". Intro line: \"The Crowned Guardian wakes on his throne. Break his crown.\" Boss behaviour is fixed by the engine (red ring slams, grunts called every few seconds, faster below half health). Boss arrives only after chapter 5 is cleared; it cannot fall before 12 s of clean hits.\n10. Chapter breaks: the keyboard passes to the next teen between chapters. No cut-off mid-chapter.\n11. Health: player 10, sword hit 1, third hit 2. Grunt 3, shield 5, beast 14, boss 48.\n12. Scoring: grunt 50, shield 80, beast 400, boss 2000, each cleared chapter 200. On a win add a speed bonus and a health-left bonus. Show the rules card with the time and health bonus stated.\n13. Result: posted only when the game ends (boss down or player down). Show score and time on the wall at that point. Player down: run ends, score so far shows.\n14. Next player: at the next chapter break, or the group starts a fresh run.\n15. Look: heroic fantasy low-poly, sharp angular facets, strong warm rim light, dramatic scale, epic adventure mood. Boss 2 to 3 times player height in key art.\n16. Playtest check: confirm the dash is readable in chapter 3, shield side-hit readable on the wall in chapter 2, third hit reads as the big moment, boss reads large on the projector, and a 5-chapter run plus boss fits 90 minutes with the vote.\n17. Timing budget: chapters about 1 to 2 minutes each; boss several minutes in practice; leave room for the vote.",
+  "said_to_creator": "This builds as a 5-chapter battle with a fixed crowned boss, played solo at the keyboard and passed at chapter breaks; nothing cuts a go off, and the result shows only when the boss or the player falls. Chapter 1 has grunts only, the beast enters in chapter 3, and chapter 5 uses 7 foes to stay under the 9-foe cap. The boss's attacks and behaviour are set by the engine, so only its name and intro line are ours.",
+  "used": [
+   {
+    "decision": "Chapter 1 has grunts only; beast introduced in chapter 3",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Chapter 5 totals 7 foes, under the 9 cap, with 3 foe entries",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Ramp 3, 5, 3, 5, 7 foes",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Dash mentioned in beast chapter line; third hit shown as the big moment",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Boss name and intro foreshadowed by chapter 5 line; boss fixed behaviour only",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Shield + beast combined in late chapter; rain chapter with shields; speed and health bonus stated",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "decision": "Chapter 5 line and boss intro use throne and crown language",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Player health 10, sword 1, third hit 2; boss at least 12 s of clean hits",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Foe kinds limited to grunt, shield, beast; no archers, bombers or swarms",
+    "card": "Engine limits"
+   }
+  ]
+ }
+}

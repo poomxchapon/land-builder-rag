@@ -1,0 +1,149 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Induction Walk: Dock to Muster Point",
+    "genre": "runner",
+    "pitch": "A solo mixed reality walk across the training bay. The trainee visits about seven checkpoints in order, such as the PPE station, pedestrian crossing and loading dock edge, and keeps out of marked danger circles on the way to the portal. The limit is 6 minutes.",
+    "core_loop": "Find the next checkpoint, look for the danger circles, choose a safe line, walk it, read the safety label on arrival. Stepping into a circle sends you back. Later legs have tighter lines and more turns, so the obvious straight path stops being safe.",
+    "why_it_fits": "It is the route you described, with your checkpoints, resets, portal and cutoff. It settles \"awareness\" as looking before you step and choosing a safe path."
+   },
+   {
+    "title": "Spot It First: Buddy Practice Loop",
+    "genre": "runner",
+    "pitch": "A practice loop that ends back near where it began, with no countdown. One trainee wears the headset while waiting starters watch from outside the bay and call out the risks they can see.",
+    "core_loop": "The walker stops, says what the next risk is, listens to the watchers, then walks. A reset becomes a short talking point for the group.",
+    "why_it_fits": "It settles \"teach\" as discussion and not testing, and gives the other eleven something to do. It drops your 6 minute cutoff and gives help to the walker, so it suits practice and not assessment."
+   },
+   {
+    "title": "Beat the Traffic: Hazard Timing Boards",
+    "genre": "tactics",
+    "pitch": "This tests the idea that awareness has to be learned by walking a route. On 6 x 8 floor boards, the trainee moves as a chess piece to targets in order while guards, themed as warehouse traffic, move on a beat. Trainees take turns on the same boards.",
+    "core_loop": "Watch the moving guards, predict where they will be, then commit to a move. Each board asks for more reading ahead than the one before. A hit costs a heart and adds 5 seconds.",
+    "why_it_fits": "It settles \"hazard\" as something that moves and must be anticipated. The cost is realism: moving like a chess piece is not how anyone walks a warehouse, and it ranks by boards cleared and time, not resets."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the only option that keeps all of your main wishes: a real walk, ordered checkpoints, send-back hazards, a portal, one trainee at a time and a 6 minute limit. The buddy loop could be a useful warm-up, but calling out hints would spoil an assessed run.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You want an alert, serious safety walk that teaches trainees to keep clear of danger. A sword fight with a boss teaches them to approach it."
+   }
+  ],
+  "said_to_creator": "Please do not use this as a formal pass or fail certificate on its own. It shows whether someone kept out of virtual circles in a cleared bay, not that they are safe around real forklifts, so use it as one induction exercise alongside your supervisor's practical sign-off.\n\nI cannot confirm that the tool logs or ranks runs by fewest resets, so have the supervisor record each trainee's name, resets and finish or timeout by hand. The repeat after a timeout is also for the supervisor to run.",
+  "used": [
+   {
+    "decision": "Lead with a walking course of ordered checkpoints, send-back hazards and a portal, within 4 to 8 checkpoints",
+    "card": "none"
+   },
+   {
+    "decision": "Offer three shapes that differ in genre, way of playing and time, with one testing the walking assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Buddy option uses watchers who call hints, with no team score or shared tasks",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Keep the 6 minute limit on the picked course and one walker at a time",
+    "card": "none"
+   },
+   {
+    "decision": "Tactics option uses 6 x 8 boards, guards on a beat, 5 second hit penalty and turn taking",
+    "card": "none"
+   },
+   {
+    "decision": "Rule out battle because it conflicts with the safety lesson",
+    "card": "none"
+   },
+   {
+    "decision": "Use default or studio lighting to match a lit warehouse bay",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Walking pace only, suitable for a wide range of ages",
+    "card": "pu-team-mixed-fitness"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Induction Walk: Dock to Muster Point\n\n## 1. Look\n- The real training bay stays visible. Only the route markers are added to the concrete.\n- Danger circles are red, the next checkpoint is amber and the muster portal is green.\n- Keep scenery sparse and low, so nothing hides a circle or a real person.\n- The tone is plain and serious: workplace signs, no monsters and no jokes.\n- Meaning is carried by sight. The engine has only short built-in tones.\n\n## 2. Route and story beats\nThe story is a new starter's first walk from the PPE station to the muster point. Coordinates are x, z in metres from the centre of the bay.\n\n| Stop | Position | Distance from previous | Label on arrival | Danger on the way there |\n|---|---|---|---|---|\n| 1 PPE station | -3, -6 | start of route | Hi-vis and boots come before the floor. | None |\n| 2 Walkway entry | 2, -5 | 5.1 m | Stay on the walkway. Look before you step. | 1 circle, dropped pallet |\n| 3 Crossing approach | 2.5, -1 | 4.0 m | Stop. Look both ways for forklifts. | 1 circle, spill |\n| 4 Far side of crossing | -2.5, 0 | 5.1 m | The shortest line is not the crossing. | 3 circles, forklift lane with one marked gap |\n| 5 Racking aisle | -3, 4 | 4.0 m | Look up. Loads can fall from racking. | 1 circle, reversing area |\n| 6 Loading bay | 2, 3 | 5.1 m | Trailers move. Drivers may not see you. | 2 staggered circles, weave through |\n| 7 Dock edge viewpoint | 3, 6.5 | 3.6 m | See the edge. Keep well back from it. | 1 circle, open dock edge |\n| Portal: muster point | -1.5, 6 | 4.5 m | End of walk | 1 circle, parked pallet truck |\n\nThe route is about 31.5 m in straight lines.\n\nDanger circle centres (radius 0.6 m):\n- To stop 2: (-0.5, -5.5)\n- To stop 3: (2.25, -3)\n- Forklift lane: (0, -3), (0, -0.6), (0, 1). The marked crossing is the gap between the first two, around z = -1.8.\n- To stop 5: (-2.75, 2)\n- To stop 6: (-1.4, 3.2), (0.4, 3.8)\n- To stop 7: (2.5, 4.75)\n- To portal: (0.75, 6.25)\n\nThe demand builds in this order: spot one circle, step around another, leave the straight line to find the crossing, check before a turn up the aisle, plan two moves ahead, then stay careful near the end.\n\nThe forklift lane can also be walked around its far end. The supervisor should note anyone who does that instead of using the gap.\n\n## 3. Flow\n- Before the clock: the supervisor fits the headset, checks the bay is empty and shows where the trainee starts.\n- 0:00: intro card with the rules.\n- Stops 1 to 3: learn the circles.\n- Stops 4 to 6: the forklift crossing and the weave, which are the key moments.\n- Stop 7 to portal: one last check near the finish.\n- 6:00: hard cutoff.\n\nWalking the route takes about a minute or less at a slow pace. The rest of the six minutes is time to stop and look, so most trainees will probably finish early. Twelve trainees need at most 72 minutes of play, plus handovers.\n\n## 4. Rules the trainee reads\n- Walk. Never run.\n- Visit the checkpoints in order, then enter the green portal.\n- Red circles are danger. Step into one and you are sent back, and you lose 25 points.\n- Look before every step. The straight line is not always safe.\n- You have 6 minutes.\n- If the supervisor says stop, stand still.\n\n## 5. Scoring and log\n- The engine gives 100 per checkpoint (700 for all seven), takes 25 per hazard hit and adds a bonus at the portal.\n- Your measure is fewest resets. The supervisor counts resets on a paper sheet with the trainee's name, resets, finished or timed out, and any unsafe shortcut.\n- Rank by resets from that sheet, not by score. Do not encourage speed.\n\n## 6. End of the walk\n- Portal: the score shows. The supervisor records the resets and asks, \"Which hazard would you watch for on your first shift, and why?\"\n- Time out: the score reached stands. The supervisor says, \"You got to stop N. We will walk it again together,\" and repeats the run with the trainee.\n- The headset result is a training record only, not a certificate.\n\n## 7. Playtest questions\n1. Do trainees stop and look before the forklift lane, or find out by being sent back?\n2. Do they use the marked gap, or walk around the end of the lane?\n3. After a reset, is it clear where to go, and does anyone step backwards without looking?\n4. Can every label be read in about 2 seconds, including by someone who wears glasses?\n5. Is the jolt of a reset noticeable without making anyone startle or hurry?\n6. How long do real runs take, and does anyone come near 6 minutes?\n7. A day later, can trainees name three hazards and point to them on the real floor?",
+  "plan": {
+   "units": 7,
+   "hazards": 10,
+   "time_limit_s": 360,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. Please don't use this as a formal pass or fail certificate. The engine shows a score (points per checkpoint, minus 25 per hit, plus a portal bonus), not a fewest-resets certificate, so have your supervisor log resets on paper and keep sign-off in your site's own assessment.\n2. The danger circles stand still, so this teaches looking, route choice and where the hazards are, not reacting to a moving forklift. Cover that in supervised practical training, and keep real vehicles out of the bay during runs.",
+  "used": [
+   {
+    "decision": "Real bay visible, plain serious look, no reliance on sound",
+    "card": "none"
+   },
+   {
+    "decision": "Seven checkpoints plus portal, legs of 3.6 to 5.1 m inside the floor range",
+    "card": "none"
+   },
+   {
+    "decision": "Labels are safety lines or arrival-safe wording, with no hand or speech actions",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Each leg asks for more, with the forklift crossing and weave by about two thirds of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Walking pace only, no speed encouraged",
+    "card": "pu-team-mixed-fitness"
+   },
+   {
+    "decision": "Time-out keeps the score, uses a kind line and leads to a supervised repeat",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Resets logged by the supervisor and used for ranking instead of score",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Build plan: Induction Walk: Dock to Muster Point\n\n1. **Game:** genre runner, Quest mixed reality, solo, 1 walker at a time. Time limit 360 s. Bay is 10 x 15 m. Coordinates are x, z in metres from the centre.\n2. **Start:** spawn at (-3, -4), facing stop 1, which is 2.0 m away.\n3. **Checkpoints, in order, with arrival labels:**\n   1. PPE station (-3, -6): \"Hi-vis and boots come before the floor.\"\n   2. Walkway entry (2, -5), 5.1 m: \"Stay on the walkway. Look before you step.\"\n   3. Crossing approach (2.5, -1), 4.0 m: \"Stop. Look both ways for forklifts.\"\n   4. Far side of crossing (-2.5, 0), 5.1 m: \"The shortest line is not the crossing.\"\n   5. Racking aisle (-3, 4), 4.0 m: \"Look up. Loads can fall from racking.\"\n   6. Loading bay (2, 3), 5.1 m: \"Trailers move. Drivers may not see you.\"\n   7. Dock edge viewpoint (3, 6.5), 3.6 m: \"See the edge. Keep well back from it.\"\n4. **Portal (muster point):** (-1.5, 6), 4.5 m from stop 7. The route from stop 1 is about 31.5 m in straight lines.\n5. **Hazards:** 10 red circles, radius 0.6 m, all static.\n   - Dropped pallet: (-0.5, -5.5)\n   - Spill: (2.25, -3)\n   - Forklift lane: (0, -3), (0, -0.6), (0, 0.5)\n   - Reversing area: (-2.75, 2)\n   - Loading bay weave: (-1.4, 3.2), (0.4, 3.8)\n   - Open dock edge: (2.5, 4.75)\n   - Parked pallet truck: (0.75, 6.25)\n6. **Forklift crossing:** the gap is 1.2 m wide, from z = -2.4 to -1.2 at x = 0. The third lane circle moves from z = 1 to z = 0.5 so that it overlaps the second. This closes a 0.4 m slot that was easier to reach than the crossing.\n7. **Crossing marking:** the supervisor lays floor tape across the gap, centred on (0, -1.8). Check the tape lines up with the circles in the headset before each induction.\n8. **Look:** passthrough bay stays visible. Danger is red, the next checkpoint amber, the portal green. Scenery is sparse, low and clear of the walking lines. No monsters or jokes. Only the engine's short tones are used.\n9. **Intro card:**\n   - Walk. Never run.\n   - Visit the checkpoints in order, then enter the green portal.\n   - Red circles are danger. Step into one and you are sent back, and you lose 25 points.\n   - Look before every step. The straight line is not always safe.\n   - You have 6 minutes. If time runs out, you walk it again with your supervisor.\n   - If the supervisor says stop, stand still.\n10. **Score:** 100 per checkpoint (700 in total), minus 25 per hazard hit, plus the engine's portal bonus.\n11. **Supervisor sheet:** name, number of resets, finished or timed out (with last stop reached), and any walk around either end of the forklift lane instead of using the crossing. Compare resets only from this sheet, with finished runs listed apart from timed-out ones.\n12. **End of run:**\n    - Finished: record resets, then ask \"Which hazard would you watch for on your first shift, and why?\"\n    - Timed out: say \"You got to stop N. We will walk it again together.\" Then repeat the run with the trainee.\n    - The result is a training record, not a certificate.\n13. **Safety setup:** the bay is cordoned and empty of people, vehicles and objects on the route. The supervisor stays within sight of the walker and outside the walking lines.\n14. **Test before first use:**\n    - Walk every leg and the crossing in the headset.\n    - Trigger a reset and check that the trainee can recover without stepping backwards blindly.\n    - Check that each label can be read in about 2 seconds, including with glasses.\n    - A day after the first induction, ask trainees to name three hazards and point to where they would be on the real floor.",
+  "said_to_creator": "1. Don't use this as a formal pass or fail certificate. The headset shows a score (checkpoints, minus 25 per hazard hit, plus a portal bonus), not a record of fewest resets, and it cannot judge whether someone looked before stepping. Your supervisor logs resets on a sheet, and the result counts as a training record only.\n2. I moved one forklift lane circle half a metre to close a narrow slot that let trainees skip the crossing. They can still walk around either end of the lane, so the supervisor should note anyone who does. Please also tape the crossing on the floor.",
+  "used": [
+   {
+    "decision": "Time limit of 360 s",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Seven checkpoints spaced 3.6 to 5.1 m",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Hazards kept well clear of the spawn and every stop, with none before the first checkpoint",
+    "card": "cs-hazard-on-spawn"
+   },
+   {
+    "decision": "Timed-out runs get a kind line, a repeat walk, and the key crossing comes by the middle of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Resets logged on a supervisor sheet, with finished and timed-out runs kept apart",
+    "card": "none"
+   },
+   {
+    "decision": "Third forklift circle moved to close the unintended slot",
+    "card": "none"
+   },
+   {
+    "decision": "Floor tape marks the crossing",
+    "card": "none"
+   },
+   {
+    "decision": "Plain, serious look with no startle effects that could make someone hurry",
+    "card": "sp-create-mr-scares-without-provoking-a"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "warehouse-safety-walk",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Voiceover briefing line; haptic pulse as the jolt; end card 15 s after the portal; supervisor log view and configurable pass threshold; no-leaderboard claim; walk phase stretched to 3 to 4 minutes; 'tactics does not run in Quest MR', which is false",
+   "why": "What survives is a basic, correct runner: ordered checkpoints, 5 hazard circles, a portal and a 360 s limit. But there is no floor geometry, no spacing check and no checkpoint labels to teach anything. The design promises a voiceover, a haptic jolt, a supervisor log and a certificate threshold, which the limits rule out. It also stretches the walk to minutes when a 30 m route takes under one."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 3,
+    "changed_silently": 2,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The specific scoring formula (100 per checkpoint, minus 25 per hit), stated as the engine's own; the 'loading bell key moment' framing, since a checkpoint only shows a label and plays a tone; the time-out card with N as an extra screen",
+   "why": "It uses the floor coordinates and gives concrete placement: 6 stops, hazards beside each leg, a portal leg with no 180 degree turn, and safety-themed labels. It says openly that fewest resets is not the sort key, that the pass or fail rule rests with the lead, and that clean runs take well under a minute. The jolt and the mood are not addressed, the prototype section is empty, and part of the scoring is invented."
+  },
+  "build": "B",
+  "why": "B stays within the runner's real limits and is open about the logging and certificate gaps. A promises voice, haptics and a supervisor system the engine cannot build, and its timeline does not fit the floor."
+ }
+}

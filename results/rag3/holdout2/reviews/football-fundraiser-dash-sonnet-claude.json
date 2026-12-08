@@ -1,0 +1,39 @@
+{
+ "game": "football-fundraiser-dash",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing significant. All 11 legs fall within 2.5 to 9 m, the route is about 84 m at 2.4 m/s, there are 10 checkpoints, the hazards are sized correctly, and labels and scenery are used within the limits.",
+   "why": "A buildable pitch-lap runner that ends at a goal portal, with tackle circles and a tighter finish. It states the limits openly: the score is points rather than a checkpoint count, a clean run takes about 35 s so the 60 s cutoff rarely decides, and there is no sprint, so it feels less chaotic. Unique names handle separate entries, and a tie-break rule is given. The cup-final chaos is muted by the steady speed, but that is said."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 3,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "36 checkpoints (the maximum is 10). The 100 x 64 unit top-down pitch and all coordinates. Speed of 9.5 units/s and its tuning (speed is fixed at 2.4 m/s). Arrow keys, 8 directions and the 0.5 s respawn rule. No score drop on a hit (the engine applies -25). A leaderboard ranked by checkpoints only, with shared positions. Rejecting duplicate ticket numbers. Starting the clock on the first key press. Large custom HUD. Safe-line versus shortcut as a designed choice. What remains is a generic runner with up to 10 checkpoints and hazard circles.",
+   "why": "The pick hedges about the 60 s cutoff and checkpoint-count ranking, but the build plan then specifies a custom engine the tool cannot make: 36 checkpoints, its own movement speed, its own scoring and its own leaderboard rules. The whole difficulty argument depends on 36 checkpoints that cannot exist, so what would actually be built bears little resemblance to the plan."
+  },
+  "build": "A",
+  "why": "A is a faithful, buildable pitch-shaped dash that states every limit honestly. B's plan relies on checkpoint counts, speed, scoring and leaderboard behaviour that the engine cannot provide."
+ }
+}

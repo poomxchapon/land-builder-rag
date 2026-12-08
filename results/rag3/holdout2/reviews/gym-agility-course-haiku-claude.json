@@ -1,0 +1,39 @@
+{
+ "game": "gym-agility-course",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 2,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Checkpoint spacing of 6 to 10 m (the maximum is 6 m); the calm voice line, cheer and fanfare (only short tones exist); the 2-second freeze and the +3 s hit penalty; the whistle stopping every device at once; running two headsets in parallel; showing the leaderboard on a teacher screen.",
+   "why": "A delivers the basic runner: ordered rings, hazard circles that send the runner back, a portal, one runner, and a best-time leaderboard. However, the spacing breaks the engine, and the audio and voice cues cannot be built. A whistle-synced stop across devices is promised even though nothing supports it. A does say that the whole class cannot play at once. It does not check the route against the floor. The two non-runner options are only filler."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 6,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 3,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The dangling references to 'section 2 of the brief' and to 'the brief's 0:30 pair'; the custom score of +100 per checkpoint, -25 per hit and a portal bonus; and the claim that only one headset exists.",
+   "why": "B respects the limits: spacing of 1.8 to 6 m, usable coordinates, 0.6 m hazards, a 0.7 m clearance, a 1.2 m lane, no voice or music, 2 s labels, and a route of about 30 m that ends well inside 120 s. It openly states that the whistle cannot stop the game and that the class cannot all play at once. Its weaknesses: it says there is one headset when the creator has two. It also switches the leaderboard from best time to score while telling the creator it ranks best times as asked, and it gives no reason for the change. The prototype decisions section is empty and the build plan points to missing text."
+  },
+  "build": "B",
+  "why": "B is buildable and mostly honest: its route fits the floor and the engine, and it states the whistle and whole-class limits. A breaks the spacing rule, relies on voice and audio that do not exist, and promises a whistle-synced stop across devices. B still needs its leaderboard fixed back to best time and its headset count corrected."
+ }
+}

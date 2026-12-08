@@ -1,0 +1,39 @@
+{
+ "game": "science-centre-heist",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing material. The 0.75 m squares make the 8-square side a full 6 m, which leaves no margin on the floor, so smaller squares would be safer. The alarm on stop and the board reset depend on staff, and the design says so.",
+   "why": "A valid tactics plan inside the limits. It has a knight, a 3.5 s beat, at most 2 guards on board 1, and board 3 is made harder through guards, targets, tables and cracks rather than a faster beat. It states the missing time limit, offers a staff Stop at about 410 s with a clear rule for stopped runs, and explains the change in ranking. The badge is dropped silently. Option 3 is padding, and the 0.75 m squares need checking."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 3,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Faster beats on boards 2 and 3, the voice intro and voice lines, the 480 s timer enforced by the engine, the automatic alarm and reset at 8:00, being sent back to the board start instead of losing hearts, the single brass key instead of ordered targets, moving one jump per beat with safe steps between beats, the bonus for fewer moves, and the planning phase with fixed timings.",
+   "why": "It points at the right genre, but much of the core rests on things the engine cannot do. The 8-minute timer, the alarm voice, the automatic reset and faster beats are all promised although the limits rule them out. The beat rules and the key do not match how the engine plays. No limit is told to the creator, so the plan is misleading to build from."
+  },
+  "build": "A",
+  "why": "A is a buildable tactics plan that respects the beat range and the guard limits and is honest about having no time limit. B promises an engine timer, voice and faster beats, none of which can be built."
+ }
+}

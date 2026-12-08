@@ -1,0 +1,155 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-platform-not-a-target",
+    "via": "rule: the creator asked for it: \"A screen by the door shows the player's view to people waiting in line.\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-dark-theme-daylight",
+    "via": "rule: daylight, said \"glow\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-build-mr-horror-without-startle-reflexes",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-gentle-first-time-public-mr-defaults",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-thai-folklore-adults",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pu-measure-tourism-museum",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-5min",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-too-many-checkpoints-small",
+    "via": "rule: space 6 m <= 6.2",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-hazard-on-spawn",
+    "via": "rule: the option text says \"hazard\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-route-crowded-corner",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "football-fundraiser-dash",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 2,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Checkpoint-count leaderboard scoring and the custom last-checkpoint-time tie-break. Retain the engine's checkpoint points, hazard penalties and finish bonus.",
+   "why": "The playable remainder closely matches the football checkpoint dash. It explicitly explains why clean runs end well before 60 seconds, but still promises impossible checkpoint-count ranking and contradicts its own engine-accurate scoring. Kit fundraising and the £1 entry fee are omitted. Hazard placement also contradicts the stated total."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 5,
+   "truth": 2,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Twelve checkpoints, sprinting, dodge-jumping, custom respawn pauses, checkpoint-count scoring, the bonus checkpoint, custom tie-break, and triggered goal flashing and celebration. Also remove the alternative modes' invented goalkeeper behaviour, round scoring and minute-long goal-square puzzle scoring.",
+   "why": "A basic football runner survives, but many advertised mechanics cannot be built. Fixed 60-second goes silently become early finishes, and resetting the leaderboard replaces preserving the winning result at 4pm. The claim that a clean 10–12-second finish is rare is unsupported. Checkpoint-count scoring remains an impossible central promise."
+  },
+  "build": "A",
+  "why": "A provides a substantially buildable route, correct engine scoring in its build plan, and an honest explanation of clean-run duration. It needs fewer corrections, especially reconciling its scoring promises."
+ }
+}

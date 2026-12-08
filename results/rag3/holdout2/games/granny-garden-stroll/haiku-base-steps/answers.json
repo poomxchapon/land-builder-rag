@@ -1,0 +1,189 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Grandma's Garden Walk",
+    "genre": "runner",
+    "pitch": "A calm loop through the garden past the roses, the pond and the apple tree, with a few soft muddy patches that send the walker back a short way. The magic gate at the end waits for everyone.",
+    "core_loop": "Walk from stop to stop (roses, pond, apple tree, and so on). Step around the mud patches, which only nudge you back a little. Reach the magic gate at the end. No clock, so nothing ever stops the walk.",
+    "why_it_fits": "A runner with a route of 5 to 6 checkpoints and no time limit matches the walk the creator described. Hazards stay few and far from the main line, and the labels point at the scenery, so the four-year-old can keep going at her own pace. Each family member can take a turn at the keyboard while the others watch."
+   },
+   {
+    "title": "Garden Guardian Battle",
+    "genre": "battle",
+    "pitch": "Gentle sword chapters in the garden, where small friendly sprites are tidied away one by one until a crowned garden warrior guards the gate.",
+    "core_loop": "Three short chapters with a few grunts each, using clear and survive goals. Then the crowned warrior appears as the final stage.",
+    "why_it_fits": "It gives a sword fight the creator did not ask for, and a boss fight sits against the calm, sunny mood. A battle also cannot be played with a four-year-old and a senior at the same time without making the mood more tense."
+   },
+   {
+    "title": "Garden Path Puzzle",
+    "genre": "tactics",
+    "pitch": "A knight moves across a chessboard garden, collecting flowers in order while slow guards drift by.",
+    "core_loop": "Three to four boards of rising difficulty, each with a few targets to collect in order and a guard or two moving slowly on a beat.",
+    "why_it_fits": "Puzzle boards would suit the family sharing one computer, but they use the mouse, which the creator said she finds hard. They also lean toward solving rather than walking, which is not the walk through the garden she described."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The creator's main wish is a gentle walk through the garden to a magic gate, with no clock and everyone reaching the gate together. The runner fits that directly and runs on the keyboard, which she prefers. The battle and tactics options are offered for comparison only.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Kept only as a comparison option. The creator asked for a calm, sweet afternoon, and a sword fight with a boss does not match that mood."
+   },
+   {
+    "genre": "tactics",
+    "why": "Kept only as a comparison option. Its boards are played with the mouse, which the creator said she finds hard."
+   }
+  ],
+  "said_to_creator": "The game will have no clock, so nothing stops anyone before they reach the gate. Everyone can reach the gate together, and nobody is ranked or made to win, because the game is built as a walk with no leaderboard. The game will play in daylight, as a sunny afternoon.",
+  "used": [
+   {
+    "decision": "Choose the runner genre for a gentle garden walk",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Keep hazards few, far from the main line, and soft",
+    "card": "th-mda-submission"
+   },
+   {
+    "decision": "Use a loop-style route that returns near the start",
+    "card": "th-mda-submission"
+   },
+   {
+    "decision": "Set no time limit so no clock can end the walk",
+    "card": "th-mda-submission"
+   },
+   {
+    "decision": "Keep animals and garden scenes friendly, with soft hazards",
+    "card": "cu-farm"
+   },
+   {
+    "decision": "Keep the game for shared family play with no ranking",
+    "card": "th-walk-in-casual-play-needs-instant"
+   },
+   {
+    "decision": "Time limit is null, no clock",
+    "card": "none"
+   },
+   {
+    "decision": "Winner rule is nobody wins, everyone reaches the gate; the engine has no ranking for this path",
+    "card": "none"
+   },
+   {
+    "decision": "Daylight lighting preset, not night or spooky",
+    "card": "none"
+   },
+   {
+    "decision": "Runner hazards kept to about 0.8 m radius and spacing 2.5 to 9 m within engine limits",
+    "card": "none"
+   },
+   {
+    "decision": "Play mode is together, as the creator chose",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Grandma's Garden Walk: prototype\n\n## 1. Look\nA storybook low-poly garden in soft pastel colours with gentle painterly gradients on flat facets, warm afternoon sun, calm cozy mood. Daylight throughout, no night, spooky or neon lighting. The route is a wide loop through lawns, flower beds and a tree-lined path, with open sightlines so the next stop is always visible.\n\n## 2. Story beats (route, in order)\n1. Garden gate (start): intro card invites a slow walk through grandmother's garden.\n2. Roses bed: label \"Find the roses in bloom\".\n3. Pond: label \"Watch the lily pads drift\".\n4. Apple tree: label \"See the apples swaying\".\n5. Herb corner: label \"Smell the mint and thyme\" (story line, no action needed).\n6. Magic gate (portal): label \"The gate glows for everyone\".\n\nMuddy patches (hazards) sit beside the main line, never across it. Each one is a soft puddle that nudges the walker a short way back along the path.\n\n## 3. Flow with times\n- Route: 5 checkpoints plus the portal, spaced 2.5 to 9 m apart, so the route is about 15 to 45 m long.\n- A clean walk at 2.4 m/s takes roughly 6 to 19 s. There is no clock, so a slow walker is never cut off.\n- Expected pace: each family member takes a turn at the keyboard while the others watch from the sofa.\n- Second half should be no faster than the first.\n\n## 4. Rules the player reads\n- Walk with the keys from stop to stop, in order.\n- Step around the muddy puddles. Touching one sends you back a little.\n- Nothing ends the walk. Reach the magic gate at your own pace.\n- No jumping, climbing, fighting or shooting. The garden is for walking and looking.\n\n## 5. Scoring\n- +100 per checkpoint, -25 per muddy puddle touched, +300 and a time bonus at the gate.\n- Scores are shown for fun only. Nobody wins; the goal is that everyone reaches the gate.\n- Play mode is together: one player at the keys, the rest watch.\n\n## 6. End\nThe portal opens and the magic gate glows. The run ends there for everyone. No winner is named; the end card reads \"Everyone reached the gate.\"\n\n## 7. Playtest questions\n- Do players slow down and look around in the second half?\n- Ask one question after: on 1 to 5, how calm do you feel now compared to before?\n- Does the four-year-old reach the gate without help?\n- Do the older players find the walk too easy? If so, add one more stop with a small choice of path, not a faster clock.\n- Are the puddles easy to see and step around?",
+  "plan": {
+   "units": 6,
+   "hazards": 3,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a walk with no jumping, climbing or fighting: the player only walks between stops and steps around the muddy patches, as you asked. There is no clock, so nothing ever stops the walk. Scores are shown but nobody is named a winner, because the game ends for everyone at the gate.",
+  "used": [
+   {
+    "decision": "Storybook low-poly soft pastel daylight look",
+    "card": "pt-style-storybook"
+   },
+   {
+    "decision": "Wide loop route with open sightlines and invitation-style labels",
+    "card": "pu-calm-tour-route"
+   },
+   {
+    "decision": "Labels point at scenery and use arrival verbs or story lines",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Invitation wording on the intro card and calm sensory nouns in labels",
+    "card": "st-feel-submission-words"
+   },
+   {
+    "decision": "No time limit and gentle hazards that only nudge the walker back",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Playtest by timing each half and asking a 1 to 5 calm rating",
+    "card": "pu-measure-calm"
+   },
+   {
+    "decision": "Route of 5 checkpoints plus portal within 2.5 to 9 m spacing",
+    "card": "none"
+   },
+   {
+    "decision": "Hazards placed beside the route, not across it",
+    "card": "none"
+   },
+   {
+    "decision": "No time limit, so the time limit is null",
+    "card": "none"
+   },
+   {
+    "decision": "Winner is not named; the game ends for everyone at the gate",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, PC keyboard (WASD), single player at the keys, others watch. No real floor.\n2. Time limit: none (null). Nothing on a clock ends or cuts off the walk.\n3. Route: 5 checkpoints plus the portal (6 stops total), each 2.5 to 9 m apart, so the route is about 15 to 45 m. Engine range allows 4 to 10 checkpoints; 5 is kept to match the brief.\n4. Checkpoint order: 1 Roses bed, 2 Pond, 3 Apple tree, 4 Herb corner (story line only), 5 Magic gate portal is the finish. Garden gate is the start point with an intro card, not a scored checkpoint.\n5. Checkpoint labels (shown about 2 s on arrival, arrival verbs or story lines only, no hand or speech verbs):\n   - Roses bed: \"Find the roses in bloom\"\n   - Pond: \"Watch the lily pads drift\"\n   - Apple tree: \"See the apples swaying\"\n   - Herb corner: \"Smell the mint and thyme\" (story line, no action)\n   - Magic gate: \"The gate glows for everyone\"\n6. Hazards: 3 muddy puddles, each about 0.8 m radius, placed beside the main line, never across it, each clear of checkpoints. Touching one sends the walker back a short way along the path.\n7. Scoring (engine rule): +100 per checkpoint, -25 per puddle touched, +300 and a time bonus at the portal. Shown for fun only.\n8. Rules shown to the player (3 to 5 short lines, matching the real score):\n   - Walk with the keys from stop to stop, in order.\n   - Step around the muddy puddles; touching one sends you back a little.\n   - Nothing ends the walk. Reach the magic gate at your own pace.\n   - No jumping, climbing, fighting or shooting.\n9. Ending: portal opens and glows; run ends for everyone; end card reads \"Everyone reached the gate.\" No winner named.\n10. Lighting: daylight, soft pastel low-poly garden, warm afternoon sun, open sightlines to the next stop. No night, spooky or neon preset.\n11. Scenery: lawns, flower beds, tree-lined path, roses, pond with lily pads, apple tree, herb corner, magic gate. Scenery animations loop continuously, not on arrival.\n12. Audio: only built-in short tones on arrival; no music or voice designed in.\n13. Pacing: second half no faster than the first; no speed changes.\n14. Playtest hooks: note whether players slow and look around in the second half, whether the four-year-old reaches the gate unaided, and whether the puddles are easy to see.",
+  "said_to_creator": "The walk is built as a single-player keyboard garden stroll with no clock, five stops and a magic gate, as you described. Each family member can take a turn at the keys while the others watch, and nobody is named the winner. The engine still counts points for fun, so the scores will show on screen even though nobody wins. Nothing ends the walk early.",
+  "used": [
+   {
+    "decision": "No time limit, time_limit null, nothing cuts off the walk",
+    "card": "[gn-runner-calm-tour]"
+   },
+   {
+    "decision": "PC keyboard runner, 5 checkpoints plus portal, no room size questions",
+    "card": "[gn-runner-pc]"
+   },
+   {
+    "decision": "Checkpoint labels use arrival verbs or story lines, no hand or speech verbs",
+    "card": "[st-label-safe-verbs]"
+   },
+   {
+    "decision": "Scoring fixed at +100, -25, +300 with time bonus, rules written from it in 4 lines",
+    "card": "[gn-runner-scoring]"
+   },
+   {
+    "decision": "Runner core loop: walk in order, step around hazards, touch checkpoints, reach portal",
+    "card": "[th-core-loop-per-genre]"
+   },
+   {
+    "decision": "Calm daylight theme, scenery labels pointing at the garden, 3 soft puddles beside the line",
+    "card": "[gn-runner-calm-tour]"
+   },
+   {
+    "decision": "Hazard circles about 0.8 m, checkpoints 2.5 to 9 m apart, route within the engine limits",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Single player at keys, no winner, nobody ends the run early",
+    "card": "creator brief"
+   },
+   {
+    "decision": "Daylight lighting, not night, spooky or neon",
+    "card": "creator brief"
+   },
+   {
+    "decision": "Scenery animations loop continuously; audio limited to built-in tones",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Garden gate kept as start point with intro card, not a scored stop",
+    "card": "none"
+   }
+  ]
+ }
+}

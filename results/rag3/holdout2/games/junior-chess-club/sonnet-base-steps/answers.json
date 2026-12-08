@@ -1,0 +1,153 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Tournament Clock Gauntlet",
+    "genre": "tactics",
+    "pitch": "Six boards, one child per laptop. Capture the targets in order while guards sweep the board on a beat. The rounds start together and an adult calls time at ten minutes.",
+    "core_loop": "Read the threatened squares, plan the route to the next target, click to move between guard beats, clear the board, take on a harder one.",
+    "why_it_fits": "Settles \"how far each got\" as boards cleared. Goal: rook boards, then knight boards, ending with the most guards, targets and cracked squares. Play: alone, ranked against each other. Time: a ten minute cutoff called by an adult, with the game's clock running."
+   },
+   {
+    "title": "Coach and Mover",
+    "genre": "tactics",
+    "pitch": "Pairs of mixed experience share a laptop. One clicks, the other calls out the danger and the plan, and they swap on every board. Four boards, no cutoff.",
+    "core_loop": "Agree a route aloud, move, watch the guards, swap roles after each board.",
+    "why_it_fits": "Settles \"thinking ahead\" as saying the plan before moving. Goal: four boards alternating rook and knight, adding one new difficulty each time. Play: a partner calling hints. Time: a stopwatch only. It suits beginners but gives up individual ranking."
+   },
+   {
+    "title": "Four Piece Relay",
+    "genre": "tactics",
+    "pitch": "Teams of three, one team per laptop, each child taking two of six boards. The pieces go rook, bishop, queen and knight, so every handover brings a new way of moving.",
+    "core_loop": "Study the new piece, plan the captures, clear the board, hand over to a teammate.",
+    "why_it_fits": "Tests the assumption that each child plays alone with only a knight or rook. Settles \"bored of the same openings\" as wanting unfamiliar movement problems. Goal: a changing piece order. Play: team turns. Time: a stopwatch, no cutoff."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps what you asked for: knight and rook, patrolling guards, planning ahead, each child on their own copy and a ranked result. Six boards give the 1600 player a real finish, while a slow beat and a gentle first board let beginners get started.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "You asked for boards where a knight or rook gets past patrolling guards, and a walking course has no chess movement."
+   },
+   {
+    "genre": "battle",
+    "why": "A sword fight does not reward the chess-style planning you described."
+   }
+  ],
+  "said_to_creator": "Two things differ from your plan. First, the puzzle game has no time limit and ranks by boards cleared, then time (each hit adds 5 seconds), not by fewer moves. So the board will not freeze: run a ten minute timer, have everyone stop when it rings and note boards cleared. If you want fewer moves to break ties, the children or a helper would need to count them by hand. Second, it is played by clicking squares with a mouse or trackpad, not the keyboard. With four laptops and twelve children, I suggest three waves of four, about 30 minutes plus changeovers, comparing results after each wave.",
+  "used": [
+   {
+    "decision": "Tactics for all three options, with runner and battle ruled out",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Options differ in piece order, way of playing and kind of time, and one tests the solo, knight and rook assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Six boards for a ten minute round with a mix that includes a strong player",
+    "card": "gn-tactics-board-count"
+   },
+   {
+    "decision": "Slow guard beat for children, with difficulty coming from guards, targets and cracked squares",
+    "card": "gn-tactics-beat-by-audience"
+   },
+   {
+    "decision": "Rook boards before knight boards",
+    "card": "pu-edu-chess-beginners"
+   },
+   {
+    "decision": "Pairs with one moving and one advising in the second option",
+    "card": "cs-pc-classroom-lab"
+   },
+   {
+    "decision": "No automatic freeze, ranking by boards then time, and mouse controls",
+    "card": "none"
+   },
+   {
+    "decision": "Three waves of four on four laptops",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Tournament Clock Gauntlet: prototype decisions\n\n## 1. Look\n- A club tournament hall at night: a warm wooden 6 x 8 board, deep green surround and brass accents.\n- The player piece is bright ivory. Guards are dark pieces with red trim.\n- The current target must stand out clearly from later targets, and threatened squares must read at a glance on a laptop screen. Check both in the playtest.\n- Tables look like heavy club tables. Cracked squares have bold, pale fracture lines.\n\n## 2. Story beats\nOne line per board:\n1. **The Opening Bell:** your rook enters the hall. Wait for the guard, then strike.\n2. **Table Cover:** use the tables that cut off the guards' lines.\n3. **Broken Floor:** the rook's straight road now has cracks in it.\n4. **The Knight Steps In:** forget straight lines and think in jumps.\n5. **Three Watchers:** plan two jumps ahead.\n6. **The Final Round:** six targets, four guards and four cracks.\n\n## 3. Boards\n| Board | Piece | Targets | Guards | Tables | Cracks | Guard beat | New demand |\n|---|---|---|---|---|---|---|---|\n| 1 | Rook | 2 | 1 | 0 | 0 | 3.5 s | Move between beats |\n| 2 | Rook | 3 | 2 | 2 | 0 | 3.2 s | Track two guards, use cover |\n| 3 | Rook | 4 | 2 | 2 | 2 | 3.0 s | Route around cracks |\n| 4 | Knight | 3 | 2 | 0 | 1 | 3.0 s | New movement |\n| 5 | Knight | 4 | 3 | 1 | 2 | 3.0 s | Third guard |\n| 6 | Knight | 6 | 4 | 2 | 4 | 3.0 s | Longest and most crowded route |\n\n## 4. Flow of one round\nThe board times are targets to test, not limits.\n- Before the start: 12 children play in three waves of four, one per laptop. Waiting children do not watch the screens, because everyone gets the same boards.\n- 0:00 The adult says go, starts a 10 minute timer, and all four start their games.\n- 0:00 to 0:20 Rules card.\n- 0:20 to 1:00 Board 1.\n- 1:00 to 2:00 Board 2.\n- 2:00 to 3:20 Board 3.\n- 3:20 to 4:40 Board 4.\n- 4:40 to 6:20 Board 5.\n- 6:20 to 8:30 Board 6.\n- 10:00 The adult calls \"Hands off\". Anyone still playing stops, and the adult writes down their progress.\n\nThree waves take 30 minutes of play, plus changeovers.\n\n## 5. Rules the player reads\n- Click a square to move your piece. It moves like the real chess piece.\n- Capture the targets in number order.\n- Do not finish a move on a square a guard attacks.\n- Guards move on a beat. Look, plan, then move.\n- You have 3 hearts. Each hit adds 5 seconds to your time. Lose all your hearts and your go ends.\n- Clear all six boards. The clock counts up.\n- When the adult calls \"Hands off\", stop and raise your hand.\n- Your first go is the one that counts.\n\n## 6. Scoring\n- The game ranks by boards cleared, then time, with 5 s added per hit. It does not break ties by fewer moves.\n- Each laptop keeps its own list, so the adult combines results on one paper sheet: name, boards cleared, final time or targets captured on the current board, and hits if shown.\n- Club ranking:\n  1. More boards cleared ranks higher.\n  2. Children who clear all six are separated by the game's final time.\n  3. Unfinished children on the same number of boards are separated by targets captured on the current board. If still level, they share the place.\n\n## 7. What happens at the end\n- **Cleared all six:** the game shows hits and final time. Copy these to the sheet.\n- **Out of hearts:** the game shows the board reached. Boards cleared is that number minus one. Write 0 targets for the unfinished board, unless the adult saw the count before the go ended.\n- **Stopped at 10 minutes:** the board does not freeze and there is no end screen. The child takes their hands off, and guards may keep moving. Anything that happens after the call does not count. The adult notes the board number and targets captured at the call. This result counts in the club ranking, although the game does not post it.\n\n## 8. Playtest questions\n- Can an 8 year old beginner clear board 1 within a minute of reading the rules?\n- Does your 1600 player finish all six by about 8:30, and is board 6 still a fight?\n- Can children tell which squares are threatened before they click?\n- Is the switch to the knight on board 4 a fresh challenge or a wall?\n- Do children understand how cracked squares behave the first time they meet one?\n- Can one adult record four boards quickly at the 10 minute call?\n- Do children learn the boards by watching earlier waves?",
+  "plan": {
+   "units": 6,
+   "hazards": 14,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Two changes to how you described it:\n\n1. Moves are made by clicking squares with a mouse or trackpad, not with the keyboard. The game also cannot freeze at 10 minutes, so an adult calls \"Hands off\" and writes down how far each unfinished child got. Those results count on your paper sheet but are not posted in the game.\n2. The game ranks by boards cleared, then time (plus 5 seconds per hit), not fewer moves. Each laptop keeps its own list, so combine the results on one sheet. I planned for 12 children in three waves of four.",
+  "used": [
+   {
+    "decision": "Look: readable current target and threatened squares",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "One story line per board tied to its movement lesson",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Difficulty set by counts and piece choice, with no hand-placed squares",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Rook boards then knight boards, ending with the most guards, targets and cracks",
+    "card": "none"
+   },
+   {
+    "decision": "Last board planned to end at 8:30, with a rule for stopped players",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Three waves of four on separate laptops",
+    "card": "none"
+   },
+   {
+    "decision": "Ranking by boards cleared then time, with 5 s per hit",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Mouse controls, 3 hearts and guard beats between 3.0 and 3.5 s",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Build plan: Tournament Clock Gauntlet\n\n1. **Setup:** genre `tactics`, PC, mouse (click a square), one player per laptop. 6 boards of 6 x 8 squares. 3 hearts. No time limit in the game; the clock counts up. 14 guards in total across the boards.\n\n2. **Look:** a club tournament hall at night with a warm wooden board, deep green surround and brass accents.\n   - The player piece is bright ivory. Guards are dark with red trim.\n   - The current target is clearly brighter than later targets, and every target shows its number.\n   - Threatened squares must read at a glance on a laptop screen, using a mark or pattern as well as colour.\n   - Tables look like heavy club tables. Cracked squares have bold, pale fracture lines.\n\n3. **Boards:**\n\n| Board | Name | Piece | Targets | Guards | Tables | Cracks | Beat | Story line |\n|---|---|---|---|---|---|---|---|---|\n| 1 | The Opening Bell | Rook | 2 | 1 | 0 | 0 | 3.5 s | Your rook enters the hall. Wait for the guard, then strike. |\n| 2 | Table Cover | Rook | 3 | 2 | 2 | 0 | 3.2 s | Use the tables to cut off the guards' lines. |\n| 3 | Broken Floor | Rook | 4 | 2 | 2 | 2 | 3.0 s | The rook's straight road now has cracks in it. |\n| 4 | The Knight Steps In | Knight | 3 | 2 | 0 | 1 | 3.0 s | Forget straight lines and think in jumps. |\n| 5 | Three Watchers | Knight | 4 | 3 | 1 | 2 | 3.0 s | Three guards are watching. Plan two jumps ahead. |\n| 6 | The Final Round | Knight | 6 | 4 | 2 | 4 | 3.0 s | Six targets, four guards, four cracks. Make every jump count. |\n\n4. **Rules card:**\n   - Click a square to move your piece. It moves like the real chess piece.\n   - Capture the targets in number order.\n   - Do not finish a move on a square a guard attacks.\n   - Guards move on a beat. Look, plan, then move.\n   - You have 3 hearts. Each hit adds 5 seconds to your time. Lose all your hearts and your go ends.\n   - Clear all six boards. The clock counts up.\n   - When the adult calls \"Hands off\", stop and raise your hand.\n   - Your first go is the one that counts.\n\n5. **Pacing targets (to test, not limits):** rules by 0:20, board 1 by 1:00, board 2 by 2:00, board 3 by 3:20, board 4 by 4:40, board 5 by 6:20, board 6 by 8:30 (510 s).\n\n6. **Running a round (done by the adult, not the game):**\n   - 12 children play in three waves of four. Waiting children do not watch, because everyone gets the same boards.\n   - Say go, start a 10 minute timer, and have all four start together.\n   - At 10:00 call \"Hands off\". The board does not freeze, no end screen appears and guards may keep moving. Nothing after the call counts.\n   - For each stopped child, write down the board number, targets captured and hits if shown, before anyone closes or restarts the game.\n\n7. **End screens:**\n   - All six cleared: copy the final time and hits to the sheet.\n   - Out of hearts: the game shows the board reached. Boards cleared is that number minus one. Record 0 targets on the unfinished board unless the adult saw the count.\n   - Stopped at 10:00: the adult's note is the result. It counts in the club ranking, although the game does not post it.\n\n8. **Club ranking (one paper sheet for all four laptops):**\n   - More boards cleared ranks higher.\n   - Children who cleared all six are ordered by the game's final time, which includes 5 s per hit.\n   - Unfinished children level on boards are ordered by targets captured on the current board. If still level, they share the place.\n\n9. **Playtest checks:**\n   - Can an 8 year old beginner clear board 1 within a minute of reading the rules?\n   - Does the 1600 player finish all six by about 8:30, and is board 6 still a fight?\n   - Can children see which squares are threatened, and which target is next, before they click?\n   - Is the knight on board 4 a fresh challenge or a wall?\n   - Do children understand cracked squares the first time they meet one?\n   - Can one adult record four laptops quickly at the call?\n   - Do children learn the boards by watching earlier waves?",
+  "said_to_creator": "Your six rook and knight boards are planned, with guards moving on a beat. Two things work differently from what you described:\n\n1. **Mouse, not keyboard:** children click the square they want to move to.\n2. **Time and ranking:** the game can't freeze at ten minutes or break ties by moves. An adult calls \"Hands off\" and notes each unfinished child's board and targets, and those results count. The game ranks by boards cleared, then time (plus 5 seconds per hit). Each laptop keeps its own list, so combine them on one paper sheet, using targets captured to separate unfinished children.\n\nWith four laptops, I've planned three waves of four.",
+  "used": [
+   {
+    "decision": "Six boards of 6 x 8, rook then knight, with all counts and beats inside the engine ranges",
+    "card": "none"
+   },
+   {
+    "decision": "Difficulty set through piece, target, guard, table and crack counts, with no hand-placed squares",
+    "card": "[cs-unsolvable-board]"
+   },
+   {
+    "decision": "Guards ramp 1, 2, 2, 2, 3, 4",
+    "card": "[gn-tactics-guard-ramp]"
+   },
+   {
+    "decision": "Ordered captures, safe squares and a short story line for each board",
+    "card": "[gn-build-tactics-around-ordered-captures-and]"
+   },
+   {
+    "decision": "Current target and threatened squares must be readable at a glance",
+    "card": "[gn-turn-taking-tactics-time-trial]"
+   },
+   {
+    "decision": "Last board targeted to end by 510 s, with a recording and ranking rule for stopped players",
+    "card": "[rv-stopped-from-outside]"
+   },
+   {
+    "decision": "Mouse controls, 3 hearts, count-up clock and ranking by boards then time",
+    "card": "none"
+   }
+  ]
+ }
+}

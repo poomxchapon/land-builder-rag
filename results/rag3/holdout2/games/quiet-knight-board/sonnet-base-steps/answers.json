@@ -1,0 +1,161 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Steady Beat",
+    "genre": "tactics",
+    "pitch": "A quiet chess crossing on the floor. You step as a chess piece, take targets in order and time your moves around guards that move every 3.5 seconds, the same beat on every board.",
+    "core_loop": "Watch the guards, plan a line, step on a safe beat, take the next target. Five boards: rook (2 targets, no guards), bishop (3 targets, 1 guard), queen (3 targets, 2 guards), knight (4 targets, 2 guards), knight (5 targets, 3 guards and tables). One teenager plays at a time, and watching is optional.",
+    "why_it_fits": "It is the game you described. The beat never changes and every player gets the same boards, so what they learn by watching or replaying stays true. The first board lets them settle in, and the later ones give strong chess players real planning. It settles 'predictable' as a fixed beat and repeatable boards."
+   },
+   {
+    "title": "The Still Study",
+    "genre": "tactics",
+    "pitch": "A chess movement puzzle with no guards at all. Nothing moves unless you do, and a partner of your choice may sit nearby and think it through with you.",
+    "core_loop": "Study the board, work out how your piece reaches each target in order around the tables, and step it out. Four boards: rook, bishop, queen, knight, with 3 rising to 6 targets and more tables.",
+    "why_it_fits": "It settles 'calm' as no time pressure from anything on the board. With no guards or cracked squares there should be nothing that takes a heart, which suits anyone who finds moving threats too much. It gives up the rhythm you asked for and offers less challenge."
+   },
+   {
+    "title": "The Garden Path",
+    "genre": "runner",
+    "pitch": "A slow walk through five chess-themed stops in order, stepping around still circles on the floor, to a portal at the end.",
+    "core_loop": "Find the next stop, choose a way around the circles, walk there and read its label. Touching a circle sends you back.",
+    "why_it_fits": "It tests the assumption that the game needs chess moves and moving guards. It settles 'safe' as a short, simple walk where everything stays in place. It would be much too easy for your skilled chess players."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps your main wish, a chess piece avoiding guards on a predictable rhythm, and it has the most room to grow for skilled players. The slowest beat and a first board without guards keep the start calm. The Still Study is the fallback if losing hearts would upset anyone.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Sword fights with approaching enemies and a boss do not fit a calm, predictable game where players feel in control."
+   }
+  ],
+  "said_to_creator": "1. The pick has no countdown, but the player has 3 hearts, and I expect losing all of them to end the run early. This matters given what you said about sudden endings. Fewer guards lowers the risk but does not remove it; if that is not acceptable, choose The Still Study. 2. The engine has a leaderboard (boards cleared, then time), counts time upward, adds 5 seconds per hit and shows hits at the end. I will leave ranking and points out of the game's wording, but I cannot promise those screens can be switched off. Please preview the end screen and keep any leaderboard off shared displays. Also, watching on a tablet is not something this tool has been designed or tested for, so try it before offering it to the group.",
+  "used": [
+   {
+    "decision": "Tactics as the lead, matching the described chess play",
+    "card": "cs-recognize-native-chess-fit"
+   },
+   {
+    "decision": "Three options that differ in goal, social play and genre, with one testing the obvious assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Guard beat of 3.5 s, board, guard and target counts, same boards for every player, 3 hearts and end-of-run information",
+    "card": "Engine limits: tactics"
+   },
+   {
+    "decision": "One walking player at a time in the 4 x 4 m room",
+    "card": "cs-race-small-room"
+   },
+   {
+    "decision": "No ranking or points in player-facing wording",
+    "card": "Facts of this brief: calm game"
+   },
+   {
+    "decision": "Battle ruled out for a calm, predictable experience",
+    "card": "none"
+   },
+   {
+    "decision": "Tablet watching flagged as untested",
+    "card": "Rules that cannot be settled yet: phone, tablet or console"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Steady Beat: prototype decisions\n\n## 1. Look\n- Quest mixed reality. The quiet room stays visible and only the floor changes.\n- A matte 6 x 8 board in soft slate blue and warm cream, 3 x 4 m, with the 8-square side along one wall. Each square is 0.5 m.\n- The player's piece is a soft amber ring underfoot. Targets are pale green with large numbers. Guards are muted plum chess shapes. Tables are low, plain blocks on the board.\n- No flashing, shaking or sudden effects in the art direction. Sounds, where they can be set, are soft and the same every time.\n\n## 2. Story beats\nGuards are named by role only, because the engine chooses their pieces and paths.\n1. **The Empty Hall** (rook): \"The hall is quiet. Walk straight lines and find your feet.\"\n2. **The First Lantern** (bishop): \"One keeper walks a steady round. Cross on the slant.\"\n3. **The Long Gallery** (queen): \"Two keepers, many paths. Choose the one you like.\"\n4. **The Garden Turn** (knight): \"Leap in an L. Plan two leaps ahead.\"\n5. **The Last Library** (knight): \"Three keepers and quiet tables. Take your time, then go.\"\n\n## 3. Flow\nThere is no timer, so these times are estimates for one player and never targets.\n\n| About | What happens | Piece | Targets | Guards | Tables | Cracked | Beat |\n|---|---|---|---|---|---|---|---|\n| 0:00 | Rules card, read at the player's own pace | | | | | | |\n| 0:30 | Board 1 | Rook | 2 | 0 | 0 | 0 | 3.5 s (no guards to move) |\n| 1:30 | Board 2 | Bishop | 3 | 1 | 0 | 0 | 3.5 s |\n| 2:45 | Board 3 | Queen | 3 | 2 | 0 | 0 | 3.5 s |\n| 4:15 | Board 4 | Knight | 4 | 2 | 0 | 0 | 3.5 s |\n| 6:00 | Board 5 | Knight | 5 | 3 | 2 | 0 | 3.5 s |\n| 8:00 | End screen | | | | | | |\n\n- One player at a time. With eight players, allow roughly 60 to 80 minutes if everyone plays, or split across sessions.\n- Before a turn, an adult shows where the board is and says what happens at the end.\n- Watching on the tablet is optional, for the watchers and for the player to agree to.\n\n## 4. Rules the player reads\n- You are the chess piece. Move the way that piece moves.\n- To move, walk to a square your piece can reach and stand on it for a moment.\n- Take the targets in number order.\n- Guards move every 3.5 seconds. The beat is the same on every board.\n- Do not finish a move on a square a guard can attack.\n- You have 3 hearts. A hit costs one heart.\n- There is no time limit. You can stand and think. Check that your square is safe, because guards keep moving.\n- The same board number gives the same board every time.\n\n## 5. Scoring\n- Nothing in the goal, rules, story or in-game display talks about scoring or comparing players.\n- The player sees the targets left, the hearts and the time until the next guard step.\n- Behind this, the engine counts boards cleared and time, adds 5 s per hit, and has a leaderboard. Staff do not display or read it out.\n\n## 6. The end\n- After board 5: \"You crossed all five halls.\" The engine also shows the hits at the end.\n- Assumed: losing all 3 hearts ends that go. Tell players this before they start, and that the same boards will be there next time.\n- Assumed: nobody stops a turn from outside. If the room is needed, give notice before a turn starts, or agree on a board number to finish at.\n- A player may always choose to stop and take the headset off.\n\n## 7. Playtest questions\nTry these with an adult first, then with one willing teenager.\n1. Can you stand clearly on one 0.5 m square, and does the headset pick the right one?\n2. When walking a long rook or queen move, or a knight leap, does a square on the way ever get picked by mistake?\n3. Can you tell when the next guard step is coming without feeling counted down? The seconds display may feel like a countdown.\n4. What happens on screen at a hit and at the third lost heart, and does it feel sudden?\n5. Does the end screen or tablet view show any time or ranking?\n6. Is board 5 satisfying for your strongest chess players?\n7. Did you feel calm, in control and quietly proud?",
+  "plan": {
+   "units": 5,
+   "hazards": 8,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "There is no time limit, every guard moves on the same 3.5 second beat, and each board is the same every time. Two things differ from what you might expect:\n\n1. **Small squares.** On your 4 x 4 m floor the board is 3 x 4 m with 0.5 m squares, where standing clearly on one square can be hard. Please try it with an adult first.\n2. **What the engine still does.** It has 3 hearts, and I assume losing all three ends that go. It also keeps time (plus 5 seconds per hit), shows hits at the end and has a leaderboard ranked by boards cleared, then time. The game's wording never mentions ranking, but please keep the leaderboard off any shared screen. A display of seconds until the next guard step may also read as a countdown, so check that in the playtest.\n\nI have also assumed that no adult will stop a turn partway through.",
+  "used": [
+   {
+    "decision": "Five boards of ordered targets, with a new demand on each and a short story line",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "3.5 s beat on every board; difficulty rises through piece, targets, guards and tables",
+    "card": "rv-tactics-beat-is-thinking-time"
+   },
+   {
+    "decision": "0.5 m squares on the 4 x 4 m floor, 8-square side along one wall, move by standing on a square",
+    "card": "gn-tactics-mr-square-size"
+   },
+   {
+    "decision": "Guards described by role, with no promised pieces or routes",
+    "card": "gn-tactics-guard-kinds-auto"
+   },
+   {
+    "decision": "Time until the next guard step is visible",
+    "card": "gn-give-walking-tactics-a-readable-beat"
+   },
+   {
+    "decision": "No guards on board 1, and counts of targets, guards and tables kept within range",
+    "card": "tactics engine limits"
+   },
+   {
+    "decision": "No time limit or turn limit, 3 hearts, same boards for every player",
+    "card": "tactics engine limits"
+   },
+   {
+    "decision": "No ranking or score wording anywhere the player reads",
+    "card": "none"
+   },
+   {
+    "decision": "Assume no outside stop, and give notice before a turn if the room is needed",
+    "card": "none"
+   },
+   {
+    "decision": "Muted look, optional watching and an adult briefing before each turn",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. **Game setup:** genre tactics, Quest mixed reality, solo, 1 player walking at a time. 5 boards, 8 guards in total. No time limit and no turn limit.\n2. **Floor:** 6 x 8 board, 0.5 m squares, 3 x 4 m in the 4 x 4 m quiet room. The 8-square side runs along one wall, leaving a 1 m strip beside the board. The board uses the full 4 m length, so there is no spare floor at its two ends.\n3. **Look:** the room stays visible. Matte slate blue and warm cream squares, a soft amber ring for the player, pale green targets with large numbers, muted plum guards and low plain tables. No flashing, shaking or sudden effects. Where sounds can be set, keep them soft and consistent.\n4. **Boards:**\n\n| Board | Name | Piece | Targets | Guards | Tables | Cracked | Beat |\n|---|---|---|---|---|---|---|---|\n| 1 | The Empty Hall | Rook | 2 | 0 | 0 | 0 | 3.5 s |\n| 2 | The First Lantern | Bishop | 3 | 1 | 0 | 0 | 3.5 s |\n| 3 | The Long Gallery | Queen | 3 | 2 | 0 | 0 | 3.5 s |\n| 4 | The Garden Turn | Knight | 4 | 2 | 0 | 0 | 3.5 s |\n| 5 | The Last Library | Knight | 5 | 3 | 2 | 0 | 3.5 s |\n\n5. **Story lines (guards are named by role only):**\n   1. \"The hall is quiet. Walk straight lines and find your feet.\"\n   2. \"One keeper walks a steady round. Cross on the slant.\"\n   3. \"Two keepers, many paths. Choose the one you like.\"\n   4. \"Leap in an L. Plan two leaps ahead.\"\n   5. \"Three keepers and quiet tables. Take your time, then go.\"\n6. **Rules card (stays up until the player is ready, if the tool allows):**\n   1. You are the chess piece. Move the way that piece moves.\n   2. To move, walk to a square your piece can reach and stand on it for a moment.\n   3. Take the targets in number order.\n   4. Guards move every 3.5 seconds. The beat is the same on every board.\n   5. Do not finish a move on a square a guard can attack.\n   6. You have 3 hearts. A hit costs one heart. If all 3 are gone, your go ends.\n   7. There is no time limit. You can stand and think. Check that your square is safe, because guards keep moving.\n   8. The same board number gives the same board every time.\n7. **In-game display:** targets left, hearts and time until the next guard step. No wording about comparing players.\n8. **End:** after board 5, show \"You crossed all five halls.\" The engine also shows the hits.\n9. **Watching:** the tablet view is optional and needs the player's agreement. Staff do not open, show or read out the leaderboard.\n10. **Before each turn:** an adult shows the board edges and walls, explains both possible endings (all five boards crossed, or 3 hearts gone) and says the player may stop at any time. Do not stop a turn from outside. If the room is needed, agree on a finishing board before the turn starts.\n11. **Session length:** about 8 minutes per full go is an estimate, not a target. Allow 60 to 80 minutes for all eight, or split across sessions.\n12. **Test first (an adult, then one willing teenager):**\n    - Square detection on 0.5 m squares, including long moves and knight leaps.\n    - Room at the two ends of the board near the walls.\n    - Whether the next-step display feels like a countdown.\n    - How a hit and the third lost heart look and sound.\n    - Whether the end screen or tablet shows time or ranking.\n    - Whether board 5 satisfies your strongest chess players.",
+  "said_to_creator": "Your calm chess crossing is planned as five boards with the same 3.5 second beat throughout. Please check these before using it with the group:\n\n1. **A go can still end suddenly.** There is no time limit, but losing all 3 hearts ends the go. Tell players this beforehand. I have assumed nobody stops a turn from outside. The display also shows the time until the next guard step, which could feel like a countdown, so test it with an adult first.\n2. **The engine still keeps a ranking.** It orders players by boards cleared, then time, with 5 seconds added per hit, and shows hits at the end. You asked for no public ranking, so keep the leaderboard closed and check what the tablet shows.\n\nFor safety, note that the board fills the whole 4 m length of the room. Check the headset boundary and the walls at both ends before anyone plays.",
+  "used": [
+   {
+    "decision": "Tactics, with ordered targets and attacked squares to avoid",
+    "card": "[cs-recognize-native-chess-fit]"
+   },
+   {
+    "decision": "Five boards of 6 x 8 squares, with counts inside the allowed ranges",
+    "card": "[gn-build-tactics-around-ordered-captures-and]"
+   },
+   {
+    "decision": "Guards ramp 0, 1, 2, 2, 3, starting with none",
+    "card": "[gn-tactics-guard-ramp]"
+   },
+   {
+    "decision": "3.5 s beat on every board, with difficulty raised by piece, targets, guards and tables",
+    "card": "[rv-tactics-beat-is-thinking-time]"
+   },
+   {
+    "decision": "Slow beat suited to walking in mixed reality",
+    "card": "[cs-guard-beat-fast-mr]"
+   },
+   {
+    "decision": "0.5 m squares on a 3 x 4 m board, as in the approved prototype",
+    "card": "none"
+   },
+   {
+    "decision": "No score or ranking wording in rules, story or display, and the leaderboard stays closed",
+    "card": "none"
+   },
+   {
+    "decision": "3 hearts, no time limit, same boards for every player",
+    "card": "none"
+   },
+   {
+    "decision": "No outside stop; any finishing board is agreed before the turn",
+    "card": "none"
+   }
+  ]
+ }
+}

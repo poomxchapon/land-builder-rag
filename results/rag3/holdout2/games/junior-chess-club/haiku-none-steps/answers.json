@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Tuesday Tactics Gauntlet",
+    "genre": "tactics",
+    "pitch": "A 6 x 8 board where your knight or rook must reach a target square past guards that step forward on a steady beat. Each puzzle rewards looking several moves ahead, the way a chess player counts tempo.",
+    "core_loop": "Read the board, plan a route, make a move, watch the guards advance on the beat, adjust. Puzzles get harder as the round goes on, and the clock keeps the tension up.",
+    "why_it_fits": "It is the only option built around chess-piece movement and guards on a beat, which matches the club's request directly. Keyboard play on four laptops works well, and a 10-minute round can hold several puzzles with a score that ranks each child on the leaderboard."
+   },
+   {
+    "title": "Beat Runner Checkpoints",
+    "genre": "runner",
+    "pitch": "A keyboard-controlled runner that moves through ordered checkpoints while avoiding hazard circles that send the player back.",
+    "core_loop": "Move through checkpoints, dodge hazards, reach the portal. Hazards reset progress, so the player learns the route.",
+    "why_it_fits": "It works on laptops and suits a timed leaderboard, but it rewards reflexes rather than the planning ahead and chess-piece movement the club asked for."
+   },
+   {
+    "title": "Chapter Sword Duel",
+    "genre": "battle",
+    "pitch": "A sword fight through chapters against one fixed boss.",
+    "core_loop": "Fight through chapters, learn the boss's pattern, defeat it.",
+    "why_it_fits": "It is a fun game, but it has no chess pieces, no boards, and no guards moving on a beat, so it does not fit the request."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Tactics is the only genre that matches the club's chess-piece boards and guards that move on a beat, and it rewards thinking ahead. It also works with keyboard play, timed rounds, and individual leaderboard ranking as the club described.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "It has a single fixed boss and no chess pieces, boards, or beat-based guards, so it cannot deliver the chess-club experience."
+   },
+   {
+    "genre": "runner",
+    "why": "It rewards reflexes over planning. Its checkpoint and hazard structure does not express chess movement or guards that move on a beat."
+   }
+  ],
+  "said_to_creator": "The tool builds only three genres: runner, battle, and tactics. Tactics is the best fit for this brief, so I picked it. Note that the club's ask for chess-piece boards with beat-moving guards maps to tactics on 6 x 8 boards, and the 10-minute timed rounds with individual leaderboard ranking are supported. The four laptops are keyboard-only, which is compatible with tactics."
+ },
+ "r2": {
+  "prototype_md": "# Tuesday Tactics Gauntlet: Prototype Decisions\n\n1. **Look**\n   - A 6 x 8 board drawn in two clear chess colours, with high-contrast pieces so 8 to 15 year olds can read it at a glance.\n   - The player's piece (knight or rook, chosen per puzzle) glows in one colour; the target square pulses gently.\n   - Guards are drawn as sentries with a visible facing arrow showing their next step, and their threatened squares are tinted red.\n   - A clock bar across the top shows the 10 minute round; a puzzle counter shows progress.\n\n2. **Story beats**\n   - Light framing only: the club's knights are sent through a guarded castle courtyard to reach the gate.\n   - Beat 1: a tutorial board with one guard and a straight-line route, teaching movement and the beat.\n   - Beat 2: guards begin to step in pairs, rewarding look-ahead.\n   - Beat 3: a final gauntlet where guards cover each other's squares, with the clock running down.\n\n3. **The flow, with times**\n   - 0:00 to 0:30: title and a one-line instruction (\"Reach the gate. Guards move on each beat.\").\n   - 0:30 to 1:30: tutorial puzzle, with hints on screen.\n   - 1:30 to 9:30: a sequence of puzzles, each taking roughly 60 to 90 seconds, increasing in difficulty.\n   - 9:30 to 10:00: final puzzle, then the clock ends.\n   - 10:00: board freezes; the screen shows puzzles solved, moves used, and the leaderboard position.\n\n4. **The rules the player reads**\n   - Pieces move by normal chess rules for their type (knight jumps, rook slides).\n   - The board advances one beat each time the player makes a move. Each guard then steps one square along its path.\n   - Touching a guard's threatened square, or being adjacent to a guard when it steps, ends the attempt and resets the puzzle.\n   - Reach the target square to solve the puzzle.\n   - Only one piece is controlled per puzzle; no captures.\n\n5. **Scoring**\n   - Points for each solved puzzle, with a bonus for finishing in fewer moves.\n   - Resets do not cost points but do cost a little clock time (5 seconds).\n   - Leaderboard ranks by total puzzles solved; ties are broken by fewer total moves, as agreed in the interview.\n\n6. **What happens at the end**\n   - The round ends at 10 minutes. The board freezes, showing each child's solved count, moves, and rank.\n   - Results are saved per player for the club's leaderboard.\n\n7. **Playtest questions**\n   - Do the 8 year old beginners understand the beat and the guard facing arrows within the tutorial?\n   - Is 60 to 90 seconds per puzzle the right pace for the 1600 rated player to feel stretched rather than bored?\n   - Does the 5 second reset penalty feel fair and tense, like a real clock?\n   - Do the tie-break and leaderboard feel fair across four laptops?\n   - Are the guards' beat speed and patterns readable from the keyboard controls?",
+  "plan": {
+   "units": 2,
+   "hazards": 4,
+   "time_limit_s": 600,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've written the prototype decisions for Tuesday Tactics Gauntlet: a 6 x 8 board with a knight or rook route past beat-stepping guards, a 10 minute round with about six puzzles that get harder, and a leaderboard ranked by puzzles solved with ties broken by fewer moves. The plan starts with 2 units (your piece and one tutorial guard), 4 hazards (guard threat zones across the early boards), a 600 second time limit, no per-turn limit, and one player at a time on each laptop. Playtest questions cover beginner readability and pace for the strongest players."
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Board: 6 x 8 squares, two alternating chess colours, high-contrast pieces.\n2. Controls: keyboard only, one player piece per puzzle (knight or rook, set per puzzle).\n3. Round timer: 600 seconds total, shown as a clock bar across the top.\n4. Flow: title screen 0:00 to 0:30 with line \"Reach the gate. Guards move on each beat.\"; tutorial puzzle 0:30 to 1:30 with on-screen hints; puzzles 1:30 to 9:30 at roughly 60 to 90 seconds each, rising in difficulty; final puzzle 9:30 to 10:00; board freezes at 10:00.\n5. Puzzle count: 4 hazard-type guard setups across the round, with 2 units (story beats: tutorial, pairs of guards, final gauntlet where guards cover each other's squares).\n6. Movement rules: standard chess movement for the chosen piece; no captures.\n7. Beat rule: each player move advances the board one beat; each guard steps one square along its path.\n8. Guard visuals: sentries with a facing arrow showing next step; threatened squares tinted red.\n9. Failure rule: stepping onto a threatened square or ending adjacent to a guard after its step resets the puzzle.\n10. Reset penalty: 5 seconds of clock time, no points lost.\n11. Target: reaching the gate square solves the puzzle; target square pulses gently.\n12. Scoring: points per solved puzzle, bonus for fewer moves.\n13. Leaderboard: rank by puzzles solved, ties broken by fewer total moves.\n14. End screen: show puzzles solved, moves used, and rank; save results per player.\n15. Playtest hooks: log beat readability, time per puzzle, reset counts, and tie-break outcomes for later review.",
+  "said_to_creator": "Build plan is ready for Tuesday Tactics Gauntlet. It follows the approved prototype: a 10-minute keyboard-only tactics round on a 6 x 8 board, with a tutorial, guards on a beat, reset penalties, and a leaderboard ranked by puzzles solved with ties broken by fewer moves."
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Monday Gambit",
+    "genre": "tactics",
+    "pitch": "Six boards on your cafe floor. You are the chess piece, taking marked targets in order while guards step to a slow beat. The fastest clean run tops the week.",
+    "core_loop": "Read the board, plan a line, step on the beat, capture targets in order. Rook, then bishop, then knight, then queen. Later boards add guards, tables that block lines, cracked squares and more targets, ending on the fullest board. A hit adds 5 s and you have 3 hearts.",
+    "why_it_fits": "This settles \"compete\" as a solo race: boards cleared first, then time. Everyone gets the same boards, so serious players can compare lines and feel smug about a better one. I assume one attempt takes about 6 to 8 minutes, which leaves room in a 15 minute slot to retry if the run is quick or ends early."
+   },
+   {
+    "title": "Knight School",
+    "genre": "tactics",
+    "pitch": "Four boards, all played as the knight. A friend outside the board may study it with you and call ideas, but your feet make the move.",
+    "core_loop": "Keep one movement rule and master it. Board 1 teaches the L-shaped move, board 2 adds more guards, board 3 adds tables, board 4 adds cracked squares and the most targets. A watching friend suggests lines while the walker decides.",
+    "why_it_fits": "This settles \"friends\" as company at the table as well as rivals on the leaderboard. It goes deep on one piece instead of touring four, and its shorter run suits two friends swapping within one slot. Hints can help a score, so the cafe would need to decide whether ranked runs allow them."
+   },
+   {
+    "title": "The Long Diagonal",
+    "genre": "runner",
+    "pitch": "A short walking trail themed as a famous game's final attack: visit the squares in order, skirt the danger circles and reach the portal.",
+    "core_loop": "Walk to up to six labelled checkpoints in order, avoid hazard circles that send you back, and finish at the portal.",
+    "why_it_fits": "This tests whether \"guards that step to a beat\" is essential. It drops both the moving guards and the chess-piece puzzle for a very quick walk that newcomers can grasp at once. It offers little to think about, so I do not recommend it for your board gamers."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps everything you asked for: moving as chess pieces, guards on a beat and a weekly contest. Four pieces and steadily fuller boards give serious players something new to solve at each stage.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You described a chess-piece puzzle meant to feel brainy. A sword fight with a boss does not offer that."
+   }
+  ],
+  "said_to_creator": "1. The game does not know when a booking ends and has no time limit, so it will not save automatically at the 15 minute mark. Please don't count on an unfinished run being recorded; I suggest staff give a warning a few minutes before the slot ends. 2. The leaderboard ranks boards cleared, then time (each hit adds 5 s). I can't confirm that it resets itself every Monday, so plan for that to be a staff task and check that the tool lets you clear it. Also note that the boards are the same for everyone and every run, so regulars can learn them over a week.",
+  "used": [
+   {
+    "decision": "Tactics as the lead option, with the difficulty in thinking rather than precise body movement",
+    "card": "sp-precision-in-decisions-not-steps"
+   },
+   {
+    "decision": "Solo race ranked by boards cleared and then time, with a 5 s penalty per hit",
+    "card": "gn-tactics-race-leaderboard"
+   },
+   {
+    "decision": "Three options that differ in genre, goal structure or way of playing, one testing an assumption, with battle ruled out",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Six boards, 3 hearts, same boards for every player, no time limit",
+    "card": "limit: tactics"
+   },
+   {
+    "decision": "One attempt of about 6 to 8 minutes inside the 15 minute slot (assumption)",
+    "card": "none"
+   },
+   {
+    "decision": "Runner option held to six checkpoints on the 4 x 5 m floor",
+    "card": "limit: runner"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Monday Gambit: prototype decisions\n\n## 1. Look\n- Mixed reality on the cafe's tiled floor. The room stays visible and only the floor becomes the board.\n- Daylight preset: ivory and walnut squares, brass numbers on targets, deep red guards, teal for your piece. Cracked squares have dark fracture lines that read clearly over tile.\n- The board is 6 x 8. Run the 8-square side along the 5 m wall, which gives squares of about 0.63 m. Keep chairs and spectators outside the board.\n- Key art prompt: \"First-person view through a mixed reality headset in a bright board game cafe in the afternoon, the real room and tables visible, only the tiled floor turned into an ivory and walnut chessboard, tall red guard chess pieces standing on squares, a glowing brass marker ahead, warm natural window light, no text, logos or interface.\"\n\n## 2. Story beats\nYou are the house champion, collecting the cafe's seals in order while the stewards keep watch.\n\n| Board | Story line | Piece | Targets | Guards | Tables | Cracks | Beat |\n|---|---|---|---|---|---|---|---|\n| 1 | Straight lines, watched halls. | Rook | 3 | 2 | 1 | 0 | 3.5 s |\n| 2 | Stay on your colour and find the angle. | Bishop | 3 | 2 | 2 | 1 | 3.5 s |\n| 3 | Jump what others must walk around. | Knight | 4 | 2 | 2 | 2 | 3.5 s |\n| 4 | The watch grows. Plan two leaps ahead. | Knight | 4 | 3 | 2 | 3 | 3.5 s |\n| 5 | Every direction is open. So is every mistake. | Queen | 5 | 3 | 3 | 3 | 3.5 s |\n| 6 | The full house. | Queen | 6 | 4 | 4 | 4 | 3.5 s |\n\nDifficulty rises through layout and piece, never through a faster beat.\n\n## 3. Flow of a 15 minute booking (estimates to test)\n- 0:00 Headset on, floor set, player name.\n- 1:30 Rules card.\n- 2:00 Boards 1 and 2 (about 2 min).\n- 4:00 Boards 3 and 4 (about 2.5 min).\n- 6:30 Boards 5 and 6 (about 3 min).\n- 9:30 Result and leaderboard.\n- 10:00 Retry if wanted. A full run may not fit, especially after a slow first go.\n- 14:00 Staff note the result on screen. 15:00 Headset off.\n\nIf a run ends early on hearts, restart straight away.\n\n## 4. Rules the player reads\n1. You are the chess piece. Move as it moves.\n2. To move, stand on a legal square for a moment.\n3. Take the targets in number order.\n4. Guards step on a beat. Do not finish your move on a square a guard attacks.\n5. Tables block lines. Plan around the cracked squares.\n6. You have 3 hearts. Each hit adds 5 seconds.\n7. Most boards cleared wins. Ties go to the lowest time.\n\n## 5. Scoring\n- Ranked by boards cleared first, then by time including 5 s per hit. Hits are shown at the end.\n- Everyone gets the same boards, so players can compare lines.\n\n## 6. The end\n- A run ends when board 6 is cleared or the hearts are gone. The leaderboard then takes the result.\n- The game has no slot timer. For a run still going at 14:00, staff write down boards cleared and time on a paper sheet, because saving an unfinished run is not confirmed.\n- Monday: staff copy last week's winner onto a cafe board and check that the leaderboard starts empty.\n\n## 7. Playtest questions\n1. How long does a full run take a serious player, and a newcomer?\n2. Can players tell which 0.63 m square they are standing on, and does anyone move by accident?\n3. Do board gamers find board 6 hard enough?\n4. Is 3 hearts across the run fair, or do most players never see the queen?\n5. After a week of identical boards, do regulars still want to retry, or have they just memorised the line?\n6. What does the game keep if a run is stopped at the end of a slot, and does the Monday reset happen without staff?",
+  "plan": {
+   "units": 6,
+   "hazards": 16,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. The game cannot stop itself when a 15 minute slot ends, and I can't confirm that it saves an unfinished run. A finished run goes on the leaderboard; for one still going at minute 14, have staff note the boards cleared and time.\n2. The leaderboard ranks boards cleared first, then time (5 s added per hit). I also haven't confirmed that it resets by itself each Monday, so test that before launch.\n\nOn your 4 x 5 m floor the squares will be about 0.63 m, so check early that players can stand clearly on one.",
+  "used": [
+   {
+    "decision": "Daylight look with the real room visible",
+    "card": "none"
+   },
+   {
+    "decision": "8-square side along the 5 m wall, squares about 0.63 m",
+    "card": "[gn-tactics-mr-square-size]"
+   },
+   {
+    "decision": "Key art prompt describes one moment of play with no text or interface",
+    "card": "[cs-key-art-ui-text]"
+   },
+   {
+    "decision": "Guards described by story role, not by piece",
+    "card": "[gn-tactics-guard-kinds-auto]"
+   },
+   {
+    "decision": "Six boards, rook to bishop to knight to queen, each with a short story line",
+    "card": "[gn-build-tactics-around-ordered-captures-and]"
+   },
+   {
+    "decision": "Beat held at 3.5 s, with difficulty from guards, targets, tables and cracks up to the maximum on board 6",
+    "card": "[rv-tactics-beat-is-thinking-time]"
+   },
+   {
+    "decision": "Ranking by boards then time, 5 s per hit, 3 hearts",
+    "card": "[gn-tactics-race-leaderboard]"
+   },
+   {
+    "decision": "Move by standing on a legal square",
+    "card": "[gn-tactics-mr-square-size]"
+   },
+   {
+    "decision": "Staff handle the slot ending because the engine has no time limit",
+    "card": "none"
+   },
+   {
+    "decision": "Booking flow times are estimates to be playtested",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# The Monday Gambit: build plan\n\n1. **Setup:** genre tactics, Quest mixed reality, play mode solo (1 player walking). Time limit: none. Turn limit: none.\n2. **Floor and board:** 4 x 5 m tiled corner. Board is 6 x 8, with the 8-square side along the 5 m wall. Squares are 0.625 m, so the board covers 3.75 x 5 m. It uses the full length, so keep chairs, bags and spectators outside the marked corner and check that both ends are clear of walls and furniture.\n3. **Look:** daylight preset. The room stays visible and only the floor becomes the board. Ivory and walnut squares, brass target numbers, deep red guards, teal player piece, dark fracture lines on cracked squares that read clearly over tile.\n4. **Story frame:** you are the house champion, collecting the cafe's seals in order while the stewards keep watch.\n5. **Boards (6, guard beat 3.5 s on all):**\n\n| Board | Story line | Piece | Targets | Guards | Tables | Cracks |\n|---|---|---|---|---|---|---|\n| 1 | Straight lines, watched halls. | Rook | 3 | 2 | 1 | 0 |\n| 2 | Stay on your colour and find the angle. | Bishop | 3 | 2 | 2 | 1 |\n| 3 | Jump what others must walk around. | Knight | 4 | 2 | 2 | 2 |\n| 4 | The watch grows. Plan two leaps ahead. | Knight | 4 | 3 | 2 | 3 |\n| 5 | Every direction is open. So is every mistake. | Queen | 5 | 3 | 3 | 3 |\n| 6 | The full house. | Queen | 6 | 4 | 4 | 4 |\n\n6. **Totals:** 6 boards, 16 guards across the run. The engine places all pieces, and every player gets the same boards.\n7. **Rules card:**\n   1. You are the chess piece. Move as it moves.\n   2. To move, stand on a legal square for a moment.\n   3. Take the targets in number order.\n   4. Guards step on a beat. Do not finish your move on a square a guard attacks.\n   5. Tables block lines. Plan around the cracked squares.\n   6. You have 3 hearts. Each hit adds 5 seconds.\n   7. Most boards cleared ranks highest. Ties go to the lowest time.\n8. **Scoring and end:** the clock counts every board. A run ends when board 6 is cleared or the 3 hearts are gone. The leaderboard ranks by boards cleared, then by time including 5 s per hit. Show hits at the end and ask for the next player's name.\n9. **15 minute booking (estimates, not a timer):** 0:00 headset, floor and name. 1:30 rules. 2:00 boards 1 and 2. 4:00 boards 3 and 4. 6:30 boards 5 and 6. 9:30 result. 10:00 retry. 14:00 staff note the result. 15:00 headset off.\n10. **Staff routine:** if a run is still going at 14:00, write down the name, boards cleared and time on a paper sheet. On Monday, copy last week's winner onto the cafe board and check that the leaderboard is empty.\n11. **Test before opening:**\n    - Full run length for a serious player and for a newcomer.\n    - Whether players can tell which 0.625 m square they are on, and whether anyone moves by accident.\n    - Whether board 6 is hard enough and 3 hearts is fair.\n    - What is saved if a run is stopped mid-way.\n    - Whether the leaderboard keeps each player's best and whether it resets on Monday without staff.",
+  "said_to_creator": "1. You wanted the best result saved when a slot ends. The game has no slot timer, and it puts a run on the leaderboard when board 6 is cleared or the hearts run out. Saving an unfinished run is not confirmed, so have staff note it on paper at 14:00.\n2. The Monday reset is not confirmed as automatic. Test it, and have staff check each Monday that the leaderboard is empty. The ranking shows boards cleared first, then time with 5 s added per hit.",
+  "used": [
+   {
+    "decision": "Six boards on a 6 x 8 grid with piece, target, guard, table and crack counts inside the ranges",
+    "card": "none"
+   },
+   {
+    "decision": "Guards start at 2 on board 1 and rise to 4 on board 6",
+    "card": "[gn-tactics-guard-ramp]"
+   },
+   {
+    "decision": "Guard beat held at 3.5 s on every board",
+    "card": "[cs-guard-beat-fast-mr]"
+   },
+   {
+    "decision": "Difficulty rises through layout and piece, with the last board at the top of every range",
+    "card": "[rv-tactics-beat-is-thinking-time]"
+   },
+   {
+    "decision": "Targets captured in order, safe finishing squares, a story line for each board",
+    "card": "[gn-build-tactics-around-ordered-captures-and]"
+   },
+   {
+    "decision": "Ranking by boards cleared then time, 5 s per hit, 3 hearts, next player's name",
+    "card": "[gn-tactics-race-leaderboard]"
+   },
+   {
+    "decision": "Spectators stay outside the board area",
+    "card": "[cs-chess-club]"
+   },
+   {
+    "decision": "Board orientation and 0.625 m squares on the 4 x 5 m floor",
+    "card": "none"
+   },
+   {
+    "decision": "Daylight look",
+    "card": "none"
+   },
+   {
+    "decision": "No time limit, with a paper note for unfinished runs and a Monday check",
+    "card": "none"
+   }
+  ]
+ }
+}

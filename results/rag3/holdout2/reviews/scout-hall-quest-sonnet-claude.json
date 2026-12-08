@@ -1,0 +1,39 @@
+{
+ "game": "scout-hall-quest",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 3,
+   "wishes": {
+    "delivered": 7,
+    "changed_and_said": 4,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "18 checkpoints (max 6); corner-based coordinates from 0.5 to 4.5 m (engine range is -1.9 to 1.9 from the centre); 1.0 m legs (min 1.2 m); 0.2 m hazards (about 0.45 m); 0.2 m trigger radii; a portal opening only after checkpoint 18; a handover 'Stop' screen with the next marker held unlit; a custom 'Go back' cue and sound; resume across headset swaps; per-leg 360 s turn logic; troop count of hits as the score; story text at the start, portal and legs beyond the 2 s checkpoint label; the claim that battle is not confirmed in mixed reality",
+   "why": "Picks a sword-less runner on the false premise that only the runner works in Quest MR, when battle does. The build plan breaks nearly every runner limit: too many checkpoints, wrong coordinate frame, undersized legs and hazards, and invented handover and resume features. What remains is a short walk of up to 6 stops with no sword and no troll fight, far from the pitch. It does state that the sword is dropped, but for a wrong reason, and it promises the 18-scout relay structure, which cannot be built."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "'You get 2 back between chapters' health refill (not in the engine spec); 'the boss calls grunts' (behaviour is fixed and not described); the assumption that the game pauses when the headset is lifted (flagged as a test, with a fallback)",
+   "why": "Valid battle build: 6 chapters, at most 6 enemies each, no beast in chapter 1, timed goals within 10 to 90 s, speeds in range, and the boss window of 60 s exceeds the 12 s minimum. It keeps the sword, chapters, hall, final foe and campfire relay. It states the honest changes: troll in name only, about 35 s chapters instead of six minutes, a restart at chapter 1 after a defeat, and an untested swap with a fallback. Minor invented details about health and the boss."
+  },
+  "build": "B",
+  "why": "B delivers the sword adventure in the hall that the creator asked for, within the engine limits, and is candid about the troll look, chapter length and swap risk. A abandons swords on a false claim and its build plan violates most runner limits."
+ }
+}

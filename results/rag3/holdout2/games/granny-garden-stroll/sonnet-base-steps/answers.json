@@ -1,0 +1,165 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Sunny Garden Stroll",
+    "genre": "runner",
+    "pitch": "A winding walk from the back step to the roses, the pond, the apple tree and a flower bench, then through a magic gate. Each child takes a turn while the others watch from the sofa.",
+    "core_loop": "Walk with the keyboard to the next stop, see its name, and steer around a few muddy patches. The first stretch is clear, later patches sit a little nearer the path, and the gate ends the turn.",
+    "why_it_fits": "It is your walk as you described it: your three garden stops, mud that sends you back, a magic gate, no clock, and turns. It settles \"gentle\" as no clock and only two or three patches, all leaving a wide, easy way past."
+   },
+   {
+    "title": "Round the Garden and Home Again",
+    "genre": "runner",
+    "pitch": "A circle walk of six stops that starts by the house and curves round to a magic gate close to where you began. One child steers while the others call out which way to go round the mud.",
+    "core_loop": "Follow the loop stop by stop, listen to the helpers on the sofa, steer past the mud and arrive back near home through the gate.",
+    "why_it_fits": "It settles \"take turns and the others watch\" by giving the watchers a friendly job as path helpers. The older children can guide the 4-year-old, and the loop makes the walk feel like an afternoon outing."
+   },
+   {
+    "title": "Little Explorer's Dry Day",
+    "genre": "runner",
+    "pitch": "A short, nearly straight walk with four stops and no mud at all, for the youngest to do with you sitting beside her at the laptop.",
+    "core_loop": "Press the keys to walk to each stop, read its name together and go through the gate. Nothing ever sends her back.",
+    "why_it_fits": "It tests whether the muddy patches are really wanted for a 4-year-old. It settles \"nothing should ever stop the little one\" in the fullest way, but it drops your mud, so it is not my pick."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps everything you asked for and is easy to follow for all ages. Mud kept to the side of the path gives the 7 and 11 year olds something to steer around without making it hard for the 4 year old.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You asked for a calm, sweet garden walk, and the sword battle also needs a mouse to aim, while you want to use the keyboard."
+   },
+   {
+    "genre": "tactics",
+    "why": "On a laptop it is played by clicking with the mouse, and you want to use the keyboard."
+   }
+  ],
+  "said_to_creator": "1. You would rather nobody wins, but the game still counts points: they go up at each stop, down a little for mud, and include a bonus for speed at the end. No clock ever ends a turn, and I suggest simply not comparing scores. 2. The walk needs at least four stops, so I added a flower bench to your roses, pond and apple tree.",
+  "used": [
+   {
+    "decision": "Offer three runner shapes that differ in route, mud and how others join in, and name the unclear wish each settles",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "No time limit, few hazards kept off the main line, soft daytime lighting",
+    "card": "th-mda-submission"
+   },
+   {
+    "decision": "Stop names point at garden scenery, with no race",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Family members take turns on one computer while the others help",
+    "card": "pu-family-pc-home"
+   },
+   {
+    "decision": "A loop route for the second option",
+    "card": "th-mda-submission"
+   },
+   {
+    "decision": "At least four stops, so a flower bench is added",
+    "card": "none"
+   },
+   {
+    "decision": "Rule out battle and tactics because they need a mouse on PC",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Sunny Garden Stroll: prototype decisions\n\n## 1. Look\n- Storybook low-poly garden with soft pastel colours and a warm, sunny sky. Lighting preset: morning (soft daylight).\n- Palette: leaf green, rose pink, pond blue, apple red, butter yellow, and a warm brown for the mud so it stands out from the path.\n- A pale stone path winds from the back step to the gate. Each stop has a big, clear landmark: rose bushes, a pond, an apple tree, a bench among flowers. The magic gate is the portal.\n- Scenery stays off the path, so the next stop is easy to see.\n- `art.prompt_style`: \"storybook low-poly, soft pastel colours, gentle painterly gradients on flat facets, warm afternoon sun, calm cozy mood\"\n- Key art prompt: \"A small child walking along a winding stone path in a sunny cottage garden, seen from behind and a little above, rose bushes close by, a round brown mud patch beside the path, a pond and an apple tree further on, a softly glowing garden gate in the distance, storybook low-poly, soft pastel colours, warm afternoon sun, no text, logos or interface\"\n\n## 2. Story beats\n**Intro card:** \"Come for a stroll in Grandma's garden. There's a magic gate waiting at the end.\"\n\n| Beat | Label on arrival | What the walk there asks |\n|---|---|---|\n| Start: the back step | (none) | |\n| 1. Roses | \"The roses are out today.\" | Learn the keys. No mud. |\n| 2. Pond | \"The pond is very still.\" | Notice one patch, well off to one side. |\n| 3. Apple tree | \"Apples, high up in the leaves.\" | Follow a bend with a patch nearer the path, on the other side. |\n| 4. Flower bench | \"Grandma's bench, warm in the sun.\" | Steer gently around a patch at the edge of the straight line, with a wide way past. |\n| End: magic gate | (the portal) | A clear last stretch, straight to the gate. |\n\n## 3. Flow and times\n1. The child whose turn it is sits at the laptop, and the others watch from the sofa. Someone reads the card aloud (about 15 s).\n2. Walk the five stretches, 8 m each, 40 m in all. A clean walk takes about 17 s. A first go with stops and mud may take a minute or so (an estimate to check).\n3. Each label shows for about 2 s.\n4. Walk through the gate, then pass the laptop on.\n\nFour turns, including Grandma's, should take roughly 5 minutes. There is no time limit and no turn limit.\n\n## 4. Rules the player reads\n- Use the keys to walk.\n- Visit the roses, the pond, the apple tree and the bench, in that order.\n- Muddy patches send you back. Walk around them.\n- Take as long as you like.\n- Go through the magic gate to finish.\n- Take turns.\n\n## 5. Scoring\nThis is the engine's scoring: +100 for each stop, -25 for each step into mud, and +300 plus a time bonus at the gate. The design names no winner and asks nobody to compare scores.\n\n## 6. What happens at the end\nThe turn ends when the player reaches the gate, and the score appears with its bonus. Suggested family habit: everyone on the sofa cheers, whatever the number, and the next child has a go.\n\n## 7. Playtest questions\n1. Can the 4-year-old reach the gate using the keys, perhaps with a finger pointing the way?\n2. Does being sent back by mud make her giggle or upset her? If it upsets her, try two patches, or move them further from the path.\n3. Is there still a little to steer around for the 11-year-old?\n4. Do the watchers stay interested for each turn?\n5. Do the children start comparing scores?\n6. Is one walk long enough, or do they want more stops?\n\n## Plan numbers\n4 stops, 3 muddy patches (about 0.8 m radius), 8 m between points, 40 m route, no time limit, no turn limit, 1 player at a time, play mode \"together\".",
+  "plan": {
+   "units": 4,
+   "hazards": 3,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. You'd rather nobody wins, but the game will still show a score: points for each stop, a little off for each muddy step, and a bonus at the gate that includes time. There is no clock to stop anyone, and you needn't mention the numbers.\n2. The walk is short, about 17 seconds without mistakes and probably longer for your youngest, so each child's turn comes round quickly. Mud sends the player back but never ends the turn.",
+  "used": [
+   {
+    "decision": "Storybook pastel look with morning daylight",
+    "card": "pt-style-storybook"
+   },
+   {
+    "decision": "Key art shows one moment of play with no text or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Arrival labels are short lines about the garden, with no actions the player cannot do",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Calm intro card with no threats or countdown",
+    "card": "st-feel-submission-words"
+   },
+   {
+    "decision": "Wide spacing and the next stop always in sight",
+    "card": "pu-calm-tour-route"
+   },
+   {
+    "decision": "Three muddy patches, first stretch clear, each later one asking a little more, following the chosen option",
+    "card": "none"
+   },
+   {
+    "decision": "Four stops, 8 m apart, giving a 40 m route",
+    "card": "runner on PC limits"
+   },
+   {
+    "decision": "No time limit or turn limit",
+    "card": "none"
+   },
+   {
+    "decision": "Engine scoring stated as it is, with no winner named",
+    "card": "runner on PC limits"
+   },
+   {
+    "decision": "Turns with one player at a time while others watch",
+    "card": "none"
+   },
+   {
+    "decision": "Playtest questions centred on the youngest player and on keeping interest for the oldest",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Sunny Garden Stroll: build plan\n\n1. **Setup:** genre runner, PC keyboard (WASD), play mode \"together\", 1 player at a time. `time_limit_s`: null. `turn_limit_s`: null.\n2. **Look:** lighting preset morning. `art.prompt_style`: \"storybook low-poly, soft pastel colours, gentle painterly gradients on flat facets, warm afternoon sun, calm cozy mood\". Palette: leaf green, rose pink, pond blue, apple red, butter yellow, and warm brown for mud.\n3. **Route (x = right, z = forward, in metres):** 5 stretches of about 8 m, 40 m in all. A clean walk takes about 17 s.\n   1. Start, back step: (0, 0)\n   2. Checkpoint 1, roses: (0, 8)\n   3. Checkpoint 2, pond: (4, 14.9)\n   4. Checkpoint 3, apple tree: (1.3, 22.4)\n   5. Checkpoint 4, flower bench: (1.3, 30.4)\n   6. Portal, magic gate: (1.3, 38.4)\n4. **Muddy patches (3 hazards, radius 0.8 m):**\n   1. Roses to pond: centre (0.1, 12.6), left side, about 2.2 m off the straight line. Easy to notice and well out of the way.\n   2. Pond to apple tree: centre (4.1, 19.2), right side, about 1.5 m off the line.\n   3. Apple tree to bench: centre (0.6, 26.4), left side, 0.7 m off the line, so it just overlaps the straight line. A small step to the right clears it. Keep the whole right side open.\n   4. No mud on the first stretch (start to roses) or the last (bench to gate).\n5. **Path and scenery:** a pale stone path follows the route and curves gently to the right of patch 3. Place each landmark beside its checkpoint, about 2 to 3 m off the path: rose bushes, pond, apple tree, bench among flowers. Keep other scenery off the path and the ways around the mud, with the next stop in clear view.\n6. **Intro card:** \"Come for a stroll in Grandma's garden. There's a magic gate waiting at the end.\"\n7. **Goal:** \"Visit four garden spots, then walk through the magic gate.\"\n8. **Checkpoint labels:**\n   1. \"The roses are out today.\"\n   2. \"The pond is very still.\"\n   3. \"Apples, high up in the leaves.\"\n   4. \"Grandma's bench, warm in the sun.\"\n9. **Rules shown to the player (`game.rules`):**\n   1. \"Walk with the W, A, S and D keys.\"\n   2. \"Visit the roses, pond, apple tree and bench in order.\"\n   3. \"Mud sends you back and costs 25 points. Walk around it.\"\n   4. \"Take as long as you like. There is no time limit.\"\n   5. \"The magic gate ends your turn, with 300 points and a time bonus.\"\n10. **Scoring (engine, fixed):** +100 per checkpoint, -25 per mud step, +300 plus a time bonus at the gate.\n11. **Turns:** one child plays while the others watch, then passes the laptop on.\n12. **Playtest:** check that the 4-year-old can reach the gate and is not upset by the mud. If she is, move patch 3 further from the path. Also watch whether the 11-year-old still has enough to steer around and whether the children compare scores.",
+  "said_to_creator": "Your garden walk is planned with no time limit: roses, pond, apple tree, a flower bench, three muddy patches and the magic gate. You walk with the W, A, S and D keys, so you may like to show the little one those first.\n\nYou'd rather nobody wins, but the game will still show a score at the end, with points off for mud and a bonus for time. It names no winner in this plan, so you might simply cheer everyone through the gate.",
+  "used": [
+   {
+    "decision": "Four checkpoints, about 8 m apart, 40 m route, three patches of 0.8 m radius",
+    "card": "runner on PC"
+   },
+   {
+    "decision": "Walking with WASD and no room-size limits",
+    "card": "gn-runner-pc"
+   },
+   {
+    "decision": "No time or turn limit",
+    "card": "none"
+   },
+   {
+    "decision": "Five short rules that match the real score, including the time bonus",
+    "card": "gn-runner-scoring"
+   },
+   {
+    "decision": "Story-line labels that name no action the player cannot do",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Loop of spotting the next stop, steering around mud and arriving",
+    "card": "th-core-loop-per-genre"
+   },
+   {
+    "decision": "Morning lighting and gentle mud hazards",
+    "card": "cu-farm"
+   },
+   {
+    "decision": "Patch positions that get gradually closer to the path, with a wide way past",
+    "card": "none"
+   }
+  ]
+ }
+}
