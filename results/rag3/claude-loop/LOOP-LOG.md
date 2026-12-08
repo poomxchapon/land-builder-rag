@@ -220,3 +220,21 @@ The hold-out test on 12 unseen briefs (`results/rag3/holdout/RESULT.md`: +1.75 o
 On the three briefs the repaired code now gives one walker and no custom mode. That is a check that the fix does what it says, **not a re-test**: the 12 briefs are used up. Checks: rules 56 passed, timing 38, the app's tests 53.
 
 What the hold-out showed that eight rounds of review could not: in the loop the structured briefs were written with care by the reviewing session. The real interview step is a model, and it makes mistakes the base then repeats with authority. The next test has to include that step as it really runs.
+
+### Second hold-out test (8 Dec 2026): the round 9 base on 30 new briefs
+`results/rag3/holdout2/RESULT.md`. Protocol and briefs committed first (`4d553e7`), base pinned at round 9. **+3.88 overall (3.24 to 7.12), 30 of 30 briefs for the base, exact p = 0.000000002.** No base design is a custom game; the interview model marked an outside wish in 9 briefs and gave none a decision. Promises the limits rule out: 353 to 63. Silent changes level (66 to 60). A check by code alone (`mech.mjs`): designs with a number the engine cannot take, 22 of 60 without the base, 14 of 60 with it.
+
+What the 14 show, for the next round (not done): the plan's count is called "units" and the weaker designer wrote 1, 9, 24 and 38 into it; four plans set a turn cutoff equal to the whole play; the hazard ceiling of 12 is in the schema and not in the limits text.
+
+### Round 10 (8 Dec 2026): three items logged as not built, built while the test ran
+Made in the app copy while the second hold-out ran on the pinned copy; **not part of that test and not measured.**
+
+| Logged in | Item | Done |
+|---|---|---|
+| Round 7 | Flow templates carry their clock times and counts; a weaker designer copies them although the label says not to | Each of the 10 flow cards has an `order` written by hand: the events in order, with no digit in it. That is what is sent, labelled "the order of events of a worked example for another brief: the times and counts come from the facts and the limits"; do and avoid lines that contain a number are left out. A first version cut the numbers out with patterns and lost half the events (one card came out as "intro, boss, results"), so nothing is cut by pattern. |
+| Round 7 | A check that one attempt fits the length the creator gave | The prototype's flow is read to its last time and compared with one go (the creator's turn length, or the play length when players do not take turns and it is not an event). More than 10% over (25% when the creator said "about", 2% when exact) is returned to the designer, unless a decision's conflict says that one go will run over. This is a check in the app (`flowErrors`), not text in the block. |
+| Round 8 (N2) | Counts left as ranges ("grunts only (2 to 4)") | The limits header says: where the builder needs a count or a time, write one number, never a range. In the real tool the build step's schema already takes only numbers; the ranges appeared in the free-text harness. |
+
+Not built: the catalogue index of models; the three items the second hold-out's mechanical check found.
+
+Checks: rules 57 passed, timing 38, the app's tests 53. App commit `9f3ab3f`.

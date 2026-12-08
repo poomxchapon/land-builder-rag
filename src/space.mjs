@@ -126,6 +126,11 @@ export function factsBlock(q) {
 }
 
 const TURNS = /\btake turns\b|\btaking turns\b|\bturn[- ]based\b|\bturns?\b|\bone (?:at a time|after (?:the|an)other)\b|\bpass(?:es|ing)? the (?:keyboard|controller|headset|pad)\b|\bhot[- ]?seat\b|ผลัดกัน|สลับกัน|ทีละคน|คนละตา|ส่งต่อ/i;
+// Round 10 (logged in round 7, built 8 Dec 2026): one attempt must fit the length the creator gave. The prototype's flow is a list of { t, what };
+// its last time is read ("4:50", "290 s", "5 min") and compared with one go: the creator's turn length, or the play length when players do not take turns and it is not an event.
+export const flowEnd = flow => Math.max(0, ...(flow || []).flatMap(x => { const s = String(x?.t || ''); return [...[...s.matchAll(/(\d{1,2}):(\d{2})/g)].map(m => +m[1] * 60 + +m[2]), ...[...s.matchAll(/(\d+(?:\.\d+)?)\s*(?:s|secs?|seconds?|วินาที)(?![a-z])/gi)].map(m => +m[1]), ...[...s.matchAll(/(\d+(?:\.\d+)?)\s*(?:min|minutes?|นาที)/gi)].map(m => +m[1] * 60)]; }));
+export function flowErrors(b, flow) { const f = briefFacts(b || {}), go = f.turnS || (b?.session_is === 'event' || f.turns ? 0 : f.sessionS), end = flowEnd(flow), mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
+  return go && end > go * (f.exact ? 1.02 : f.about ? 1.25 : 1.1) + 5 ? [`$.flow: the flow runs to ${mmss(end)}, but the creator said one go lasts ${mmss(go)}. Fit one attempt into that time (fewer or shorter parts), or keep it and say in a decision's "conflict" that one go will run over`] : []; }
 /** errors when an answer goes against the brief. plan = { time_limit_s, lighting } read from the step's answer */
 export function briefErrors(b, plan = {}, where = '') {
   const f = briefFacts(b || {}), e = [];

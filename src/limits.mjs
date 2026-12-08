@@ -44,7 +44,7 @@ export function limitsBlock(q, S, spaceRules) {
     const c = S.fortal_field.properties.config.properties;
     out.push(`- Fortal field: ${r(c.players)} players, ${n(c.phases)} phases of ${r(c.phases.items.properties.seconds)} s, at most ${c.foes.maxItems} foe kinds (${r(c.foes.items.properties.hits)} hits), boss ${r(c.boss.properties.hits)} hits, at most ${c.items.maxItems} item kinds and ${c.stations.maxItems} stations, stations x ${r(c.stations.items.properties.x)} and z ${r(c.stations.items.properties.z)}.`);
   }
-  return out.length ? `## Engine limits (read from the engine itself, they overrule every card)\nA number outside these limits cannot be built. Check the storyboard, flow, decisions and rules against them too, not only the plan fields. Every option you list must be inside them, not only the one you pick.\n${out.join('\n')}` : '';
+  return out.length ? `## Engine limits (read from the engine itself, they overrule every card)\nA number outside these limits cannot be built. Check the storyboard, flow, decisions and rules against them too, not only the plan fields. Every option you list must be inside them, not only the one you pick. Where the builder needs a count or a time, write one number, never a range ("4 guards", not "3 to 5 guards").\n${out.join('\n')}` : '';
 }
 
 const strings = (v, at = '$', out = []) => {
