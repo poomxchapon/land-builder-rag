@@ -29,7 +29,7 @@
 
 **Known limits, stated before the result.** As before: reviewers and designers are AI models, three of the four are Claude models, and Claude built the base. The reviewers read the same limits text that the base prints, which favours the base arm on buildability by construction. Nobody builds or plays the games. The creators are invented by a model, and the interview is one pass of written answers, not the live back-and-forth of the real tool. Round 9 was made after seeing the first test's failures, so this test is also a test of whether those repairs hold on new briefs.
 
-## Addendum (8 Dec 2026, 23:20 UTC): a check that needs no reviewer
+## Addendum (8 Dec 2026, 22:44 UTC): a check that needs no reviewer
 
 Written while the designs were being made, before any design of this test was opened, reviewed or scored. Committed before the reviews start.
 
