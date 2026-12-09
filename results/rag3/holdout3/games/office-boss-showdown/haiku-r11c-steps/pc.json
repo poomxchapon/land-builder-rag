@@ -1,0 +1,177 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Gordon's Gauntlet",
+  "description": "A four-chapter sword battle ending with the managing director Gordon, played in turns on the meeting room TV.",
+  "game": {
+   "title": "Gordon's Gauntlet: Five Stages, One Boss",
+   "goal": "Fight through four chapters and defeat Gordon, the managing director.",
+   "story": "The managing director has the spreadsheets. Fight through the finance floor, the budget committee and the invoice flood, then face the beast at the gate. Gordon waits on the stairs. Reach him.",
+   "rules": [
+    "W A S D to move, mouse to aim, left click for the three-hit sword combo. The last hit does double damage.",
+    "Space or right click to dash, which briefly dodges attacks. Use it against the beast in chapter 4.",
+    "Clear each chapter to move on, then defeat Gordon to win.",
+    "Special rule, Applause: three kills in a row without being hit give you a stronger sword for 8 seconds. Getting hit resets the streak.",
+    "Each go is stopped by the operator at about 4 minutes. A result is posted only when the game ends (Gordon falls or you fall), so a stopped go is not posted by the game. The operator notes how much damage you did to Gordon for the wine, because the game does not show it."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Gordon, the Managing Director",
+    "intro": "Gordon, the managing director, stands on the stairs. Where are the spreadsheets?"
+   },
+   "chapters": [
+    {
+     "title": "The Corridor",
+     "line": "Stragglers from the finance floor. Clear them.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Shield Line",
+     "line": "Budget committee. Break their guard.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Swarm",
+     "line": "Invoices everywhere. Keep moving. The crown is in the boardroom, and someone guards the spreadsheets.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Grab the invoices",
+      "color": "#f2e6b8",
+      "shape": "crate"
+     }
+    },
+    {
+     "title": "The Beast",
+     "line": "Dash clear of the charge, then strike.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.on('start', function () {\n  game.vars.streak = 0;\n  game.hud('Three kills in a row for Applause');\n});\ngame.on('kill', function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.5, 8);\n    game.say('Applause!', 'Stronger sword for 8 seconds');\n    game.fx(game.state.player.x, game.state.player.z, '#ffd700');\n  }\n});\ngame.on('hurt', function () {\n  game.vars.streak = 0;\n});\ngame.on('chapter', function (i) {\n  game.vars.streak = 0;\n  if (i === game.state.chapters - 1) {\n    game.say('Gordon', 'Where are the spreadsheets?');\n  }\n});\ngame.on('cleared', function (i) {\n  game.heal(1);\n});"
+  },
+  "art_change": "Dark theme and keep scene are the closest kit match to a stone arena lit like a party hall stage. Office-suit looks, the navy suit and gold crown for Gordon, and any logo cannot be made: enemies and the boss keep the engine's own looks.",
+  "followed": [
+   {
+    "what": "Look: dark stone arena, warm stage light, knight hero",
+    "how": "Theme dark, scene keep, light dusk, hero look knight. Custom suits, crown and logos are not possible, so the engine's own enemy and boss looks are used."
+   },
+   {
+    "what": "Story beats: four chapters then Gordon",
+    "how": "Four chapters (The Corridor, The Shield Line, The Swarm, The Beast) with the prototype's lines, then the boss with its intro line. The foreshadow line is in chapter 3."
+   },
+   {
+    "what": "Flow with times, ending by about 205 s",
+    "how": "Foe counts are small (3, 3, 5, 1) so a beginner finishes the chapters in time to reach Gordon before the 240 s stop."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Controls, dash, clear-to-advance and the double-damage last hit are listed in the rules."
+   },
+   {
+    "what": "Scoring: kills, chapter bonus, win bonus",
+    "how": "This is the engine's own score (enemies defeated and chapters cleared), unchanged."
+   },
+   {
+    "what": "Wine goes to whoever does the most boss damage",
+    "how": "The game does not show boss damage, so the rules say the operator notes it. This is stated openly."
+   },
+   {
+    "what": "What happens at the end and the 240 s stop",
+    "how": "A win or a fall posts a result. A go stopped at 240 s is posted only if the game ended, and the rules say so."
+   },
+   {
+    "what": "Plan: 4 units, 0 hazards, no time limit, 1 player",
+    "how": "Four chapters plus the boss, no hazards, no time limit in the game, solo turns."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "dark, keep, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter goals",
+    "value": "clear, clear, collect, clear",
+    "by": "default"
+   },
+   {
+    "field": "script rule",
+    "value": "Applause streak power-up",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "Gordon, the Managing Director",
+    "by": "creator"
+   },
+   {
+    "field": "turn length",
+    "value": "about 240 s, stopped by operator",
+    "by": "creator"
+   },
+   {
+    "field": "wine ranking",
+    "value": "operator notes boss damage",
+    "by": "engine"
+   },
+   {
+    "field": "hero speed",
+    "value": "1",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

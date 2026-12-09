@@ -1,0 +1,152 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Crown of King Ravi",
+  "description": "A silly birthday sword quest: fight through the castle and win the crown from King Ravi.",
+  "game": {
+   "title": "The Crown of King Ravi",
+   "goal": "Fight through the castle and beat King Ravi to claim the crown.",
+   "story": "King Ravi has declared that only he may wear a crown or eat cake. Arjun, a young knight, swings his shiny sword through the courtyard and the great hall to reach the throne room. Beat the boastful king and the crown is yours!",
+   "rules": [
+    "Arrow keys: move. Space: swing your sword. Shift: dodge.",
+    "Beat the guards in each chapter to move on.",
+    "Chapter 2: pick up golden crowns the guards drop and carry them to the glowing Cake Table zone to power up your sword.",
+    "Watch King Ravi. When he raises his arm, dodge, then strike!",
+    "Beat King Ravi and claim the crown. If time is up, it is a cake break and the party goes on!"
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#4a7bd0",
+    "cape": "#d63a3a"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "King Ravi",
+    "intro": "Ha ha! This crown is MINE, and so is all the cake!"
+   },
+   "chapters": [
+    {
+     "title": "The Courtyard",
+     "line": "The King's guards block the gate. Swing away!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Great Hall",
+     "line": "The King booms from afar: Nobody gets past my guards!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Grab the golden crowns",
+      "color": "#ffd23f",
+      "shape": "star"
+     }
+    },
+    {
+     "title": "The Throne Room",
+     "line": "Tiny guards scatter as King Ravi stomps in.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "var cake = null;\nvar carried = 0;\ngame.vars.cake = null;\ngame.on('chapter', function (i) {\n  if (game.vars.cake) { game.remove(game.vars.cake); game.vars.cake = null; }\n  if (i === 1) {\n    game.vars.cake = game.zone({x: 0, z: -3, r: 2, tag: 'cake', color: '#ff8fc0'});\n    game.say('The Great Hall', 'Grab crowns, then stand on the cake table for power!');\n  }\n  if (i === 2) {\n    game.say('Throne Room', 'Dodge when the King raises his arm, then strike!');\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'crown') {\n    carried += 1;\n    game.fx(e.x, e.z, '#ffd23f');\n  }\n});\ngame.on('enter', function (e) {\n  if (e.tag === 'cake' && carried > 0) {\n    game.power(1.5, 20);\n    game.speed(1.2, 20);\n    game.score(50 * carried);\n    game.say('Cake power!', 'Your sword shines for a while!');\n    carried = 0;\n  }\n});\ngame.on('kill', function (e) {\n  if (game.state.chapter === 1 && Math.random() < 0.4) {\n    game.item({x: e.x, z: e.z, tag: 'crown', color: '#ffd23f', shape: 'star'});\n  }\n});\ngame.on('hurt', function () {\n  carried = 0;\n});"
+  },
+  "art_change": "Bright storybook look: big shapes, shiny sword, bold red cape. King Ravi is a cartoon man with an oversized crown, not a real likeness. Hits make stars and clangs, no blood.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Bright day keep scene with forest-green light, a knight with a bold cape, and a cartoon King Ravi. No blood: the engine shows hits as sparks and foes sit down."
+   },
+   {
+    "what": "Story beats",
+    "how": "Three chapters: Courtyard, Great Hall, Throne Room, ending with King Ravi as the same fixed boss for every child."
+   },
+   {
+    "what": "Flow and times",
+    "how": "Chapters are short (easy, tougher, boss) so a turn is about 5 minutes and the boss fight is reached well before 510 s."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list the keys and the King's raised-arm warning. The engine has no retry per chapter rule, so a knockdown is handled by the engine's own game-over."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine scores kills and chapters cleared and counts the clock up. Boss health and knockdown tie-breaks are not tracked by the engine, so a grown-up keeps the paper chart."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "A win shows the engine's result with the time. The engine cannot stop at 600 s, so a grown-up stops the turn for the cake break; a stopped turn posts no result, so note how far the child got on the paper chart."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "The easy first chapter and the visible raised-arm warning let testers check key learning, turn length and crowd warnings."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest light, bright day",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "crown pickups and cake table power-up",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "King Ravi, same every time",
+    "by": "creator"
+   },
+   {
+    "field": "cutoff",
+    "value": "stopped from outside at 600 s",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

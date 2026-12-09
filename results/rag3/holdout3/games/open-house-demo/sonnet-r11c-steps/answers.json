@@ -1,0 +1,158 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Open Day Tour",
+    "genre": "runner",
+    "pitch": "Buyers walk a bright loop of 5 glowing points, each labelled with a feature of the flat (for example 'Sunlit kitchen island'), and finish at a portal. Two red 'energy bill' hazard circles sit on the later legs. Couples take turns, one walker at a time.",
+    "core_loop": "Touch each glowing point in order, read its label, steer around the hazard circles, step into the portal. One turn has a 70 s cutoff so it ends by itself if the walker wanders off. Handover and results fit the 180 s session.",
+    "why_it_fits": "It settles 'rooms' as zones of the one open-plan area and 'walk the flat' as a gentle route. The first point is close and there is no hazard before point 2. Turn-taking suits first-time couples on 6 x 5 m."
+   },
+   {
+    "title": "Beat the Best Tour",
+    "genre": "runner",
+    "pitch": "A shorter 4-point out-and-around route with a single bill hazard. Each buyer runs it once as a stopwatch run, and the result goes on a leaderboard shown at the open day.",
+    "core_loop": "Walk 4 points and the portal as fast as is comfortable, with each hazard hit sending you back. Times are compared across visitors, and a 60 s cutoff ends a wandering run.",
+    "why_it_fits": "It settles 'memorable' as a friendly bragging score rather than a tour. It differs from option 1 in route shape, a stopwatch with a leaderboard, and a shorter turn. Visitors see no score pressure unless they want it."
+   },
+   {
+    "title": "Walk and Advise Puzzle",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle on 3 boards of 6 x 8, laid out on the real floor in mixed reality. One partner moves while the other calls hints. Boards have 1 guard moving every 3.5 s.",
+    "core_loop": "Capture the targets in order, avoid guards, and compare times and hits with the other partner.",
+    "why_it_fits": "It tests the assumption that the game must be a walk through the flat. It is a different genre, a hint-giving partner and a stopwatch. It drops the glowing-points tour that is the main wish, so it is there to test the idea and not to be picked."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Option 1 is the only one that keeps the creator's main wish: walking glowing points that show off the flat, ending at a portal. It is gentle for first-time headset users, and its turn cutoff makes it end on its own.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "A sword fight does not suit a calm, aspirational walk-through of a flat, and it has no cutoff to end a wandering turn, so the tactics option took the third slot."
+   }
+  ],
+  "said_to_creator": "The hazards can be themed as red 'energy bill' circles, but the engine shows only circles and checkpoint labels, so the bill words cannot be written on the hazards themselves. Each checkpoint label shows for about 2 s, so room features should be short. The route keeps 0.6 m clear at each edge of the 6 x 5 m floor, so please confirm that furniture and onlookers stay outside it.",
+  "used": [
+   {
+    "decision": "Three options chosen from more shapes, differing in genre, goal structure and time",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Close first checkpoint and no hazard before point 2",
+    "card": "sp-players-first-time-vr"
+   },
+   {
+    "decision": "One walker at a time, couples take turns, safe edge clearance",
+    "card": "sp-gentle-first-time-public-mr-defaults"
+   },
+   {
+    "decision": "Per-turn cutoff of 70 s inside a 180 s session",
+    "card": "none"
+   },
+   {
+    "decision": "Indoor steady default lighting with light, airy colours",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Story kept to checkpoint labels, no dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Tactics option uses 3 boards, 1 guard and a 3.5 s beat",
+    "card": "none"
+   },
+   {
+    "decision": "Walking route within floor limits of 6 x 5 m with 0.6 m edges",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "1. **Look.** Real flat visible through the headset, with only the oak floor changed. Soft white and pale gold daylight tones. Each checkpoint is a glowing warm-gold ring. The two hazards are flat red circles. The portal is a tall pale-blue arch. Slow floating light motes as scenery. No flashing.\n\n2. **Story beats (intro card, 3 sentences).** 'Welcome home. Follow the glowing points through your future flat. Keep out of the red circles: they are the energy bills you will not be paying.' Checkpoint labels carry the rest, as feature lines or story lines, with no action verbs. The intro card is the only place the hazards are named, because hazard circles carry no label.\n\n3. **Route (metres from centre, 5 stops plus portal, all inside x +-2.4 and z +-1.9).**\n- P1 'Sunlit kitchen island' (-1.8, -1.3)\n- P2 'Room for a table of eight' (0.2, -1.5), 2.0 m from P1\n- P3 'Garden light through the balcony doors' (1.9, -0.6), 1.9 m\n- P4 'A calm reading corner' (1.2, 1.3), 2.0 m\n- P5 'Space for the whole family' (-0.6, 1.4), 1.8 m\n- Portal (-1.9, 0.3), 1.7 m\n- Hazard 1 at (1.25, 0.2), beside leg P3 to P4, about 1.0 m from both stops\n- Hazard 2 at (-1.0, 0.6), beside leg P5 to portal, about 0.9 m from P5 and the portal\n- The route is a gentle loop with no 180 degree turn. The next glow is always visible. Each hazard leaves a lane wider than 1.2 m.\n\n4. **Flow (180 s match, one walker at a time).**\n- 0:00-0:20 intro card, look around, nothing threatens, nothing to do. A walker who is unsteady may start seated and stand when ready.\n- 0:20-1:30 walker A, turn clock 70 s. P1 is close and the first hazard only appears after P3. A full walk takes about 20 to 40 s, so the 70 s cutoff is slack for looking around.\n- 1:30-1:40 handover. A steps to the safe wall and B steps in.\n- 1:40-2:50 walker B, same 70 s cutoff.\n- 2:50-3:00 results for both walkers.\n\n5. **Rules the player reads.** Walk into the glowing points in order. Stay out of the red circles: touching one sends you back to the last point you reached. Step into the blue portal to finish. Each turn ends by itself after 70 seconds.\n\n6. **Scoring.** Points for each checkpoint reached, a time bonus for finishing through the portal, nothing taken away for a hazard beyond the walk back. Better result: more checkpoints, then the faster time. Ties on both are shown as a tie. If the clock ends a turn, the score counts the checkpoints reached. Friends on their own copy can use the leaderboard.\n\n7. **End.** Portal or the 70 s cutoff ends the turn. After the second turn the results screen shows both walkers, then the game ends on its own.\n\n8. **Safety.** Usable floor is 4.8 x 3.8 m after the 0.6 m edge clearance. Keep a 1.2 m clear lane. Spectators and the other buyer stand outside the route along a wall. Check the real flat for furniture, boxes and cables on the route before each open day.\n\n9. **Playtest questions.** Do first-time buyers read the first label before moving? Do they understand the red circles from the intro card alone? Is 70 s too long or too short for a slow walker? Does the handover feel quick enough for a queue?",
+  "plan": {
+   "units": 5,
+   "hazards": 2,
+   "time_limit_s": 70,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1) Hazards are plain red circles and cannot carry text, so 'high energy bills' appears only on the intro card, which tells buyers what the red circles mean. 2) Your 70 s cutoff is built as the run clock, so each walker's turn ends by itself. Two turns fit the 3 minute session: 20 s intro, 70 s turn, 10 s handover, 70 s turn, 10 s results.",
+  "used": [
+   {
+    "decision": "5 checkpoints, 2 hazards, gaps about 1.7 to 2.0 m inside floor limits",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "20 s calm start with no hazards, first stop close, first hazard after P3",
+    "card": "pt-flow-mr-first-time"
+   },
+   {
+    "decision": "One walker at a time, turn-taking for couples, clear lane and spectators at the wall",
+    "card": "sp-gentle-first-time-public-mr-defaults"
+   },
+   {
+    "decision": "Labels are feature lines with no impossible actions",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Story lives on the intro card and checkpoint labels, no characters talking",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Wide gentle loop, open sightlines, soft daylight colours",
+    "card": "pu-calm-tour-route"
+   },
+   {
+    "decision": "Order of events: intro, easy start, hazards on later legs, portal, results",
+    "card": "pt-flow-runner-2min"
+   },
+   {
+    "decision": "70 s run clock ends turns of walkers who wander, with a checkpoint-count tie rule",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Hazard circles named only on the intro card and 180 s split into phases",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre runner, Quest mixed reality, floor 6 x 5 m, usable x -2.4 to 2.4 and z -1.9 to 1.9. Solo, 1 walker at once, walkers take turns.\n2. Plan: units 5, hazards 2, time_limit_s 70 (one turn, not the match), turn_limit_s null, players_at_once 1.\n3. Start mark at (-0.2, -0.2), 1.9 m from P1, P1 in plain view. No hazard is near the start path before P2.\n4. Checkpoints in order, each a warm-gold ring with its label (feature lines, no action verbs): P1 'Sunlit kitchen island' (-1.8, -1.3); P2 'Room for a table of eight' (0.2, -1.5), 2.0 m from P1; P3 'Garden light through the balcony doors' (1.9, -0.6), 1.9 m; P4 'A calm reading corner' (1.2, 1.3), 2.0 m; P5 'Space for the whole family' (-0.6, 1.4), 1.8 m. All legs are inside 1.2 to 4 m.\n5. Portal: tall pale-blue arch at (-1.9, 0.3), 1.7 m from P5. Route is a loop with no 180 degree turn. Total route about 9.5 m.\n6. Hazards: flat red circles, radius 0.45 m, no label. H1 (1.25, 0.2), 1.0 m from P3 and 1.1 m from P4. H2 (-1.0, 0.6), 0.9 m from P5 and 1.0 m from the portal. Edge to stop gap is at least 0.44 m, above the 0.4 m minimum. Each hazard sits close to its leg, so the walker steers around it on the open side (more than 1.2 m wide). Touching one sends the walker back to the last point reached.\n7. Intro card, 2 sentences: 'Welcome home: follow the glowing points through your future flat. Keep out of the red circles, they are the energy bills you will not be paying.' This is the only place the hazards are named.\n8. Match 180 s: 0:00-0:20 intro card, nothing threatens, walker may start seated. 0:20-1:30 walker A, 70 s turn clock. 1:30-1:40 handover to the safe wall. 1:40-2:50 walker B, 70 s clock. 2:50-3:00 results for both, then the game ends on its own.\n9. Timing: a clean walk is about 10 to 20 s at 0.5 to 1 m/s plus detours, so the 70 s clock only cuts off walkers who wander. The score at cutoff counts. Last card for a cutoff reads kindly, for example 'A lovely look around. You reached 3 of 5 points.'\n10. Scoring, as the engine does it: 100 per checkpoint, minus 25 per hazard hit, plus a bonus at the portal. Rules text says exactly this. The better result is the higher score, and equal scores show as a tie.\n11. Look: real flat visible, only the oak floor restyled, soft white and pale gold, slow floating light motes as scenery, no flashing. Checkpoint tone and 2 s label are the only arrival effects. No voice or music.\n12. Safety: 0.6 m edge clearance kept, 1.2 m clear lane, spectators and the waiting buyer stand along a wall outside the route. Staff check for furniture, boxes and cables before each open day.",
+  "said_to_creator": "1. Scoring differs from the prototype: the engine takes 25 points off for every hazard hit and gives a bonus at the portal, but it has no separate time bonus. So the rules say the higher score wins, and the player is told hits cost 25 points, not 'nothing taken away'. 2. I shortened the intro card to 2 sentences (first-time headset users read less) and kept the energy bills line; also the hazards sit nearly on their legs, not beside them, so walkers steer around on the open side, and a clean walk is nearer 10 to 20 s than 20 to 40 s.",
+  "used": [
+   {
+    "decision": "5 checkpoints spaced 1.8 to 2.0 m on the 4.8 x 3.8 m usable floor",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Spacing, hazard gap and lane checked against the engine limits",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "time_limit_s 70 as one turn, match 180 s from the phases, turn_limit_s null",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Story only on the intro card and checkpoint labels, no talking characters",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Close first checkpoint in view, no hazard before P2, intro card cut to 2 sentences",
+    "card": "sp-players-first-time-vr"
+   },
+   {
+    "decision": "Score at cutoff counts and a kind time-out line on the last card",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Winner decided by engine score, tie shown as a tie",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Few checkpoints for a small room, replay comes from taking turns",
+    "card": "cs-too-many-checkpoints-small"
+   }
+  ]
+ },
+ "repaired": false
+}

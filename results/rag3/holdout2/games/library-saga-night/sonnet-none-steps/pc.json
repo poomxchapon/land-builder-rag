@@ -1,0 +1,208 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Last Warden of the Hollow City",
+  "description": "A five-chapter sword story through a drowned city, played at the library teen evening and ending with the guardian who waits for a successor.",
+  "game": {
+   "title": "The Last Warden of the Hollow City",
+   "goal": "Descend through the drowned city, learn why its guardian still keeps watch, and face the Warden in the last chapter.",
+   "story": "The city drowned three hundred years ago. Tonight, its bell rang. You carry a sword down through the broken gate, past the empty market and the archive, to find out who is still keeping watch.",
+   "rules": [
+    "One sword-bearer plays at a time, and plays the whole chapter.",
+    "Swing the sword with the mouse or keys to beat the enemies that walk in.",
+    "Some chapters ask you to carry lanterns or stand in a lit circle: the objective line tells you what to do.",
+    "Lantern rule: lit circles on the floor are safe light. Standing in one slowly heals you, and each lantern you light makes your sword hit harder for a short time.",
+    "Nothing has a time limit that ends your turn. The room swaps players only at chapter breaks.",
+    "Watchers may call out warnings, but the player decides."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight",
+    "body": "#7a8a99",
+    "cape": "#2f6f6a"
+   },
+   "boss": {
+    "name": "The Warden",
+    "intro": "I am not guarding treasure. I am waiting for someone to take my place."
+   },
+   "chapters": [
+    {
+     "title": "The Sunken Gate",
+     "line": "The city drowned three hundred years ago. Tonight, its bell rang.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Market of Echoes",
+     "line": "Every stall is still set. Someone told these people they would be coming back.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Gather the market lanterns",
+      "color": "#e8c872",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "The Drowned Archive",
+     "line": "One page survives: The Warden stays, so the water does not rise further.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Stair of Names",
+     "line": "Thousands of names are carved here. The last one is the Warden's.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "capture",
+      "seconds": 20,
+      "text": "Stand in the lit circle"
+     }
+    },
+    {
+     "title": "The Last Watch",
+     "line": "It is not guarding treasure. It is waiting for someone to take its place.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 30,
+      "text": "Hold the last watch"
+     }
+    }
+   ],
+   "script": "game.vars.zone = null;\ngame.vars.lit = 0;\nfunction placeZone() {\n  if (game.vars.zone) { game.remove(game.vars.zone); }\n  var a = game.state.arena;\n  game.vars.zone = game.zone({x: game.rand(-a.w * 0.6, a.w * 0.6), z: game.rand(-a.d * 0.6, a.d * 0.4), r: 2, tag: 'lantern', color: '#e8c872'});\n}\ngame.on('start', function () {\n  placeZone();\n  game.say('Lantern light', 'Stand in the lit circle to heal.');\n});\ngame.on('chapter', function (i) {\n  placeZone();\n});\ngame.on('tick', function (dt) {\n  var zs = game.state.zones;\n  for (var k = 0; k < zs.length; k++) {\n    if (zs[k].tag === 'lantern' && zs[k].inside) {\n      game.vars.t = (game.vars.t || 0) + dt;\n      if (game.vars.t >= 2) {\n        game.vars.t = 0;\n        game.heal(1);\n        game.vars.lit = game.vars.lit + 1;\n        game.fx(zs[k].x, zs[k].z, '#e8c872');\n        if (game.vars.lit % 3 === 0) {\n          game.power(1.5, 8);\n          game.say('The lantern burns bright', 'Your sword hits harder.');\n          placeZone();\n        }\n      }\n    }\n  }\n});\ngame.on('kill', function (e) {\n  game.vars.kills = (game.vars.kills || 0) + 1;\n  if (game.vars.kills % 5 === 0) {\n    game.fx(e.x, e.z, '#7fd6c8');\n  }\n});"
+  },
+  "art_change": "Dark theme with the keep scene at dusk stands in for the drowned stone city. Pale lantern light comes from the lit circles. There is no water model, no custom palette and no Warden design: the boss uses the engine's fixed look.",
+  "followed": [
+   {
+    "what": "Look: a drowned stone city that gets darker each chapter",
+    "how": "Dark theme with the ruined keep scene at dusk; pale lantern-coloured circles and sparks give the pale light. The engine cannot change the light per chapter, so the deepening gloom comes from the story lines and the rain in chapter 4."
+   },
+   {
+    "what": "Story beats (5 chapters)",
+    "how": "Five chapters use the prototype's titles and opening lines in order, ending with The Last Watch and the Warden as the final guardian."
+   },
+   {
+    "what": "Flow and times: no clock cuts anyone off, swaps at chapter breaks",
+    "how": "timeLimit is null and no script rule ends a turn on time. Chapter goals are clear, collect, capture and survive, all short, so a chapter fits about 6 minutes with the story read aloud."
+   },
+   {
+    "what": "Rules the room reads",
+    "how": "The rules list repeats one player at a time and watchers calling warnings. The votes and the right to say no are run by the host, outside the game."
+   },
+   {
+    "what": "Scoring: no points and no leaderboard",
+    "how": "The game card shows no score rule. The engine still counts enemies and chapters internally and may show it; progress is the chapter reached."
+   },
+   {
+    "what": "The ending",
+    "how": "The Warden's intro line carries the final story. The vote on staying as Warden is a host talking point and does not change the game."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Chapters start with easy grunts and no beast before chapter 5, so a new player can learn the controls in chapter 1, and the lantern circle heals, which keeps retries fair."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "null",
+    "by": "creator"
+   },
+   {
+    "field": "script",
+    "value": "lantern circle heals and boosts sword",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "The Warden",
+    "by": "prototype"
+   },
+   {
+    "field": "enemies and goals",
+    "value": "build up, four goal types",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

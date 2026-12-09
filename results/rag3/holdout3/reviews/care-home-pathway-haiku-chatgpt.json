@@ -1,0 +1,39 @@
+{
+ "game": "care-home-pathway",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 8,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The promise of no timer at all: removing a time limit does not remove finish-time scoring. Custom setback messages and a guaranteed loss-free score presentation are not supported by the stated capabilities.",
+   "why": "The remaining garden walk closely fits the brief, including arrow-key assistance, few avoidable hazards and a shared portal finish. However, it promises timer-free play while retaining a time bonus. Its six-checkpoint plan also supplies only five checkpoint labels."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The promise of no timer at all: null limits still leave finish-time scoring. Custom kind messages on hazard contact are not supported by the stated capabilities.",
+   "why": "The garden route and low hazard exposure fit, but the roughly nine-second clean walk offers little garden experience. It explicitly replaces requested arrow keys with WASD, although the supplied limits do not establish that replacement as necessary. It accurately discloses the short route and score penalties, but still promises no timer while advertising a time bonus."
+  },
+  "build": "A",
+  "why": "A better preserves the requested assisted arrow-key garden walk. Correct its timer promise, remove unsupported feedback claims and supply the missing checkpoint label."
+ }
+}

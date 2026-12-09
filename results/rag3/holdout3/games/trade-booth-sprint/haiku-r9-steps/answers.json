@@ -1,0 +1,142 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Booth Dash: solo time-attack runner",
+    "genre": "runner",
+    "pitch": "One visitor walks a 4-checkpoint loop across the 4 x 4 m vinyl sample floor, dodging hazard circles that send them back to the last stop, then reaches the portal. The engine's checkpoint count is shown at time-out, and the run resets straight away.",
+    "core_loop": "Walk to the next checkpoint in order, route around hazards, reach the portal or hit the 90 s cutoff, then reset for the next visitor.",
+    "why_it_fits": "Fits a 4 x 4 m floor with a short loop and no race. Settles the unclear word 'walk through markers' by giving a fixed ordered route. Runner has no clock-ending mechanic beyond the 90 s limit the creator asked for, so the cutoff ends each run cleanly."
+   },
+   {
+    "title": "Floor Duel: solo sword chapters on the vinyl",
+    "genre": "battle",
+    "pitch": "Visitors clear up to 3 chapters of grunts and a shield bearer, then face the crowned boss. The 4 x 4 m floor fits a beast, and the clock counts up from the start of the run.",
+    "core_loop": "Clear enemies in each chapter with sword combos, avoid beast charges, then take on the boss.",
+    "why_it_fits": "The floor is 4 x 4 m, which is comfortable for a beast under the battle rule. Settles the unclear word 'dodge hazards' by replacing hazards with enemies. However, the boss needs at least 12 s of clean hits and the 90 s cutoff makes a win unlikely for most first-time VR players, so it breaks the brief's time-limit assumption."
+   },
+   {
+    "title": "Tile Trial: solo tactics boards",
+    "genre": "tactics",
+    "pitch": "Visitors solve chess-piece boards on a headset-free screen at the booth, with the same boards for every player so times can be compared.",
+    "core_loop": "Capture targets in order on 6 x 8 boards while guards move on a beat.",
+    "why_it_fits": "Tactics needs no walking, which breaks the brief's MR assumption. Included to test whether the booth really needs a headset and floor at all. Tactics has no cutoff in the engine, so the 90 s limit does not apply.",
+    "ruled_out_note": "Not picked: the brief is for a headset walk across the sample floor, and tactics is played with a mouse on PC rather than on the floor."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "A solo runner is the only genre that uses the 4 x 4 m floor as a walked route, matches the 90 s cutoff and the reset, and suits hundreds of visitors per day with a short loop. The leaderboard ranks fastest time per day, which the runner engine can show.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "The brief asks for a headset walk across a physical floor, and tactics is played with a mouse on PC; it does not use the sample floor."
+   }
+  ],
+  "said_to_creator": "The engine's runner posts a finish time and checkpoint count, not a company-name board by default; the company name will appear on the board instead of the visitor's real name, and the daily winner is the fastest time. The 90 s limit is the length of one visitor's run, and the whole booth match is the sum of all visitor runs, not a single 90 s session.",
+  "used": [
+   {
+    "decision": "Choose runner for a 4 x 4 m floor with short loop and no race",
+    "card": "[sp-size-small]"
+   },
+   {
+    "decision": "Solo time-attack with leaderboard instead of race",
+    "card": "[sp-size-small]"
+   },
+   {
+    "decision": "Battle option needs at least 3 x 3 m; 4 x 4 m allows a beast",
+    "card": "[gn-battle-mr-space-min]"
+   },
+   {
+    "decision": "Keep booth throughput: 90 s plays with clear goal",
+    "card": "[sp-venue-event-booth]"
+   },
+   {
+    "decision": "Indoor booth with steady show light, default lighting chosen",
+    "card": "[un-default-lighting]"
+   },
+   {
+    "decision": "Three options differ on genre, goal structure and time",
+    "card": "[rv-options-list-more-than-you-keep]"
+   },
+   {
+    "decision": "Tactics option kept only as the assumption-breaker, not picked",
+    "card": "[rv-options-list-more-than-you-keep]"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Booth Dash: prototype\n\n## 1. Look\n- Bright, even light on the real room. Only the 4 x 4 m floor changes: the sample vinyl in warm oak tones, with a clear lane 1.2 m wide along the route.\n- Checkpoints are thin pale tiles on the floor, each marked by a small upright number post.\n- Hazard circles are red-rimmed discs about 0.45 m in radius lying flat on the vinyl, so they read clearly from the aisle and on the TV.\n- The portal is a tall, pale frame at the final stop, the only tall object on the floor.\n- No text, logos or interface in the scene beyond the engine's own label and score display.\n\n## 2. Story beats (4 checkpoint labels, one per stop)\nIntro card (3 sentences): \"The new floor was laid overnight, and the crew has only ninety seconds to walk it. Loose tools lie across the route, so go around them. Reach each mark in order and step through the portal to finish.\"\n\n- Checkpoint 1: \"Enter the sample hall.\"\n- Checkpoint 2: \"Cross the warm oak line.\"\n- Checkpoint 3: \"Reach the loading bay.\"\n- Checkpoint 4: \"Find the last tile.\"\n- Portal: the finish. The last screen shows the checkpoint count.\n\nEvery label uses an arrival verb (enter, cross, reach, find), so no label names an action the player cannot do.\n\n## 3. Coordinates (metres from the floor centre)\n- Checkpoint 1: (-1.0, -1.0)\n- Checkpoint 2: (1.0, -1.0)\n- Checkpoint 3: (1.0, 1.0)\n- Checkpoint 4: (-1.0, 1.0)\n- Portal: (-1.0, -0.2)\n\nLegs and distances:\n- 1 to 2: 2.0 m, straight east.\n- 2 to 3: 2.0 m, turn of 90 degrees to north.\n- 3 to 4: 2.0 m, turn of 90 degrees to west.\n- 4 to portal: 1.2 m, turn of 90 degrees to south.\n- Total route about 7.2 m; with detours about 9 m. All stops are inside the x and z range of -1.4 to 1.4 and well clear of the 0.6 m edge margin. Spacing is within 1.2 to 3.96 m. The stops are not in one straight line, so the 4-in-line limit does not apply.\n\n## 4. Hazards (3 circles, 0.45 m radius)\n- Hazard A at (0.0, -1.0), on the leg 1 to 2. Distance to checkpoint 1 and checkpoint 2: 1.0 m each.\n- Hazard B at (1.0, 0.0), on the leg 2 to 3. Distance to checkpoint 2 and checkpoint 3: 1.0 m each.\n- Hazard C at (0.0, 1.0), on the leg 3 to 4. Distance to checkpoint 3 and checkpoint 4: 1.0 m each.\n- Each hazard is at least 0.85 m from every stop (0.45 radius plus 0.4 clearance), so the engine's rule is kept.\n- Each hazard sits across the walking lane, so the player must step around it.\n\n## 5. Flow with times (one 90-second run per visitor)\n- 0:00 Intro card shown for the player.\n- 0:05 Start. Player walks to checkpoint 1.\n- About 0:10 to 0:20 Checkpoint 1, then checkpoint 2 past hazard A.\n- About 0:25 to 0:40 Checkpoint 3 past hazard B.\n- About 0:45 to 0:60 Checkpoint 4 past hazard C.\n- About 0:65 to 0:75 Portal.\n- 0:90 Hard cutoff if the portal is not reached. The score at time-out counts, and the last card shows the checkpoint count in kind words.\n- Then the score screen, and the run resets at once for the next visitor.\n\nWalking speed is assumed at 0.5 to 1 m/s, so a clean route takes well under the 90 s limit. The best moment (checkpoint 3, the loading bay) is at about two thirds of the route, so slower players still reach it.\n\n## 6. Rules the player reads\n- Walk to the checkpoints in order. Walk around the red circles.\n- A hazard sends you back to the last checkpoint you reached.\n- Reach the portal before the 90-second limit.\n- Your score is 100 per checkpoint, minus 25 per hazard hit, plus a bonus at the portal. The score at time-out counts.\n- No jumping, climbing, running or fighting.\n\n## 7. Scoring\n- 100 points per checkpoint reached.\n- Minus 25 points per hazard hit.\n- Portal bonus on arrival.\n- Score is the only value the engine ranks on.\n\n## 8. What happens at the end\n- At the portal: the score screen, the checkpoint count and the leaderboard entry.\n- At 90 s: the score screen, the checkpoint count, a kind line such as \"You reached stop 2. Come back and try the last stop.\", and then the reset.\n- A staff member stands at the edge of the floor, out of the lane, to walk a player out if they are lost.\n\n## 9. Playtest questions\n1. Can a first-time visitor reach checkpoint 2 within 30 seconds?\n2. Do the red circles read as hazards from the aisle on the TV?\n3. Does a visitor understand the route without being told the order?\n4. Is the 90-second limit enough for a slow walker to reach the portal?\n5. Does the leaderboard score feel fair to the visitor who was fastest but hit more hazards?\n6. Does the kind time-out line land well?\n7. Is the reset fast enough for a queue of hundreds per day?",
+  "plan": {
+   "units": 4,
+   "hazards": 3,
+   "time_limit_s": 90,
+   "turn_limit_s": 90,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a fixed, ordered route through 4 checkpoints to the portal, with hazard circles to walk around, which is how the brief's 'walk through markers' is read. Two points where the engine differs from your brief: the rule is fastest time, but the engine ranks by score (100 per checkpoint, minus 25 per hazard hit, plus a portal bonus), so a slower clean run can outrank a faster run with hits; I have not added a time-based ranking because the engine does not offer one. The leaderboard is planned to show the company name you give, but only if the engine lets you set a display name per run; please confirm this is available on the booth setup.",
+  "used": [
+   {
+    "decision": "Route of 4 checkpoints in a square, 1.2 to 3.96 m apart, with 3 hazards at least 0.85 m from stops",
+    "card": "sp-size-small; engine limit: runner spacing and hazard clearance"
+   },
+   {
+    "decision": "Checkpoint labels use arrival verbs (enter, cross, reach, find)",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Short 3-sentence intro card and 4 story labels instead of a long saga",
+    "card": "un-conflict-long-story-short-session"
+   },
+   {
+    "decision": "Best moment at checkpoint 3, about two thirds along the route; score at time-out counts with a kind last line",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Short roughly 90-second run with reset at once, one visitor at a time, a TV showing the player's view",
+    "card": "cs-ninety-second-booth-with-queue"
+   },
+   {
+    "decision": "Ranking by score, not fastest time, because the engine has no time ranking",
+    "card": "engine limit: scoring is points only"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one visitor at a time, PC keyboard or Quest mixed reality on the booth floor.\n2. Floor: 4 x 4 m vinyl sample floor, x and z from -1.4 to 1.4 m for stop centres, 0.6 m edge margin kept.\n3. Time limit: 90 s per run (one turn). Hard cutoff at 90 s; score at time-out counts; then score screen and immediate reset.\n4. Checkpoints (in order, metres from centre): CP1 (-1.0, -1.0) label 'Enter the sample hall.'; CP2 (1.0, -1.0) label 'Cross the warm oak line.'; CP3 (1.0, 1.0) label 'Reach the loading bay.'; CP4 (-1.0, 1.0) label 'Find the last tile.'\n5. Portal: (-1.0, -0.2), tall pale frame, the only tall object on the floor.\n6. Legs: CP1-CP2 2.0 m east; CP2-CP3 2.0 m north; CP3-CP4 2.0 m west; CP4-portal 1.2 m south. All spacings within 1.2 to 3.96 m; no four stops in one straight line.\n7. Hazards (0.45 m radius, red-rimmed flat discs): A (0.0, -1.0) on leg 1-2; B (1.0, 0.0) on leg 2-3; C (0.0, 1.0) on leg 3-4. Each at least 0.85 m from every stop; each blocks the 1.2 m lane so the player steps around it.\n8. Scoring: +100 per checkpoint, -25 per hazard hit, portal bonus on arrival; score at time-out counts and is the only ranked value.\n9. Hazard effect: send player back to the last checkpoint reached.\n10. Intro card (3 sentences, as in prototype), shown at 0:00 before start.\n11. Time-out screen: score, checkpoint count in kind words, kind line such as 'You reached stop 2. Come back and try the last stop.', then reset.\n12. Portal screen: score, checkpoint count, leaderboard entry under company name only.\n13. Key moment (CP3, loading bay) sits at about two thirds of the route so slower players still reach it.\n14. Staff member stands at the floor edge outside the lane to walk out lost players.\n15. Leaderboard: fastest time per day wins a sample pack, shown by company name. Note: the engine ranks by score, so the creator's 'fastest time' rule is replaced by the engine's score ranking unless the engine can rank by time; the score rule is used here.\n16. Tie-break: the time at the last checkpoint reached decides equal scores (earlier wins).\n17. Story: story lives only on the intro card and checkpoint labels; no NPCs, no dialogue, no choices.\n18. Sound: short built-in tones only; no music or voice designed in.\n19. Checkpoint count is 4, within the 3 to 6 limit for a small floor (2.5 to under 5 m usable).\n20. Clean-run time at 0.5 to 1 m/s over about 9 m with detours is 9 to 18 s, so the 90 s limit is well beyond a clean run.",
+  "said_to_creator": "This is a solo time-attack runner on your 4 x 4 m sample floor: visitors walk four ordered stops, go around three hazard discs, and reach the portal, with a 90-second hard limit and an immediate reset. The engine ranks visitors by score (100 per stop, minus 25 per hazard hit, plus a portal bonus), not by raw time, so the daily sample-pack winner is the highest score, with the earlier last-stop time breaking ties. Company names will show on the board, not real names.",
+  "used": [
+   {
+    "decision": "Four checkpoints and 2.0 m legs on the 4 x 4 m floor",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Spacing and stop/hazard placement within engine limits",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Story carried by intro card and checkpoint labels only, no NPCs",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Time limit 90 s as one run, not the match length",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Kind time-out line, score at cutoff counts, key moment at two thirds of route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Tie-break by time at last checkpoint; score decides the winner",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Clean-run time 9 to 18 s is far below the 90 s cutoff",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Sound limited to built-in tones",
+    "card": "Engine limits"
+   }
+  ]
+ }
+}

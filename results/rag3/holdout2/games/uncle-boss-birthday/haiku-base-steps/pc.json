@@ -1,0 +1,173 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Arjun's Quest: Forest Road",
+  "description": "A silly, friendly sword adventure through a sunny forest for Arjun's 9th birthday, ending with a crowned boss.",
+  "game": {
+   "title": "Arjun's Quest: Forest Road",
+   "goal": "Fight down the forest road and defeat the Crowned Oak King.",
+   "story": "The road into the forest is haunted by the Oak King's followers, and only a brave young knight can cut through. Swing your sword, break the shield-bearers, dodge the big beast and gather the glowing acorns. Then face the Crowned Oak King and break his bark crown!",
+   "rules": [
+    "Move with W A S D, aim with the mouse, and left click to swing the sword.",
+    "The third hit of a combo does double damage and reaches further.",
+    "Press Space or right click to dash and briefly dodge attacks.",
+    "Royal Rally: beat 3 foes in a row without being hit and your sword and feet get stronger for 8 seconds.",
+    "Clear each chapter, collect the 4 acorns in chapter 4, then defeat the Crowned Oak King to win."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#4f8f3a",
+    "cape": "#d4a017"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Uncle Ravi, the Crowned Oak King",
+    "intro": "The Crowned Oak King wakes. Break the bark crown!"
+   },
+   "chapters": [
+    {
+     "title": "The Mossy Road",
+     "line": "A few grunts line the road. Learn your sword!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Shield Wall",
+     "line": "Shield-bearers block the path. Use the third hit to break through!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Forest Beast",
+     "line": "A big beast charges! Dash away from its red rings.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Acorn Break",
+     "line": "Glowing acorns lie along the path. Gather them for the final push.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Gather glowing acorns",
+      "color": "#d9a441",
+      "shape": "fruit"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.on(\"kill\", function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.5, 8);\n    game.speed(1.2, 8);\n    game.say(\"Royal Rally!\", \"Three in a row! Your sword glows.\");\n    game.fx(game.state.player.x, game.state.player.z, \"#ffd54a\");\n  }\n  if (e.kind === \"beast\") {\n    game.item({ x: e.x, z: e.z, tag: \"heart\", color: \"#ff6680\", shape: \"heart\" });\n  }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag === \"heart\") {\n    game.heal(2);\n    game.score(50);\n  }\n});\ngame.on(\"hurt\", function () {\n  game.vars.streak = 0;\n});\ngame.on(\"chapter\", function () {\n  game.vars.streak = 0;\n});"
+  },
+  "art_change": "The boss keeps the engine's own crowned-warrior look. It cannot be a likeness of the real Uncle Ravi, so only the name carries the joke. No logo or custom character is added.",
+  "followed": [
+   {
+    "what": "Look: sunlit forest road, green canopy, gold light, no blood",
+    "how": "Forest theme, orchard scene and day light give greens and warm gold. Knight hero, cartoon foes, nothing bloody."
+   },
+   {
+    "what": "Story beats: intro card and four chapters",
+    "how": "The intro story matches. Chapters are grunts, shield-bearers, beast, then acorns, in that order."
+   },
+   {
+    "what": "Boss: the Crowned Oak King with a fixed intro line",
+    "how": "The boss is always the same. Its name also carries Uncle Ravi, and the intro line is the prototype's."
+   },
+   {
+    "what": "Flow with times, ending by about 510 s",
+    "how": "Four short chapters with small foe counts, then the boss. The engine has no time limit, so the adult stops play at 600 s if needed."
+   },
+   {
+    "what": "Rules the player reads: WASD, mouse, 3-hit combo, dash",
+    "how": "All are listed in the rules, plus the Royal Rally rule from the script."
+   },
+   {
+    "what": "Scoring: kills, 200 per chapter, win bonus",
+    "how": "The engine's own score rules apply. The script only adds 50 points for a heart."
+   },
+   {
+    "what": "What happens at the end: win, lose, stopped at cut-off",
+    "how": "A result is posted only when the game ends on its own. A player stopped at the cut-off does not get a leaderboard result."
+   },
+   {
+    "what": "Plan: 4 chapters, 0 hazards, no time limit, 1 player at once",
+    "how": "Four chapters, no hazards, no engine timer, and one child plays per turn."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, orchard, day",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "boss name",
+    "value": "Uncle Ravi, the Crowned Oak King",
+    "by": "creator"
+   },
+   {
+    "field": "script rule",
+    "value": "Royal Rally streak and beast heart",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none, counts up",
+    "by": "engine"
+   },
+   {
+    "field": "goals",
+    "value": "clear x3, collect x1",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

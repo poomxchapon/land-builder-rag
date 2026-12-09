@@ -1,0 +1,39 @@
+{
+ "game": "care-home-pathway",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 6,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Custom kind message on a hazard hit (the engine only shows labels on checkpoint arrival). A pause feature that waits indefinitely (no pause is listed in the limits). The confusing line about 'arrow-key-free checkpoints'.",
+   "why": "A valid runner with 6 checkpoints, 2 hazards far from the line, no time limit and a warm finish card. But the route is only 21 m, about 9 s of walking, which is very thin for a garden walk; the design admits this. It replaces arrow keys with W A S D and says so, although the limits do not clearly rule out arrow keys for the runner. A time bonus implies a running clock, which sits uneasily with 'no timer at all', and this is not addressed. It promises a gentle on-screen line on a hazard hit and an indefinite pause, neither of which the limits support."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Soft gentle message on a hazard hit. A pause that holds for a tea break (not in the limits). 'Replay available any time'. The portal 'lighting up' with a tone at the finish (the portal glows constantly). The checkpoint label 'Rest by the bench' implies an action the player cannot do.",
+   "why": "A valid runner with 6 checkpoints, 2 off-line hazards, a calm hazard-free stretch, soft morning look, a long route that can reach up to 99 m, and no time limit. It keeps the arrow keys the creator asked for and gives the carer a clear role reading labels aloud. It correctly states the audio limits. Like A, it promises a soft hit message and a pause feature the limits do not provide, and it leaves the time-bonus clock unaddressed. A few labels imply sound or resting that cannot happen."
+  },
+  "build": "B",
+  "why": "Both are the same sound runner plan with similar over-promises (hit message, pause). B offers a longer, more garden-like walk and keeps the requested arrow keys. A shrinks the walk to about 9 s and swaps to W A S D on an uncertain basis."
+ }
+}

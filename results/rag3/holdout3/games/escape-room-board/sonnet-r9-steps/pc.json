@@ -1,0 +1,141 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Vault Terminal",
+  "description": "A five-board chess-piece puzzle on a fake bank terminal. Capture the locks in order past beating guards to reveal the code for the next lock.",
+  "game": {
+   "title": "The Vault Terminal: Captain and Crew",
+   "goal": "Capture the numbered locks in order on all 5 boards to reveal the code for the next lock.",
+   "story": "You are inside the bank's security grid. Each board is a floor the guards sweep on a beat. One captain at the keyboard moves the piece while the crew reads the red squares and calls the line. Open all five locks and the terminal gives up its code.",
+   "rules": [
+    "You are one chess piece and move as it really moves, using the arrow keys and Enter.",
+    "Capture the numbered targets in order, 1 first.",
+    "Never end a move on a square a guard attacks. Red squares are the danger.",
+    "Guards step on a beat. Each hit adds 5 seconds to your time.",
+    "The ranking is boards cleared first, then total time. The game has no time limit, so if the host stops a run early, no result is posted."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Slip past the night desk",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Cross the lobby floor",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.2
+    },
+    {
+     "piece": "bishop",
+     "story": "Down the cable shaft",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3
+    },
+    {
+     "piece": "bishop",
+     "story": "Through the deposit hall",
+     "targets": 5,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 2.5
+    },
+    {
+     "piece": "queen",
+     "story": "The vault door",
+     "targets": 6,
+     "guards": 4,
+     "tables": 2,
+     "cracks": 4,
+     "beat": 2,
+     "king": true
+    }
+   ]
+  },
+  "art_change": "Dark green glass terminal look with amber grid lines. The closest built-in theme is used, and no bank logo appears inside the game.",
+  "followed": [
+   {
+    "what": "Look: fake bank terminal, dark green glass, amber grid, red threatened squares",
+    "how": "Art note asks for the green and amber terminal look. Guard-attacked squares are shaded red by the engine."
+   },
+   {
+    "what": "Story beats: five boards from night desk to vault door",
+    "how": "Each board story line uses the prototype's title and piece: rook, knight, bishop, bishop, queen."
+   },
+   {
+    "what": "Flow with times: about 10:10 total, under 12 minutes",
+    "how": "Five boards with rising targets and faster beats, planned to finish near 10 minutes."
+   },
+   {
+    "what": "Board counts per board",
+    "how": "Targets, guards, tables, cracks and beats are copied exactly from the prototype."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the movement, capture order, guard, hit and beat rules."
+   },
+   {
+    "what": "Scoring: boards cleared, then time, 5 s per hit",
+    "how": "The last rule states the engine's ranking and that there is no time limit."
+   },
+   {
+    "what": "End: no time limit, host decides if a stopped run counts",
+    "how": "The rules say a run stopped early posts no result, so the host decides by hand."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Board 4 is harder than board 3 in targets, cracks and beat, so the step-up question can be tested."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 to 2.0 s",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks, targets",
+    "value": "per board",
+    "by": "prototype"
+   },
+   {
+    "field": "king on board 5",
+    "value": "true",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "engine"
+   },
+   {
+    "field": "ranking",
+    "value": "boards then time, +5 s per hit",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

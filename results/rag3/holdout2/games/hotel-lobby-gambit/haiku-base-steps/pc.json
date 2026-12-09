@@ -1,0 +1,150 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Lobby Heist: Tactics Relay",
+  "description": "A one-walker chess heist across the hotel lobby floor, six boards, with a weekly leaderboard on the lobby screen.",
+  "game": {
+   "title": "Lobby Heist: Tactics Relay",
+   "goal": "Walk your piece across six boards, take the stones in order, and avoid the night watch.",
+   "story": "The thief sneaks through the hotel lobby and takes the stones before the night watch turns. Each board is a new room, and the watch grows closer every time. Clear them all and the concierge has a cocktail voucher waiting for you.",
+   "rules": [
+    "Green rings show where your piece can move this turn.",
+    "Take the numbered orange markers in order: 1, then 2, then the next.",
+    "Red squares are attacked right now. Do not stop on them.",
+    "Light orange squares are attacked after the next guard move. Plan around them.",
+    "Tables block your line. Cracked squares break if you stay too long.",
+    "You have 3 hearts. A hit costs a heart and adds 5 s to your clock. Stand on a green square for about a third of a second to move."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "bishop",
+     "story": "Slip along the chapel diagonals and lift the first two stones.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "Charge down the long hall before the watch turns.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Leap the garden hedges and take three stones.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "The vault corridor. Take four stones while the watch circles back.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "The ballroom. Five stones on display, and the watch is everywhere.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 3
+    },
+    {
+     "piece": "queen",
+     "story": "The duke's study. Take the last stone under his nose and walk out clean.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3,
+     "king": true
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Six boards with a rising difficulty",
+    "how": "Six boards, from 2 targets and 1 guard to 6 targets and 4 guards, each adding one new feature."
+   },
+   {
+    "what": "Piece per board",
+    "how": "Bishop, rook, knight, rook, queen, queen, as in the prototype story beats."
+   },
+   {
+    "what": "Guard beat of 3 to 3.5 s",
+    "how": "3.5 s on boards 1 to 4 and 3 s on boards 5 and 6, within the MR limit of 3 s or more."
+   },
+   {
+    "what": "No time limit, run ends around 10 min",
+    "how": "No limit is set; the engine only counts the clock up, and the concierge closes the run near 10 min."
+   },
+   {
+    "what": "Ranking by boards cleared, then time with 5 s per hit",
+    "how": "Rules state the 5 s per hit. The engine ranking replaces the creator's fewest-moves wish, and the leaderboard shows that."
+   },
+   {
+    "what": "Heist story told in one line per board",
+    "how": "Each board uses its prototype story line."
+   },
+   {
+    "what": "Colours in the rules, not chess terms",
+    "how": "Rules use green, red, light orange and numbered markers, and call the guards the night watch."
+   },
+   {
+    "what": "One walker at a time",
+    "how": "Solo play, one player at once, on a 6 x 8 board fitted to the 4 x 6 m floor."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s, then 3 s",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "bishop, rook, knight, rook, queen, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks",
+    "value": "1 to 4 each, rising",
+    "by": "prototype"
+   },
+   {
+    "field": "king on final board",
+    "value": "true",
+    "by": "default"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

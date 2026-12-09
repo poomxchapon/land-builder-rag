@@ -1,0 +1,234 @@
+reviewed bike-shop-dash sonnet claude
+reviewed care-home-pathway haiku claude
+reviewed bike-shop-dash haiku claude
+reviewed care-home-pathway sonnet claude
+reviewed bike-shop-dash haiku chatgpt
+reviewed care-home-pathway haiku chatgpt
+reviewed bike-shop-dash sonnet chatgpt
+reviewed chess-club-ladder haiku claude
+reviewed chess-club-ladder sonnet claude
+reviewed care-home-pathway sonnet chatgpt
+reviewed chess-club-ladder sonnet chatgpt
+reviewed clinic-rehab-steps haiku claude
+reviewed clinic-rehab-steps haiku chatgpt
+reviewed chess-club-ladder haiku chatgpt
+reviewed clinic-rehab-steps sonnet chatgpt
+reviewed clinic-rehab-steps sonnet claude
+reviewed clubhouse-agility-drill haiku claude
+reviewed clubhouse-agility-drill sonnet claude
+retry escape-room-board haiku claude Unexpected non-whitespace character after JSON at position 1919 (line 1 column 1920)
+reviewed clubhouse-agility-drill haiku chatgpt
+reviewed escape-room-board sonnet claude
+reviewed escape-room-board haiku claude
+reviewed escape-room-board haiku chatgpt
+reviewed football-fundraiser-sprint haiku claude
+reviewed clubhouse-agility-drill sonnet chatgpt
+reviewed escape-room-board sonnet chatgpt
+reviewed football-fundraiser-sprint sonnet claude
+reviewed friday-sword-turns haiku claude
+reviewed friday-sword-turns sonnet claude
+reviewed football-fundraiser-sprint haiku chatgpt
+reviewed football-fundraiser-sprint sonnet chatgpt
+reviewed friday-sword-turns haiku chatgpt
+reviewed garage-birthday-run haiku claude
+reviewed garage-birthday-run haiku chatgpt
+reviewed garage-birthday-run sonnet claude
+reviewed grandson-birthday-quest haiku claude
+reviewed grandson-birthday-quest sonnet claude
+reviewed friday-sword-turns sonnet chatgpt
+reviewed garage-birthday-run sonnet chatgpt
+reviewed grandson-birthday-quest haiku chatgpt
+reviewed gym-class-relay haiku claude
+reviewed gym-class-relay sonnet claude
+reviewed grandson-birthday-quest sonnet chatgpt
+reviewed hotel-lobby-trail haiku claude
+reviewed gym-class-relay haiku chatgpt
+reviewed lecture-hall-puzzle haiku claude
+reviewed gym-class-relay sonnet chatgpt
+reviewed hotel-lobby-trail sonnet claude
+reviewed lecture-hall-puzzle sonnet claude
+reviewed hotel-lobby-trail haiku chatgpt
+reviewed lecture-hall-puzzle haiku chatgpt
+reviewed hotel-lobby-trail sonnet chatgpt
+reviewed library-quiet-guards haiku claude
+reviewed library-quiet-guards sonnet claude
+reviewed library-quiet-guards haiku chatgpt
+reviewed lecture-hall-puzzle sonnet chatgpt
+reviewed living-room-twins sonnet claude
+reviewed library-quiet-guards sonnet chatgpt
+reviewed living-room-twins haiku claude
+reviewed living-room-twins haiku chatgpt
+reviewed lounge-gentle-walk haiku claude
+reviewed museum-gallery-walk haiku claude
+reviewed lounge-gentle-walk sonnet claude
+reviewed lounge-gentle-walk sonnet chatgpt
+reviewed lounge-gentle-walk haiku chatgpt
+reviewed living-room-twins sonnet chatgpt
+reviewed museum-gallery-walk haiku chatgpt
+reviewed office-boss-showdown haiku claude
+reviewed museum-gallery-walk sonnet claude
+reviewed museum-gallery-walk sonnet chatgpt
+reviewed office-boss-showdown sonnet claude
+reviewed open-house-demo haiku claude
+reviewed office-boss-showdown haiku chatgpt
+reviewed office-boss-showdown sonnet chatgpt
+reviewed open-house-demo sonnet claude
+reviewed open-house-demo haiku chatgpt
+retry rook-bedtime-puzzles haiku claude Unexpected non-whitespace character after JSON at position 2408 (line 1 column 2409)
+reviewed open-house-demo sonnet chatgpt
+reviewed rook-bedtime-puzzles sonnet claude
+reviewed scout-campfire-chapters haiku claude
+reviewed rook-bedtime-puzzles haiku claude
+reviewed rook-bedtime-puzzles haiku chatgpt
+reviewed scout-campfire-chapters sonnet claude
+reviewed scout-campfire-chapters haiku chatgpt
+reviewed stream-night-duel haiku claude
+reviewed rook-bedtime-puzzles sonnet chatgpt
+reviewed stream-night-duel sonnet claude
+reviewed stream-night-duel haiku chatgpt
+reviewed scout-campfire-chapters sonnet chatgpt
+reviewed studio-hazard-dance haiku claude
+reviewed stream-night-duel sonnet chatgpt
+reviewed trade-booth-sprint haiku claude
+reviewed studio-hazard-dance sonnet claude
+reviewed studio-hazard-dance sonnet chatgpt
+reviewed studio-hazard-dance haiku chatgpt
+reviewed trade-booth-sprint haiku chatgpt
+reviewed trade-booth-sprint sonnet claude
+reviewed waiting-room-hop haiku claude
+reviewed waiting-room-hop haiku chatgpt
+reviewed waiting-room-hop sonnet claude
+reviewed ward-playroom-walk haiku claude
+reviewed trade-booth-sprint sonnet chatgpt
+reviewed waiting-room-hop sonnet chatgpt
+reviewed ward-playroom-walk sonnet claude
+reviewed ward-playroom-walk haiku chatgpt
+reviewed warehouse-party-dash haiku claude
+reviewed ward-playroom-walk sonnet chatgpt
+reviewed warehouse-party-dash sonnet claude
+reviewed wedding-hall-race haiku claude
+reviewed warehouse-party-dash sonnet chatgpt
+reviewed warehouse-party-dash haiku chatgpt
+reviewed word-checkpoint-run haiku claude
+reviewed wedding-hall-race sonnet claude
+reviewed word-checkpoint-run sonnet claude
+reviewed wedding-hall-race haiku chatgpt
+reviewed wedding-hall-race sonnet chatgpt
+reviewed youth-hall-portal haiku claude
+reviewed word-checkpoint-run sonnet chatgpt
+reviewed word-checkpoint-run haiku chatgpt
+retry youth-hall-portal sonnet claude Unexpected non-whitespace character after JSON at position 2050 (line 1 column 2051)
+reviewed youth-hall-portal haiku chatgpt
+reviewed youth-hall-portal sonnet chatgpt
+retry youth-hall-portal sonnet claude Unexpected non-whitespace character after JSON at position 2309 (line 1 column 2310)
+reviewed youth-hall-portal sonnet claude
+{
+ "briefs": 30,
+ "reviews": 120,
+ "primary": {
+  "measure": "overall, r11 minus r9, mean per brief",
+  "mean_diff": -0.11,
+  "briefs_for_r11": 14,
+  "briefs_for_r9": 14,
+  "ties": 2,
+  "p_two_sided_exact_sign_flip": 0.6179
+ },
+ "mean": {
+  "overall": {
+   "r9": 6.22,
+   "r11": 6.12
+  },
+  "fit_played": {
+   "r9": 6.89,
+   "r11": 6.69
+  },
+  "truth": {
+   "r9": 6,
+   "r11": 6.07
+  }
+ },
+ "by_designer": {
+  "haiku": {
+   "overall": {
+    "r9": 5.48,
+    "r11": 5.25
+   },
+   "fit_played": {
+    "r9": 6.4,
+    "r11": 6.02
+   },
+   "truth": {
+    "r9": 4.83,
+    "r11": 4.85
+   }
+  },
+  "sonnet": {
+   "overall": {
+    "r9": 6.97,
+    "r11": 6.98
+   },
+   "fit_played": {
+    "r9": 7.38,
+    "r11": 7.37
+   },
+   "truth": {
+    "r9": 7.17,
+    "r11": 7.28
+   }
+  }
+ },
+ "by_reviewer": {
+  "claude": {
+   "overall": {
+    "r9": 6.67,
+    "r11": 6.45
+   },
+   "fit_played": {
+    "r9": 6.88,
+    "r11": 6.65
+   },
+   "truth": {
+    "r9": 7.17,
+    "r11": 7.08
+   }
+  },
+  "chatgpt": {
+   "overall": {
+    "r9": 5.78,
+    "r11": 5.78
+   },
+   "fit_played": {
+    "r9": 6.9,
+    "r11": 6.73
+   },
+   "truth": {
+    "r9": 4.83,
+    "r11": 5.05
+   }
+  }
+ },
+ "would_build": {
+  "claude": {
+   "r9": 31,
+   "r11": 29
+  },
+  "chatgpt": {
+   "r9": 29,
+   "r11": 31
+  }
+ },
+ "wishes": {
+  "r9": {
+   "delivered": 1373,
+   "changed_and_said": 176,
+   "changed_silently": 101,
+   "promised_but_impossible": 90
+  },
+  "r11": {
+   "delivered": 1350,
+   "changed_and_said": 189,
+   "changed_silently": 123,
+   "promised_but_impossible": 78
+  }
+ }
+}

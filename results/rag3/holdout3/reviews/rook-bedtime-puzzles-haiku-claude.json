@@ -1,0 +1,39 @@
+{
+ "game": "rook-bedtime-puzzles",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 3,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Guard beat speeding up from 3.5 s to 1.5 s across boards: the engine says difficulty should come from more guards, targets and cracks, not a shorter beat, and a fast beat rushes Theo. Also struck: the unpicked option 2's keyboard turn-taking, since boards are played with the mouse.",
+   "why": "The tactics pick with six boards, a guard-free board 1, rook first and knight later fits the brief well. But the beat shrinks to 1.5 s on board 6, the fastest the engine allows. That directly breaks 'nothing should rush him' and 'calm, not stressful'. The creator is told the beat is 'never faster, so pressure stays calm' while being told it ends at 1.5 s, which is misleading. Pawns are never addressed."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The claim that guard pieces rotate rook, bishop, knight: the engine chooses guards, and the design cannot fix this. Also struck: the invented heart rule of losing all hearts and returning to the same board.",
+   "why": "B keeps the gentlest 3.5 s beat on every board and raises difficulty only through guards, targets, tables and cracks, exactly as the engine advises. It ramps slowly with a guard-free board 1 and a guard-free first bishop board, and ends on the knight. It tells the creator plainly why the beat stays fixed. The forgetting-pawns wish is only loosely claimed as addressed, which is a small silent gap."
+  },
+  "build": "B",
+  "why": "B delivers the same chess puzzle structure as A but keeps it truly calm and unrushed, which is the creator's central wish. A's 1.5 s final beat contradicts that wish and is described misleadingly to the creator."
+ }
+}

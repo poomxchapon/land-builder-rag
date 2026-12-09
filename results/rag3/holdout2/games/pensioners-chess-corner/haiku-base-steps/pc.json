@@ -1,0 +1,159 @@
+{
+ "step": "pc_tactics",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 4 boards but the approved prototype says 1: keep 1"
+  ],
+  [
+   "$.config.boards: needs at least 3 items, has 1"
+  ],
+  [
+   "the plan has 4 boards but the approved prototype says 1: keep 1"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Chess Sentries Lane",
+  "description": "Four large-piece chess puzzle boards for the club computer: capture the targets in order and slip past the watchmen, at your own pace.",
+  "game": {
+   "title": "Chess Sentries Lane",
+   "goal": "Capture the numbered targets in order without ending a move on a red square.",
+   "story": "The club night watchmen are doing their rounds with lanterns, from the Harbour Steps to the Clock Tower Yard. Guide your big chess piece past the stall tables and cracked tiles, fetching each numbered target while the watchmen sweep the squares. Take all the time you like: a good plan is worth more than a quick hand.",
+   "rules": [
+    "Move your piece by its real chess rules. Click a square to move there.",
+    "Capture the numbered targets in order, 1 then 2 and so on.",
+    "Never finish a move on a red square. The watchmen step every 3.5 seconds.",
+    "Each hit adds 5 seconds to your board time.",
+    "There is no time limit. Board time only ranks the leaderboard.",
+    "Boards cleared count first, then time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Harbour Steps: a rook slips past one watchman to fetch two brass keys from the garden wall.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "Market Arcade: the rook collects three tokens around two stall tables while the watchman sweeps.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Lantern Bridge: the knight hops across the lanes to take four targets while two watchmen sweep. Cracked tiles appear.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 1,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Clock Tower Yard: the knight returns for five targets past two watchmen, three tables and two cracked tiles. The last and hardest board.",
+     "targets": 5,
+     "guards": 2,
+     "tables": 3,
+     "cracks": 2,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Look: large high-contrast pieces, warm wood and cream squares, red attacked squares, numbered gold targets",
+    "how": "Art stays as the prototype describes, using the kit's tactics board with tinted attacked squares and numbered targets."
+   },
+   {
+    "what": "Plan numbers: units 1",
+    "how": "The prototype's plan says 1 unit, but its own story and flow describe 4 boards and the engine needs at least 3. I built the 4 story boards: Harbour Steps, Market Arcade, Lantern Bridge, Clock Tower Yard."
+   },
+   {
+    "what": "Boards 1 and 2 use the rook, boards 3 and 4 the knight",
+    "how": "Boards 1 and 2 are rook boards, boards 3 and 4 are knight boards, as in the story beats."
+   },
+   {
+    "what": "Difficulty rises to board 4 with five targets, two watchmen, three tables, two cracks",
+    "how": "Board 4 has exactly those numbers; boards 1 to 3 step up gently before it."
+   },
+   {
+    "what": "No timer, pace set by the players",
+    "how": "No time limit and no turn limit. Every beat is 3.5 s, the slowest the engine allows."
+   },
+   {
+    "what": "Rules the player reads (real chess moves, order, red squares, mouse click)",
+    "how": "Written into the rules. The three-heart display is not something the engine enforces, so the rules state only the engine's +5 s per hit."
+   },
+   {
+    "what": "Scoring and end screen",
+    "how": "The engine ranks boards cleared first, then time with 5 s added per hit, matching the prototype."
+   },
+   {
+    "what": "Plan hazards: 6",
+    "how": "Hazards are not a tactics setting. The boards use watchmen (1, 1, 2, 2), tables and cracked tiles instead."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards count",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces, targets, guards, tables, cracks",
+    "value": "from the story beats",
+    "by": "prototype"
+   },
+   {
+    "field": "board 2 guards and board 3 cracks",
+    "value": "1 guard, 1 crack",
+    "by": "default"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn",
+    "by": "default"
+   },
+   {
+    "field": "king",
+    "value": "false",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "scoring",
+    "value": "boards cleared, then time, +5 s per hit",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 1,
+ "config_units": 4
+}

@@ -1,0 +1,39 @@
+{
+ "game": "clinic-rehab-steps",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The claim that one 3.3 m pass takes about 1 minute (it is roughly 3 to 7 s of walking). The loose hint that the engine counts the time of each run, which the design later contradicts.",
+   "why": "The curved route is checked and fits: each of the five points is 0.82 m from the next, headings turn 0, 20, 40 and 60 degrees, and both beds sit 0.33 m or more (edge) from every stop. The patient gets real gentle turns at each stop, which is good for turning practice. The design says plainly that the beds flank the path and will not force a step unless the patient drifts, and offers to move them after the playtest. It has a real rest stop with a chair, labels that fire only on arrival, a hidden score, a calm card at 600 s, and an honest note that weekly time tracking must be done by hand. Weakness: the beds barely act as zones to step around."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 6,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The 'Gentle reset' label on touching a bed (labels show only on arrival at a checkpoint). The Pick's claim that turning comes from a final turn to the portal (the route is a straight line with no turns). The suggestion to read the time from the result after the run (contradicted later). The meaningless turn_limit_s 600.",
+   "why": "The straight 3-stop line fits the limits: legs are 0.95, 0.95 and 0.90 m, and zone edges are 0.38 m from the stops. However, the zone edges are about 0.2 m from the walking centreline, so the promised sidestep on alternating sides is overstated: a patient walking straight barely needs to step around anything. With no turns at all, the turning practice the creator wanted is mostly lost, and this is not stated clearly. The retry message on touching a bed cannot be shown. Timing is stated correctly, and the rest stop, the calm 600 s card, the hidden score and manual time tracking are all handled well."
+  },
+  "build": "A",
+  "why": "A gives real, gentle turns on a route that is fully checked and within the limits, and it is honest that the beds flank the path. B has no turns, overstates how much the beds make the patient sidestep, and relies on a reset label the engine cannot show."
+ }
+}

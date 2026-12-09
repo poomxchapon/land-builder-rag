@@ -1,0 +1,1383 @@
+{
+ "test": "holdout3",
+ "build_model": "claude-sonnet-5-5 with the app's build prompt and checks (app at c20a0c5)",
+ "all": {
+  "r9": {
+   "designs": 20,
+   "built_first_try": 14,
+   "built_after_repair": 2,
+   "refused": 4,
+   "played_to_the_end": 14,
+   "loaded_but_not_finished": 2,
+   "units_differ_from_plan": 0
+  },
+  "r11": {
+   "designs": 20,
+   "built_first_try": 17,
+   "built_after_repair": 3,
+   "refused": 0,
+   "played_to_the_end": 19,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  },
+  "r11c": {
+   "designs": 20,
+   "built_first_try": 17,
+   "built_after_repair": 3,
+   "refused": 0,
+   "played_to_the_end": 19,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  }
+ },
+ "battle": {
+  "r9": {
+   "designs": 10,
+   "built_first_try": 5,
+   "built_after_repair": 1,
+   "refused": 4,
+   "played_to_the_end": 6,
+   "loaded_but_not_finished": 0,
+   "units_differ_from_plan": 0
+  },
+  "r11": {
+   "designs": 10,
+   "built_first_try": 8,
+   "built_after_repair": 2,
+   "refused": 0,
+   "played_to_the_end": 10,
+   "loaded_but_not_finished": 0,
+   "units_differ_from_plan": 0
+  },
+  "r11c": {
+   "designs": 10,
+   "built_first_try": 8,
+   "built_after_repair": 2,
+   "refused": 0,
+   "played_to_the_end": 10,
+   "loaded_but_not_finished": 0,
+   "units_differ_from_plan": 0
+  }
+ },
+ "tactics": {
+  "r9": {
+   "designs": 10,
+   "built_first_try": 9,
+   "built_after_repair": 1,
+   "refused": 0,
+   "played_to_the_end": 8,
+   "loaded_but_not_finished": 2,
+   "units_differ_from_plan": 0
+  },
+  "r11": {
+   "designs": 10,
+   "built_first_try": 9,
+   "built_after_repair": 1,
+   "refused": 0,
+   "played_to_the_end": 9,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  },
+  "r11c": {
+   "designs": 10,
+   "built_first_try": 9,
+   "built_after_repair": 1,
+   "refused": 0,
+   "played_to_the_end": 9,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  }
+ },
+ "haiku": {
+  "r9": {
+   "designs": 10,
+   "built_first_try": 8,
+   "built_after_repair": 1,
+   "refused": 1,
+   "played_to_the_end": 7,
+   "loaded_but_not_finished": 2,
+   "units_differ_from_plan": 0
+  },
+  "r11": {
+   "designs": 10,
+   "built_first_try": 8,
+   "built_after_repair": 2,
+   "refused": 0,
+   "played_to_the_end": 10,
+   "loaded_but_not_finished": 0,
+   "units_differ_from_plan": 0
+  },
+  "r11c": {
+   "designs": 10,
+   "built_first_try": 8,
+   "built_after_repair": 2,
+   "refused": 0,
+   "played_to_the_end": 10,
+   "loaded_but_not_finished": 0,
+   "units_differ_from_plan": 0
+  }
+ },
+ "sonnet": {
+  "r9": {
+   "designs": 10,
+   "built_first_try": 6,
+   "built_after_repair": 1,
+   "refused": 3,
+   "played_to_the_end": 7,
+   "loaded_but_not_finished": 0,
+   "units_differ_from_plan": 0
+  },
+  "r11": {
+   "designs": 10,
+   "built_first_try": 9,
+   "built_after_repair": 1,
+   "refused": 0,
+   "played_to_the_end": 9,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  },
+  "r11c": {
+   "designs": 10,
+   "built_first_try": 9,
+   "built_after_repair": 1,
+   "refused": 0,
+   "played_to_the_end": 9,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  }
+ },
+ "rows": [
+  {
+   "game": "chess-club-ladder",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 19,
+    "real_ms": 7531,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 20,
+    "real_ms": 7535,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 20,
+    "real_ms": 7894,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 23,
+    "real_ms": 8856,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 27,
+    "real_ms": 8613,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 27,
+    "real_ms": 8703,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 18,
+    "real_ms": 8777,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 14,
+    "real_ms": 5605,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 14,
+    "real_ms": 5668,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 21,
+    "real_ms": 7372,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 22,
+    "real_ms": 7290,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 22,
+    "real_ms": 7968,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 7,
+    "sim_seconds": 126,
+    "script": true,
+    "real_ms": 699,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 47,
+    "script": true,
+    "real_ms": 256,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 50,
+    "script": true,
+    "real_ms": 308,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 12,
+   "config_units": 4,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 4 chapters but the approved prototype says 12: keep 12"
+   ],
+   "refused_for": [
+    "the plan has 4 chapters but the approved prototype says 12: keep 12"
+   ]
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 69,
+    "script": true,
+    "real_ms": 375,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 70,
+    "script": true,
+    "real_ms": 364,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 0,
+   "config_units": 3,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 3 chapters but the approved prototype says 0: keep 0"
+   ],
+   "refused_for": [
+    "the plan has 3 chapters but the approved prototype says 0: keep 0"
+   ]
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 44,
+    "script": true,
+    "real_ms": 274,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 43,
+    "script": true,
+    "real_ms": 226,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 68,
+    "script": true,
+    "real_ms": 325,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 64,
+    "script": true,
+    "real_ms": 374,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 68,
+    "script": true,
+    "real_ms": 394,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 2 of 5",
+    "units_played": 5,
+    "moves": 3,
+    "real_ms": 3913,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 14,
+    "real_ms": 5671,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 14,
+    "real_ms": 5709,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 19,
+    "real_ms": 7399,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 14,
+    "real_ms": 5924,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 14,
+    "real_ms": 5971,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 5 of 6",
+    "units_played": 6,
+    "moves": 12,
+    "real_ms": 7657,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 12,
+    "real_ms": 5914,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 12,
+    "real_ms": 5691,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 18,
+    "real_ms": 7327,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 2 of 5",
+    "units_played": 5,
+    "moves": 3,
+    "real_ms": 3576,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 2 of 5",
+    "units_played": 5,
+    "moves": 3,
+    "real_ms": 3998,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 47,
+    "script": true,
+    "real_ms": 264,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 55,
+    "script": true,
+    "real_ms": 313,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 49,
+    "script": true,
+    "real_ms": 257,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.config.chapters[2].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+    "the plan has 3 chapters but the approved prototype says 4: keep 4",
+    "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: chapters"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 80,
+    "script": true,
+    "real_ms": 387,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 43,
+    "script": true,
+    "real_ms": 283,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 48,
+    "script": true,
+    "real_ms": 271,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 19,
+    "real_ms": 8995,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 22,
+    "real_ms": 9577,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 22,
+    "real_ms": 9651,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 16,
+    "real_ms": 6882,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 17,
+    "real_ms": 7867,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 17,
+    "real_ms": 7477,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 54,
+    "script": true,
+    "real_ms": 327,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.game.rules: allows at most 6 items, has 7",
+    "the plan has 5 chapters but the approved prototype says 6: keep 6"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 7,
+    "sim_seconds": 66,
+    "script": true,
+    "real_ms": 396,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.game.rules: allows at most 6 items, has 7",
+    "the plan has 5 chapters but the approved prototype says 6: keep 6"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 7,
+    "sim_seconds": 68,
+    "script": true,
+    "real_ms": 446,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 17,
+   "config_units": 4,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 4 chapters but the approved prototype says 17: keep 17"
+   ],
+   "refused_for": [
+    "the plan has 4 chapters but the approved prototype says 17: keep 17"
+   ]
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 91,
+    "script": true,
+    "real_ms": 533,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 92,
+    "script": true,
+    "real_ms": 523,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 103,
+    "script": true,
+    "real_ms": 540,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: scene"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 53,
+    "script": true,
+    "real_ms": 329,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: scene"
+   ],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 58,
+    "script": true,
+    "real_ms": 335,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "plan_units": 30,
+   "config_units": 5,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "$.config.chapters[4].foes: allows at most 3 items, has 4",
+    "the plan has 5 chapters but the approved prototype says 30: keep 30"
+   ],
+   "refused_for": [
+    "the plan has 5 chapters but the approved prototype says 30: keep 30",
+    "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: chapters"
+   ]
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 109,
+    "script": true,
+    "real_ms": 594,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 110,
+    "script": true,
+    "real_ms": 741,
+    "page_errors": []
+   }
+  }
+ ]
+}

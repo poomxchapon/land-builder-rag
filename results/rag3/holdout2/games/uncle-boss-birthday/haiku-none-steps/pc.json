@@ -1,0 +1,195 @@
+{
+ "step": "pc_battle",
+ "attempts": 2,
+ "problems": [
+  [
+   "the plan has 3 chapters but the approved prototype says 4: keep 4",
+   "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+  ]
+ ],
+ "built": true,
+ "result": {
+  "name": "Crown Knight Chapters",
+  "description": "A silly, bloodless sword adventure for Arjun's 9th birthday: four chapters, then one fixed crowned boss.",
+  "game": {
+   "title": "Crown Knight Chapters",
+   "goal": "Fight through the Gate, the Hedge Maze, the Bridge and the Throne Hall, then bump the big crowned boss off his throne.",
+   "story": "Arjun's knight marches to the castle to save the birthday cake from a very big, very silly crowned man. Goblin guards, slime knights and a rabbit squad stand in the way. Win the four chapters, then face the Crown King. Everyone is cheering, so swing bravely!",
+   "rules": [
+    "Move with the keyboard and swing your sword at the foes. Hits make sparks and puffs of stars, never blood.",
+    "Every 5 foes you beat gives Party Power: a stronger sword and faster feet for a few seconds.",
+    "A pink cake heart appears in each chapter. Touch it to get some health back.",
+    "Chapter 2 asks you to find 4 golden keys. Chapter 3 asks you to hold the bridge until the bar runs out. Chapter 4 asks you to stand on the royal rug.",
+    "The boss is always the same big crowned man. The game never stops by itself: the grown-ups cut the game for cake when your turn is over, and an unfinished run posts no score. A finished run posts its score."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#8a9bb0",
+    "cape": "#2f6fe0"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Uncle Ravi the Crowned",
+    "intro": "Ha ha! I am the Crown King! Nobody gets the cake past me!"
+   },
+   "chapters": [
+    {
+     "title": "The Gate",
+     "line": "Goblin guards jump out. Their wooden shields look silly!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Hedge Maze",
+     "line": "Slime knights and the rabbit squad hide the keys. Find them!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Find golden keys",
+      "color": "#ffd700",
+      "shape": "key"
+     }
+    },
+    {
+     "title": "The Bridge",
+     "line": "A rush of foes. Hold the bridge until the Crown King's hall opens!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 30,
+      "text": "Hold the bridge"
+     }
+    },
+    {
+     "title": "The Throne Hall",
+     "line": "The last guards stand around the royal rug. Take your place on it!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 15,
+      "text": "Stand on the royal rug"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.on('chapter', function (i) {\n  game.item({ tag: 'cake', color: '#ff77aa', shape: 'heart' });\n  if (i === game.state.chapters - 1) {\n    game.say('The Crown King!', 'Beat him and the cake is saved!');\n  }\n});\ngame.on('kill', function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.kills % 5 === 0) {\n    game.power(2, 8);\n    game.speed(1.3, 8);\n    game.score(50);\n    game.fx(e.x, e.z, '#ffd700');\n    game.say('Party Power!', 'Strong sword and fast feet!');\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'cake') {\n    game.heal(2);\n    game.score(25);\n    game.fx(e.x, e.z, '#ff77aa');\n  }\n});"
+  },
+  "art_change": "Bright, cartoonish forest-green light in a castle setting, no blood. The boss is the engine's generic big crowned figure: it keeps the name Uncle Ravi the Crowned but has no Ravi likeness, and there is no custom mascot or logo.",
+  "followed": [
+   {
+    "what": "Keyboard-only sword battle, bright and cartoonish, no blood",
+    "how": "PC battle with keyboard play, day light, forest colours, keep scene and sparks-and-stars hits."
+   },
+   {
+    "what": "Four units: chapters of silly foes then a crowned boss",
+    "how": "4 chapters (The Gate, The Hedge Maze, The Bridge, The Throne Hall) plus one fixed boss, matching the plan's 4 units."
+   },
+   {
+    "what": "Boss is a big man with a crown, always the same",
+    "how": "One fixed boss named Uncle Ravi the Crowned, with a generic crowned look and the engine's fixed moves."
+   },
+   {
+    "what": "Each turn capped at 10 minutes",
+    "how": "The engine cannot stop the clock, so the grown-ups end the turn for cake. Chapters are short so the boss is reached well before 510 s."
+   },
+   {
+    "what": "Score and leaderboard so kids compare on the same boss",
+    "how": "The engine's score comes from foes beaten and chapters cleared, plus Party Power bonuses. Finished runs post a score."
+   },
+   {
+    "what": "Block timing, three hearts per chapter and crown-toss pattern",
+    "how": "The engine has its own health and boss moves, so the rules describe only what the engine does. The cake heart gives health back."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep, day",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "Party Power and cake heart",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "Uncle Ravi the Crowned",
+    "by": "creator"
+   },
+   {
+    "field": "time cutoff",
+    "value": "stopped by hosts",
+    "by": "creator"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, survive, capture",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

@@ -1,0 +1,120 @@
+{
+ "step": "pc_tactics",
+ "attempts": 3,
+ "problems": [
+  [
+   "$.config.boards: needs at least 3 items, has 2"
+  ],
+  [
+   "the plan has 3 boards but the approved prototype says 2: keep 2"
+  ],
+  [
+   "$.config.boards: needs at least 3 items, has 2"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Tuesday Tactics Gauntlet",
+  "description": "Two chess puzzle boards where a knight and then a rook slip past guards that step on a beat, for a youth club on laptops.",
+  "game": {
+   "title": "Tuesday Tactics Gauntlet",
+   "goal": "Capture every target in order on each board without stepping on a square a guard attacks. Clear both boards as fast as you can.",
+   "story": "The club's knights have been sent through a guarded castle courtyard to reach the gate. Sentries patrol on a steady beat, so think ahead, count the beats, and slip through before they close the way.",
+   "rules": [
+    "You are one chess piece. A knight jumps in an L shape and a rook slides along lines. Move with the keyboard.",
+    "Guards step on a beat. Their attacked squares are tinted red, so stay off them.",
+    "If a guard hits you, you go back to the start of that board and 5 seconds are added to your time.",
+    "Capture the targets in the order shown to clear the board.",
+    "The ranking is boards cleared first, then total time, with 5 seconds added per hit.",
+    "The game has no time limit of its own. A helper stops each go at 10 minutes, and your result is the boards you cleared by then."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "Courtyard gate: one sentry walks a short patrol. Learn the beat and hop through.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "The throne room gauntlet: three sentries cover each other's squares, so plan several moves ahead and slide through.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.5
+    }
+   ]
+  },
+  "art_change": "Two clear chess colours with high-contrast pieces, a softly pulsing target square, and red tint on guarded squares.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "The board uses clear chess colours with red tinted guarded squares and a pulsing target so 8 to 15 year olds can read it."
+   },
+   {
+    "what": "Story beats",
+    "how": "Board 1 is the gentle tutorial with one guard and a slow beat. Board 2 is the final gauntlet where three guards cover each other's squares. The story stays light: knights crossing a castle courtyard."
+   },
+   {
+    "what": "The flow, with times",
+    "how": "The plan keeps the prototype's 2 boards. Even with retries, both boards should finish by about 510 s, and a helper then stops the go at 600 s."
+   },
+   {
+    "what": "The rules the player reads",
+    "how": "Pieces move by chess rules, guards step on the beat, and a hit sends you back to the board start. The prototype's adjacency rule is not an engine feature, so the rules state only what the engine does."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine ranks by boards cleared, then time, with 5 s added per hit. This replaces the prototype's points and move bonus. The creator's tie-break by fewer moves is not in the engine, so the club can compare moves by eye if two results tie."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "The engine has no 600 s cutoff, so a helper stops play at 10 minutes. A stopped player's cleared boards still count, and an unfinished board does not."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Board 1 uses a slow 3.5 s beat to test whether beginners read the guard and the beat. Board 2 uses a 2.5 s beat and three guards to test stretch for the 1600 rated player."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "2, as in the approved plan",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, then rook",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s, then 2.5 s",
+    "by": "default"
+   },
+   {
+    "field": "guards",
+    "value": "1, then 3",
+    "by": "default"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time plus 5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "cutoff",
+    "value": "stopped by a helper at 600 s",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 2,
+ "config_units": 2
+}

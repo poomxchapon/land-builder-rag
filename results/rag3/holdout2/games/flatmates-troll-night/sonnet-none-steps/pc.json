@@ -1,0 +1,223 @@
+{
+ "step": "pc_battle",
+ "attempts": 2,
+ "problems": [
+  [
+   "$.config.chapters[2].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+   "$.config.chapters[3].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+   "the plan has 4 chapters but the approved prototype says 5: keep 5"
+  ]
+ ],
+ "built": true,
+ "result": {
+  "name": "Last One Standing",
+  "description": "A hard five-chapter sword gauntlet in your lounge, ending at a huge boss. The lowest score washes up.",
+  "game": {
+   "title": "Last One Standing",
+   "goal": "Clear as many chapters as you can, then beat the boss. Whoever does worst washes up for a week.",
+   "story": "The flat is a mess and the dishes have risen up against you. Five flatmates take turns to fight through the door, the hall, the stairs and the threshold. At the end waits a towering pile of dirty crockery. Fall once and your run is over, and the lowest flatmate on the board holds the sponge.",
+   "rules": [
+    "One life. If you are hit down, your run is over for the round.",
+    "Watch the wind-up, then strike. Swinging early gets you hit.",
+    "Every third kill drops a gold star plate. Step on it for double sword damage for 8 seconds.",
+    "Stay on the cleared floor and only step, never run. Watchers stay well outside sword reach.",
+    "The game clock only counts up, so the flat agrees on a 3 minute turn and passes the headset after each turn.",
+    "Rank by chapters cleared, then damage in the chapter you fell, then less total time. Photograph the board and post it in your flat chat."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "night",
+   "hero": {
+    "look": "knight",
+    "body": "#9aa5b1",
+    "cape": "#c0392b"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Mountain of Dishes",
+    "intro": "A week of washing-up rises as one. Last one standing wins."
+   },
+   "chapters": [
+    {
+     "title": "The Door",
+     "line": "Something scrapes behind the door. Learn the wind-ups.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Hall",
+     "line": "Faster claws. Grab the crockery before it hits the floor.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Grab the plates",
+      "color": "#f5f0e1",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "The Stairs",
+     "line": "They feint to bait you. Hold your swing and survive.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 40,
+      "text": "Hold your ground"
+     }
+    },
+    {
+     "title": "The Threshold",
+     "line": "Arrows of light fall and a lone flame must not go out.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "defend",
+      "seconds": 45,
+      "text": "Guard the flame"
+     }
+    },
+    {
+     "title": "The Last One Standing",
+     "line": "The last guards block the way to the pile. Break through.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "var kills = 0;\ngame.on('start', function () {\n  kills = 0;\n});\ngame.on('kill', function (e) {\n  kills++;\n  game.score(10);\n  if (kills % 3 === 0) {\n    var x = Math.max(-2, Math.min(2, e.x));\n    var z = Math.max(-2, Math.min(2, e.z));\n    game.item({ x: x, z: z, tag: 'plate', color: '#ffd166', shape: 'star' });\n    game.hud('Grab the gold star plate for double damage');\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'plate') {\n    game.power(2, 8);\n    game.fx(e.x, e.z, '#ffd166');\n    game.say('Sparkling clean', 'Double damage for 8 seconds');\n    game.hud('');\n  }\n});\ngame.on('chapter', function (i) {\n  game.hud('');\n});"
+  },
+  "art_change": "",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Dark theme, keep scene at night with a knight hero. The real lounge stays visible and only the floor changes. Chapter titles use big say-text."
+   },
+   {
+    "what": "Story beats",
+    "how": "Five chapters in the order of the prototype: The Door, The Hall, The Stairs, The Threshold and The Last One Standing, with the fixed boss, The Mountain of Dishes, as the final fight."
+   },
+   {
+    "what": "Flow and times",
+    "how": "One life. The engine has no time limit, so the flat keeps the 3 minute turn and passes the headset. This is stated in the rules."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "One life, wind-up advice, stepping only, and watchers staying outside are all in the rules. No dash or running is mentioned."
+   },
+   {
+    "what": "Scoring",
+    "how": "Ranking is by chapters cleared, then damage, then time, as stated in the rules. The game clock counts up for the leaderboard."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "The game sends no texts. The rules tell players to photograph the board and post it in their flat chat."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Difficulty ramps from 4 to 5 enemies per chapter, with a beast in chapters 4 and 5 and the boss last, aiming for deaths around chapters 3 and 4."
+   }
+  ],
+  "sources": [
+   {
+    "field": "chapters",
+    "value": "5 chapters",
+    "by": "prototype"
+   },
+   {
+    "field": "theme and scene",
+    "value": "dark, keep, night",
+    "by": "default"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, survive, defend",
+    "by": "default"
+   },
+   {
+    "field": "script",
+    "value": "every third kill drops a power plate",
+    "by": "default"
+   },
+   {
+    "field": "one life",
+    "value": "die and you are done",
+    "by": "creator"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "boss",
+    "value": "The Mountain of Dishes",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

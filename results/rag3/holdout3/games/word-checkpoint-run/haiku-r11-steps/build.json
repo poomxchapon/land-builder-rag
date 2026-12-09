@@ -1,0 +1,93 @@
+{
+ "phase": "build",
+ "brief": {
+  "platform": "pc",
+  "concept": "A warm-up course game on the classroom computer where students run through checkpoints in order and dodge obstacles, and each checkpoint shows an English word they must say aloud before continuing.",
+  "players": "Adults aged 19 to 55 from about 12 countries, low to middle English level. They take turns, one at a time.",
+  "group_size": "One player at a time, taking turns",
+  "player_groups": [
+   "adults"
+  ],
+  "play_mode": "solo",
+  "session_minutes": 2,
+  "session_is": "attempt",
+  "session_about": false,
+  "session_by": "creator",
+  "turn_seconds": 120,
+  "cutoff": "yes",
+  "cutoff_quote": "Each student has 2 minutes, then the next.",
+  "constraints": "Runs on the classroom PC with a keyboard, on the big screen. Instructions must be in very simple English. Light and encouraging, nobody should feel embarrassed in front of the class. The whole warm-up is 15 minutes total.",
+  "spectators": "The rest of the class watches on the big screen while one student plays.",
+  "outside": [
+   {
+    "kind": "device",
+    "quote": "I want each checkpoint to show an English word they must say aloud before continuing."
+   }
+  ]
+ },
+ "option": {
+  "genre": "runner",
+  "title": "Walk-and-Say Course",
+  "pitch": "A PC walking course of 6 checkpoints; each checkpoint shows one English everyday word (for example, 'Wake up', 'Brush teeth') and the teacher has the student say it aloud before the next leg.",
+  "theme": "A PC walking course of 6 checkpoints; each checkpoint shows one English everyday word (for example, 'Wake up', 'Brush teeth') and the teacher has the student say it aloud before the next leg."
+ },
+ "prototype": {
+  "plan": {
+   "units": 6,
+   "hazards": 6,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  }
+ },
+ "history": [
+  {
+   "who": "creator",
+   "text": "I run a small language school for adults learning English. I want a course on the computer where you run through checkpoints in order and dodge obstacles, as a warm-up game before class. Students say it would help them relax."
+  },
+  {
+   "who": "ai",
+   "text": "Which device will it run on?"
+  },
+  {
+   "who": "creator",
+   "text": "The classroom PC with a keyboard, on the big screen."
+  },
+  {
+   "who": "ai",
+   "text": "Who will play it?"
+  },
+  {
+   "who": "creator",
+   "text": "Adults aged 19 to 55 from about 12 countries, low to middle English level. They take turns, one at a time."
+  },
+  {
+   "who": "ai",
+   "text": "How long should it be?"
+  },
+  {
+   "who": "creator",
+   "text": "Each student has 2 minutes, then the next. The warm-up is 15 minutes total."
+  },
+  {
+   "who": "ai",
+   "text": "What feelings should it give?"
+  },
+  {
+   "who": "creator",
+   "text": "Light and encouraging, nobody should feel embarrassed in front of the class."
+  },
+  {
+   "who": "ai",
+   "text": "Anything else?"
+  },
+  {
+   "who": "creator",
+   "text": "I want each checkpoint to show an English word they must say aloud before continuing. Instructions must be in very simple English."
+  },
+  {
+   "who": "creator",
+   "text": "Go with Walk-and-Say Course."
+  }
+ ]
+}

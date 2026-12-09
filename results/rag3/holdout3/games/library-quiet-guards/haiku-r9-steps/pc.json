@@ -1,0 +1,151 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guard Post Chess",
+  "description": "A quiet heist puzzle: slip a chess piece past the night watch, capturing numbered treasures in order. No sound needed.",
+  "game": {
+   "title": "Guard Post Chess",
+   "goal": "Capture the numbered treasures in order on all 6 boards without finishing a move on a square a guard attacks.",
+   "story": "The museum is asleep except for the night watch. Slip across each hall, lift the treasures in order, and walk out clean through the king's vault.",
+   "rules": [
+    "Click a legal move for your piece to move it.",
+    "Capture the numbered targets in order: 1, then 2, then 3.",
+    "Never end a move on a square a guard attacks. Guards step on every beat, and shaded squares show where they strike.",
+    "Tables block lines of movement.",
+    "Each hit adds 5 seconds to your clock. The ranking is boards cleared first, then total time.",
+    "Boards are the same for every player, so you can compare lines."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "Slip past the night watch and lift the first painting.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "The hall is busy; take the second and third treasures before the watchmen turn.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "Cracked floorboards ahead. Step lightly on the rook's line to the vault.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "The knight hops where others cannot. Collect the silver in order.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "Palace guards double their rounds. Keep your route tight.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 2.5
+    },
+    {
+     "piece": "queen",
+     "story": "Face the king's vault. Take the last treasure and walk out clean.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 4,
+     "beat": 2,
+     "king": true
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Board 1 uses at most 1 guard",
+    "how": "Board 1 has 1 guard, a knight and 2 targets."
+   },
+   {
+    "what": "Six boards (plan units 6)",
+    "how": "Six boards in order, each with one heist story line from the prototype."
+   },
+   {
+    "what": "No time limit, clock counts up",
+    "how": "No time limit is set. Hits add 5 s and the ranking is boards cleared, then time."
+   },
+   {
+    "what": "Final board is the climax with the most guards, targets and cracks",
+    "how": "Board 6 has 4 guards, 6 targets, 4 cracked squares, a king as last target and the fastest beat."
+   },
+   {
+    "what": "Tables and cracked squares introduced on boards 3 to 4",
+    "how": "Board 3 adds tables and cracks, and board 4 raises them."
+   },
+   {
+    "what": "Quiet, no sound needed",
+    "how": "Every cue is visual: shaded squares, numbered targets, no audio rules."
+   },
+   {
+    "what": "Weekly board of first names, most puzzles solved",
+    "how": "The engine ranks by boards cleared then time. The corner board is kept by staff, outside the game."
+   },
+   {
+    "what": "Hearts: 3 hearts, cracked squares cost a heart",
+    "how": "Not built. The engine has no hearts, so the rules list only the 5 s hit penalty."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 down to 2 s",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "engine"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, rook, bishop, queen",
+    "by": "default"
+   },
+   {
+    "field": "hit penalty",
+    "value": "5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "weekly board",
+    "value": "kept outside the game",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

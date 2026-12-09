@@ -1,0 +1,187 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guardian of the Greenwood",
+  "description": "A sword hero fights through four forest chapters and the crowned Greenwood Warden, with Scout patrols comparing chapter scores.",
+  "game": {
+   "title": "Guardian of the Greenwood",
+   "goal": "Clear each forest chapter, then break the thorn crown of the Greenwood Warden.",
+   "story": "The Greenwood has gone wild. Grunts stir in the ferns, shields guard the trail and a beast sleeps in its hollow. Walk the Crown Path, keep your patrol's advice in your ears and wake the Warden last.",
+   "rules": [
+    "Move with WASD and aim with the mouse. Left click swings your sword in a 3-hit combo, and the third hit does double damage and reaches further.",
+    "Space or right click dashes and briefly dodges attacks. Step out of red rings, then strike.",
+    "Shields block hits from the front, so hit them from the side.",
+    "A campfire ring appears from chapter 2 on. Step into it to heal once. It comes back 20 seconds later.",
+    "Beat 3 enemies in a row without being hurt and you run faster for a few seconds.",
+    "There is no time limit. Your score comes from enemies beaten and chapters cleared, and it is posted when the run ends."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "dusk",
+   "hero": {
+    "look": "nature",
+    "body": "#3f7d4a",
+    "cape": "#2e5e3a"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Greenwood Warden",
+    "intro": "The Greenwood Warden wakes. Break the thorn crown."
+   },
+   "chapters": [
+    {
+     "title": "The Edge of the Greenwood",
+     "line": "Grunts stir in the ferns. Swing your sword and clear the path.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Shield Wood",
+     "line": "Shields guard the trail. Hit them from the side.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Beast's Hollow",
+     "line": "The beast wakes. Watch its red ring, step out, then strike its back.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather glowing acorns",
+      "color": "#f2b84b",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Crown Path",
+     "line": "The way to the Warden is open. Finish what stands in it.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.fire = null;\nfunction place() {\n  if (game.vars.fire === null) {\n    game.vars.fire = game.zone({x: 0, z: -3, r: 1.5, tag: 'fire', color: '#ffb347'});\n  }\n}\ngame.on('chapter', function (i) {\n  game.vars.streak = 0;\n  if (i > 0) {\n    place();\n  }\n});\ngame.on('enter', function (e) {\n  if (e.tag === 'fire') {\n    game.heal(20);\n    game.fx(0, -3, '#ffb347');\n    game.remove(e.id);\n    game.vars.fire = null;\n    game.timer(20, 'fire');\n  }\n});\ngame.on('timer', function (t) {\n  if (t === 'fire' && game.state.chapter > 0) {\n    place();\n  }\n});\ngame.on('kill', function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.speed(1.3, 6);\n    game.say('Scout Rush', 'Three in a row! You move faster.');\n  }\n});\ngame.on('hurt', function (d) {\n  game.vars.streak = 0;\n});"
+  },
+  "followed": [
+   {
+    "what": "Look: friendly forest, bold shapes for a hall projector",
+    "how": "Forest theme, orchard scene at dusk so greens stay bright and readable on the wall, with a nature hero in a green cloak."
+   },
+   {
+    "what": "Story beats: four chapters and the Warden boss",
+    "how": "Four chapters with the prototype titles and lines, then the boss with the prototype intro line."
+   },
+   {
+    "what": "Chapter 3 collect goal of three glowing acorns",
+    "how": "Chapter 3 uses a collect goal of 3 with the text Gather glowing acorns."
+   },
+   {
+    "what": "Chapter 4 as an easy mix",
+    "how": "Chapter 4 has 3 grunts and 1 shield, a mild mix before the boss."
+   },
+   {
+    "what": "No time cutoff, clock counts up",
+    "how": "No time limit and no survive or timed goals. The script only uses short timers for the campfire."
+   },
+   {
+    "what": "Rules the player reads: combo, dash, boss behaviour",
+    "how": "The rules list says the 3-hit combo, the dash, shields and the red rings. The boss keeps its fixed engine behaviour."
+   },
+   {
+    "what": "Scoring and posting at the end",
+    "how": "Scoring is the engine's: kills and cleared chapters. The score is posted when the run ends, as the rules state."
+   },
+   {
+    "what": "Fair even though later chapters are harder",
+    "how": "The campfire heal from chapter 2 on and the 3-kill speed boost help later chapters. The engine cannot start at a chosen chapter, so the leader should note scores per chapter. The game cannot enforce the 10 minute window or pick a winner, so the leader does both."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "orchard, dusk",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "campfire heal and kill streak speed",
+    "by": "default"
+   },
+   {
+    "field": "hero",
+    "value": "nature, green cloak",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "goals",
+    "value": "clear and collect",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "Greenwood Warden",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

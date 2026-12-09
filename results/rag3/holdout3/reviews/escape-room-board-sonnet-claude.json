@@ -1,0 +1,39 @@
+{
+ "game": "escape-room-board",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 9,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Arrow keys and Enter as the input (engine is mouse click on PC, which A states). The in-game code reveal (stated as the host's job). Using a shorter beat as the main difficulty lever goes against the engine guidance, though 2.0 s is in range. The pitch's piece order (rook, knight, bishop, queen) does not match the build plan (rook, knight, bishop, bishop, queen).",
+   "why": "A solid tactics plan within the limits. Five boards rise in difficulty, board 1 has only 1 guard, and every beat sits in the 1.5 to 3.5 s range. A is honest about the mouse, the code reveal, the host-run hint and room end, and the ranking. The piece order is inconsistent and the last board relies partly on a 2 s beat rather than only on counts. The flow ending at about 10:10 suits the 12 minute target."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Arrow keys and Enter (stated as mouse or trackball). The in-game lock code (stated as the host's job). As in A, the beat shortens to 2 s on the last board, which is in range but not the recommended way to add difficulty.",
+   "why": "Same core as A, but internally consistent: piece order, counts and timings match across the pitch, flow and build plan. It gives per-board time estimates that add up to about 610 s and spells out difficulty as counts and piece choice without fixing positions. B is clear about stopped runs, the 15 and 60 minute limits, the mouse requirement and the code reveal, and its playtest questions are concrete. It is slightly repetitive but has no silent changes."
+  },
+  "build": "B",
+  "why": "Both designs pick the same tactics plan and are equally honest about the mouse input and the code reveal. B is more consistent between pitch and plan, budgets time per board, and handles stopped runs and the wall of fame more fully, so it is the safer build."
+ }
+}

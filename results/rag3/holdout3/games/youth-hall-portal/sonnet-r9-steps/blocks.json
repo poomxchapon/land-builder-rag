@@ -1,0 +1,160 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"talk\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-race-small-room",
+    "via": "rule: said \"group\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-school-hall-8x8",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-use-short-solo-turns-for-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-gentle-first-mr-for-young-child",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"talk\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-make-each-checkpoint-a-bedtime-story",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-first-vr-short-round-simplicity",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "th-a-young-first-time-vr-player",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pt-flow-runner-5min",
+    "via": "flow template nearest to 4 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"talk\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-route-crowded-corner",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-scoring",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-gentle-family-ghost-market-walk",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ }
+}

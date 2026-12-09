@@ -1,0 +1,162 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Quiet Gambit",
+  "description": "A calm garden of six chess boards where you walk as a piece and guards repeat the same steady pattern.",
+  "game": {
+   "title": "Quiet Gambit",
+   "goal": "Walk your chess piece to each marked square and light all six lanterns.",
+   "story": "It is evening in a quiet garden. You are a chess piece walking home, one board at a time. Each time you reach the goal, a lantern glows and stays lit. After the sixth board, all the lanterns shine steadily.",
+   "rules": [
+    "Move the way your chess piece moves.",
+    "Guards repeat the same pattern every time, so you can watch first.",
+    "The beat marker shows when guards move, and a highlight shows where they go next.",
+    "If a guard catches you, you go back to the start of this board and the pattern begins again.",
+    "Take as long as you like. Nothing counts down.",
+    "You can stop or pass your turn whenever you want."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The first lantern waits at the garden gate. Walk straight lines past one slow guard.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "A path of diagonal stones leads past the pond. One guard walks the same loop each time.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Hop over the low hedges toward the third lantern. Two guards keep a steady rhythm.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "The old stone bridge is long and straight. Two guards cross it in a pattern you can learn.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Deep in the orchard, three guards walk their calm circles. Find the gaps between them.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "The last lantern sits at the top of the garden. Three guards move in a pattern you now know well.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Soft, matte, low-contrast board in evening colours with one guard colour. The engine has no lantern models, so lit goals use the closest glowing marker. No flashing or sudden sounds.",
+  "followed": [
+   {
+    "what": "Look: soft matte 6 x 8 board, guards in one colour, beat marker",
+    "how": "Calm art notes are kept. Beats are set to the slowest the engine allows (3.5 s) on every board."
+   },
+   {
+    "what": "Story beats: quiet garden, one lantern per board, six lanterns at the end",
+    "how": "Each board's story line is a garden step. The game story ends with all six lanterns glowing steadily."
+   },
+   {
+    "what": "Flow: six boards, 1, 1, 2, 2, 3, 3 guards (12 in total)",
+    "how": "Boards and guard counts match the plan. Board 4 uses a rook because the engine has no king piece for the player."
+   },
+   {
+    "what": "Pieces: rook, bishop, knight, king, knight, queen",
+    "how": "Followed, except the king, which becomes a rook. Say so to the creator."
+   },
+   {
+    "what": "Rules the player reads: no timer, stop anytime, sent back to the start of the board",
+    "how": "All six rules are written without any score, points or ranking wording."
+   },
+   {
+    "what": "Scoring: no points, times, move counts or leaderboard",
+    "how": "Nothing the player reads mentions them. The engine still counts boards, time and hits silently, and no ranking is shown. Please keep any leaderboard off."
+   },
+   {
+    "what": "Ending: a still, quiet screen with no auto restart",
+    "how": "The story and goal end on the steady lanterns. Whether the engine's end screen stays still must be checked in the build."
+   },
+   {
+    "what": "Playtest questions: floor stepping, guards waiting for the player, tablet watching",
+    "how": "Still open. The engine moves guards on a fixed beat and does not wait for the player. Guards are slow and predictable instead. Floor stepping in MR is untested, so try it with an adult first."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "default"
+   },
+   {
+    "field": "guards per board",
+    "value": "1,1,2,2,3,3",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, knight, rook, knight, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "board 4 piece",
+    "value": "rook instead of king",
+    "by": "engine"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "0 to 2 per board",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "hidden from the player",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

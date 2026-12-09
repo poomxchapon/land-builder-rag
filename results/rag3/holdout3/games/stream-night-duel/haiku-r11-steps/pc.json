@@ -1,0 +1,193 @@
+{
+ "step": "pc_battle",
+ "attempts": 2,
+ "problems": [
+  [
+   "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: scene"
+  ]
+ ],
+ "built": true,
+ "result": {
+  "name": "Chapter Gauntlet",
+  "description": "A four-chapter sword gauntlet ending in a brutal crowned warrior boss, built for a streamer to fail on camera.",
+  "game": {
+   "title": "Chapter Gauntlet",
+   "goal": "Hold the road through four chapters, then break the iron crown of the Crowned Warrior.",
+   "story": "The Crowned Warrior has taken the old causeway and every road behind it. Fight through grunts, shields and a gate beast, gather the rune shards, then face the crown itself. Expect to fall more than once.",
+   "rules": [
+    "W A S D to move, mouse to aim, left click for the 3-hit sword combo. The third hit does double damage and reaches further.",
+    "Space or right click to dash. The dash briefly dodges attacks.",
+    "Shields block hits from the front, so step to the side and strike.",
+    "After each cleared chapter there is a 2.2 s pause and +2 health.",
+    "Ember rule: three kills in a row without being hurt make your sword hit 1.5 times harder for 6 s. Getting hurt drops an ember. Pick it up for +1 health.",
+    "In the boss fight a fast bomber joins every 20 s. The clock only counts up and there is no time limit."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight"
+   },
+   "boss": {
+    "name": "The Crowned Warrior",
+    "intro": "The Crowned Warrior rises. Break the iron crown."
+   },
+   "chapters": [
+    {
+     "title": "The Causeway",
+     "line": "The Crowned Warrior has taken the road. Hold it.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Bastion",
+     "line": "Their shields turn the front. Step to the side and strike.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Beast Gate",
+     "line": "A beast guards the gate. Dash through its reach and finish with the third hit.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Crown Road",
+     "line": "Gather the rune shards. The crown is near.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 6,
+      "text": "Gather rune shards",
+      "color": "#e8762c",
+      "shape": "gem"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.ember = null;\ngame.vars.inBoss = false;\ngame.on('kill', function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.5, 6);\n    game.say('Ember Rage', 'Your sword burns hotter.');\n    game.fx(game.state.player.x, game.state.player.z, '#e8762c');\n  }\n});\ngame.on('hurt', function (d) {\n  game.vars.streak = 0;\n  if (game.vars.ember === null) {\n    var px = game.state.player.x + game.rand(-2, 2);\n    var pz = game.state.player.z + game.rand(-2, 2);\n    game.vars.ember = game.item({x: px, z: pz, tag: 'ember', color: '#e8762c', shape: 'heart'});\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'ember') {\n    game.vars.ember = null;\n    game.heal(1);\n    game.fx(e.x, e.z, '#e8762c');\n  }\n});\ngame.on('chapter', function (i) {\n  game.vars.streak = 0;\n  if (i >= 4) {\n    game.vars.inBoss = true;\n    game.timer(20, 'surge');\n  }\n});\ngame.on('timer', function (tag) {\n  if (tag !== 'surge' || !game.vars.inBoss) { return; }\n  if (game.state.enemies.length < 8) {\n    var w = game.state.arena.w * 0.6;\n    game.enemy('bomber', game.rand(-w, w), -game.state.arena.d * 0.6);\n    game.say('Bomber', 'The crown sends a bomber.');\n  }\n  game.timer(20, 'surge');\n});"
+  },
+  "art_change": "Stone grey and ember orange arena under a dusk sky with a cold blue crown on the boss. The closest kit look is the dark theme in the keep scene at dusk. There is no custom palette, so the exact colours are approximate.",
+  "followed": [
+   {
+    "what": "Four chapters then the boss (plan units 4)",
+    "how": "Four chapters: Causeway, Bastion, Beast Gate, Crown Road, then The Crowned Warrior."
+   },
+   {
+    "what": "Chapter 1 grunts only, chapter 2 adds shields, chapter 3 adds one beast",
+    "how": "Chapter foes follow this exactly, with no beast before chapter 3."
+   },
+   {
+    "what": "Chapter 4 is a light collect chapter with 6 rune shards",
+    "how": "Collect goal of 6 gems with only 2 grunts, placed right before the boss."
+   },
+   {
+    "what": "No time limit, the clock only counts up",
+    "how": "No timer goal is used. The only timer in the script is the boss bomber surge."
+   },
+   {
+    "what": "Dash, 3-hit combo, shields block from the front",
+    "how": "All three are written into the rules the player reads."
+   },
+   {
+    "what": "2.2 s pause and +2 health after each chapter",
+    "how": "This is an engine rule, listed in the rules."
+   },
+   {
+    "what": "Brutal boss for the stream",
+    "how": "The boss slams rings and calls grunts, with extra rings below half health. The script adds a bomber every 20 s."
+   },
+   {
+    "what": "Hazards 0",
+    "how": "No hazard zones are added. The only zones and items are the ember pickups."
+   },
+   {
+    "what": "Dusk, stone grey and ember orange look",
+    "how": "Dark theme, keep scene, dusk light."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "keep (stone causeway, ruined castle)",
+    "by": "prototype"
+   },
+   {
+    "field": "light",
+    "value": "dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 then boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "ember streak and boss bomber surge",
+    "by": "default"
+   },
+   {
+    "field": "no time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "viewer vote on boss moves",
+    "value": "not built",
+    "by": "engine"
+   },
+   {
+    "field": "boss moves",
+    "value": "rings, 2 grunts, faster below half health",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

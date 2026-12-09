@@ -1,0 +1,246 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "$.game.rules: allows at most 6 items, has 7",
+   "the plan has 6 chapters but the approved prototype says 8: keep 8",
+   "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: scene"
+  ],
+  [
+   "$.config.chapters: allows at most 6 items, has 8"
+  ],
+  [
+   "the plan has 6 chapters but the approved prototype says 8: keep 8"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Chapter Blade: The Ember Warden",
+  "description": "A hard six-chapter sword fight in the lounge that ends with one massive fire boss, and the worst flatmate does the washing up.",
+  "game": {
+   "title": "Chapter Blade: The Ember Warden",
+   "goal": "Fight through six chapters and break the Ember Warden's core. Everyone takes a turn, and the worst result does the washing up for a week.",
+   "story": "The Ember Warden has woken in a cinder hall, and the only way out is through its forge. Each flatmate takes a turn to cut through the foes and face the giant. Reach the furthest, score the most, and you stay off the washing up.",
+   "rules": [
+    "Swing your sword arm to hit foes. Step out of the red rings on the floor before they hit. Walk only, and keep clear of the room's edges and the furniture.",
+    "Chapters use different goals: clear the foes, pick up embers, hold a zone, survive, or defend the core.",
+    "Quench pool: step into the blue pool once per chapter to heal a little.",
+    "Kill streak: defeat 3 foes within a few seconds of each other for a short sword power-up.",
+    "If you fall, your turn is over. The leaderboard ranks furthest chapter, then score, then time. The clock only counts up.",
+    "The lowest-ranked flatmate does the washing up. The game cannot text the rota, so someone has to message it."
+   ]
+  },
+  "config": {
+   "theme": "lava",
+   "scene": "keep",
+   "light": "night",
+   "hero": {
+    "look": "knight",
+    "body": "#9aa4b2",
+    "cape": "#c0392b"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Ember Warden",
+    "intro": "The floor glows. A giant of cracked iron and living fire stands up and looks right at you."
+   },
+   "chapters": [
+    {
+     "title": "Cinder Hall",
+     "line": "The Warden stirs. Cut through the first guards.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Ash Gate",
+     "line": "Shields block the way. Grab the embers to open the gate.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Grab embers",
+      "color": "#ff7a1a",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "Forge Floor",
+     "line": "Archers watch from the dark. Hold the anvil ring.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 12,
+      "text": "Hold the anvil ring"
+     }
+    },
+    {
+     "title": "The Bellows",
+     "line": "Sparks and bombs fill the air. Stay alive.",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 3
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 25,
+      "text": "Survive the bellows"
+     }
+    },
+    {
+     "title": "Slag Pit",
+     "line": "Guard the forge heart while the beast charges.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 25,
+      "text": "Defend the forge heart"
+     }
+    },
+    {
+     "title": "Warden's Stair",
+     "line": "The last guards stand between you and the giant.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.last = 0;\ngame.vars.pool = null;\ngame.on('start', function () {\n  game.hud('Kill 3 foes quickly for a power-up');\n});\ngame.on('chapter', function (i) {\n  game.vars.streak = 0;\n  if (game.vars.pool) {\n    game.remove(game.vars.pool);\n    game.vars.pool = null;\n  }\n  if (i < game.state.chapters - 1) {\n    game.vars.pool = game.zone({x: game.rand(-1.2, 1.2), z: game.rand(-1.5, 1.5), r: 0.9, tag: 'quench', color: '#4aa3ff'});\n  }\n});\ngame.on('enter', function (e) {\n  if (e.tag === 'quench' && game.vars.pool) {\n    game.heal(1);\n    game.fx(game.state.player.x, game.state.player.z, '#4aa3ff');\n    game.remove(game.vars.pool);\n    game.vars.pool = null;\n    game.say('Quenched', 'The cool water steadies you.');\n  }\n});\ngame.on('kill', function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  game.vars.last = game.state.time;\n  game.timer(5, 'streak');\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.6, 6);\n    game.score(50);\n    game.fx(e.x, e.z, '#ffb000');\n    game.say('Ember Streak', 'Your sword burns hotter!');\n  }\n});\ngame.on('timer', function (tag) {\n  if (tag === 'streak' && game.state.time - game.vars.last >= 4.9) {\n    game.vars.streak = 0;\n  }\n});"
+  },
+  "art_change": "Lava colours with a keep scene at night. The Ember Warden is drawn large with glowing ember cracks. The sword trail and the telegraph arcs are not in the engine's kit, so the red warning rings on the floor stand in for the telegraphs. The prototype's 8 chapters are cut to 6, the most the engine allows.",
+  "followed": [
+   {
+    "what": "Look: MR lounge, towering Ember Warden with ember cracks, readable telegraphs, sword trail",
+    "how": "The lounge floor is the arena. The lava theme and keep scene at night give the ember glow. The boss is the Ember Warden. Telegraphs become the engine's red floor rings. No custom sword trail or shoulder arcs can be built."
+   },
+   {
+    "what": "Story beats: chapters rising to the Warden boss fight",
+    "how": "Six chapters from Cinder Hall to Warden's Stair, then the Ember Warden boss. The prototype planned 8 units, but the engine allows at most 6 chapters, so two mid-game chapters were dropped and the rest keep the same rise in difficulty."
+   },
+   {
+    "what": "The flow, with times (about 8 minutes)",
+    "how": "There is no time limit in the engine, so the clock counts up for the leaderboard. Six chapters and the boss are meant to fit roughly one turn of up to 8 minutes, and playtests should check that."
+   },
+   {
+    "what": "Rules the player reads: arcs, parry, strike in the recovery gap, one death ends the turn",
+    "how": "The rules say to step out of the red rings and swing the sword. The engine has no parry or recovery-gap mechanic, so those are dropped. One death still ends the turn."
+   },
+   {
+    "what": "Scoring: points per foe, bonuses, leaderboard by chapter then score then time",
+    "how": "The engine's own score counts kills, and the Ember Streak adds a bonus. The leaderboard ranks furthest chapter, then score, then time."
+   },
+   {
+    "what": "Ending: victory card, or defeat with the lowest flatmate flagged for the chore rota",
+    "how": "The win and lose screens are the engine's. The rota text message cannot be sent by the game, so the rules say someone must message it."
+   },
+   {
+    "what": "Playtest questions: readable rings, fair one-death rule, boss length, spectator pacing",
+    "how": "The game keeps one death per turn and chapters of at most 6 foes so the small room stays readable. Ring readability and boss length are left for the playtest."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "lava, night",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "6 plus boss (prototype asked 8, engine max 6)",
+    "by": "engine"
+   },
+   {
+    "field": "script",
+    "value": "Quench pool and Ember Streak",
+    "by": "default"
+   },
+   {
+    "field": "enemies per chapter",
+    "value": "at most 6",
+    "by": "engine"
+   },
+   {
+    "field": "play mode",
+    "value": "solo turns, one death ends turn",
+    "by": "creator"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "chore rota",
+    "value": "flagged in rules, no text sent",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 8,
+ "config_units": 6
+}

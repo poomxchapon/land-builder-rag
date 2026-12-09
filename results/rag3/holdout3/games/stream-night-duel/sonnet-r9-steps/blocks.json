@@ -1,0 +1,156 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-wish-play-together",
+    "via": "rule: the creator asked for it: \"I would like viewers to be able to vote on the boss's moves, if that can be done.\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-impossible-voice-chat",
+    "via": "rule: said \"chat\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-build-boss-chapters-from-four-waves",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-goals-for-low-stamina-arms",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "gn-battle-chapters-by-session",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-battle-8min",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "gn-battle-boss-fixed",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-pc-controls",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-build-boss-chapters-from-four-waves",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-battle-8min",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-battle-goals-for-low-stamina-arms",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "gn-frontal-sword-combat",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "pt-flow-battle-3min",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: brief.cutoff is \"no\" but its quote says the opposite: \"I do not want a time limit, the fun is in me failing over and over.\". Do not pick one silently: say what is assumed and let the creator decide"
+   }
+  ]
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-beast-chapter-1",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-pc-nine-cap",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-boss-fixed",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-pc-controls",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-build-boss-chapters-from-four-waves",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: the plan has no time limit and no turn cutoff, but the creator's words suggest a cutoff (\"I do not want a time limit, the fun is in me failing over and over\"). Do not pick one silently: say what is assumed and let the creator decide"
+   }
+  ]
+ }
+}

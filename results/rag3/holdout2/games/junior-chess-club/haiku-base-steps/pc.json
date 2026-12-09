@@ -1,0 +1,183 @@
+{
+ "step": "pc_tactics",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 6 boards but the approved prototype says 1: keep 1"
+  ],
+  [
+   "$.config.boards: needs at least 3 items, has 1",
+   "$.config.boards[0]: start easy, at most 2 guards on the first board"
+  ],
+  [
+   "the plan has 6 boards but the approved prototype says 1: keep 1"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Tuesday Knight Gauntlet",
+  "description": "Six chess puzzle boards where a rook and then a knight slip past guards that move on a beat.",
+  "game": {
+   "title": "Tuesday Knight Gauntlet",
+   "goal": "Clear all six boards by capturing the numbered targets in order, avoiding the guards, and finishing fast.",
+   "story": "It is Tuesday at the club and the trophy cabinet is at the far end of the building. Slide the rook down the corridor, then hop the knight past the coat rack, the cracked tiles and the stage. Watch the guards' beat, plan your route ahead, and reach the trophy.",
+   "rules": [
+    "Click a square to move your piece. It moves like the real chess piece: a rook on boards 1 and 2, a knight on boards 3 to 6.",
+    "Capture the numbered gold targets in order. The glowing one is next.",
+    "Never end a move on a red square (attacked now) or an orange square (attacked next beat).",
+    "A hit costs 5 seconds and one of 3 hearts. Lose all 3 hearts and that board attempt ends.",
+    "Ranking is boards cleared first, then total time, with 5 s added per hit. The clock counts up across all boards.",
+    "The facilitator stops the round at 10 minutes. The board freezes and your boards cleared and time so far are shown."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The rook guards the corridor to the gym.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "A rook slides past the chess tables.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.2
+    },
+    {
+     "piece": "knight",
+     "story": "The knight takes its first hop past the coat rack.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "Cracked floor tiles near the window make every hop count.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2.7
+    },
+    {
+     "piece": "knight",
+     "story": "The knight leaps over the stage, dodging the tables.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 2.3
+    },
+    {
+     "piece": "knight",
+     "story": "The knight reaches the trophy cabinet and the portal.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Warm wood-grain two-tone board, red wash on attacked squares, orange wash on squares attacked next beat, dark pawn-like guards with facing arrows, numbered gold targets with the current one glowing. The engine's own piece and guard looks are used; no custom characters or logo.",
+  "followed": [
+   {
+    "what": "Plan numbers (units, hazards, time limit)",
+    "how": "The plan says units 1, but the prototype's flow and story describe six boards and the engine needs at least 3, so six boards are built. Hazards 4 is the guard count on board 6, and there is no time limit."
+   },
+   {
+    "what": "Look and palette",
+    "how": "Art note keeps the wood board, red and orange washes, guard arrows and glowing numbered targets, within what the engine can show."
+   },
+   {
+    "what": "Story beats per board",
+    "how": "Each of the six boards carries the prototype's one story line, from the gym corridor to the trophy cabinet."
+   },
+   {
+    "what": "Flow and difficulty curve",
+    "how": "Rook on boards 1 and 2, knight on 3 to 6. Targets rise 2 to 6, guards 1 to 4, and the beat tightens from 3.5 s to 2.0 s. Board 1 has 1 guard, so it starts easy."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Rules list states movement, ordered targets, danger squares, the 5 s hit penalty, hearts and the count-up clock."
+   },
+   {
+    "what": "Scoring and ranking",
+    "how": "The engine ranks boards cleared, then time with 5 s per hit. The creator's tie-break by fewer moves is not in the engine, so it is not promised; the facilitator can note move counts by hand."
+   },
+   {
+    "what": "End of round at 600 s",
+    "how": "The engine cannot stop the round, so the facilitator stops it at 600 s. The last board is planned to finish by about 510 s, and a stopped player sees boards cleared and time so far, which counts for ranking."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Check the 3.5 s beat for the youngest, rook board readability, knight tension for the 1600-rated player, wash readability on screen, and finishing inside 510 s."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6, from prototype flow (plan units says 1)",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "1,1,2,2,3,4",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s down to 2.0 s",
+    "by": "prototype"
+   },
+   {
+    "field": "targets",
+    "value": "2,3,3,4,5,6",
+    "by": "prototype"
+   },
+   {
+    "field": "piece",
+    "value": "rook x2 then knight x4",
+    "by": "prototype"
+   },
+   {
+    "field": "tables",
+    "value": "2 on board 5",
+    "by": "prototype"
+   },
+   {
+    "field": "cracks",
+    "value": "2 on boards 4 and 6",
+    "by": "default"
+   },
+   {
+    "field": "king",
+    "value": "true on board 6",
+    "by": "default"
+   },
+   {
+    "field": "round stop",
+    "value": "600 s by facilitator",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards, then time plus 5 s per hit",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 1,
+ "config_units": 6
+}

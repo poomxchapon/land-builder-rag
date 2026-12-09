@@ -1,0 +1,39 @@
+{
+ "game": "escape-room-board",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Code shown on the Board 4 clear screen (the engine has no custom code reveal); stopped runs being recorded on the leaderboard (results post only when the run ends); a 1.5 s beat used as the difficulty lever on the last board, which the limits advise against.",
+   "why": "A is a sound tactics plan: 4 knight boards, ramping guards, mouse play, and a shared screen for helpers. It clearly states the change from arrow keys and Enter to the mouse, and explains the ranking. However, it silently turns the creator's minute 15 hint into the host stopping play at minute 15. It also promises a code reveal the engine cannot show, and invents a 720 s length and an 'approved' knight."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 5,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Code shown on the final screen (the engine has no custom code reveal); custom board colours, red pre-beat flash and per-board story lines, which may not be configurable; the host retry option.",
+   "why": "B gives a well-paced 6-board climb from rook to knight to queen. Beats stay inside the range, and difficulty rises through added pieces rather than a shorter beat. It keeps the host hint at minute 15 as the creator described, and handles stopped runs consistently with the engine. However, the mouse replacing arrow keys and Enter appears only inside the build plan and is never explained to the creator. It also promises the same impossible code reveal and refers to an 'approved prototype' and a 720 s limit that the creator never gave."
+  },
+  "build": "B",
+  "why": "Both designs choose tactics correctly and share the code-reveal problem. B preserves the creator's minute 15 hint instead of turning it into a stop, ramps difficulty the way the engine intends, and offers a fuller board progression that fits the 12-minute target. Its silent controls change should be stated to the creator before building."
+ }
+}

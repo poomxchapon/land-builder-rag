@@ -1,0 +1,90 @@
+{
+ "phase": "build",
+ "brief": {
+  "platform": "mr",
+  "concept": "Visitors at our flooring booth put on a headset, walk across our sample floor through markers, dodge hazards, and finish at a portal, with a daily leaderboard.",
+  "players": "Trade visitors, mainly builders and architects aged 25 to 65.",
+  "group_size": "One at a time, often hundreds per day.",
+  "venue": "space",
+  "width_m": 4,
+  "depth_m": 4,
+  "indoor": true,
+  "environment": "Our booth, a 4 by 4 metre area of our own vinyl flooring.",
+  "session_minutes": 1.5,
+  "session_is": "attempt",
+  "session_about": false,
+  "session_by": "creator",
+  "play_mode": "solo",
+  "cutoff": "yes",
+  "cutoff_quote": "Hard limit of 90 seconds per person. When time is up it should show their checkpoint count and reset straight away.",
+  "player_groups": [
+   "adults"
+  ],
+  "ranking": "Fastest time each day wins a sample pack. We want their company name on the board, not their real name."
+ },
+ "option": {
+  "genre": "runner",
+  "title": "Booth Dash: solo time-attack runner",
+  "pitch": "One visitor walks a 4-checkpoint loop across the 4 x 4 m vinyl sample floor, dodging hazard circles that send them back to the last stop, then reaches the portal. The engine's checkpoint count is shown at time-out, and the run resets straight away.",
+  "theme": "One visitor walks a 4-checkpoint loop across the 4 x 4 m vinyl sample floor, dodging hazard circles that send them back to the last stop, then reaches the portal. The engine's checkpoint count is shown at time-out, and the run resets straight away."
+ },
+ "prototype": {
+  "plan": {
+   "units": 4,
+   "hazards": 3,
+   "time_limit_s": 90,
+   "turn_limit_s": 90,
+   "players_at_once": 1
+  }
+ },
+ "history": [
+  {
+   "who": "creator",
+   "text": "We sell flooring and are exhibiting at a building trade show. Visitors at our booth should put on a headset, walk across our sample floor through markers, dodge hazards, and finish at a portal. A daily leaderboard will pull people in."
+  },
+  {
+   "who": "ai",
+   "text": "Which device will it run on?"
+  },
+  {
+   "who": "creator",
+   "text": "A Quest in mixed reality."
+  },
+  {
+   "who": "ai",
+   "text": "Where will it be played, and how big is the floor?"
+  },
+  {
+   "who": "creator",
+   "text": "Our booth, a 4 by 4 metre area of our own vinyl flooring."
+  },
+  {
+   "who": "ai",
+   "text": "Who will play it?"
+  },
+  {
+   "who": "creator",
+   "text": "Trade visitors, mainly builders and architects aged 25 to 65. One at a time, often hundreds per day."
+  },
+  {
+   "who": "ai",
+   "text": "How long should a go be, and what happens when time is up?"
+  },
+  {
+   "who": "creator",
+   "text": "Hard limit of 90 seconds per person. When time is up it should show their checkpoint count and reset straight away."
+  },
+  {
+   "who": "ai",
+   "text": "How is a winner decided?"
+  },
+  {
+   "who": "creator",
+   "text": "Fastest time each day wins a sample pack. We want their company name on the board, not their real name."
+  },
+  {
+   "who": "creator",
+   "text": "Go with Booth Dash: solo time-attack runner."
+  }
+ ]
+}

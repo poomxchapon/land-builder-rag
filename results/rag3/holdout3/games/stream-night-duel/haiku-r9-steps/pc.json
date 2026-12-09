@@ -1,0 +1,200 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Varied Siege Chapters",
+  "description": "A solo sword siege through four chapters of a dusk courtyard, ending in a brutal crowned warrior boss.",
+  "game": {
+   "title": "Varied Siege Chapters",
+   "goal": "Hold the courtyard through four chapters, then break the Iron Crown.",
+   "story": "The siege has begun. Enemy warriors pour through the broken gate of an old stone courtyard under a cold orange sky. Hold the walls, gather supplies, and face the crowned warrior who waits in the far arch.",
+   "rules": [
+    "Move with WASD, aim with the mouse, and left click to swing the sword. Space or right click dashes and briefly dodges attacks.",
+    "The third hit of a combo does double damage and reaches further.",
+    "Clear chapters by beating every enemy, survive the timer in the walls chapter, and gather the supply crates in the collect chapter.",
+    "Win three kills within a few seconds to earn a War cry: your sword hits harder for a short time. Getting hurt resets the streak.",
+    "In the boss fight, the Iron Crown calls a new grunt through the gate every 20 seconds, and below half health the boss gets faster with extra red rings.",
+    "Health is 10. Each cleared chapter gives a short breather and 2 health. There is no time limit, so you can retry as often as you like."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Iron Crown",
+    "intro": "The Iron Crown breaks the gate. Break the crown."
+   },
+   "chapters": [
+    {
+     "title": "The Gate Breaks",
+     "line": "The siege has begun. Hold the courtyard.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Testing the Walls",
+     "line": "They are testing the walls. Do not let them through.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 60,
+      "text": "Hold the walls"
+     }
+    },
+    {
+     "title": "Supply Run",
+     "line": "Gather what you can before the crown arrives.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Gather supply crates",
+      "color": "#c8923a",
+      "shape": "crate"
+     }
+    },
+    {
+     "title": "The Warriors Gather",
+     "line": "The warriors gather at the gate.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 4
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.last = -99;\ngame.vars.boss = false;\ngame.on(\"kill\", function (e) {\n  var t = game.state.time;\n  if (t - game.vars.last < 4) {\n    game.vars.streak = game.vars.streak + 1;\n  } else {\n    game.vars.streak = 1;\n  }\n  game.vars.last = t;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.8, 6);\n    game.fx(game.state.player.x, game.state.player.z, \"#ffd24a\");\n    game.say(\"War cry\", \"Three kills in a row. Your sword hits harder!\");\n  }\n});\ngame.on(\"hurt\", function (d) {\n  game.vars.streak = 0;\n});\ngame.on(\"chapter\", function (i) {\n  game.vars.streak = 0;\n  game.vars.boss = (i >= game.state.chapters - 1);\n  if (game.vars.boss) {\n    game.timer(20, \"wrath\");\n  }\n});\ngame.on(\"timer\", function (tag) {\n  if (tag === \"wrath\" && game.vars.boss) {\n    if (game.state.enemies.length < 10) {\n      var x = game.rand(-6, 6);\n      var z = -game.state.arena.d + 2;\n      game.enemy(\"grunt\", x, z);\n      game.fx(x, z, \"#ff4a2a\");\n    }\n    game.timer(20, \"wrath\");\n  }\n});"
+  },
+  "art_change": "Dark theme and keep scene at dusk give the cold orange sky and torch-lit stone courtyard. The crowned warrior uses the engine's boss model; no custom crown or gold armour can be added.",
+  "followed": [
+   {
+    "what": "Look: walled stone courtyard at dusk, third person, keyboard and mouse",
+    "how": "Theme dark, scene keep, light dusk, PC battle with the engine's third-person camera behind the hero."
+   },
+   {
+    "what": "Story beats: clear, survive, collect, clear, then the boss",
+    "how": "Four chapters in that order with the prototype's lines, then The Iron Crown with its intro line."
+   },
+   {
+    "what": "Chapter count of 4 plus the boss (plan units 4)",
+    "how": "Exactly 4 chapters are listed; the boss follows as the final fight."
+   },
+   {
+    "what": "Rules the player reads (WASD, mouse, 3-hit combo, dash, health 10, breather)",
+    "how": "Written in the rules list; the engine supplies the combo, dash, health and 2.2 s breathers."
+   },
+   {
+    "what": "Survive chapter with a 60 s timer",
+    "how": "Chapter 2 goal is survive for 60 seconds with grunts and shields."
+   },
+   {
+    "what": "Light collect chapter before the boss, no swarms",
+    "how": "Chapter 3 is 4 supply crates with only 2 grunts."
+   },
+   {
+    "what": "Dense final clear chapter at the cap with a beast and shields",
+    "how": "Chapter 4 has 9 enemies: 4 grunts, 4 shields and 1 beast."
+   },
+   {
+    "what": "No time limit, play until the game ends, retry allowed",
+    "how": "No time limit is set; the survive timer is only a chapter goal."
+   },
+   {
+    "what": "Boss gets faster below half health with extra red rings",
+    "how": "This is an engine rule of the boss and is stated in the rules."
+   },
+   {
+    "what": "Scoring: kills, 200 per chapter, win bonus",
+    "how": "The engine's score rules apply; the script adds none."
+   },
+   {
+    "what": "Brutal boss for a stream (creator's words)",
+    "how": "The script adds a grunt every 20 seconds during the boss fight so the fight stays tense, plus the engine's enrage."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "keep, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "script rule",
+    "value": "War cry streak and boss reinforcements",
+    "by": "default"
+   },
+   {
+    "field": "survive seconds",
+    "value": "60",
+    "by": "prototype"
+   },
+   {
+    "field": "viewer voting on boss moves",
+    "value": "not buildable: the engine has no outside input, so the boss uses its fixed moves",
+    "by": "engine"
+   },
+   {
+    "field": "hero look",
+    "value": "knight",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

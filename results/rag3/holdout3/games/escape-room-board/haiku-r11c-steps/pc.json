@@ -1,0 +1,145 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Vault Guard Sweep",
+  "description": "A four-board knight puzzle at a fake bank terminal. Clear every board to reveal the code for the next lock.",
+  "game": {
+   "title": "Vault Guard Sweep",
+   "goal": "Guide the brass knight through four vault boards, capture each numbered key in order, and read the code for the next lock.",
+   "story": "You are inside The Vault, and the bank's sentries sweep the floor on a steady beat. Your brass knight slips from the lobby past the corridor and the cracked vault door to the final lock. Collect every key in order, stay off the squares the guards attack, and the code for the next lock is yours.",
+   "rules": [
+    "You are the knight. Move it like a chess knight with the arrow keys and Enter.",
+    "Capture the numbered keys in order, starting with 1.",
+    "Do not end a move on a square a guard attacks. The red squares pulse each time the guards step.",
+    "Each hit adds 5 seconds to your time.",
+    "The clock runs across all four boards. The game has no time limit of its own, and the room host can stop a run.",
+    "Ranking is boards cleared first, then total time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "The Lobby: the knight slips past the front desk and collects the first keys. One guard watches the floor.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "The Corridor: two guards widen their sweep and a table blocks one line.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 2.5
+    },
+    {
+     "piece": "knight",
+     "story": "The Vault Door: cracked floor tiles appear, so plan each jump around them.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2
+    },
+    {
+     "piece": "knight",
+     "story": "The Final Lock: the last keys sit under the most guards on the quickest beat. Clear it to reveal the code.",
+     "targets": 5,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 4,
+     "beat": 1.5
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Four boards (plan.units 4)",
+    "how": "Four boards in the prototype's order: Lobby, Corridor, Vault Door, Final Lock."
+   },
+   {
+    "what": "Knight on every board",
+    "how": "All four boards use the knight, as the prototype says."
+   },
+   {
+    "what": "Board numbers (targets, guards, tables, cracks, beat)",
+    "how": "Copied from the prototype flow: 2/1/0/0 at 3.0 s, 3/2/1/0 at 2.5 s, 4/3/2/2 at 2.0 s, 5/4/3/4 at 1.5 s."
+   },
+   {
+    "what": "No time limit, clock counts up",
+    "how": "The engine has no time limit, so the clock only counts up. Nothing in the game ends a run at 720 s."
+   },
+   {
+    "what": "Rule text 'keys 1 then 2 then 3'",
+    "how": "Changed to 'starting with 1' because boards 3 and 4 have 4 and 5 keys."
+   },
+   {
+    "what": "Hearts and 3 hit limit",
+    "how": "Left out of the rules. The engine adds 5 s per hit and ranks by boards cleared then time. I could not confirm that a heart count or a run ending when hearts run out exists in the tactics engine."
+   },
+   {
+    "what": "Board 4 timing of 10:00 to 10:10",
+    "how": "That window is only 10 s, too short for 5 keys and 4 guards. Plan the last board to end by about 610 s on a typical run. This is a pacing target, not an engine limit."
+   },
+   {
+    "what": "Stopped run and wall of fame",
+    "how": "The creator wants ranking by total escape time. The engine ranks boards cleared first, then time with 5 s per hit. The host stops runs from outside, and a stopped run shows boards cleared and the clock. The host decides how it goes on the wall."
+   },
+   {
+    "what": "Code reveal on the final clear screen",
+    "how": "The code is shown by the room's own setup after board 4 is cleared. The engine only reports that the board is cleared."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.0, 2.5, 2.0, 1.5 s",
+    "by": "prototype"
+   },
+   {
+    "field": "piece",
+    "value": "knight on all boards",
+    "by": "prototype"
+   },
+   {
+    "field": "targets, guards, tables, cracks",
+    "value": "2/1/0/0, 3/2/1/0, 4/3/2/2, 5/4/3/4",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "hit penalty",
+    "value": "5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "king",
+    "value": "not used",
+    "by": "default"
+   },
+   {
+    "field": "run length",
+    "value": "last board ends by about 610 s",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

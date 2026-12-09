@@ -1,0 +1,153 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Theo's Chess Ladder",
+  "description": "Five calm chess boards, one piece each, with slow guards and no clock.",
+  "game": {
+   "title": "Theo's Chess Ladder",
+   "goal": "Capture the orange pieces in number order on each of the five boards, without ending a move on a red square.",
+   "story": "In the quiet study, five little chess tales wait on the table. A golem, a monk, a cart, a rider and a hero each need your help to reach their targets while the night watch walks slowly past. Take your time and think it through.",
+   "rules": [
+    "Click a green ring to move your piece the way it really moves.",
+    "Capture the orange pieces in number order.",
+    "Never end a move on a red square. Light orange squares will be red after the next guard step.",
+    "Cracked squares can only be used with care.",
+    "Take as long as you like. Nothing runs out."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The castle golem slides in straight lines. Reach both orange pieces in order.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The monk glides on diagonals. Keep off red while the night watch strolls by.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The battering cart rolls straight. Plan a safe order past two watchers.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "The rider leaps in an L shape. Think a little longer, the watchers are slow.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The hero can move any way at all. Cross the cracked stones and finish the climb.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Warm wooden study-table look with soft lamp light. The closest engine look is a calm, warm board with no flashing.",
+  "followed": [
+   {
+    "what": "Look: soft wooden study-table feel, calm 6 x 8 board, colour-coded squares",
+    "how": "The game card and board stories use a quiet study setting, and the rules explain green rings, orange order, red and light orange squares."
+   },
+   {
+    "what": "Board 1, the castle golem (rook): 0 guards, 2 targets",
+    "how": "Board 1 is a rook with 0 guards, 2 targets, no tables or cracks."
+   },
+   {
+    "what": "Board 2, the monk (bishop): 1 guard, 3 targets, 1 table",
+    "how": "Board 2 is a bishop with 1 guard, 3 targets, 1 table, 0 cracks."
+   },
+   {
+    "what": "Board 3, the battering cart (rook): 2 guards, 3 targets, 1 table",
+    "how": "Board 3 is a rook with 2 guards, 3 targets, 1 table, 0 cracks."
+   },
+   {
+    "what": "Board 4, the rider (knight): 2 guards, 4 targets, 2 tables, 1 cracked square",
+    "how": "Board 4 is a knight with exactly those numbers."
+   },
+   {
+    "what": "Board 5, the hero (queen): 3 guards, 5 targets, 2 tables, 3 cracked squares",
+    "how": "Board 5 is a queen with exactly those numbers."
+   },
+   {
+    "what": "Every guard steps only every 3.5 s",
+    "how": "All five boards use a beat of 3.5 s, the gentlest the engine allows."
+   },
+   {
+    "what": "Flow with no time limit anywhere",
+    "how": "The game card has no time limit and the rules say nothing runs out."
+   },
+   {
+    "what": "Scoring: nothing the player reads mentions points, score or rankings",
+    "how": "The goal, story and rules never mention points, score, bonus or ranking."
+   },
+   {
+    "what": "Guards are called by role, never by chess piece",
+    "how": "Stories call them the night watch or watchers."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "guards, targets, tables, cracks",
+    "value": "as listed per board",
+    "by": "prototype"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn on every board",
+    "by": "default"
+   },
+   {
+    "field": "hit penalty",
+    "value": "5 s added per hit, not shown to player",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

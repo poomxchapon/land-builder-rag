@@ -1,0 +1,204 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Sir Alfie and the Grumpy Dragon",
+  "description": "A sunny castle meadow adventure where Sir Alfie fights guards, finds Biscuit's bones and faces a grumpy dragon knight.",
+  "game": {
+   "title": "Sir Alfie and the Grumpy Dragon",
+   "goal": "Win all four chapters, then beat Grumbletail, the Dragon Knight.",
+   "story": "Sir Alfie rides out of the friendly stone castle on a sunny morning. His dog Biscuit has buried his bones, and sleepy guards are in the way. Something big and grumpy is stomping closer, because somebody woke him from his nap.",
+   "rules": [
+    "Move with W A S D and aim with the mouse. Left click swings the sword.",
+    "Three swings in a row make a combo. The third hit is bigger, reaches further and breaks shields.",
+    "Press Space or right click to dash. The dash also dodges attacks for a moment.",
+    "Avoid the red rings on the floor. Stepping out of them keeps you safe.",
+    "Every third guard you beat drops a heart from Biscuit. Pick it up to heal 1. Clearing a chapter heals 2 more.",
+    "The boss slams red rings, calls 2 guards, and gets faster when he is below half health. Nothing stops the game on a clock: take your time."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#7aa7d9",
+    "cape": "#c0392b"
+   },
+   "speed": 0.7,
+   "boss": {
+    "name": "Grumbletail, the Dragon Knight",
+    "intro": "Grumbletail stomps in, cross about his lost nap. Show him your sword, Sir Alfie!"
+   },
+   "chapters": [
+    {
+     "title": "Sir Alfie Rides Out",
+     "line": "Three sleepy castle guards block the road. Try a dash with Space to slip past them.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Biscuit's Lost Bones",
+     "line": "Biscuit buried his bones and the guards are in the way. Find all 4.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Find Biscuit's bones",
+      "color": "#f5ecd0",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "The Shield Wall",
+     "line": "Shield guards lock together at the gate. Land the big third hit to break them.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Guard Biscuit",
+     "line": "Biscuit is hiding behind you. Keep the guards away. Something big and grumpy is stomping closer.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 20,
+      "text": "Keep Biscuit safe"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.on('start', function () {\n  game.say('Woof!', 'Biscuit is cheering for Sir Alfie.');\n});\ngame.on('kill', function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.kills % 3 === 0) {\n    game.item({ x: e.x, z: e.z, tag: 'cheer', color: '#e8738f', shape: 'heart' });\n    game.fx(e.x, e.z, '#f5d76e');\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'cheer') {\n    game.heal(1);\n    game.fx(e.x, e.z, '#e8738f');\n    game.say('Woof woof!', 'Biscuit gave you a heart.');\n  }\n});\ngame.on('cleared', function (i) {\n  game.heal(2);\n});\ngame.on('chapter', function (i) {\n  if (i === 3) {\n    game.hud('Keep the guards away from Biscuit');\n  }\n});\n"
+  },
+  "art_change": "Pastel-bright forest light on a castle meadow is the closest kit match. No custom Biscuit model: the dog appears only in chapter lines, goals and messages.",
+  "followed": [
+   {
+    "what": "Look: sunny meadow outside a friendly stone castle, bright and round, nothing scary",
+    "how": "Scene keep with the forest theme in day light gives bright greens and a stone castle. Foes are plain guards, no beasts and no rain."
+   },
+   {
+    "what": "Chapter 1, Sir Alfie Rides Out: clear 3 slow grunts",
+    "how": "Chapter 1 has 3 grunts and a clear goal, with the prototype's line about the dash."
+   },
+   {
+    "what": "Chapter 2, Biscuit's Lost Bones: collect 4 bones with 2 grunts",
+    "how": "Collect goal of 4 cream orbs named as bones, with 2 grunts wandering."
+   },
+   {
+    "what": "Chapter 3, The Shield Wall: 2 shield guards and 2 grunts",
+    "how": "Clear goal with 2 shield and 2 grunts, with the line about the big third hit."
+   },
+   {
+    "what": "Chapter 4, Guard Biscuit: defend for 20 s against 2 grunts",
+    "how": "Defend goal for 20 seconds with 2 grunts, the lightest chapter before the boss."
+   },
+   {
+    "what": "Boss: Grumbletail, the Dragon Knight",
+    "how": "Boss name and intro line copied exactly. The engine adds the boss as the last stage."
+   },
+   {
+    "what": "Flow: about 5 to 7 minutes, heal 2 after each chapter, enemy speed 0.7, no beasts, no rain",
+    "how": "Speed is 0.7. The script heals 2 on every cleared chapter. No beasts or rain are used."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list gives the controls, the combo, the dash, red rings and the boss moves in plain words."
+   },
+   {
+    "what": "Scoring: points per kill, 200 per chapter, win bonus",
+    "how": "The engine scores this. Nothing in the script changes the base scoring."
+   },
+   {
+    "what": "End: no clock stops a run, the result posts only at the end",
+    "how": "There is no time limit. The script never ends the game or holds a chapter, so only winning or falling ends a run."
+   },
+   {
+    "what": "Four chapters (plan units 4), no hazards, no time limit, one player",
+    "how": "Exactly 4 chapters then the boss. Rosa takes her own turn afterwards on the same PC."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep, day light",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter goals",
+    "value": "clear, collect, clear, defend",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "Grumbletail",
+    "by": "prototype"
+   },
+   {
+    "field": "enemy speed",
+    "value": "0.7",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "Biscuit hearts every 3 kills",
+    "by": "default"
+   },
+   {
+    "field": "heal 2 per chapter",
+    "value": "script on cleared",
+    "by": "prototype"
+   },
+   {
+    "field": "score and boss moves",
+    "value": "engine rules",
+    "by": "engine"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, blue body, red cape",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

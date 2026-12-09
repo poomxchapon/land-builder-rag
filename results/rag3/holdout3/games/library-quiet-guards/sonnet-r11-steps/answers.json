@@ -1,0 +1,144 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Quiet Heist: Five Boards",
+    "genre": "tactics",
+    "pitch": "Slip a chess piece through five library vaults. Capture the targets in order while guards sweep the squares they attack. The first board is a rook with 1 guard. The last is a queen with 4 guards, 4 targets and cracked squares. Every guard moves on a 2.5 s beat.",
+    "core_loop": "Read the board, plan the capture order, click a square, watch the guards move, adjust. Players take turns at one PC, and the screen shows which target is next and which squares are threatened, so waiting friends can follow in silence.",
+    "why_it_fits": "It is silent, thoughtful and heist-like. It settles 'thinking game' as ordered puzzles rather than reflexes. Turns on one screen suit the crowd round a PC. The board ranks by boards cleared, then by time, which is close to 'who solved the most puzzles'. Teens 12 to 16 suit a rising ladder of rook, bishop, knight and queen."
+   },
+   {
+    "title": "Two Heads, Six Vaults",
+    "genre": "tactics",
+    "pitch": "Six boards for puzzle fans. One teen plays the mouse and a friend watches the screen and whispers hints. Guards move on a 3 s beat. The piece order runs bishop, rook, knight, knight, queen, queen, and each board adds a guard, a target or a cracked square.",
+    "core_loop": "The watcher spots guard patterns the player misses and calls them out. The player clicks, and the pair compares their line with the other pairs afterwards.",
+    "why_it_fits": "It settles 'friends crowd round one screen' as a real role, the friend who watches and calls hints. It is the longest ladder the engine allows, so it can fill a full teen hour. It is slower and heavier for newcomers than option 0."
+   },
+   {
+    "title": "Past the Patrols",
+    "genre": "runner",
+    "pitch": "Drop the chess pieces and sneak on foot. Walk 8 labelled checkpoints in order, dodge 10 patrol circles that send you back, and reach the exit portal. The goal is the fastest clean run.",
+    "core_loop": "Move with W A S D, learn the route, avoid the circles, and beat your own time. Players take turns and compare scores.",
+    "why_it_fits": "This option tests the assumption that the game must use chess pieces. It settles 'sneaking' as an action walk rather than a puzzle. It is quiet, but a clean run lasts under 41 s, so it gives little to think about for a whole hour. It is there to test the assumption, not to be picked."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps both of the creator's main wishes, chess pieces and sneaking past guards, in a quiet thinking game. It also fits one PC shared by turns and a board that ranks by puzzles solved.",
+  "ruled_out": [],
+  "said_to_creator": "1) The board cannot be a weekly board by itself. The game holds only 3 to 6 boards, every player gets the same boards, and results are not saved across PCs or after the 5pm logout. So 'most puzzles solved' tops out at 5 per attempt in this pick. Each turn ends with a result of boards cleared and time with hits, and a librarian can copy first names onto a paper or whiteboard weekly list. 2) Each attempt is assumed to take about 8 minutes. There is no time limit, so the 60-minute teen hour is the plan only. The runner option would be capped at about 41 s per run, which would be too short for the hour.",
+  "used": [
+   {
+    "decision": "Tactics as the main genre with ordered captures and beat-based guards",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Five boards with a rising piece ladder, board 1 at 1 guard, last board at 4 guards",
+    "card": "gn-tactics-board-count"
+   },
+   {
+    "decision": "Knight and queen on later boards for teens 12 to 16",
+    "card": "pu-edu-age-bands"
+   },
+   {
+    "decision": "Three options differing in board count, play style and genre; one breaks the chess assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Watch-and-call hints as the way for friends to play together",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Guard beat 2.5 s, leaderboard ranks by boards cleared then time, no time limit, 3 to 6 boards",
+    "card": "engine limits: tactics"
+   },
+   {
+    "decision": "Runner option capped at about 41 s per run, 8 checkpoints and 10 hazards",
+    "card": "engine limits: runner"
+   },
+   {
+    "decision": "Terse teen-friendly framing, with no baby words",
+    "card": "st-voice-teens"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "1. Look\nA hushed night-library vault in dark navy, warm lamp amber and soft paper cream. The 6 x 8 board reads like a floor of old marble tiles. The next target glows with a big number. Threatened squares get a clear red hatch pattern, not just a color. All feedback is visual, so the game needs no sound. Cracked squares show a thin white fracture line.\n\n2. Story beats (one line per board, guards called the night watch)\nBoard 1, Rook, 2 targets, 1 guard, 0 tables, 0 cracks, 2.5 s beat: Slip past the front desk and take the two keys.\nBoard 2, Bishop, 3 targets, 2 guards, 1 table, 0 cracks, 2.5 s beat: Cross the reading hall on the diagonals, past the night watch.\nBoard 3, Knight, 3 targets, 2 guards, 0 tables, 2 cracks, 2.5 s beat: Hop the shelves of the rare book wing, and avoid the cracked floor.\nBoard 4, Rook, 4 targets, 3 guards, 3 tables, 2 cracks, 2.5 s beat: Cut through the archive, where tables block your lines.\nBoard 5, Queen, 4 targets, 4 guards, 2 tables, 4 cracks, 2.5 s beat: The vault itself. Take the four jewels in order and leave unseen.\n\n3. Flow with times (60 minute teen hour, 4 PCs, 6 to 10 teens)\n- 0 to 3 min: rules card, then Board 1 as a warm-up.\n- Each turn at a PC is up to 10 min (600 s). A solid player clears all 5 boards in about 8 to 10 min. The turn is meant to end with the final board reached early.\n- After each turn the player reads their boards cleared, time and hits, and the next friend sits down. Friends watching can follow the lit next target and the red hatched squares.\n- The last 5 min of the hour: staff copy the best results to the weekly board.\n\n4. Rules the player reads\n- You are one chess piece and move by its real chess rules. Click a square to move.\n- Capture the numbered targets in order, 1 then 2 then 3.\n- Never stop on a square the night watch attacks. The guards step every 2.5 s.\n- Tables block lines. Cracked squares are marked, so plan around them.\n- You have 3 hearts. Each hit adds 5 s to your time.\n- Everyone gets the same five boards, so friends can compare lines.\n\n5. Scoring\nRanked by boards cleared, then by total time, with 5 s added per hit. Hits are shown at the end.\n\n6. What happens at the end\nClearing Board 5 shows the final screen: boards cleared, time, hits. The next friend then takes the seat. If a turn is cut off (10 min turn end or the 5pm auto logout), the run is not finished, so no result is posted for it.\n\n7. Playtest questions\n- Can a watching friend tell the next target and the threatened squares from 2 m away?\n- Does a first-time 12 year old clear Board 1 in under 2 min without help?\n- Does Board 5 feel clearly harder than Board 4, not just longer?\n- Do players finish 5 boards inside one 10 min turn?\n- Is the silence comfortable, with nobody missing sound?\n\nPlan numbers: 5 boards, 0 hazards, no time limit, turn limit 600 s, 1 player at once.",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": 600,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. Your weekly board of who solved the most puzzles is not something this tool builds. The game ranks by boards cleared, then time (5 s added per hit), and only within one sitting on one PC. The weekly board would be kept by staff, copying first names and results from the final screens. 2. A cut-off run (the 10 min turn or the 5pm logout) posts no result, because a result is only posted when the game ends. So each turn is sized so a player can reach the last board with time to spare, and a cut-off player's partial boards do not count unless staff choose to note them by hand.",
+  "used": [
+   {
+    "decision": "Five boards rising rook, bishop, knight, rook, queen with a final board of 4 guards, 4 targets, 4 cracks",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Board 1 has 1 guard and every beat is 2.5 s, inside the engine range",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Guards described only as the night watch, no named pieces",
+    "card": "gn-tactics-guard-kinds-auto"
+   },
+   {
+    "decision": "Difficulty set by counts and piece, no exact squares promised",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Heist story line per board with a vault climax",
+    "card": "gn-tactics-story-wrap"
+   },
+   {
+    "decision": "Turn limit of 600 s, a stopped turn posts no result, and staff keep the weekly board",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Turn-taking at one PC with next target and threatened squares readable by spectators",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Flow order: rules, simple piece, new piece with cracks, strongest piece, final time",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Silent visual feedback and mouse click play",
+    "card": "Engine limits"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Mouse only (click a square). No sound is needed: every cue is visual. Title: Quiet Heist: Five Boards.\n2. Plan numbers: units 5, hazards 0, time_limit_s null, turn_limit_s 600, players_at_once 1. The clock counts up. The engine has no time limit.\n3. Board 1: Rook, 2 targets, 1 guard, 0 tables, 0 cracks, beat 2.5 s. Story: Slip past the front desk and take the two keys.\n4. Board 2: Bishop, 3 targets, 2 guards, 1 table, 0 cracks, beat 2.5 s. Story: Cross the reading hall on the diagonals, past the night watch.\n5. Board 3: Knight, 3 targets, 2 guards, 0 tables, 2 cracks, beat 2.5 s. Story: Hop the shelves of the rare book wing, and avoid the cracked floor.\n6. Board 4: Rook, 4 targets, 3 guards, 3 tables, 2 cracks, beat 2.5 s. Story: Cut through the archive, where tables block your lines.\n7. Board 5: Queen, 4 targets, 4 guards, 2 tables, 4 cracks, beat 2.5 s. Story: The vault itself. Take the four jewels in order and leave unseen. It is harder than Board 4 through one more guard and two more cracks, not through a shorter beat.\n8. Guard ramp is 1, 2, 2, 3, 4. Board 1 stays within the 2-guard limit. The guard count never drops.\n9. Look: dark navy, lamp amber, paper cream, marble tile floor. The next target glows with a big number. Threatened squares get a red hatch pattern, not color alone. Cracked squares show a thin white fracture line. Readable from 2 m.\n10. Rules card shown first: move by real chess rules, capture targets in order, never stop on an attacked square, tables block lines, 3 hearts, each hit adds 5 s, everyone gets the same five boards.\n11. Flow: 0 to 3 min rules card and Board 1 as warm-up. Each turn at a PC is at most 600 s. A solid player clears 5 boards in 8 to 10 min. After each turn the player reads boards cleared, time and hits, then the next friend sits down.\n12. Scoring: the engine ranks by boards cleared, then total time with 5 s added per hit. Hits are shown at the end.\n13. Cut-off turns: a run stopped by the 600 s turn end or the 5pm logout is not finished, so no result is posted for it. Say this on the rules card in plain words.\n14. Weekly board: staff copy the best finished results (first names only) onto the corner board during the last 5 min of the hour. The game does not store a weekly total.\n15. Playtest: next target and hatched squares readable from 2 m; a first-time 12 year old clears Board 1 in under 2 min; Board 5 feels harder than Board 4; 5 boards fit inside one 10 min turn; the silence feels comfortable.",
+  "said_to_creator": "1. The engine ranks each finished run by boards cleared, then time (5 s added per hit). It posts a result only when a run ends, so a turn cut off at 10 min or by the 5pm logout shows nothing and does not count for the board; the five boards are sized to finish well inside one turn, and the rules card says this plainly. 2. 'Who solved the most puzzles' is not stored across the week by the game: staff copy the best finished results by hand, first names only, and add them up if you want a weekly total.",
+  "used": [
+   {
+    "decision": "Board 1 has 1 guard and the ramp is 1, 2, 2, 3, 4",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Difficulty rises through counts and pieces with no exact squares promised; Board 5 harder by guards and cracks, beat stays 2.5 s",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "No time limit in the plan; turn limit 600 s; cut-off runs post no result and this is said to the creator and players",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Five boards with story lines, piece changes and ordered captures",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Next target and hatched threatened squares readable by watching friends; turns at one PC",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Beat 2.5 s, 5 boards, mouse-only play, ranking by boards then time, plan numbers",
+    "card": "Engine limits"
+   }
+  ]
+ }
+}

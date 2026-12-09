@@ -1,0 +1,39 @@
+{
+ "game": "wedding-hall-race",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 8,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Automatic 90-second termination, timeout cards and partial-run results; unsupported custom scoring and stopwatch/leaderboard presentation.",
+   "why": "The playable core closely matches the wedding: five gates, four hazards, pink and gold hearts, and a short walking route. Fastest-time ranking becomes a disclosed manual decision. The cake prize disappears. The unsupported timeout cannot guarantee turns under two minutes. The explicit last-start deadline and manual app shutdown do address 9pm."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Automatic timed termination and partial-run leaderboard results in both runner options; unsupported custom scoring and stopwatch/leaderboard presentation; the claim that the corner spawn accommodates a helper beside the player.",
+   "why": "The remaining gate-and-hazard walk fits the wedding well and includes the cake prize. Fastest-time ranking becomes a disclosed manual decision. Promising no time limit contradicts the subsequent cutoff. Even if supported, a 120-second walk plus preparation exceeds two minutes. Closing the queue at 9pm silently fails to ensure an active game stops then."
+  },
+  "build": "A",
+  "why": "A preserves the requested walking race with a better operational plan for stopping before the first dance. Both require removing unsupported timeout promises and resolving how finish times will be compared."
+ }
+}

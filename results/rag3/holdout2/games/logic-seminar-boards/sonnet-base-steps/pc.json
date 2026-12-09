@@ -1,0 +1,151 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Six Lemmas",
+  "description": "A six-board chess-piece ladder for first-year students: plan your captures past examiners who step on a steady beat, with no time pressure.",
+  "game": {
+   "title": "Six Lemmas",
+   "goal": "Capture the numbered pieces in order on all six boards without losing your three hearts.",
+   "story": "A quiet lecture hall at night, with a giant chalkboard for a floor. Each board is a lemma on the way to a final theorem, and the examiners patrol it on a steady beat. Think first, move second, and prove that your order works.",
+   "rules": [
+    "Click a green ring to move there.",
+    "Capture the orange numbered pieces in order: 1, then 2, and so on.",
+    "Do not end a move on a red square. Light orange squares turn dangerous after the guards' next step.",
+    "Stay off cracked squares: they hurt. Desks block your lines.",
+    "You have 3 hearts. There is no time limit.",
+    "Your time is still recorded and each hit adds 5 s. The leaderboard ranks boards cleared first, then time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Lemma 1: order matters.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "Lemma 2: someone is watching.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Lemma 3: not every line is open.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Lemma 4: some ground will not hold.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Lemma 5: think in jumps.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Theorem: put it all together.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3.5
+    }
+   ]
+  },
+  "art_change": "Chalkboard lecture-hall look: slate squares, chalk-white lines, warm lamp light. The closest built-in theme is used; no custom logo inside the game.",
+  "followed": [
+   {
+    "what": "Look: calm lecture hall at night as a chalkboard floor",
+    "how": "Art note and story text use the chalkboard lecture hall; the engine's closest theme is used."
+   },
+   {
+    "what": "Six boards: rook, rook, bishop, bishop, knight, knight with the table of targets, guards, tables and cracks",
+    "how": "The six boards use exactly those pieces, targets, guards, tables and cracks, with the story lines copied."
+   },
+   {
+    "what": "Guards step every 3.5 s on every board",
+    "how": "Every board has beat 3.5, so difficulty comes from more to plan, never from speed."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The six rules are condensed to fit the 6-rule limit and keep the 3 hearts, no time limit and 5 s per hit."
+   },
+   {
+    "what": "Scoring: boards cleared, then time with 5 s per hit; moves are not the ranking measure",
+    "how": "Rules state the engine's ranking. The creator's wish for fewest moves is not built, and automatic grading into the university system is outside the engine."
+   },
+   {
+    "what": "Ending: Q.E.D. or Proof incomplete",
+    "how": "Engine end screens are used; the goal and story text frame them as a proof."
+   },
+   {
+    "what": "No time limit",
+    "how": "No time limit is set; the clock only records time for the leaderboard."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces and counts",
+    "value": "rook, rook, bishop, bishop, knight, knight",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks",
+    "value": "0-4 rising per board",
+    "by": "prototype"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time plus 5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "king",
+    "value": "not used",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

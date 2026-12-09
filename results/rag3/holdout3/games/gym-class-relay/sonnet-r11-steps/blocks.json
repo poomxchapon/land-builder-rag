@@ -1,0 +1,145 @@
+{
+ "options": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-rainy-season-indoor",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-school-hall-8x8",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pu-edu-class-rotation",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"Two minutes per student exactly, then the headset passes on.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"Two minutes per student exactly, then the headset passes on.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-ninety-second-booth-with-queue",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pu-fit-no-running-mr",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-rainy-season-indoor",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-runner-2min",
+    "via": "flow template nearest to 2 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"Two minutes per student exactly, then the headset passes on.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"Two minutes per student exactly, then the headset passes on.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-fit-no-running-mr",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ }
+}

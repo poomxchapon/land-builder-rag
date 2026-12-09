@@ -1,0 +1,143 @@
+{
+ "step": "pc_tactics",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 3 boards but the approved prototype says 1: keep 1"
+  ],
+  [
+   "$.config.boards: needs at least 3 items, has 1"
+  ],
+  [
+   "the plan has 3 boards but the approved prototype says 1: keep 1"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Quiet Relay",
+  "description": "A codebreaking challenge on the foyer floor: move a chess piece across three guarded vault boards and carry the cipher key past guards that tick in time.",
+  "game": {
+   "title": "Quiet Relay",
+   "goal": "Clear all three vault boards by capturing every cipher key in order, without landing on a guarded tile on its beat.",
+   "story": "A courier must carry a cipher key across a guarded vault floor. The guards keep time, and every step is a code step. Move between their beats and you slip through. Step on a beat and you are seen. Clear three vaults, each with a faster beat, to crack the cipher and earn your badge.",
+   "rules": [
+    "You move like the chess piece shown at the start of each board: one move per step.",
+    "Guards tick on a shared beat. A tile lit amber on the beat is guarded.",
+    "Landing on a guarded tile on its beat means you are caught, and the engine adds 5 seconds to your time for each hit.",
+    "Landing between beats is safe.",
+    "Capture the brass keys in order to clear a board. Clear a board to unlock the next, which has a faster beat.",
+    "Your ranking is boards cleared first, then time. Your best run goes on the daily leaderboard on the foyer screen."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "The guards keep time. Step on their beat and you are seen.",
+     "targets": 2,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "They are listening harder now. Slip along the diagonals between the beats.",
+     "targets": 2,
+     "guards": 3,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.2
+    },
+    {
+     "piece": "rook",
+     "story": "The last vault. Reach the final key and the cipher is cracked.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Dark-teal board with pale cyan grid lines, brass cipher keys, and guard tiles that glow amber on their beat. The silver knight marker and the floating cipher glyphs are not available in the kit, so the engine's standard piece and board look are used. The closest theme is a dark teal vault.",
+  "followed": [
+   {
+    "what": "Number of boards (plan.units = 1)",
+    "how": "The engine needs at least 3 boards, so the plan builds 3, with the beat getting faster each time (3.5, 3.2, 3.0 s). This matches the prototype's story of faster boards 2 and 3, but differs from its plan number. The creator should confirm."
+   },
+   {
+    "what": "Hazards (plan.hazards = 4)",
+    "how": "Board 1 has 2 guards, 1 table and 1 cracked square, which makes 4. Boards 2 and 3 have more, which follows the prototype's rising difficulty."
+   },
+   {
+    "what": "Piece moves like a chess knight, one jump per beat",
+    "how": "Board 1 uses the knight. Boards 2 and 3 use a bishop and a rook to add variety, so the rules say you move like the piece shown on each board. This is a change from the prototype and the creator should confirm."
+   },
+   {
+    "what": "Guards tick on a shared beat; amber tile means guarded",
+    "how": "Guards on each board share one beat of 3 s or slower, which suits a walking player."
+   },
+   {
+    "what": "Boards 2 and 3 follow, each faster",
+    "how": "Built as boards 2 and 3 with beats of 3.2 s and 3.0 s, and the story line on board 2 says they are listening harder."
+   },
+   {
+    "what": "Caught means sent back to the board start",
+    "how": "The engine's rule is different: each hit adds 5 s to your time. The rules text states the engine's rule."
+   },
+   {
+    "what": "Scoring with points, move bonus and time bonus",
+    "how": "The engine ranks by boards cleared first, then time with 5 s added per hit. The foyer leaderboard shows that ranking, not points."
+   },
+   {
+    "what": "8:00 timer ends, alarm sounds, board resets",
+    "how": "The engine has no time limit, so staff must stop the run at 480 s and trigger the alarm and reset. The three boards are sized (2, 2 and 3 keys) to finish by about 410 s. A stopped player shows the boards cleared so far, and that result still counts on the leaderboard."
+   },
+   {
+    "what": "Badge for clearing at least board 2",
+    "how": "Staff give the badge from the result shown when a player clears at least 2 boards, since the engine does not award it."
+   },
+   {
+    "what": "Story voice lines and timeout line",
+    "how": "The board lines are placed on the boards. The timeout line, Signal lost, resetting the vault for the next courier, is read by staff or the exhibit at the alarm."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "3 (engine minimum; prototype said 1)",
+    "by": "engine"
+   },
+   {
+    "field": "hazards",
+    "value": "board 1: 2 guards, 1 table, 1 crack",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, bishop, rook",
+    "by": "default"
+   },
+   {
+    "field": "beat",
+    "value": "3.5, 3.2, 3.0 s",
+    "by": "default"
+   },
+   {
+    "field": "targets",
+    "value": "2, 2, 3",
+    "by": "default"
+   },
+   {
+    "field": "time cut-off",
+    "value": "480 s, last board done by about 410 s",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 1,
+ "config_units": 3
+}

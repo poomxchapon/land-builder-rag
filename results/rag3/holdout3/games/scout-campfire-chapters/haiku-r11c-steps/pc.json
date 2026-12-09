@@ -1,0 +1,219 @@
+{
+ "step": "pc_battle",
+ "attempts": 2,
+ "problems": [
+  [
+   "$.game.rules: allows at most 6 items, has 7",
+   "the plan has 5 chapters but the approved prototype says 6: keep 6"
+  ]
+ ],
+ "built": true,
+ "result": {
+  "name": "Forest Guardian Battle with Acorn Collect",
+  "description": "A dusk forest sword adventure for camp night: one Scout plays a chapter while the patrol shouts advice, ending with the Crowned Warden.",
+  "game": {
+   "title": "Forest Guardian Battle with Acorn Collect",
+   "goal": "Clear the raiders, gather the acorns and break the Crowned Warden's crown.",
+   "story": "Raiders have crossed the old boundary stones and the forest is restless at dusk. You are the forest guardian in a green cloak, with a sword and a patrol shouting advice from behind. Fight through the pines, gather the fallen acorns and face the Crowned Warden in its hall.",
+   "rules": [
+    "Move with W A S D, aim with the mouse and swing the sword with left click. The third hit in a combo hits harder.",
+    "Dash with Space or right click to slip out of a red ring.",
+    "Defeat every enemy in a clear chapter. In acorn chapters, walk over the acorns to pick them up.",
+    "Shields block hits from the front, so strike them from the side. The beast charges after its red ring, so step out and hit its back.",
+    "Lantern light: a glowing amber circle appears in each chapter. Stand in it to heal a little every few seconds. Three kills in quick succession make you faster for a few seconds.",
+    "The game never stops on a clock. It ends when the Warden falls or you do, and then your score is posted."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "dusk",
+   "hero": {
+    "look": "nature",
+    "body": "#3f7d3a",
+    "cape": "#2e5e2a"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Crowned Warden",
+    "intro": "The Crowned Warden rises from the mist. Break its crown!"
+   },
+   "chapters": [
+    {
+     "title": "The Edge of the Pines",
+     "line": "Raiders have crossed the old boundary stones. Clear the path.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Acorn Trail",
+     "line": "The old oaks have dropped their seeds. Gather the acorns before the raiders scatter them.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Gather acorns",
+      "color": "#b5651d",
+      "shape": "fruit"
+     }
+    },
+    {
+     "title": "The Shield Line",
+     "line": "Their shields block the way. Hit them from the side.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Wolf in the Mist",
+     "line": "Something huge is stirring. Watch its red ring, step out, strike its back.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Quiet Clearing",
+     "line": "The raiders are thinning. Gather the last acorns and steady your breath.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 6,
+      "text": "Gather the last acorns",
+      "color": "#b5651d",
+      "shape": "fruit"
+     }
+    },
+    {
+     "title": "The Warden's Hall",
+     "line": "The Crowned Warden of the Forest waits. Break its crown.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "var lantern = null;\ngame.vars.k = 0;\ngame.vars.last = -10;\ngame.vars.t = 0;\ngame.on('chapter', function (i) {\n  if (lantern) { game.remove(lantern); lantern = null; }\n  game.vars.t = 0;\n  if (i < game.state.chapters - 1) {\n    lantern = game.zone({ x: game.rand(-4, 4), z: game.rand(-3, 1), r: 1.6, tag: 'lantern', color: '#ffb347' });\n    game.say('Lantern light', 'Stand in the amber circle to catch your breath.');\n  }\n});\ngame.on('tick', function (dt) {\n  var zs = game.state.zones;\n  var inside = false;\n  for (var j = 0; j < zs.length; j++) {\n    if (zs[j].tag === 'lantern' && zs[j].inside) { inside = true; }\n  }\n  if (inside) {\n    game.vars.t += dt;\n    if (game.vars.t >= 3) {\n      game.vars.t = 0;\n      game.heal(1);\n      game.fx(game.state.player.x, game.state.player.z, '#ffb347');\n    }\n  } else {\n    game.vars.t = 0;\n  }\n});\ngame.on('kill', function (e) {\n  var now = game.state.time;\n  if (now - game.vars.last < 4) { game.vars.k += 1; } else { game.vars.k = 1; }\n  game.vars.last = now;\n  if (game.vars.k >= 3) {\n    game.vars.k = 0;\n    game.speed(1.3, 5);\n    game.fx(e.x, e.z, '#9be37a');\n    game.say('On a roll', 'Three quick wins make you faster!');\n  }\n});"
+  },
+  "art_change": "Pastel and logo requests were not made. The forest theme at dusk is the closest fit to the pines, mist and lantern look; the boss and enemies keep the engine's own models.",
+  "followed": [
+   {
+    "what": "Look: friendly forest with a spooky edge at dusk",
+    "how": "Forest theme, orchard scene and dusk light, with a green-caped nature hero."
+   },
+   {
+    "what": "Story beats: five chapters then the Crowned Warden",
+    "how": "Six chapters carry the approved titles and lines, the last being The Warden's Hall, and the boss is The Crowned Warden."
+   },
+   {
+    "what": "Flow: clear, collect, clear, clear, collect, then boss",
+    "how": "Chapters 1, 3 and 4 are clear goals, chapters 2 and 5 are acorn collects with 4 and 6 acorns, and chapter 6 is a short clear before the boss."
+   },
+   {
+    "what": "Enemy counts and kinds",
+    "how": "Grunts 4, then 3, shields 2 with grunts 2, one beast with grunts 2, grunts 2, and a small hall guard of 1 shield and 2 grunts. No beast before chapter 4."
+   },
+   {
+    "what": "No time limit, 0 hazards",
+    "how": "No clock ends play and no hazard circles exist. The acorn chapters have no timer, because the engine has no limit and the 60 s idea was dropped."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list the controls, combo, dash, acorns, shields and the beast, plus the two script rules merged into one line."
+   },
+   {
+    "what": "Results posted only at the end",
+    "how": "The last rule says the score is posted when the Warden or the player falls. The engine scores kills and cleared chapters; it does not rank patrols by chapter itself, so staff compare the scores shown for the same chapter."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "orchard, dusk",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "script",
+    "value": "lantern healing and quick-kill speed",
+    "by": "default"
+   },
+   {
+    "field": "chapter 6 foes",
+    "value": "1 shield, 2 grunts",
+    "by": "default"
+   },
+   {
+    "field": "acorn timer",
+    "value": "dropped",
+    "by": "engine"
+   },
+   {
+    "field": "winner",
+    "value": "score shown at end",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

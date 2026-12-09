@@ -1,0 +1,171 @@
+{
+ "step": "pc_tactics",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 6 boards but the approved prototype says 8: keep 8"
+  ],
+  [
+   "$.config.boards: allows at most 6 items, has 8"
+  ],
+  [
+   "the plan has 6 boards but the approved prototype says 8: keep 8"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Croissant Crossing",
+  "description": "A cozy chess-style puzzle for the bakery counter: guide a croissant past beat-stepping guards, then check the weekly leaderboard.",
+  "game": {
+   "title": "Croissant Crossing",
+   "goal": "Capture the targets on each board in order, avoid the squares the guards are about to attack, and clear all 6 boards.",
+   "story": "The morning rush has started at the bakery, and the croissant has to get out the back door. Rolling pins and sneaky pigeons patrol the counters on a steady beat. Plan each move, take your time, and get the croissant through every room.",
+   "rules": [
+    "Move your croissant like the chess piece shown for each board, using the arrow keys or WASD.",
+    "Capture the targets in the order shown.",
+    "Guards step on a steady beat. Avoid the squares they attack.",
+    "Tables block your path, and cracked squares are risky to cross.",
+    "There is no countdown. You can pause any time if you get interrupted.",
+    "The leaderboard ranks boards cleared first, then your time. Each guard hit adds 5 seconds."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The morning rush has started. Get the croissant out the back door.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "The pigeons are getting bolder.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.2
+    },
+    {
+     "piece": "bishop",
+     "story": "Rolling pins sweep the aisle by the coffee corner.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "queen",
+     "story": "A wide open counter, but the guards see far.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 2.8
+    },
+    {
+     "piece": "rook",
+     "story": "The counter is crowded and the crumbs are everywhere.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.6
+    },
+    {
+     "piece": "queen",
+     "story": "One last dash through the bakery to the back door.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.4,
+     "king": true
+    }
+   ]
+  },
+  "art_change": "Warm cream and butter-brown look as in the prototype. The closest engine look is used; the croissant, paper bag, rolling pin and pigeon models and the crumb-circle hazard markers may be replaced by the engine's standard pieces, guards and markers.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Warm cream and butter-brown palette on the 6 x 8 board, stylized low-poly. Custom croissant, pigeon and rolling-pin models are not guaranteed, so the engine's standard pieces and guards stand in."
+   },
+   {
+    "what": "Story beats",
+    "how": "Each of the 6 boards has one short story line from the bakery, with a progression feel and a closing board."
+   },
+   {
+    "what": "The flow, with times",
+    "how": "The prototype planned 8 boards, but the tactics engine allows at most 6, so the game has 6 boards, still sized for roughly 6.5 minutes. Board 1 is a gentle tutorial with 1 guard and the slowest beat. No countdown, only the beat is timed."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Rules say what the engine really does: one move per turn by piece type, avoid guard-attacked squares, capture targets in order. A guard hit adds 5 s instead of sending you back to a checkpoint."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine ranks by boards cleared, then time, with 5 s added per hit, so the leaderboard shows that ranking rather than move count against a par."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "The final board is the queen board with the king as the last target, then the ranking screen. The Monday reset is not guaranteed by the game card."
+   },
+   {
+    "what": "Hazards (plan: 6)",
+    "how": "Tactics has no separate hazards. Guards (12 across the boards), tables and cracked squares carry the danger instead."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "The beat starts at 3.5 s and ends at 2.4 s to stay readable from the counter for ages 30 to 70 and for kids."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6 (prototype asked 8, engine maximum is 6)",
+    "by": "engine"
+   },
+   {
+    "field": "time_limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s down to 2.4 s",
+    "by": "default"
+   },
+   {
+    "field": "board 1 guards",
+    "value": "1 guard",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, knight, bishop, queen mix",
+    "by": "default"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time, +5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "play_mode",
+    "value": "solo, 1 at once",
+    "by": "creator"
+   },
+   {
+    "field": "king",
+    "value": "final board only",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 8,
+ "config_units": 6
+}

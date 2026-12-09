@@ -1,0 +1,161 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Shift Sprint: Solo Timed Runs",
+    "genre": "runner",
+    "pitch": "Staff walk one at a time through 5 checkpoints on a 15 x 10 m floor, dodging forklift-style hazard circles, in a timed run capped at 180 s. Each finish posts a time to a live shift leaderboard.",
+    "core_loop": "Read the route, walk to the next checkpoint, step around a hazard circle, and get sent back if you clip one. Finish at the portal or run out of time. Each run is one attempt on the board.",
+    "why_it_fits": "Turn-based timed runs with a leaderboard suit the 'fastest time overall' rule and avoid unsafe simultaneous walking. The 180 s cap gives the requested time limit."
+   },
+   {
+    "title": "Shift Showdown: Chapter Battle",
+    "genre": "battle",
+    "pitch": "Players fight through 3 chapters of grunts and shields with a crowned boss at the end, racing the clock to clear the boss first. The fastest clear posts the top score.",
+    "core_loop": "Move, aim and swing the sword at enemies, clear each chapter, then take on the boss. Score comes from kills and chapter clears, with a speed bonus on a win.",
+    "why_it_fits": "A single player at the controls keeps the floor safe, and the big open floor fits the battle space. It tests a different kind of skill from a walking race, which breaks the obvious assumption that the event must be a race at all."
+   },
+   {
+    "title": "Shift Puzzle: Board Relay",
+    "genre": "tactics",
+    "pitch": "Staff solve chess-piece boards in order, capturing targets while guards move on a beat. The total clock counts every board, and the most boards cleared ranks the leaderboard.",
+    "core_loop": "Pick the piece's route to capture each target in order, avoiding guards and blocked lines. Each hit adds 5 s to the clock.",
+    "why_it_fits": "Turns over boards suit one player at a time and give a clear ranking. It needs at least 3 x 3 m of floor, which this space provides."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The creator's main wish is a headset race with checkpoints, hazards and a big leaderboard, and only the runner genre provides a walking course with a timed finish. Solo timed runs with a shared leaderboard keep the race feel and the bragging rights between shifts while keeping one person on the floor at a time.",
+  "ruled_out": [
+   {
+    "genre": "none",
+    "why": "No genre is ruled out by the brief."
+   }
+  ],
+  "said_to_creator": "Only one person can walk the course at a time on this kind of floor, so the race becomes turn-based: each person walks their own timed run and the leaderboard compares times. Others can cheer from outside. The winner is the fastest single time, and the game does not total the best 10 times per shift; that total would need to be worked out from the posted results. Friends in different places cannot race in the same game; there is no voice chat or shared floor in this build.",
+  "used": [
+   {
+    "decision": "Turn-based timed runs with a leaderboard instead of simultaneous walking",
+    "card": "cs-race-small-room"
+   },
+   {
+    "decision": "Each player walks alone while others cheer from outside",
+    "card": "un-conflict-race-in-small-room"
+   },
+   {
+    "decision": "Offer several genre shapes and keep three that differ",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Battle option uses a single player at the controls",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Runner course of 5 checkpoints within the 15 x 10 m floor limits and 180 s cap",
+    "card": "none"
+   },
+   {
+    "decision": "Indoor warehouse with steady light, no theme conflict",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Race on a large floor as turns rather than simultaneous",
+    "card": "sp-group-race-vs-shared"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Prototype: Shift Sprint (runner, race, 2 players side by side)\n\nThis is a solo timed walk for one staff member at a time, the day and night shifts compete on a shared leaderboard. The design below stays inside the engine's runner rules and the 15 x 10 m floor.\n\n### 1. Look\n- Empty concrete warehouse floor, painted lane markings in safety yellow for the walking route, and grey-blue hazard circles marked as forklift zones.\n- Checkpoints are flat yellow discs on the floor, with a small beacon pillar. The portal is a green-lit bay door at the far end.\n- Mood: busy, bright, peak-season rush. Lighting is cool white with amber warning tints.\n- Key art prompt (for the picture maker, no text): one staff member seen through a headset with the real warehouse visible and only the floor changed, walking a yellow lane past a grey-blue hazard circle toward a green portal, a second blue-coloured avatar a step behind, bright studio light, no text, logos or interface.\n\n### 2. Story beats\n- Card 0 (story card, before start): \"The dock is busy. Forklifts run the night shift's lane. Find the five marks and reach the bay.\"\n- Checkpoints 1 to 5 each show a short arrival label (about 2 s) using arrival verbs only:\n  - CP1: \"Reach the first mark.\"\n  - CP2: \"Cross the loading lane.\"\n  - CP3: \"Find the bay ramp.\"\n  - CP4: \"Pass the pallet stack.\"\n  - CP5: \"Enter the portal bay.\"\n- Portal: \"Bay clear. Time logged.\"\n\n### 3. Flow with times (180 s cap)\nThe route is a straight line of 5 stops on the floor, spaced so that the full route is well under the cap.\n\n- Stop coordinates (metres from centre, x across, z along): start at (-6.0, -3.5); CP1 (-4.0, -3.0); CP2 (-2.0, -1.5); CP3 (0.0, 0.0); CP4 (2.0, 1.5); CP5 (4.0, 3.0); portal (6.0, 3.5).\n- Spacing: each leg is about 2.5 m, the route length is about 15 m. A clean run at 0.5 to 1 m/s takes roughly 20 to 35 s, so the cutoff at 180 s is well beyond a clean run.\n- Hazard circles (about 0.6 m radius, at least 0.7 m clear of any stop), 3 in total, placed beside the lane.\n\nTimeline for a typical run:\n- 0:00 story card and first view.\n- 0:05 walk begins from start.\n- about 0:10 CP1 reached, tone, label shown.\n- about 0:20 hazard A on the lane between CP1 and CP2: a hit sends the player back to CP1.\n- about 0:35 CP2 reached.\n- about 0:50 CP3 reached (the best view point, the ramp).\n- about 1:05 hazard B between CP3 and CP4.\n- about 1:20 CP4 reached.\n- about 1:35 CP5 reached.\n- about 1:50 portal and score.\n- 3:00 time limit: the run is cut off, the score so far is shown.\n\n### 4. Rules the player reads\n- Walk to each checkpoint in order. No jumping, climbing, running or carrying.\n- Hitting a hazard circle sends you back to the last checkpoint you reached.\n- A run ends at the portal, or at 180 s.\n- Your score is the run's result. It is one attempt on the board.\n\n### 5. Scoring (engine rule)\n- 100 points per checkpoint reached.\n- minus 25 points per hazard hit.\n- plus a bonus at the portal.\n- Winner for the voucher: fastest finish time overall (creator's rule). For a run cut off at 180 s, the score shown is the points reached so far, and it counts on the board.\n- Tie-break: when two scores match, the lower finish time (or, for cut-off runs, the time at the last checkpoint reached) wins the place.\n- The creator's rule (fastest time) and the engine's score can disagree, see the note to the creator below.\n\n### 6. What happens at the end\n- Finish: the portal shows the time and score, then the run posts to the shift leaderboard.\n- Time-out at 180 s: the last screen reads \"Time's up. You reached checkpoint N. Every step counts, go again.\" The score at time-out counts on the board.\n- The helper walks any cut-off player out of the floor.\n- The leaderboard locks at 11pm for prize-giving. Each shift's best 10 times are totalled.\n\n### 7. Playtest questions\n- Does a clean run take under a minute at walking pace, and does a cut-off run still meet hazard B before the end?\n- Is the lane width (1.2 m) enough for two staff walking near each other without collisions?\n- Do the arrival labels fit the two-second window?\n- Does a first-timer reach CP3 before the cutoff?\n- Does the cut-off score sit fairly beside finished times?\n- Is the day shift versus night shift totals clear on the board?",
+  "plan": {
+   "units": 5,
+   "hazards": 3,
+   "time_limit_s": 180,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The brief asks for a race, but on this engine two staff walk on their own copies, so this plan runs one player at a time with a shared leaderboard instead of side-by-side racing. Your rule 'fastest time overall' and the engine's score (100 per checkpoint, minus 25 per hazard hit, plus portal bonus) can rank players differently, so the shown leaderboard will use the score and the time as a tie-break; please confirm which one decides the voucher. The course is 5 checkpoints in a straight line within the 15 x 10 m floor, and a run is cut off at 180 s with its score still counted.",
+  "used": [
+   {
+    "decision": "Solo sequential runs with a shared leaderboard, one player at a time",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Time-out ending: the score reached counts, a kind last line, helper walks player out",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Key moment (CP3 ramp view) placed before two-thirds of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Cut-off clean-run time longer than one turn; tie-break by time at last checkpoint or lower time",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Checkpoint labels use arrival verbs only (reach, cross, find, pass, enter)",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Key art prompt: one frame, two players with a visible leader, no text or UI",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Two avatars, one a step ahead, distinct colours in key art",
+    "card": "pt-ka-two-player-race"
+   },
+   {
+    "decision": "Route fits 15 x 10 m floor, stops within engine spacing and edge margins",
+    "card": "none"
+   },
+   {
+    "decision": "Scoring uses engine rule of 100 per checkpoint, minus 25 per hazard, plus portal bonus",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre and mode: runner, play mode race. Each headset runs one player on its own copy, on a separate taped area. Two copies run side by side; the leaderboard is shared by shift.\n2. Floor: 15 x 10 m, usable x -6.9 to 6.9 m and z -4.4 to 4.4 m (0.6 m kept clear at every edge). Clear the spawn to 1.2 m (hall rule).\n3. Time limit: game.timeLimit = 180 s (one run, walking course, matches the 3 min session). Null is not used.\n4. Stops (x, z in metres from centre, in walk order):\n   - Start (spawn): (-6.0, -3.5)\n   - CP1 (-4.0, -3.0)\n   - CP2 (-2.0, -1.5)\n   - CP3 (0.0, 0.0), the bay ramp view point\n   - CP4 (2.0, -1.0)\n   - CP5 (4.0, 1.0)\n   - Portal (6.0, 3.5)\n5. Checkpoint count: 5 (within the 4 to 8 range for a 15 x 10 m floor). The route is not one straight line: CP1 to CP3 is straight, then the route bends at CP3 and again at CP4 and at the portal leg. Leg lengths: start to CP1 2.1 m, CP1 to CP2 2.5 m, CP2 to CP3 2.5 m, CP3 to CP4 2.2 m, CP4 to CP5 2.8 m, CP5 to portal 3.2 m. Each is within 1.8 to 6 m. Total route about 15.3 m.\n6. Walking lane: 1.2 m wide, centred on the route legs. No stop sits in a corner. Two staff walking side by side need about 1.2 m each, so keep the lane separate from the other copy's lane.\n7. Hazards (3 forklift-zone circles, radius 0.6 m, offset 1.0 m from the lane centre so the lane edge clips them):\n   - Hazard A at (-3.6, -1.45), between CP1 and CP2, on the lane's left side. It is the first hazard, after CP1.\n   - Hazard B at (1.45, 0.39), between CP3 and CP4, on the lane's left side.\n   - Hazard C at (3.71, -0.71), between CP4 and CP5, on the lane's right side, so B and C do not overlap.\n   - Every hazard edge keeps at least 0.7 m from every stop edge (centre distance at least 1.3 m from each stop).\n8. Hazard effect: a hit sends the player back to the last checkpoint reached (or to the start before CP1).\n9. Route timing: clean run about 15 to 31 s at 0.5 to 1 m/s. The cut-off at 180 s is well beyond a clean run. Key moment CP3 sits at about 7.1 m of 15.3 m (46 percent), before the last third.\n10. Arrival labels (about 2 s each, arrival verbs only): CP1 \"Reach the first mark.\" CP2 \"Cross the loading lane.\" CP3 \"Find the bay ramp.\" CP4 \"Pass the pallet stack.\" CP5 \"Enter the portal bay.\" Portal: \"Bay clear. Time logged.\"\n11. Story card before start: \"The dock is busy. Forklifts run the night shift's lane. Find the five marks and reach the bay.\"\n12. Scoring (engine): 100 per checkpoint reached (5 checkpoints = 500), minus 25 per hazard hit, plus a portal bonus of 100 on finish. Maximum score 600.\n13. Tie-break: lower finish time wins. For runs cut off at 180 s, the time at the last checkpoint reached decides.\n14. End states:\n   - Finish: the portal shows time and score, then the run posts to the shift leaderboard.\n   - Time-out at 180 s: the last card reads \"Time's up. You reached checkpoint N. Every step counts, go again.\" The score at time-out is posted. A helper walks the player off the floor.\n15. Leaderboard: each run posts one attempt. Day and night shift best 10 times are totalled and shown. The board locks at 11pm.\n16. Art: flat yellow checkpoint discs with beacon pillars, safety-yellow lane markings, grey-blue hazard circles, green-lit bay door portal. Cool white light with amber warning tints. No text in key art.\n17. Sound: built-in short tones only, one tone on each checkpoint arrival. Do not design around music or voice.\n18. Playtest checks: clean run under one minute, cut-off runs still reach CP3 or beyond, first-timers reach CP3 before the cut-off, lane clear for two side-by-side players, labels fit the 2 s window, board shows day and night totals clearly.",
+  "said_to_creator": "The approved five-stop straight line breaks the engine's straight-line limit at this length, so the route bends after CP2; the walk is still five checkpoints with hazards between stops, and each run still stops at 180 s. The fastest finish time wins the voucher as you asked, but the engine ranks the board by score (checkpoints minus hazard hits plus portal bonus), so a faster run with hazard hits can sit below a slower clean one. Tell me if the board should rank finished runs by time instead.",
+  "used": [
+   {
+    "decision": "Time limit set to 180 s, a single walking run",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "5 checkpoints for a 15 x 10 m floor, legs 1.8 to 6 m",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "First hazard after CP1, hazards placed between stops beside the lane, gaps kept from stops",
+    "card": "cs-hazard-on-spawn"
+   },
+   {
+    "decision": "Hazard hit sends the player back to the last checkpoint; time-out screen and helper walk-out",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Key moment CP3 placed before the last third of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Score at time-out counts on the board; tie-break by time at last checkpoint",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Each headset runs one player, two copies race side by side, shared shift board",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Route bends after CP2 to avoid straight-line stop limits; coordinates kept inside the floor range",
+    "card": "none"
+   },
+   {
+    "decision": "Portal bonus set to 100 points (creator gave no number)",
+    "card": "none"
+   },
+   {
+    "decision": "Hazard offset 1.0 m from lane centre so the 1.2 m lane edge clips it",
+    "card": "none"
+   }
+  ]
+ }
+}

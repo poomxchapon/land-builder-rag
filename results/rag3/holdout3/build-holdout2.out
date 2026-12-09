@@ -1,0 +1,195 @@
+51 designs picked a battle or a tactics game
+build bakery-counter-knights sonnet none tactics ok in 1
+build bakery-counter-knights haiku base tactics ok in 1
+build bakery-counter-knights sonnet base tactics ok in 1
+build cafe-floor-patrol haiku none tactics ok in 1
+build cafe-floor-patrol sonnet base tactics ok in 1
+build escape-room-warmup haiku none tactics ok in 1
+build escape-room-warmup sonnet none tactics ok in 1
+build bakery-counter-knights haiku none tactics REFUSED: the plan has 6 boards but the approved prototype says 8: keep 8
+build cafe-floor-patrol haiku base tactics REFUSED: the plan has 6 boards but the approved prototype says 1: keep 1
+build escape-room-warmup sonnet base tactics ok in 1
+build escape-room-warmup haiku base tactics REFUSED: the plan has 3 boards but the approved prototype says 1: keep 1
+build flatmates-troll-night sonnet base battle ok in 1
+build flatmates-troll-night sonnet none battle ok in 2
+build flatmates-troll-night haiku base battle REFUSED: the plan has 5 chapters but the approved prototype says 24: keep 24
+build hotel-lobby-gambit haiku base tactics ok in 1
+build hotel-lobby-gambit sonnet base tactics ok in 1
+build flatmates-troll-night haiku none battle REFUSED: the plan has 6 chapters but the approved prototype says 8: keep 8
+build junior-chess-club sonnet base tactics ok in 1
+build junior-chess-club haiku none tactics REFUSED: $.config.boards: needs at least 3 items, has 2
+build junior-chess-club haiku base tactics REFUSED: the plan has 6 boards but the approved prototype says 1: keep 1
+build library-saga-night haiku none battle ok in 1
+build junior-chess-club sonnet none tactics REFUSED: $.config.boards: allows at most 6 items, has 12
+build library-saga-night sonnet none battle ok in 1
+build living-room-dragon sonnet none battle ok in 1
+build logic-seminar-boards haiku none tactics ok in 1
+build living-room-dragon sonnet base battle ok in 1
+build library-saga-night haiku base battle REFUSED: the plan has 6 chapters but the approved prototype says 9: keep 9
+build logic-seminar-boards haiku base tactics ok in 1
+build logic-seminar-boards sonnet none tactics ok in 1
+build logic-seminar-boards sonnet base tactics ok in 1
+build library-saga-night sonnet base battle REFUSED: the plan has 6 chapters but the approved prototype says 38: keep 38
+build pensioners-chess-corner haiku none tactics ok in 1
+build pensioners-chess-corner sonnet base tactics ok in 1
+build quiet-knight-board haiku base tactics ok in 1
+build pensioners-chess-corner sonnet none tactics ok in 1
+build quiet-knight-board sonnet base tactics ok in 1
+build quiet-knight-board sonnet none tactics ok in 1
+build science-centre-heist haiku base tactics ok in 1
+build pensioners-chess-corner haiku base tactics REFUSED: the plan has 4 boards but the approved prototype says 1: keep 1
+build science-centre-heist sonnet base tactics ok in 1
+build science-centre-heist haiku none tactics REFUSED: the plan has 3 boards but the approved prototype says 1: keep 1
+build scout-hall-quest sonnet base battle ok in 1
+build scout-hall-quest haiku base battle ok in 1
+build slow-sword-therapy sonnet none battle ok in 1
+build uncle-boss-birthday haiku base battle ok in 1
+build slow-sword-therapy sonnet base battle ok in 1
+build uncle-boss-birthday sonnet none battle ok in 1
+build uncle-boss-birthday haiku none battle ok in 2
+build uncle-boss-birthday sonnet base battle ok in 1
+build wedding-reception-duel sonnet none battle ok in 1
+build wedding-reception-duel sonnet base battle ok in 1
+play bakery-counter-knights haiku base NOT finished: a test player could not finish board 5 of 6
+play bakery-counter-knights sonnet none finished
+play bakery-counter-knights sonnet base NOT finished: a test player could not finish board 2 of 5
+play cafe-floor-patrol haiku none finished
+play cafe-floor-patrol sonnet base finished
+play escape-room-warmup haiku none finished
+play escape-room-warmup sonnet none finished
+play escape-room-warmup sonnet base finished
+play flatmates-troll-night sonnet none NOT finished: no report from the page in 220 s
+play flatmates-troll-night sonnet base finished
+play hotel-lobby-gambit haiku base finished
+play hotel-lobby-gambit sonnet base NOT finished: a test player could not finish board 2 of 4
+play junior-chess-club sonnet base finished
+play library-saga-night haiku none finished
+play library-saga-night sonnet none NOT finished: no report from the page in 220 s
+play living-room-dragon sonnet none finished
+play living-room-dragon sonnet base finished
+play logic-seminar-boards haiku none NOT finished: a test player could not finish board 2 of 6
+play logic-seminar-boards haiku base finished
+play logic-seminar-boards sonnet none finished
+play logic-seminar-boards sonnet base finished
+play pensioners-chess-corner haiku none finished
+play pensioners-chess-corner sonnet none NOT finished: a test player could not finish board 5 of 6
+play pensioners-chess-corner sonnet base finished
+play quiet-knight-board haiku base finished
+play quiet-knight-board sonnet none finished
+play quiet-knight-board sonnet base finished
+play science-centre-heist haiku base finished
+play science-centre-heist sonnet base finished
+play scout-hall-quest haiku base finished
+play scout-hall-quest sonnet base finished
+play slow-sword-therapy sonnet none finished
+play slow-sword-therapy sonnet base finished
+play uncle-boss-birthday haiku none NOT finished: no report from the page in 220 s
+play uncle-boss-birthday haiku base finished
+play uncle-boss-birthday sonnet none finished
+play uncle-boss-birthday sonnet base finished
+play wedding-reception-duel sonnet none finished
+play wedding-reception-duel sonnet base NOT finished: no report from the page in 220 s
+{
+ "test": "holdout2",
+ "build_model": "claude-sonnet-5-5 with the app's build prompt and checks (app at c20a0c5)",
+ "all": {
+  "none": {
+   "designs": 22,
+   "built_first_try": 15,
+   "built_after_repair": 2,
+   "refused": 5,
+   "played_to_the_end": 12,
+   "loaded_but_not_finished": 5,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 29,
+   "built_first_try": 22,
+   "built_after_repair": 0,
+   "refused": 7,
+   "played_to_the_end": 18,
+   "loaded_but_not_finished": 4,
+   "units_differ_from_plan": 0
+  }
+ },
+ "battle": {
+  "none": {
+   "designs": 9,
+   "built_first_try": 6,
+   "built_after_repair": 2,
+   "refused": 1,
+   "played_to_the_end": 5,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 11,
+   "built_first_try": 8,
+   "built_after_repair": 0,
+   "refused": 3,
+   "played_to_the_end": 7,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  }
+ },
+ "tactics": {
+  "none": {
+   "designs": 13,
+   "built_first_try": 9,
+   "built_after_repair": 0,
+   "refused": 4,
+   "played_to_the_end": 7,
+   "loaded_but_not_finished": 2,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 18,
+   "built_first_try": 14,
+   "built_after_repair": 0,
+   "refused": 4,
+   "played_to_the_end": 11,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  }
+ },
+ "haiku": {
+  "none": {
+   "designs": 10,
+   "built_first_try": 5,
+   "built_after_repair": 1,
+   "refused": 4,
+   "played_to_the_end": 4,
+   "loaded_but_not_finished": 2,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 13,
+   "built_first_try": 7,
+   "built_after_repair": 0,
+   "refused": 6,
+   "played_to_the_end": 6,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  }
+ },
+ "sonnet": {
+  "none": {
+   "designs": 12,
+   "built_first_try": 10,
+   "built_after_repair": 1,
+   "refused": 1,
+   "played_to_the_end": 8,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 16,
+   "built_first_try": 15,
+   "built_after_repair": 0,
+   "refused": 1,
+   "played_to_the_end": 12,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  }
+ }
+}

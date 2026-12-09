@@ -1,0 +1,135 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Proof by Moves: Week 1",
+  "description": "Five chess boards where students plan each step around guards that patrol on a fixed beat. No clock, fewest moves ranks.",
+  "game": {
+   "title": "Proof by Moves",
+   "goal": "Get your piece to the marked square on each of the five boards, using as few moves as you can.",
+   "story": "A claim is not a proof until every step holds. Each board is a small argument: look at the guards, work out where they will be next, and only then make your move. Solve all five boards and stamp each one Q.E.D.",
+   "rules": [
+    "Get your piece to the marked square.",
+    "Your piece moves as that chess piece does. Choose a move and confirm it.",
+    "Guards move on a fixed beat. Watch the beat counter and the dotted patrol lines.",
+    "If a guard catches you, the board restarts. Retry as often as you like.",
+    "There is no countdown, so take as long as you need to think.",
+    "The engine ranks by boards cleared, then time, with 5 s added per hit. Your class leaderboard by fewest moves is not built in."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Premise: a claim is not a proof until every step holds. One guard walks a short patrol.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Inference: if the guard is there now, where will it be next? Make a spare move and let the rhythm pass.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "Case Split: two routes lead on, but only one of them holds.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "Contradiction: the obvious short route fails, so assume it works and find where it breaks.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "rook",
+     "story": "Theorem: combine timing and route choice to complete the proof. Q.E.D.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.5,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Chalkboard look: white silhouettes for the student, solid red guards, faint dotted patrol lines. The closest the engine's kit allows may differ from this.",
+  "followed": [
+   {
+    "what": "Look: chalkboard style, 6 x 8 grid, patrol lines, beat counter",
+    "how": "Art note asks for the chalkboard look; the engine's own board and guard styling is used where the kit differs."
+   },
+   {
+    "what": "Story beats: five titled boards, Q.E.D. stamp",
+    "how": "Board stories are titled Premise, Inference, Case Split, Contradiction and Theorem, and the last one ends with Q.E.D."
+   },
+   {
+    "what": "Flow: rook, one guard first; knight on board 4; three guards on board 5",
+    "how": "Guards go 1, 1, 2, 2, 3 and the beat shortens from 3.5 s to 2.5 s. Pieces vary (rook, bishop, queen, knight, rook); board 2 uses a bishop and board 3 a queen, which differs from the prototype table."
+   },
+   {
+    "what": "No countdown, no time limit",
+    "how": "No time limit is set. Guards move on a beat after the engine's rules, so the beat is a rhythm, not a clock on the student."
+   },
+   {
+    "what": "Scoring by fewest moves and class leaderboard",
+    "how": "The engine ranks by boards cleared, then time, with 5 s added per hit, not by moves. The class leaderboard by moves is not built; this is stated in the rules."
+   },
+   {
+    "what": "Automatic grading into the university system",
+    "how": "Not possible in this engine and not promised."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s down to 2.5 s",
+    "by": "default"
+   },
+   {
+    "field": "guards",
+    "value": "1,1,2,2,3",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards, then time, +5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, queen, knight, rook",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

@@ -1,0 +1,150 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"collect\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "un-impossible-inventory-crafting",
+    "via": "rule: said \"collect\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "un-hidden-assumption-spectators-see",
+    "via": "rule: said \"parents\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-quest-minimum-age-10",
+    "via": "rule: players from age 6",
+    "rests_on": "document"
+   },
+   {
+    "id": "sp-use-short-solo-turns-for-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-turn-one-headset-into-a-party",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-make-one-headset-party-queues-part",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-single-headset-birthday-race",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"collect\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"The club ends at 8:30pm when parents collect, so it must be easy to stop mid-turn.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"The club ends at 8:30pm when parents collect, so it must be easy to stop mid-turn.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-make-each-checkpoint-a-bedtime-story",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-single-headset-birthday-race",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-example-full-vague-brief",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-5min",
+    "via": "flow template nearest to 4 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"collect\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"The club ends at 8:30pm when parents collect, so it must be easy to stop mid-turn.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"The club ends at 8:30pm when parents collect, so it must be easy to stop mid-turn.\")",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ }
+}

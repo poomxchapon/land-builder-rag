@@ -1,0 +1,249 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "$.config.chapters[2].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+   "$.config.chapters[3].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+   "the plan has 6 chapters but the approved prototype says 38: keep 38"
+  ],
+  [
+   "the plan has 6 chapters but the approved prototype says 38: keep 38"
+  ],
+  [
+   "the plan has 6 chapters but the approved prototype says 38: keep 38"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "The Last Warden of the Ruins",
+  "description": "A six-chapter sword saga through a fallen city, ending with its crowned guardian, played in turns by a room of teens.",
+  "game": {
+   "title": "The Last Warden of the Ruins",
+   "goal": "Carry the last blade through six ruined chapters and break the crown of the Last Warden.",
+   "story": "The city fell long ago, but its Warden only sleeps. Carry the last blade down through the ruins and face it. Each chapter is one hero's turn: read the goal, fight well, and pass the keyboard at the break.",
+   "rules": [
+    "Move with W A S D. Aim with the mouse. Left click swings the sword.",
+    "The third hit of a combo is stronger and reaches further.",
+    "Space or right click dashes and briefly dodges attacks. Leave red rings before they hit.",
+    "Rune surge: beat 3 foes in a row without being hurt and your sword hits harder and you move faster for 8 seconds. Getting hurt resets the count.",
+    "Each chapter has its own goal. Read the line under the chapter title before you fight.",
+    "If the hero falls, the game ends and the score is posted. There is no time limit on the game; some chapter goals count a set number of seconds."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight",
+    "body": "#5f7da8",
+    "cape": "#d9a441"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Last Warden",
+    "intro": "The Last Warden wakes. Take up the blade and break its crown."
+   },
+   "chapters": [
+    {
+     "title": "The Broken Gate",
+     "line": "Scavengers hold the gate. Beyond it, something crowned is sleeping.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Rune Market",
+     "line": "Gather 5 rune shards while sprites swarm the old stalls.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 5,
+      "text": "Gather rune shards",
+      "color": "#3fd0c0",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Falling Sky",
+     "line": "The Warden's curse rains down and archers watch from afar. Stay alive.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "swarm",
+       "n": 5
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 40,
+      "text": "Stay alive under the rain"
+     }
+    },
+    {
+     "title": "The Last Lantern",
+     "line": "Guard the lantern ground from raiders and their living firebombs.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "bomber",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 45,
+      "text": "Guard the lantern"
+     }
+    },
+    {
+     "title": "The Oath Hall",
+     "line": "Take the seal from the shield guard. Strike past their front.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 30,
+      "text": "Hold the seal"
+     }
+    },
+    {
+     "title": "The Warden's Hound",
+     "line": "The crown's hound charges. Dash aside, then land your third strike.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "var streak = 0;\ngame.on(\"start\", function () {\n  streak = 0;\n});\ngame.on(\"chapter\", function (i) {\n  streak = 0;\n});\ngame.on(\"kill\", function (e) {\n  streak = streak + 1;\n  if (streak >= 3) {\n    streak = 0;\n    game.power(1.6, 8);\n    game.speed(1.2, 8);\n    game.fx(e.x, e.z, \"#ffd36b\");\n    game.say(\"Rune surge!\", \"Stronger and faster for 8 seconds\");\n    game.hud(\"Rune surge active\");\n    game.timer(8, \"surgeend\");\n  }\n});\ngame.on(\"hurt\", function (d) {\n  streak = 0;\n});\ngame.on(\"timer\", function (tag) {\n  if (tag === \"surgeend\") {\n    game.hud(\"\");\n  }\n});"
+  },
+  "art_change": "Cold blue dusk with warm gold rim light and glowing runes. The closest kit look is the dark theme with the ruined keep scene at dusk. Red stays for danger rings only. No custom palette or logo inside the game.",
+  "followed": [
+   {
+    "what": "Look: heroic fantasy low-poly ruins, cold blue dusk, gold rim light",
+    "how": "Dark theme, ruined keep scene, dusk light, knight hero with slate blue body and gold cape."
+   },
+   {
+    "what": "Plan units: 38",
+    "how": "The battle engine accepts only 3 to 6 chapters before the boss, so 38 chapters cannot be built and the list stays at the prototype's story table of 6 chapters plus the boss, which is the only content the approved prototype actually writes out. The 38 looks like a typing slip in the plan and should be corrected to 6."
+   },
+   {
+    "what": "Goals: clear, collect 5, survive 40 s with rain, defend 45 s, capture 30 s, clear",
+    "how": "Each chapter uses exactly that goal and number of seconds, and the survive, defend and capture goals carry short reading text."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list gives the controls, the stronger third hit, the dash, red rings, chapter goals, game over on a fall and no time limit."
+   },
+   {
+    "what": "No time limit, players swap at chapter breaks",
+    "how": "No game time limit is set. The swap and vote is the host's room routine, not a game feature."
+   },
+   {
+    "what": "Hazards: 1",
+    "how": "The game has no placed hazards. The red warning rings from enemies and rain are the engine's own danger, so nothing extra is added."
+   },
+   {
+    "what": "Scoring and end screens",
+    "how": "The engine scores kills and cleared chapters and posts one score when the run ends. The speed and health bonus and the host's closing lines are not engine features, so the host reads them."
+   },
+   {
+    "what": "Solo play, one player at once",
+    "how": "One hero, one keyboard. The script is small so a first-time player can follow it."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "dark, keep, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "6 plus boss, engine maximum (plan says 38)",
+    "by": "engine"
+   },
+   {
+    "field": "script rule",
+    "value": "Rune surge after 3 kills in a row",
+    "by": "default"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, blue and gold",
+    "by": "default"
+   },
+   {
+    "field": "speed",
+    "value": "1.0",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "goal texts",
+    "value": "Stay alive under the rain; Guard the lantern; Hold the seal",
+    "by": "default"
+   },
+   {
+    "field": "scoring",
+    "value": "kills and chapters",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 38,
+ "config_units": 6
+}

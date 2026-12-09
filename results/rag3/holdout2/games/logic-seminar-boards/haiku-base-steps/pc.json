@@ -1,0 +1,165 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Proof Path: Tactics Ladder",
+  "description": "Six 6x8 chess boards where students plan ordered routes past guards on a steady beat, with no time limit.",
+  "game": {
+   "title": "Proof Path: Tactics Ladder",
+   "goal": "Clear all six boards by capturing every numbered target in order without being hit.",
+   "story": "You are a chess piece slipping through a sleeping palace. Guards walk their rounds on a steady beat, and every room is a puzzle. Plan your route, take the targets in order, and reach the Vault.",
+   "rules": [
+    "Click a green square to move your piece there.",
+    "Take the orange numbered targets in order, 1 first.",
+    "Never end a move on a red square. Light orange squares will be attacked after the next guard move.",
+    "Guards move every 3.5 seconds on every board.",
+    "You have 3 hearts. Each hit costs one heart and adds 5 seconds to your time.",
+    "There is no time limit. Ranking is boards cleared first, then total time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The Quiet Hall: slip through an empty hall past a lone night watch.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "The Long Gallery: more targets, so the order of your route starts to matter.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "The Tables: furniture blocks your paths, so find a way around.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "The Cracked Floor: unstable tiles must be avoided, so keep your route safe.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "The Palace Watch: several guards and tables together test order, safety and blockers.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "The Vault: the most targets, guards and cracks, with every constraint at once.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3.5,
+     "king": true
+    }
+   ]
+  },
+  "art_change": "Warm paper-like palette: cream and dark wood-brown squares, deep blue player token, grey guard tokens. Closest engine look; no custom title art.",
+  "followed": [
+   {
+    "what": "Six boards in a logic-course sequence",
+    "how": "Six boards, matching the prototype plan of 6 units."
+   },
+   {
+    "what": "Piece changes every two boards: rook, knight, queen",
+    "how": "Boards 1-2 rook, 3-4 knight, 5-6 queen."
+   },
+   {
+    "what": "Targets grow from 2 to 6, tables 0 to 4, cracks 0 to 4",
+    "how": "Each board adds targets, tables or cracks step by step, ending at 6, 4 and 4."
+   },
+   {
+    "what": "Guards grow from 1 to 4, at most 2 on board 1",
+    "how": "Board 1 has 1 guard, rising to 4 on board 6."
+   },
+   {
+    "what": "Guard beat is 3.5 seconds on every board",
+    "how": "Every board uses beat 3.5, so difficulty comes from planning, not speed."
+   },
+   {
+    "what": "No time limit",
+    "how": "No limit is set; the clock only counts up for ranking."
+   },
+   {
+    "what": "Ranked by boards cleared, then time with 5 s per hit",
+    "how": "The engine ranking is stated in the rules. A fewest-moves leaderboard is not supported, so time is used instead."
+   },
+   {
+    "what": "Story line per board",
+    "how": "Each board carries its own story line from the prototype."
+   },
+   {
+    "what": "Solo play, one student at a time",
+    "how": "Each student plays their own copy."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, knight, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time",
+    "by": "engine"
+   },
+   {
+    "field": "target counts per board",
+    "value": "2,3,4,4,5,6",
+    "by": "default"
+   },
+   {
+    "field": "king on final board",
+    "value": "true",
+    "by": "default"
+   },
+   {
+    "field": "automatic grading",
+    "value": "not built",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

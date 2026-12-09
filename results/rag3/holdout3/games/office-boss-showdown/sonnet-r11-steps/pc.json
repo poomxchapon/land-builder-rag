@@ -1,0 +1,157 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Gordon's Audit",
+  "description": "A four-minute office sword fight on the big TV: three chapters, then a duel with Gordon, the crowned boss.",
+  "game": {
+   "title": "Gordon's Audit",
+   "goal": "Fight through the office after hours, clear three chapters and beat Gordon the boss.",
+   "story": "The office is dark and the desks are alive with pests. Wake the floor, find the lost receipts, survive Audit Day and face Gordon, the crowned boss, who wants his spreadsheets. Everyone is watching, so make it count.",
+   "rules": [
+    "Move with W A S D and aim with the mouse.",
+    "Left click swings the sword. The third hit in a row hits harder.",
+    "Space or right click dashes and dodges attacks.",
+    "Step out of the red rings before they land.",
+    "Chapter 2: pick up the lost receipts. Each one you grab heals you a little.",
+    "Gordon calls helpers and speeds up when hurt. The host stops each turn at 4 minutes."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "lab",
+   "light": "night",
+   "hero": {
+    "look": "knight",
+    "body": "#4a6fa5",
+    "cape": "#c0392b"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Gordon",
+    "intro": "Where are the spreadsheets?"
+   },
+   "chapters": [
+    {
+     "title": "Morning Rush",
+     "line": "The office wakes up. Swing your sword and clear the desks.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Lost Receipts",
+     "line": "Receipts are scattered everywhere. Grab them before the pests get you.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Pick up receipts",
+      "color": "#f1c40f",
+      "shape": "crate"
+     }
+    },
+    {
+     "title": "Audit Day",
+     "line": "A crown is shining at the end of the hall.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.healed = 0;\ngame.on('start', function () {\n  game.hud('');\n});\ngame.on('chapter', function (i) {\n  if (i === 1) {\n    game.say('Lost Receipts', 'Grab the receipts. Each one heals you.');\n  }\n  if (i === 3) {\n    game.say('Gordon', 'Where are the spreadsheets?');\n    game.vars.helpers = 0;\n    game.timer(25, 'helper');\n  }\n});\ngame.on('pickup', function (e) {\n  game.heal(1);\n  game.fx(e.x, e.z, '#f1c40f');\n});\ngame.on('timer', function (tag) {\n  if (tag === 'helper' && game.state.chapter === game.state.chapters - 1) {\n    if (game.vars.helpers < 3) {\n      game.vars.helpers = game.vars.helpers + 1;\n      game.enemy('grunt', game.rand(-4, 4), -4);\n      game.say('Gordon', 'Security! Help me out here!');\n      game.timer(25, 'helper');\n    }\n  }\n});\ngame.on('kill', function (e) {\n  if (e.kind === 'shield') {\n    game.power(1.5, 6);\n    game.fx(e.x, e.z, '#e67e22');\n  }\n});"
+  },
+  "art_change": "Dark theme with a lab scene at night stands in for the office after hours, because the engine has no office scene. There are no desks, filing cabinets, logo or custom Gordon model: Gordon is the fixed crowned boss with his name and intro line.",
+  "followed": [
+   {
+    "what": "Look: a dark office-after-hours theme",
+    "how": "Dark theme, lab scene (the closest to an office with machines) and night light. Desks and cabinets cannot be added, so the lab machines stand in."
+   },
+   {
+    "what": "Story beats: Chapter 1 Morning Rush, Chapter 2 Lost Receipts, Chapter 3 Audit Day, boss Gordon",
+    "how": "Three chapters with those titles, and chapter 3 says 'A crown is shining at the end of the hall.' Gordon's intro is 'Where are the spreadsheets?'."
+   },
+   {
+    "what": "Flow with times: chapter 1 clear 3 grunts, chapter 2 collect 4 with 4 grunts and 1 shield, chapter 3 clear 4 grunts and 2 shields, Gordon by about 2:20",
+    "how": "Chapter foes and goals match exactly. Hero speed is a single value for the whole game (1.0), so the per-chapter speeds 0.6, 0.8 and 0.9 cannot be set. Enemy numbers keep the early chapters gentle."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list gives the controls, the third-hit bonus, the dash, the red rings, the receipt healing and Gordon's helpers. Gordon's speed-up when hurt is the boss's own engine behaviour."
+   },
+   {
+    "what": "Scoring: kills, 200 per chapter, speed and health bonus, wine for most boss damage",
+    "how": "The engine scores as listed. It does not record boss damage, so the host reads Gordon's health bar at the end of a turn and a helper writes it on a sheet. That sheet, not the engine score, decides the wine."
+   },
+   {
+    "what": "End of a turn: Gordon falls, the player falls, or the host stops it at 240 s",
+    "how": "The engine cannot end the game at 240 s, so the host stops it. A stopped player gets no posted result, but their boss damage still counts for the wine by the host's note."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "The game is built to be tested on these: reaching Gordon by about 140 s, understanding the dash, reading the boss health bar from the back of the room, and starting the last turn before 7:50 pm."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "lab, stands in for office",
+    "by": "engine"
+   },
+   {
+    "field": "chapters",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "receipt healing, Gordon's helpers, shield-kill power-up",
+    "by": "default"
+   },
+   {
+    "field": "hero speed",
+    "value": "1.0 for all chapters",
+    "by": "engine"
+   },
+   {
+    "field": "boss",
+    "value": "Gordon",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

@@ -1,0 +1,137 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Quiet Heist: Five Boards",
+  "description": "A silent chess-piece heist through five library vaults, past the night watch.",
+  "game": {
+   "title": "Quiet Heist: Five Boards",
+   "goal": "Capture the numbered targets in order on all five boards without being seen by the night watch.",
+   "story": "After closing, the library hides five vaults. You are a single chess piece slipping through the dark. The night watch sweeps the squares they attack on a steady beat. Take every key and jewel in order, and leave unseen.",
+   "rules": [
+    "You are one chess piece and move by its real chess rules. Click a square to move.",
+    "Capture the numbered targets in order: 1, then 2, then 3.",
+    "Never stop on a square the night watch attacks. Guards step every 2.5 s.",
+    "Tables block lines. Cracked squares are marked, so plan around them.",
+    "You have 3 hearts. Each hit adds 5 s to your time.",
+    "Ranking is boards cleared first, then time. A turn that is cut off posts no result."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Slip past the front desk and take the two keys.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 2.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Cross the reading hall on the diagonals, past the night watch.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 2.5
+    },
+    {
+     "piece": "knight",
+     "story": "Hop the shelves of the rare book wing, and avoid the cracked floor.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2.5
+    },
+    {
+     "piece": "rook",
+     "story": "Cut through the archive, where tables block your lines.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 2,
+     "beat": 2.5
+    },
+    {
+     "piece": "queen",
+     "story": "The vault itself. Take the four jewels in order and leave unseen.",
+     "targets": 4,
+     "guards": 4,
+     "tables": 2,
+     "cracks": 4,
+     "beat": 2.5
+    }
+   ]
+  },
+  "art_change": "Dark navy vault, warm lamp amber and soft paper cream. Threatened squares use a red hatch pattern, cracked squares a thin white fracture line, and the next target glows with a big number. All feedback is visual so no sound is needed.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Art notes keep the navy, amber and cream palette with hatched threats and fracture lines; no sound is required."
+   },
+   {
+    "what": "Story beats (one line per board)",
+    "how": "Five boards use the same pieces, targets, guards, tables, cracks and 2.5 s beat as the prototype."
+   },
+   {
+    "what": "Flow with times",
+    "how": "Turn length of 10 min is a session matter outside the engine; the engine has no time limit and its clock counts up. Board 1 is an easy warm-up."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the movement, order, guard, table, crack, hearts and hit penalty rules."
+   },
+   {
+    "what": "Scoring",
+    "how": "Ranking is boards cleared, then time with 5 s added per hit, as the engine does."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "A cut-off turn is not finished, so no result is posted; stated in the last rule. The creator's weekly board of puzzles solved is copied by staff, while the engine ranks by boards then time."
+   },
+   {
+    "what": "Plan numbers",
+    "how": "5 boards, 0 hazards, no time limit, one player at once."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "2.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces, guards, tables, cracks, targets",
+    "value": "as in the story beats",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time, +5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "no sound needed",
+    "value": "visual feedback only",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

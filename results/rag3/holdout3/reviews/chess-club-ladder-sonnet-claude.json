@@ -1,0 +1,39 @@
+{
+ "game": "chess-club-ladder",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Enforced 600 s cutoff (only a hand stop rule remains); unsolved-on-timeout marking by the engine; claim that the engine proves each board solvable; the 'hazards 14' plan field reads oddly against guards",
+   "why": "A clean six-board tactics ladder with a gentle rook start for 900-rated members. It ramps to engine-maximum counts on board 6 with no beat outside 3.0 to 3.5 s, and the staging is calm and readable for older members. A plainly states that there is no per-board time limit and no move count, and it offers a hand-kept stop note and a hand-counted move tiebreak. It also says outright that the 10-minute limit was reinterpreted from per board to per attempt, and asks the creator to confirm that."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Enforced 600 s cutoff (hand stop only); unsolved-on-timeout by the engine; claim that the engine proves boards solvable; 'hazards 0' conflicts with its own guard counts",
+   "why": "A similar valid six-board ladder with all values in range, and it states the time-limit and move-count limits clearly. However, the prototype decisions section is empty. Opening with a knight plus a crack is a harder first step for 900-rated juniors. The per-board to per-run change of the 10-minute limit is only implied, not flagged or asked about."
+  },
+  "build": "A",
+  "why": "Both are faithful and buildable. A has a gentler ramp for the weakest members, a fuller and more consistent plan, and a clearer, explicit handling of the reinterpreted 10-minute limit."
+ }
+}

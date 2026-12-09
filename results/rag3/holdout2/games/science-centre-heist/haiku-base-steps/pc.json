@@ -1,0 +1,127 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Knight's Tour Vault",
+  "description": "A solo codebreaking challenge: jump a knight across three floor boards, capture targets in order and slip past the night watch.",
+  "game": {
+   "title": "Knight's Tour Vault",
+   "goal": "Clear all three boards by capturing every numbered target in order, as fast as you can, without ending a move on a square the guards attack.",
+   "story": "The science centre vault holds a secret code, and only a knight can reach it. Slip through the Night Gate, cross the Records Hall and break into the Vault while the night watch ticks past. If the alarm sounds first, the board resets for the next visitor.",
+   "rules": [
+    "Move the knight with the usual knight jump. Stand on a square for a short moment to commit.",
+    "Guards move every 3.5 s. A square a guard can capture is unsafe, so do not finish a move on one.",
+    "Capture the numbered targets in order: 1, then 2, and so on.",
+    "You have 3 hearts. Being caught on a guard square costs a heart, and each hit adds 5 s to your clock.",
+    "Clear all targets on a board to move to the next board.",
+    "The clock counts up. If staff stop your run when the alarm sounds, your cleared boards and clock at that moment are posted, ranking below finished runs with the same board count."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "Night Gate: the knight slips through the gate and takes 2 targets in order past one watchful guard.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Records Hall: plan your jumps around the watch and use the table to block their lines.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "The Vault: four guards, two tables and cracked floor. Keep moving and never finish on an attacked square.",
+     "targets": 5,
+     "guards": 4,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 3.5
+    }
+   ]
+  },
+  "art_change": "Dark slate floor grid with cool blue light lines, amber guard zones, warm gold knight and target markers; a night-vault spy mood. Closest engine look is the dark theme; no custom logos.",
+  "followed": [
+   {
+    "what": "Three boards of 6 x 8 squares on the 5 x 6 m foyer floor",
+    "how": "Three boards are planned, each 6 x 8, with 0.75 m squares along the real floor."
+   },
+   {
+    "what": "Board 1, Night Gate: 2 targets, 1 guard, 0 tables, 0 cracks",
+    "how": "Board 1 uses exactly those numbers with the knight."
+   },
+   {
+    "what": "Board 2, Records Hall: 4 targets, 2 guards, 1 table",
+    "how": "Board 2 uses those numbers and no cracks."
+   },
+   {
+    "what": "Board 3, The Vault: 5 targets, 4 guards, 2 tables, 3 cracks",
+    "how": "Board 3 uses those numbers, the hardest board."
+   },
+   {
+    "what": "Guards move every 3.5 s",
+    "how": "All boards use a 3.5 s beat, which suits walking in MR and is the slowest the engine allows."
+   },
+   {
+    "what": "Clock counts up, no time limit in the engine, each hit adds 5 s",
+    "how": "The rules state the clock counts up and hits add 5 s; no time limit is set."
+   },
+   {
+    "what": "Leaderboard: boards cleared first, then time",
+    "how": "The last rule says stopped runs rank below finished runs with the same board count."
+   },
+   {
+    "what": "Staff stop the run at about 410 s with the alarm",
+    "how": "The story and last rule explain the staff stop and that cleared boards still count. The engine cannot stop at 480 s itself."
+   },
+   {
+    "what": "Solo, one player at a time",
+    "how": "Rules and goal are written for a single walker."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on all boards",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks, targets",
+    "value": "1/2/4 guards, 0/1/2 tables, 0/0/3 cracks, 2/4/5 targets",
+    "by": "prototype"
+   },
+   {
+    "field": "piece",
+    "value": "knight on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "stop time",
+    "value": "about 410 s by staff",
+    "by": "prototype"
+   },
+   {
+    "field": "session length",
+    "value": "480 s cut-off",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

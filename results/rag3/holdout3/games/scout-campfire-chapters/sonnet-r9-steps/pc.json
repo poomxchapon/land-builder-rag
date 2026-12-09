@@ -1,0 +1,203 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 4 chapters but the approved prototype says 17: keep 17"
+  ],
+  [
+   "the plan has 4 chapters but the approved prototype says 17: keep 17"
+  ],
+  [
+   "the plan has 4 chapters but the approved prototype says 17: keep 17"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Guardian of the Old Wood",
+  "description": "A sword hero crosses a spooky dusk forest in 4 chapters to face The Moss King, one patrol per chapter on the hall projector.",
+  "game": {
+   "title": "Guardian of the Old Wood",
+   "goal": "Cross the Old Wood chapter by chapter and break the crown of The Moss King.",
+   "story": "The Old Wood has gone silent. At its heart a crowned warrior, The Moss King, guards the last light. One Scout holds the keys while their patrol shouts advice. Pass the sword from patrol to patrol and free the Wood.",
+   "rules": [
+    "W A S D move, the mouse aims, left click swings. Three hits in a row make a combo and the third hits hardest. Space or right click dashes through danger.",
+    "You have 10 health and heal 2 after each chapter. Beat every foe, collect the lanterns or survive the timer to finish a chapter.",
+    "Every 4th foe you beat gives a short burst of speed and sword power. In the Hollow and the Gate, warm embers appear: touch one to heal 1.",
+    "Hit shields from the side. Watch the red rings: step or dash out of them.",
+    "The Moss King slams red rings, calls grunts, and gets faster below half health. The game never stops by itself, so the leader ends the run after a chapter if lights out is near.",
+    "Patrol ranking is kept by hand by the scribe: health kept first, then time, within each patrol's own chapter. The game shows one total score for the whole run."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "dusk",
+   "hero": {
+    "look": "nature",
+    "body": "#3f7d4e",
+    "cape": "#d9822b"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Moss King",
+    "intro": "The Moss King wakes. Break his crown and free the Wood!"
+   },
+   "chapters": [
+    {
+     "title": "The Edge of the Wood",
+     "line": "Four grunts block the path. Move, aim and swing!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Lantern Path",
+     "line": "Gather the lanterns. Hit shields from the side!",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Collect lanterns",
+      "color": "#ffc857",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "The Hollow",
+     "line": "Watch the red ring, dash out, strike its back.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 40,
+      "text": "Survive the Hollow"
+     }
+    },
+    {
+     "title": "The Gate of Crowns",
+     "line": "The crowned one waits behind the gate. Clear the guards.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.on(\"start\", function () {\n  game.vars.kills = 0;\n});\ngame.on(\"kill\", function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.kills % 4 === 0) {\n    game.speed(1.3, 6);\n    game.power(1.5, 6);\n    game.fx(e.x, e.z, \"#ffcc66\");\n    game.say(\"Patrol Cheer\", \"Four down! Faster and stronger for a moment.\");\n  }\n});\ngame.on(\"chapter\", function (i) {\n  if (i === 2 || i === 3) {\n    game.item({ tag: \"ember\", color: \"#ff9a3c\", shape: \"heart\" });\n  }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag === \"ember\") {\n    game.heal(1);\n    game.fx(e.x, e.z, \"#ff9a3c\");\n  }\n});"
+  },
+  "art_change": "Pastel and custom props are not needed. The forest theme at dusk gives warm rim light and dark pines. No logo or custom character is added inside the game.",
+  "followed": [
+   {
+    "what": "Look: heroic fantasy low-poly forest at dusk",
+    "how": "Forest theme, dusk light, orchard scene as the closest wooded floor, nature hero with warm orange cape."
+   },
+   {
+    "what": "Ch1 The Edge of the Wood: clear 4 grunts",
+    "how": "Chapter 1 is a clear goal with 4 grunts and no time pressure."
+   },
+   {
+    "what": "Ch2 Lantern Path: collect 4 lanterns with 2 shields and 2 grunts",
+    "how": "Collect goal of 4 glowing orbs, with 2 shields and 2 grunts, and the line tells players to hit shields from the side."
+   },
+   {
+    "what": "Ch3 The Hollow: survive 40 s against 1 beast and 2 grunts",
+    "how": "Survive goal of 40 seconds with 1 beast and 2 grunts, and the line mentions the red ring and the dash."
+   },
+   {
+    "what": "Ch4 The Gate of Crowns: clear 6 mixed grunts and shields",
+    "how": "Clear goal with 3 grunts and 3 shields, which stays under the enemy cap once the boss calls grunts."
+   },
+   {
+    "what": "Boss: The Moss King with the given intro line",
+    "how": "Boss name and intro copied exactly."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Controls, 10 health, heal 2 per chapter and the boss moves are in the rules, plus the script's rules in plain words."
+   },
+   {
+    "what": "Scoring and fair breakfast rule kept by hand",
+    "how": "The rules say the engine gives one total and the scribe ranks each patrol by health kept, then time, in its own chapter."
+   },
+   {
+    "what": "End of the game: the game never stops itself",
+    "how": "There is no time limit. The leader ends the run after a chapter if lights out nears, and no result posts for an unfinished run."
+   },
+   {
+    "what": "Plan numbers: units 17, players at once 18",
+    "how": "Units 17 cannot be built: the battle engine accepts only 3 to 6 chapters. The prototype's own story beats name 4 chapters plus the boss, so 4 are built, one per patrol slot. This is the one number that differs from the plan, and it needs the prototype's units changed to 4 to match. One Scout plays at a time, the other 17 watch and shout advice."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "orchard, the closest wooded floor",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss; plan says 17 but the engine allows 3 to 6",
+    "by": "engine"
+   },
+   {
+    "field": "script",
+    "value": "every 4th kill boosts, embers heal 1",
+    "by": "default"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "light",
+    "value": "dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "hero",
+    "value": "nature, green and orange",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 17,
+ "config_units": 4
+}

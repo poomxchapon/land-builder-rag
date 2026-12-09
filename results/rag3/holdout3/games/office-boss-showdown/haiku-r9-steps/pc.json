@@ -1,0 +1,169 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Gordon's Gauntlet",
+  "description": "A four-chapter sword battle in the accounts hall, ending with a crowned boss styled as Gordon. Each volunteer gets about 4 minutes.",
+  "game": {
+   "title": "Gordon's Gauntlet: Battle Chapters",
+   "goal": "Clear the halls, then do as much damage to Gordon as you can before your turn ends.",
+   "story": "The accounts hall is under attack. Clear the halls of grunts and shield knights, gather the lost ledger scrolls, then face Gordon, the Crown of Spreadsheets. Break the crown and end the audit.",
+   "rules": [
+    "Move with W A S D, aim with the mouse and left click to swing the sword. The third hit of a combo does double damage.",
+    "Press Space or right click to dash and briefly dodge attacks.",
+    "Clear all the enemies to finish a chapter. In chapter 3, pick up the 3 ledger scrolls instead.",
+    "Audit streak: defeat 3 enemies within 6 seconds of each other and your sword hits harder for 8 seconds. Getting hurt resets the streak.",
+    "Defeat Gordon to win. A turn lasts about 4 minutes and staff stop it, so end the game cleanly with the menu key to post your result.",
+    "Whoever does the most damage to Gordon in their turn wins the wine."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "night",
+   "hero": {
+    "look": "knight"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Gordon, the Crown of Spreadsheets",
+    "intro": "Where are the spreadsheets? Break the crown and end the audit."
+   },
+   "chapters": [
+    {
+     "title": "The First Hall",
+     "line": "The first grunts guard the hall. Learn the three-hit sword combo.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Shields Up",
+     "line": "Shields block the way. Dash behind them to break their guard.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Lost Ledgers",
+     "line": "The hall is quiet. Gather the ledger scrolls before the Warden wakes.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather ledger scrolls",
+      "color": "#e8c25a",
+      "shape": "key"
+     }
+    },
+    {
+     "title": "The Last Wave",
+     "line": "The last wave. Hold the line, then face the boss.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.n = 0;\ngame.vars.last = -100;\ngame.on('start', function () {\n  game.vars.n = 0;\n  game.vars.last = -100;\n});\ngame.on('chapter', function (i) {\n  game.vars.n = 0;\n});\ngame.on('kill', function (e) {\n  var t = game.state.time;\n  if (t - game.vars.last < 6) {\n    game.vars.n = game.vars.n + 1;\n  } else {\n    game.vars.n = 1;\n  }\n  game.vars.last = t;\n  if (game.vars.n >= 3) {\n    game.vars.n = 0;\n    game.power(1.5, 8);\n    game.fx(e.x, e.z, '#e8c25a');\n    game.say('Audit streak!', 'Your sword hits harder for 8 seconds');\n  }\n});\ngame.on('hurt', function (d) {\n  game.vars.n = 0;\n});"
+  },
+  "followed": [
+   {
+    "what": "Four chapters then the boss (plan units 4)",
+    "how": "Four chapters: first hall, shields, ledger scrolls, last wave, then Gordon."
+   },
+   {
+    "what": "Chapter 3 is a light collect chapter with 3 scrolls and 2 grunts",
+    "how": "Chapter 3 uses a collect goal of 3 scrolls with 2 grunts."
+   },
+   {
+    "what": "No beast, no rain, no time limit",
+    "how": "No beast or rain is used, and the engine has no time limit; staff stop the turn."
+   },
+   {
+    "what": "Boss named Gordon, the Crown of Spreadsheets with the spreadsheet line",
+    "how": "Boss name and intro line are copied from the prototype."
+   },
+   {
+    "what": "Rules the player reads and the end at the stop",
+    "how": "Rules explain controls, goals, and that staff stop the turn and end it cleanly so the result posts."
+   },
+   {
+    "what": "Dark stone hall with torchlight",
+    "how": "Dark theme, keep scene, night light."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "dark, keep",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 then boss",
+    "by": "prototype"
+   },
+   {
+    "field": "goals",
+    "value": "clear and collect",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "Gordon",
+    "by": "creator"
+   },
+   {
+    "field": "script",
+    "value": "audit streak power-up",
+    "by": "default"
+   },
+   {
+    "field": "turn length",
+    "value": "about 240 s, stopped by staff",
+    "by": "engine"
+   },
+   {
+    "field": "hero look and speed",
+    "value": "knight, 1",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

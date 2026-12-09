@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Solo Tactics Ladder with Time Trial",
+    "genre": "tactics",
+    "pitch": "Five 6 x 8 boards, each a fixed puzzle with guards on a beat. Everyone solves the same boards at home and posts a clean-run time.",
+    "core_loop": "Read the board, plan a line that captures targets in order while avoiding guard-swept squares, make the move, repeat. Each hit adds 5 s to the run clock.",
+    "why_it_fits": "Tactics suits chess members aged 11 to 78 at PC with mouse. The shared fixed boards give every member the same puzzle, and the clock with leaderboard matches the Thursday results. Guard beats stay within 1.5 to 3.5 s, rising across boards."
+   },
+   {
+    "title": "Timed Runner Course for Chess Members",
+    "genre": "runner",
+    "pitch": "A walking course with checkpoints and hazards, run by keyboard, ending at a portal.",
+    "core_loop": "Walk to each checkpoint in order, avoid hazard circles, reach the portal.",
+    "why_it_fits": "It fits PC keyboard play, but it has no chess decision, so it drops the chess-puzzle core the club asked for."
+   },
+   {
+    "title": "Chapter Sword Battle",
+    "genre": "battle",
+    "pitch": "Sword chapters ending in a fixed crowned boss.",
+    "core_loop": "Clear enemies in each chapter, then fight the boss.",
+    "why_it_fits": "It fits PC controls but has no chess puzzle and does not match the club's puzzle ladder."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Tactics is the only option that keeps the chess puzzle the club wants, uses mouse play on PC, and shares the same boards for everyone. The 10 minute limit is replaced by a run clock that ranks by boards cleared then time, as the leaderboard rule requires. Five boards suit a 6 to 10 minute session for puzzle fans.",
+  "said_to_creator": "Tactics has no time limit, so the 10 minute limit per board cannot be built as a cutoff; instead the run clock counts every board and ranks by time, and a board not solved within the run is counted as unsolved only if you change the rule. The 600 s value is kept as the session length and does not decide winners. Each hit adds 5 s, and the player has 3 hearts. Results are compared after each turn, not live, because play is solo.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Battle has no chess puzzle and does not fit the puzzle ladder the club wants."
+   },
+   {
+    "genre": "runner",
+    "why": "Runner has no chess decision and would drop the puzzle core of the brief."
+   }
+  ],
+  "used": [
+   {
+    "decision": "Chose tactics genre for chess puzzle and mouse play on PC",
+    "card": "[gn-tactics-race-leaderboard]"
+   },
+   {
+    "decision": "Set board count to five for puzzle fans in a 6 to 10 minute session",
+    "card": "[gn-tactics-board-count]"
+   },
+   {
+    "decision": "Same fixed boards for all members so solutions are comparable",
+    "card": "[pu-comp-same-course]"
+   },
+   {
+    "decision": "Competition framed as best time on the clock with leaderboard",
+    "card": "[un-word-competitive]"
+   },
+   {
+    "decision": "Guard beats kept within 1.5 to 3.5 s and rising across boards",
+    "card": "[gn-turn-taking-tactics-time-trial]"
+   },
+   {
+    "decision": "Tactics engine limits on boards, targets, guards and hearts applied",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Solo Tactics Ladder: prototype\n\n## 1. Look\nA plain 6 x 8 board in two muted colours, with a clear mark on the current target and a soft tint on every square a guard can reach next. No flashes, no shake, no particle effects. Large, high-contrast piece and label text so older members can read it at a glance. The clock and hit count sit in one quiet corner.\n\n## 2. Story beats\nEach board has one short line of text that names its movement lesson in plain words (for example, a rook line through open files, a knight's hop past a sentry). The story stays calm and factual, in keeping with a club puzzle.\n\n## 3. Flow with times\n1. Rules card (read once, about 30 s, can be reopened).\n2. Board 1: the simplest piece, 2 targets, 1 guard, beat 3.5 s, no cracks, no tables.\n3. Board 2: same piece family, 3 targets, 2 guards, 1 table, beat 3.0 s.\n4. Board 3: a new piece, 4 targets, 2 guards, 2 cracks, beat 3.0 s.\n5. Board 4: 5 targets, 3 guards, 2 tables, 3 cracks, beat 3.0 s.\n6. Board 5 (last): the hardest piece, 6 targets, 4 guards, 4 cracks, 4 tables, beat 3.0 s.\nEach step adds one new thing: a target, a guard, a crack, a table, or a harder piece. Board 1 is not the easiest setting; it is a readable start.\nThe run should end well before 510 s for a clean player, so the last board is built to be solved with time to spare.\n\n## 4. Rules the player reads\n- You are one chess piece. Move it with the mouse by clicking a legal square.\n- Capture the numbered targets in order.\n- Never finish on a square a guard can capture.\n- Guards step every few seconds on a fixed beat.\n- Each hit adds 5 seconds to your run clock.\n- You have 3 hearts.\n- The clock counts up. There is no time limit in the game itself.\n\n## 5. Scoring\nRanking: boards cleared first, then the run time (which includes 5 s per hit). Each finished run shows boards cleared, hit count and final time. A run that loses shows the board reached.\n\n## 6. What happens at the end\nA run ends when all boards are cleared or the hearts run out. The result is posted to the local leaderboard for the group's turn list. The leaderboard is shown on screen after each turn for the group to compare.\n\n## 7. Playtest questions\n- Can a 900-rated player finish board 1 without help within a few minutes?\n- Does the lesson line on each board match what the board asks of the piece?\n- Does the 3.0 s beat feel like time to think, or does it feel like reflexes?\n- Do the older members find the text and marks readable without effects?\n- Is a 5 s hit penalty a fair cost for a careful player?\n- After each turn, is the leaderboard clear enough for the Thursday results?",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a tactics game: you move one chess piece across five boards, capturing numbered targets in order while guards step on a beat. The game has no 600 s limit; its clock counts up for the leaderboard. Because the engine cannot end a run at 600 s, the last board is planned to finish well before 510 s for a clean run, and someone must stop play at the club if a player runs long. A player who is stopped sees the board reached and the run is not ranked as finished; a stopped run is shown as its board reached, not as a cleared run. Your rule of most boards solved, then fewest moves, then fastest time differs: the engine ranks by boards cleared, then by time (with 5 s per hit added), and it does not count moves. Guard beats are kept between 3.0 and 3.5 s.",
+  "used": [
+   {
+    "decision": "Plain 6 x 8 board with quiet, high-contrast look, no effects",
+    "card": "gn-tactics-race-leaderboard"
+   },
+   {
+    "decision": "Each board's story line names its movement lesson",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Five boards, each step adds one new element (target, guard, crack, table, harder piece)",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Beat kept at 3.0 s or more; difficulty from counts and piece",
+    "card": "rv-tactics-beat-is-thinking-time"
+   },
+   {
+    "decision": "Last board planned to finish before the stop, stopped-player rule stated",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Ranking by boards cleared then time with 5 s per hit",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Describe boards as feelings and counts, no exact squares",
+    "card": "gn-tactics-code-places"
+   },
+   {
+    "decision": "Solo play, one player at the controls, results compared per turn",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Board 1 uses the simplest piece with few guards; the ramp is kept inside engine limits",
+    "card": "cs-unsolvable-board"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Mode: solo, one player at the controls, 30 members take turns on one device; results compared after each turn. No online race, no live shared leaderboard.\n2. Boards: 5 boards of 6 x 8 squares, each a fixed board computed from its number so every member gets the same puzzle.\n3. Board 1: rook, 2 targets, 1 guard, guard beat 3.5 s, 0 cracked squares, 0 tables.\n4. Board 2: rook, 3 targets, 2 guards, guard beat 3.0 s, 0 cracked squares, 1 table.\n5. Board 3: bishop, 4 targets, 2 guards, guard beat 3.0 s, 2 cracked squares, 0 tables.\n6. Board 4: knight, 5 targets, 3 guards, guard beat 3.0 s, 3 cracked squares, 2 tables.\n7. Board 5 (last): queen, 6 targets, 4 guards, guard beat 3.0 s, 4 cracked squares, 4 tables.\n8. Each board uses the piece stated above; the piece changes only at boards 3 and 4 and 5 so each step adds one new thing (a target, a guard, a crack, a table, or a harder piece).\n9. Board story line: one short calm line per board naming its movement lesson in plain words; no effects, no flashes, no shake, no particles.\n10. Visuals: plain two-tone muted board, clear marker on current target, soft tint on every guard-reachable square, large high-contrast piece and label text, clock and hit count in one quiet corner.\n11. Controls: PC mouse only; click a legal square to move.\n12. Rules card: shown once at start (about 30 s), reopenable. It states the engine rules: 3 hearts, clock counts up, each hit adds 5 s, no time limit in the game itself.\n13. Clock: counts up across all boards; each hit adds 5 s; hits and final time shown at end.\n14. Ranking: boards cleared first, then run time including 5 s per hit. A run that loses shows the board reached.\n15. Time limit: no time limit in the engine (plan.time_limit_s = null). The 10 minute per-board limit from the creator is not built into the engine; the ending is planned so a clean run finishes well before 510 s. Stopped play (someone ends the go outside the game) is handled by staff; the stopped player's board counts as unsolved and the stopped result is not ranked unless staff records a clear.\n16. Result posting: each finished or lost run posts to the local leaderboard for the group's turn list; leaderboard shown on screen after each turn.\n17. plan.units = 5, plan.hazards = 0, plan.time_limit_s = null, plan.turn_limit_s = null, plan.players_at_once = 1.\n18. Playtest checks: 900-rated player clears board 1 unaided in a few minutes; lesson lines match board asks; 3.0 s beat feels like thinking time; older members read text without effects; 5 s hit penalty is fair; leaderboard readable after each turn.",
+  "said_to_creator": "This build uses the tactics genre: you move one chess piece across fixed 6 x 8 boards past guards that step on a beat, not a walking course. The engine has no time limit, so the 10 minute cut-off is not built in: the ending is planned so a clean run finishes well before 510 s, and staff must stop any go that runs longer. The engine ranks by boards cleared, then by run time with 5 s added per hit; it does not rank by fewest moves, so moves are not part of the winner rule. A stopped player's board counts as unsolved and the stopped run is not ranked unless staff records it as cleared.",
+  "used": [
+   {
+    "decision": "Tactics genre with one piece across five boards, solo play, results compared after each turn",
+    "card": "none"
+   },
+   {
+    "decision": "Guard counts ramp 1, 2, 2, 3, 4 with board 1 at 1 guard",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Guard beat within 1.5 to 3.5 s, 3.5 s on board 1 and 3.0 s after",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Boards built from counts and piece choice only, no exact squares",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Ordered targets, guard-safe finish, one piece per board with story line",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Plan ending well before stop, clean-run finish before 510 s, stopped-player rule stated",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Readable shared-screen marks for current target and threatened squares, calm no-effects look",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Board progression mixes piece, target, guard, crack and table steps, no six boards of one piece",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "No time limit in engine, plan.time_limit_s null, 3 hearts, count-up clock",
+    "card": "Engine limits"
+   }
+  ]
+ }
+}

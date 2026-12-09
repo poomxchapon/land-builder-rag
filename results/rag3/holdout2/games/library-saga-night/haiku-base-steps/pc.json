@@ -1,0 +1,220 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 5 chapters but the approved prototype says 9: keep 9"
+  ],
+  [
+   "the plan has 5 chapters but the approved prototype says 9: keep 9"
+  ],
+  [
+   "the plan has 6 chapters but the approved prototype says 9: keep 9"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "The Last Knight's Chapters",
+  "description": "A sword story through temple ruins, with six chapters and the Crowned Guardian at the end, played on the library projector.",
+  "game": {
+   "title": "The Last Knight's Chapters",
+   "goal": "Fight through the ruin chapters and break the crown of the Crowned Guardian.",
+   "story": "The temple fell in a single night. You are its last knight. Climb through the ruins and face what waits at the top.",
+   "rules": [
+    "Left click swings your sword. Three hits make a combo, and the third hit does double damage and reaches further.",
+    "Press Space or right click to dash. The dash briefly dodges attacks.",
+    "Finish each chapter's goal to move on. Nothing on a clock ends your go.",
+    "Knight's Fury: beat 3 foes in a row without being hurt and your sword hits twice as hard for 6 seconds.",
+    "A glowing shrine appears in chapters 2 and 4. Step into it once to restore some health.",
+    "One player at the controls at a time. Swap at chapter breaks."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight"
+   },
+   "boss": {
+    "name": "The Crowned Guardian",
+    "intro": "The Crowned Guardian wakes on his throne. Break his crown."
+   },
+   "chapters": [
+    {
+     "title": "The Broken Stair",
+     "line": "Temple bandits crawl out of the rubble. Strike three times to clear them.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Shield Gate",
+     "line": "Stone soldiers lock shields at the gate. Strike them from the side.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Hound Pit",
+     "line": "A stone boar from the throne hall charges. Dash clear of its path.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 40,
+      "text": "Survive the charge"
+     }
+    },
+    {
+     "title": "Ember Rain",
+     "line": "Falling embers drift over the ruins. Keep moving.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather crown embers",
+      "color": "#ff8c3a",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "The Archer Walk",
+     "line": "Archers on the broken wall mark the road to the crown. Close in and cut them down.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Gate Hall",
+     "line": "The last wave stands between you and the crown.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.zone = null;\ngame.on('kill', function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(2, 6);\n    game.fx(e.x, e.z, '#ffcc66');\n    game.say('Knight\\'s Fury', 'Your sword burns bright');\n  }\n});\ngame.on('hurt', function (d) {\n  game.vars.streak = 0;\n});\ngame.on('chapter', function (i) {\n  game.vars.streak = 0;\n  if (game.vars.zone) {\n    game.remove(game.vars.zone);\n    game.vars.zone = null;\n  }\n  if (i === 1 || i === 3) {\n    game.vars.zone = game.zone({ x: 0, z: -3, r: 1.8, tag: 'shrine', color: '#ffb347' });\n  }\n});\ngame.on('enter', function (e) {\n  if (e.tag === 'shrine' && game.vars.zone) {\n    game.heal(20);\n    game.fx(0, -3, '#ffb347');\n    game.remove(game.vars.zone);\n    game.vars.zone = null;\n  }\n});"
+  },
+  "followed": [
+   {
+    "what": "Look: heroic fantasy low-poly, ruined temple, warm light",
+    "how": "Dark theme, keep scene (ruined castle) and dusk light give warm light on ruined stone."
+   },
+   {
+    "what": "Story beats: intro, chapters, boss",
+    "how": "The prototype's five chapters keep their titles and lines in order, plus one added chapter, The Archer Walk, before the boss."
+   },
+   {
+    "what": "Plan units 9",
+    "how": "The prototype asks for 9 units, but the battle engine builds at most 6 chapters plus the boss. This plan uses the maximum of 6 chapters, the closest buildable number. Please confirm, or lower the prototype's plan number to 6."
+   },
+   {
+    "what": "No time limit, nothing cuts a go off",
+    "how": "No timeLimit and no holds. Only the survive goal in chapter 3 has a short count, which is a chapter goal and does not end the go."
+   },
+   {
+    "what": "Rules the player reads: melee, 3-hit combo, dash",
+    "how": "Rules list the combo and the dash, with no shooting or blocking."
+   },
+   {
+    "what": "Chapter breaks are where the keyboard passes",
+    "how": "Rules say to swap at chapter breaks; no chapter is held mid-way."
+   },
+   {
+    "what": "Scoring and result shown only at the end",
+    "how": "Engine scoring is used and the result is posted when the boss or the player falls."
+   },
+   {
+    "what": "Hazard count 1",
+    "how": "The one hazard is the Ember Rain layer in chapter 4."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "dark, keep, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "6 plus boss (engine max 6, prototype plan says 9)",
+    "by": "engine"
+   },
+   {
+    "field": "script rule",
+    "value": "Knight's Fury streak and shrine heal",
+    "by": "default"
+   },
+   {
+    "field": "goals",
+    "value": "clear, survive, collect",
+    "by": "default"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 9,
+ "config_units": 6
+}

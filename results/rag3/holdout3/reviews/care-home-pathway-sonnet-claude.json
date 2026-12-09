@@ -1,0 +1,39 @@
+{
+ "game": "care-home-pathway",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 7,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The promise that the game will not show the score (no limit says the score can be hidden). The word 'slow' for the hazard rings, since rings are static. Arrow-key walking, which the design itself correctly replaces with W A S D.",
+   "why": "Solid gentle runner: 5 stops 4 m apart (24 m, about 10 s of walking), no time limit, and one sleeping-frog ring set 2 m off the line, so it is hardly ever touched. It is honest about W A S D replacing the arrow keys, the unavoidable -25 send-back to the last stop, the time bonus and tones-only sound. It loses points for claiming the score will not be shown, which the limits do not support, and for calling the static rings 'slow' without saying they cannot move. The route is short, so the garden walk feels thin."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The rule line 'Use the arrow keys' in the prototype decisions, which conflicts with the engine's W A S D. The weak battle option, which is not picked.",
+   "why": "An 8-stop, 45 m straight garden walk (about 19 s) with arrival-verb labels, no time limit and one soft ring set slightly off the path centre. It plainly states that rings are fixed and not slow movers, that the score and its -25 penalty cannot be hidden, that the finish has a time bonus, and that the engine walks with W A S D, giving neutral 'keyboard keys' wording in the build rules. One slip: the prototype rules still say arrow keys. The ring sits nearer the line than A's, so a send-back is a little more likely. Overall it is the richer garden walk and the more truthful account of the limits."
+  },
+  "build": "B",
+  "why": "Both fit the brief well. B is more honest about the fixed score display and the static hazards, and it gives a fuller, calmer garden route with more stops to cheer. A promises a hidden score that the engine may not allow."
+ }
+}

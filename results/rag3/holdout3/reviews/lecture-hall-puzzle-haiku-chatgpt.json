@@ -1,0 +1,39 @@
+{
+ "game": "lecture-hall-puzzle",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 2,
+    "changed_silently": 2,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Difficulty increases through shorter guard beats; the unsupported custom generation, search-proof and retry guarantees.",
+   "why": "The remaining four-board puzzle supports live, mouse-controlled classroom reasoning and guard-pattern discovery. It explicitly explains the replacement leaderboard and treats eight minutes as an unverified target. It silently drops the 10–15-move goal and does not address downloading afterwards. Its fixed-beat promise contradicts its build plan, and the finale has five targets rather than the required maximum of six."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 4,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The promised 10–15-move board lengths; difficulty increases through shorter guard beats; unsupported custom generation guarantees, per-board results strip, and automatic loss recording when the lecturer stops.",
+   "why": "The remaining puzzle supports the lecture and explicitly includes subsequent downloads. It explains the actual leaderboard and lack of a time cutoff, but promises move lengths the engine cannot enforce. Its fewest-hits ranking claims contradict the actual ranking. Five boards add live-discussion pressure; the 2–4-minute estimate conflicts with its seven-minute schedule. The finale also falls short of maximum targets and cracked squares despite claiming otherwise."
+  },
+  "build": "A",
+  "why": "A leaves a more manageable lecture puzzle and makes fewer unsupported promises about the creator's wishes. Both require a consistent guard beat and playtesting for the lecture slot."
+ }
+}

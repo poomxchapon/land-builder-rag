@@ -1,0 +1,187 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Hero's Four Chapters",
+  "description": "A friendly blue-caped hero crosses a sunny meadow in four chapters and faces King Crumble, with one child at the controls and the whole class cheering.",
+  "game": {
+   "title": "Hero's Four Chapters",
+   "goal": "Work together as a class to beat King Crumble before the bell.",
+   "story": "The Sunny Meadow has fallen asleep and round, goofy creatures are blocking the paths. A small hero in a blue cape sets out to wake it up, one chapter at a time. At the end waits King Crumble, a big golden warrior with a crown. Every child who plays helps the whole class win.",
+   "rules": [
+    "Move with W A S D and aim with the mouse.",
+    "Click to swing your sword. Three swings in a row make a big third hit.",
+    "Press Space or right click to dash. Dash and step out of the red rings.",
+    "Beat the goal shown under the chapter title to move on.",
+    "Hearts appear to help you when you are low, and each cleared chapter heals you and gives a short burst of speed.",
+    "If your hero falls, that go ends and the next child starts again. There is no winner: the class wins together."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#f2c14e",
+    "cape": "#2f6fed"
+   },
+   "speed": 0.9,
+   "boss": {
+    "name": "King Crumble",
+    "intro": "King Crumble stomps in. Dash the red rings and win it together!"
+   },
+   "chapters": [
+    {
+     "title": "Wake the Meadow",
+     "line": "Swing your sword and wake the sleepy meadow!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Shield Path",
+     "line": "Shields block from the front. Dash around them!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 30,
+      "text": "Stay safe for 30 seconds"
+     }
+    },
+    {
+     "title": "The Big Beast",
+     "line": "A big beast charges! Someone in a crown is watching from afar.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Gem Garden",
+     "line": "Collect the shiny gems before the garden closes.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Collect the gems",
+      "color": "#4fd1c5",
+      "shape": "gem"
+     }
+    }
+   ],
+   "script": "game.vars.hearts = 0;\ngame.vars.heart = null;\ngame.on(\"hurt\", function (d) {\n  var s = game.state;\n  if (s.hp <= s.maxHp * 0.4 && game.vars.hearts < 3 && !game.vars.heart) {\n    game.vars.heart = game.item({ tag: \"heart\", color: \"#ff6b81\", shape: \"heart\" });\n    game.vars.hearts = game.vars.hearts + 1;\n    game.say(\"Helper heart\", \"Grab the pink heart to feel better!\");\n  }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag === \"heart\") {\n    game.heal(4);\n    game.vars.heart = null;\n    game.fx(e.x, e.z, \"#ff6b81\");\n  }\n});\ngame.on(\"cleared\", function (i) {\n  game.heal(2);\n  game.speed(1.2, 5);\n  game.score(50);\n  game.say(\"Well done!\", \"The class cheers. Keep going!\");\n});\n"
+  },
+  "art_change": "The engine cannot add custom characters or a new palette. The closest look is the forest theme in daytime with an orchard scene, a knight hero with a blue cape, and the standard enemy and boss models.",
+  "followed": [
+   {
+    "what": "Look: bright friendly storybook meadow, blue-caped hero, goofy round enemies, golden crowned boss",
+    "how": "Forest theme, orchard scene in daylight, knight hero with a blue cape, standard round enemies and a gold-style boss named King Crumble. No gore."
+   },
+   {
+    "what": "Story beats: four chapters then the boss",
+    "how": "Four chapters in order: Wake the Meadow (clear 3 grunts), The Shield Path (survive 30 s), The Big Beast (5 enemies including a beast), Gem Garden (4 gems, 2 grunts), then King Crumble. Chapter 3's line hints the crowned warrior is watching."
+   },
+   {
+    "what": "Flow with times: one child per go, 180 s cut-off, boss done by 155 s",
+    "how": "Chapters are short and the lightest chapter sits right before the boss. The teacher stops each go at 180 s because the engine cannot. Go A covers chapters 1 to 3 and Go B covers chapter 4 and the boss, aiming to finish by 155 s."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list covers W A S D, mouse aim, click to swing, the big third hit, dash with Space or right click, red rings, chapter goals and what happens if the hero falls."
+   },
+   {
+    "what": "Scoring: kills, 200 per chapter, win bonus; class does not need the score",
+    "how": "The engine scores as usual. The script adds a small 50 point bonus per cleared chapter. No winner is shown, the class wins together if King Crumble falls."
+   },
+   {
+    "what": "End: boss beaten means class wins; hero falls means next child restarts; a stopped child sees a pause",
+    "how": "The goal line and rules say the class wins together. A fall ends the go and the next child restarts. A go stopped at 180 s is paused by the teacher and posts no result."
+   },
+   {
+    "what": "Ideally impossible to lose, nothing scary",
+    "how": "The script drops up to 3 helper hearts when health is low, and each cleared chapter heals 2 and gives a short speed boost. Enemy speed stays low in the early chapters, and hero speed is set slightly slow at 0.9. The hero can still fall, since the engine allows it."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "orchard, day",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "helper hearts and chapter heal",
+    "by": "default"
+   },
+   {
+    "field": "goals",
+    "value": "clear, survive, clear, collect",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "King Crumble",
+    "by": "prototype"
+   },
+   {
+    "field": "hero speed",
+    "value": "0.9",
+    "by": "default"
+   },
+   {
+    "field": "time cut-off",
+    "value": "stopped by the teacher at 180 s",
+    "by": "creator"
+   },
+   {
+    "field": "no winner",
+    "value": "class wins together",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

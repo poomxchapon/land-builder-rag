@@ -1,0 +1,39 @@
+{
+ "game": "lecture-hall-puzzle",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Ramping difficulty mainly by shortening the guard beat from 3.0 to 2.0 s, against the engine guidance to use the top of the ranges instead. The implied control over solution length (10 to 15 moves per board). The pick's claim of a fewest-hits leaderboard, since the engine ranks by boards cleared then time.",
+   "why": "A solid tactics plan: five boards with a new piece on each, a readable projector HUD and a 7-minute flow, though that flow is tight. It states the fewest-moves leaderboard change clearly. However, it tells the creator that boards get harder by adding targets rather than by speeding guards up, while its build plan speeds guards up. It also says one attempt takes 2 to 4 minutes, which contradicts its own 7:05 flow. It never says that 10 to 15 moves per board cannot be guaranteed."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The pick's claim that guards are fixed at 3.5 s on every board, which the build plan contradicts (3.5 down to 2.0 s). The shortened beat on the last board used as a difficulty lever. Control over the exact solution length.",
+   "why": "Four boards fit the 8-minute slot more comfortably. The final board uses the top of the ranges (5 targets, 4 guards, 4 tables, 4 cracks) as the engine advises. It explains clearly that the engine does not count moves and that positions and forced solutions cannot be fixed by hand. It also stresses that boards are shared, so students can compare their lines. The main flaw is the contradictory 3.5 s fixed-beat claim made to the creator, plus inconsistent time estimates per attempt."
+  },
+  "build": "B",
+  "why": "Both are the right genre with similar play. B states the creator's impossible wishes more honestly, sizes the run better for 8 minutes, and ramps the last board in the way the engine recommends. Its beat contradiction is a fix to the text, not to the design."
+ }
+}

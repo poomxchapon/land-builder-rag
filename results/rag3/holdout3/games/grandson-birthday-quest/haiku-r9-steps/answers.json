@@ -1,0 +1,177 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Sir Alfie Rides Out (Forest Chapters)",
+    "genre": "battle",
+    "pitch": "Alfie is the last knight of the forest, fighting through three short chapters of grunts and shields, then the grumpy dragon boss. Chapters are named with his name and Biscuit appears in a chapter line.",
+    "core_loop": "Chapter 1 clear goal with 3 grunts (untimed practice); chapter 2 collect goal with few enemies (rest for arms); chapter 3 clear with grunts and shields, up to 5 per kind; then Face the dragon boss.",
+    "why_it_fits": "Battle matches the role of a knight with a sword and gives the boss fight that Alfie will remember. Forest theme is friendly. Goal variety protects tired arms and the light chapter sits just before the boss."
+   },
+   {
+    "title": "Alfie's Quest for the Grumpy Dragon Egg",
+    "genre": "runner",
+    "pitch": "Alfie walks a forest route of 6 checkpoints as a knight courier, lighting lanterns and collecting the dragon's lost egg, with hazard circles that send him back and a portal to the dragon's cave.",
+    "core_loop": "Walk to each labelled checkpoint in order ('Light the first lantern', 'Find Biscuit the dog'), avoid hazards, reach the portal.",
+    "why_it_fits": "Keyboard walking suits a 7-year-old. No sword fight, so it settles the unclear word 'beating' by making the dragon a meeting rather than a combat."
+   },
+   {
+    "title": "Sir Alfie and the Castle Chess Quest",
+    "genre": "tactics",
+    "pitch": "Alfie is a knight piece crossing a castle board to free captives, with Biscuit as a rescued companion, across 3 boards.",
+    "core_loop": "Mouse-click moves of the knight to capture targets in order while guards move on a slow beat.",
+    "why_it_fits": "Puzzle-style play for a child who likes knights. Board 1 has no guards for practice. It breaks the assumption that a dragon must be fought, and is not the pick because the creator's main wish is a sword battle against a dragon."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The creator's main wish is a sword knight beating a dragon over chapters, which only battle can build. Battle chapters can be kept short, with a light chapter before the boss and an untimed first chapter, so Alfie can win on his birthday without boredom.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "Kept as a second option, but it does not give the sword and dragon fight the creator asked for."
+   }
+  ],
+  "said_to_creator": "The main option is a sword battle: three short chapters named after Alfie, a friendly forest, Biscuit in a chapter line, and a grumpy dragon boss at the end. Chapter 1 is a gentle practice, and the chapter before the boss is light so he is not worn out. The dragon will be grumpy rather than frightening. Note that the game has no sound of its own, so there is no voice or music.",
+  "used": [
+   {
+    "decision": "Three options differing in genre, goal structure and way of playing",
+    "card": "[rv-options-list-more-than-you-keep]"
+   },
+   {
+    "decision": "Settle 'beating' as a sword fight versus a meeting with the dragon in the runner option",
+    "card": "[th-ask-for-feelings-as-playable-verbs]"
+   },
+   {
+    "decision": "Battle for the brave, heroic knight role with the sword as the real action",
+    "card": "[th-mda-fantasy]"
+   },
+   {
+    "decision": "Battle chapters: 3-4 chapters, grunts then shields, one beast late, friendly forest theme",
+    "card": "[gn-battle-kids-ramp]"
+   },
+   {
+    "decision": "Vary goals and keep the chapter before the boss light for tired arms",
+    "card": "[gn-battle-goals-for-low-stamina-arms]"
+   },
+   {
+    "decision": "Escalate mix of enemies, bounded counts, boss chapter last",
+    "card": "[gn-escalate-chapters-before-the-boss]"
+   },
+   {
+    "decision": "Chapter 1 as untimed practice with a clear goal and few grunts",
+    "card": "[sp-untimed-practice-opening]"
+   },
+   {
+    "decision": "Tactics option board 1 with 0 guards for practice",
+    "card": "[sp-untimed-practice-opening]"
+   },
+   {
+    "decision": "Battle chapter 1 contains no beast",
+    "card": "[none]"
+   },
+   {
+    "decision": "Battle enemy counts kept at 3 to 5 per kind per chapter, under the cap of 9",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Sir Alfie Rides Out (Forest Chapters)\n\n## Look\n- Friendly forest: green and gold light, soft mossy ground, tall trees at the edges, a warm sunny sky.\n- Alfie is a small armoured knight with a bright sword and a round shield on his arm. He is seen from behind and above so he is easy to read.\n- The dragon boss is a large crowned warrior from the engine, shown with a grumpy look and a red-gold crown. It does not breathe fire or fly.\n- Biscuit appears as a small dog at the edge of the chapter 3 scene, near the path.\n\n## Story beats\n1. Intro card: \"Sir Alfie Rides Out. The last knight of the forest sets out to win back the quiet woods.\"\n2. Chapter 1, \"Sir Alfie Rides Out\": Three grunts come down the forest path. Line: \"Bandits block the forest path. Swing your sword and clear the way, Sir Alfie.\"\n3. Chapter 2, \"Biscuit Finds the Trail\": Collect goal. Line: \"Gather the three golden acorns. Take your time, brave knight, and rest your arms.\" Few enemies, so the player is not asked for constant swings.\n4. Chapter 3, \"The Shield Wall\": Clear goal with grunts and shields. Line: \"Stone guards lock shields at the gate. Hit them from the side. Biscuit is watching you.\" Shields are at most 5. Dash with Space or right click to leave a red ring.\n5. Boss, \"Face the Dragon King\": Engine-added fight. Intro: \"The grumpy dragon king wakes from his nap. Strike with your third hit and show him who guards this forest.\"\n\n## The flow with times\n- 0:00 intro card.\n- Chapter 1: clear 3 grunts, untimed. Expected 1 to 2 minutes.\n- Chapter 2: collect 3 acorns, few enemies, untimed. Expected 1 to 2 minutes.\n- Chapter 3: clear with grunts and up to 5 shields. Expected 2 to 3 minutes.\n- Boss arrives after chapter 3. It is down at the earliest 12 s after arrival and in practice takes several minutes. The chapter before the boss is light, so the peak is the boss fight.\n\n## Rules the player reads\n- Move with W A S D. Aim with the mouse. Left click swings the sword.\n- A three-hit combo: the third hit deals double damage and reaches further.\n- Dash with Space or right click to briefly dodge attacks and red rings.\n- Hit shields from the side.\n- Watch the red ring of the dragon and step out of it.\n\n## Scoring\n- Kills: grunt 50, shield 80, boss 2000.\n- 200 for each cleared chapter.\n- On a win, a bonus for speed and health left.\n- A result is posted when the game ends.\n\n## What happens at the end\n- If Alfie wins, the dragon king is beaten and the forest is safe. Show the score and a short happy line.\n- If Alfie loses, he gets a gentle retry from the start of the chapter with a kind line, not a harsh one.\n- No game clock limits the run. The clock counts up.\n\n## Playtest questions\n- Can Alfie clear chapter 1 on his own with no help?\n- Do his arms stay fresh through the collect chapter?\n- Does the shield line make him hit from the side?\n- Does he want to try the dragon again after a loss?\n- Does Rosa find the boss fun enough to want a turn?",
+  "plan": {
+   "units": 0,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a sword battle game in three forest chapters ending with the grumpy dragon king, as you asked: Alfie is a knight with a sword and Biscuit appears in chapter 3. The engine's boss is a large crowned warrior, so the dragon is shown as a crowned dragon king with no fire or flying. Chapter 2 is a gentle collect goal to rest Alfie's arms before the boss. Please check the chapter names and the lines with Alfie in mind.",
+  "used": [
+   {
+    "decision": "Battle sword game in three forest chapters, boss at end, Alfie as the knight",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Boss named and introduced as the dragon king, no fire or flying",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Mouse aim, left click swing, three-hit combo and dash with Space or right click",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Shield and dash lines describe only the engine's moves",
+    "card": "pt-proto-genre-honesty"
+   },
+   {
+    "decision": "Chapter 1 clear with 3 grunts, chapter 2 collect, chapter 3 clear with shields, light chapter before boss",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "decision": "Chapter 2 collect goal with few enemies to rest arms",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Chapter lines name the new threat and its counter (hit from the side, watch the ring)",
+    "card": "gn-battle-line-as-hint"
+   },
+   {
+    "decision": "Grunts as bandits, shields as stone guards at the gate, boss as the dragon king",
+    "card": "st-battle-foe-meaning"
+   },
+   {
+    "decision": "Chapter names with Alfie and Biscuit, forest theme, warm friendly look",
+    "card": "cs-pc-fantasy-story"
+   },
+   {
+    "decision": "Shield count capped at 5 and no beast in chapter 1",
+    "card": "none"
+   },
+   {
+    "decision": "Gentle retry from chapter start, no game clock limit",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle, PC keyboard (W A S D move, mouse aim, left click sword, Space or right click dash).\n2. Title: Sir Alfie Rides Out (Forest Chapters). Intro card: \"Sir Alfie Rides Out. The last knight of the forest sets out to win back the quiet woods.\"\n3. Chapter 1, \"Sir Alfie Rides Out\": goal clear, 3 grunts only, untimed. Line: \"Bandits block the forest path. Swing your sword and clear the way, Sir Alfie.\"\n4. Chapter 2, \"Biscuit Finds the Trail\": goal collect, 3 golden acorns, few enemies (at most 2 grunts), untimed. Line: \"Gather the three golden acorns. Take your time, brave knight, and rest your arms.\"\n5. Chapter 3, \"The Shield Wall\": goal clear, up to 3 grunts and up to 5 shields in total, untimed. Line: \"Stone guards lock shields at the gate. Hit them from the side. Biscuit is watching you.\" Mention the dash (Space or right click) in this line or in the rules card. Biscuit appears as a small dog at the edge of the scene.\n6. No beast anywhere; the boss is the only large foe.\n7. Boss: name \"Face the Dragon King\"; intro \"The grumpy dragon king wakes from his nap. Strike with your third hit and show him who guards this forest.\" Boss appearance and behaviour are fixed by the engine (crowned warrior, red rings, calls grunts, faster below half health). Do not describe fire or flight.\n8. Enemy counts per chapter stay at or below 5 foes, well under the 9 cap.\n9. Player health 10, heal 2 after each chapter (per engine).\n10. Scoring: grunt 50, shield 80, boss 2000, 200 per cleared chapter, win bonus for speed and health left. Result is posted only when the game ends.\n11. Time limit: none (null). Clock counts up. No turn limit. players_at_once 1.\n12. Lose outcome: gentle retry from the start of the chapter with a kind line.\n13. Win outcome: show score and a short happy line that the forest is safe.\n14. Boss timeline: arrives after chapter 3; down no sooner than 12 s after arrival; expected several minutes in practice.\n15. Rules card text: say that the third hit does double damage and reaches further, the dash briefly dodges, shields are hit from the side, and the dragon's red ring must be stepped out of.",
+  "said_to_creator": "This is a sword battle game for PC: Alfie walks through three short forest chapters, then fights the grumpy Dragon King. The game has no time limit, so the clock simply counts up and nothing ends a run early; a result is posted only when the game ends, and the score comes from enemies beaten and chapters cleared. The dragon cannot breathe fire or fly, since the engine fixes its look and moves. Biscuit appears as a small dog in the third chapter scene.",
+  "used": [
+   {
+    "decision": "Chapter 1 has grunts only, no beast",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Chapter enemy totals kept small (3, 2, up to 8 with shields and grunts, under the 9 cap) and a light chapter before the boss",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Boss named and intro written as a call to action that pays off chapters",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Dash and third hit named as the key moves in chapter 3 and the boss",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Friendly forest theme, short grunt-heavy ramp, no beast, 3 chapters plus boss, 10 health with 2 heal",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "decision": "Chapter 2 uses collect goal (3 acorns, within 2 to 12 range)",
+    "card": "none"
+   },
+   {
+    "decision": "Shield and grunt totals within engine caps, boss timing 12 s minimum respected",
+    "card": "none"
+   },
+   {
+    "decision": "No time limit, clock counts up, result posted at game end",
+    "card": "none"
+   },
+   {
+    "decision": "Gentle lose-retry and happy win line from the approved prototype",
+    "card": "none"
+   }
+  ]
+ }
+}

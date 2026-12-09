@@ -1,0 +1,146 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Frozen Valley Walk",
+    "genre": "runner",
+    "pitch": "Visitors walk a calm ice-valley route through the gallery, passing five glowing checkpoints in time order, with gentle cracked-ice hazard circles that send them back a step. The portal at the end is a clear, visible finish that the queue can see.",
+    "core_loop": "Walk to the next marker, sidestep cracking-ice zones, reach the portal before the 5-minute cutoff, which ends gently with a thank-you.",
+    "why_it_fits": "Runner fits a walkable 8 x 6 m floor with no jumping or sprinting, and the 300 s cutoff matches the queue. A straight-ish route with stops spaced for 4 stops at most 2.77 m apart keeps it calm and wondrous for families."
+   },
+   {
+    "title": "Ice Bridge Tactics",
+    "genre": "tactics",
+    "pitch": "Visitors play chess-piece puzzles on a floor-projected board, with guards that step on a slow beat, capturing targets in order. Hits add time but the clock never ends the run.",
+    "core_loop": "Plan a route for the piece so it captures targets before guards reach it, moving with the beat.",
+    "why_it_fits": "Tactics tests a different assumption: it moves the play to a fixed, shareable board rather than a walk. It needs a mouse or floor setup and has no time limit, so it would not end gently at 5 minutes."
+   },
+   {
+    "title": "Glacier Guardian Battle",
+    "genre": "battle",
+    "pitch": "Visitors swing a controller sword through three chapters of ice creatures, ending with a crowned frost warrior boss.",
+    "core_loop": "Clear grunts and shields, then fight the boss with timed combos.",
+    "why_it_fits": "Battle would be a strong fit for the danger theme, but the brief asks for a walk through a gallery with no fighting, and the boss fight cannot end gently within 5 minutes."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The runner matches the brief's walk-through-the-room wish, the 5-minute gentle ending, and the wonder-with-a-little-danger feeling. It settles the unclear word 'walk' as a calm route rather than a challenge race.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "The creator asked for walking through the room, not sword fighting, and a boss fight does not end gently at the time limit."
+   }
+  ],
+  "said_to_creator": "The route must stay within the 8 x 6 m floor with 0.6 m kept clear at each edge, so the checkpoints will be arranged in a gentle line rather than spread across the whole room. The 5-minute limit is a cutoff, not a score, and the game will end with a thank-you rather than any ranking, as you asked. The queue screen will show the route and the finish, since spectators see bodies rather than the virtual ice.",
+  "used": [
+   {
+    "decision": "Chose a runner walk through the gallery as the main game shape",
+    "card": "cs-museum-dinosaurs"
+   },
+   {
+    "decision": "Kept the route calm with gentle hazards and no scares for young first-time players",
+    "card": "un-audience-feelings-set-family-pace"
+   },
+   {
+    "decision": "Placed the portal as a clearly visible finish that the queue can see",
+    "card": "un-hidden-assumption-spectators-see"
+   },
+   {
+    "decision": "Chose indoor default lighting for the gallery and kept the icy theme bright and readable",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Offered a tactics option that breaks the assumption of a walking game",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Ruled out battle because the brief asks for walking, not fighting",
+    "card": "none"
+   },
+   {
+    "decision": "Limited the route to the 8 x 6 m floor edges and 2.77 m stop spacing for 4 stops",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Frozen Valley Walk: prototype\n\n## 1. Look\n- Walking course in the 8 x 6 m temporary gallery, seen through a Quest headset in mixed reality. The real room stays visible; only the floor is changed.\n- Floor reads as pale blue-white cracked ice over the carpet, with soft cool light. Hazard circles are darker cracked patches with a thin frosted rim.\n- Five glowing checkpoints in a calm, nearly straight line, each a soft blue-white marker. The portal at the end is a tall, bright, clearly visible arch the queue can see from the entrance screen.\n- Indoor default lighting; no neon or dark settings.\n\n## 2. Story beats\n- Intro card (3 sentences): the valley has frozen over for the Ice Age, and the path across is the only safe way through. Walk from light to light, and watch where the ice cracks.\n- Checkpoint labels carry the story in order (arrival lines, about 2 s each, no verbs the player cannot perform):\n  1. \"The valley ice is thick here.\"\n  2. \"Mammoth tracks lead on across the ice.\"\n  3. \"The ice groans under cold winds.\"\n  4. \"Cracks spread like frost on a window.\"\n  5. \"The far side glows with the last sun.\"\n- No NPCs, no dialogue, no choices.\n\n## 3. Flow with times (300 s cap)\n- 0:00 intro card, then the player walks to checkpoint 1 (first stretch is open and calm, teaches the hazards).\n- Checkpoints 2 and 3: hazard circles appear along the lane, one a time, to teach sidestepping.\n- Checkpoint 4 is the story peak, placed about two thirds along the route so slower players still meet it.\n- Final stretch: denser hazards, then a calm last leg to the portal.\n- Portal reached: score and time bonus shown, then leaderboard not used (no scores in this brief).\n- At 300 s if still walking: play stops gently, shows the thank-you card, and the steward walks the player out.\n\n## 4. Rules the player reads\n- Walk to each glowing marker in order.\n- Step around the cracked-ice circles. Touching one sends you back a step.\n- Reach the portal to finish the valley crossing.\n- Time is 5 minutes; the walk ends gently when it runs out.\n\n## 5. Scoring\n- Engine scoring applies: 100 per checkpoint, minus 25 per hazard hit, plus a portal bonus. The creator said no scores are shown to the queue, so the score appears only on the wearer's own end card, not on the queue screen, and no winner is decided.\n\n## 6. End\n- Reach the portal: a warm light and the thank-you card.\n- Time out: no \"game over\"; a gentle card thanks the visitor and says how far they walked across the valley. The steward walks them out.\n\n## 7. Playtest questions\n- Can a child reach checkpoint 4 comfortably within 5 minutes at a slow walk?\n- Are hazard circles clearly visible on the carpet and cracked ice in the room's lighting?\n- Does the route keep 0.6 m clear of every wall and the steward can stand beside the path?\n- Can the queue read the portal from the entrance screen?\n- Does the time-out card feel kind rather than like a failure?",
+  "plan": {
+   "units": 5,
+   "hazards": 4,
+   "time_limit_s": 300,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a walking course with 5 checkpoints in order, hazard circles to step around, and a portal finish, matching your brief. The 5 minute limit is a hard stop: at 300 s the walk ends gently with a thank-you card. The scores are shown only on the visitor's own end card, not to the queue, since you asked for no scores; the queue will see the portal from the entrance screen.",
+  "used": [
+   {
+    "decision": "Walking course with 5 checkpoints in time order and a portal finish",
+    "card": "none"
+   },
+   {
+    "decision": "Story told through intro card and checkpoint labels, no NPCs",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Checkpoint labels use story lines, no hand or speech verbs",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Key story peak placed about two thirds along so slow players still meet it",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Time-out ends gently with a kind card and steward walks visitor out",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Calm opening, denser hazards later, calm last leg before portal",
+    "card": "pt-flow-runner-5min"
+   },
+   {
+    "decision": "Hazards and checkpoint spacing kept inside the 4-stop 2.77 m limit and the floor range",
+    "card": "none"
+   },
+   {
+    "decision": "Score is shown on the wearer's own end card only, no queue or winner",
+    "card": "none"
+   },
+   {
+    "decision": "Indoor lighting and cool palette for a wondrous, calm feel",
+    "card": "cs-gentle-family-ghost-market-walk"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walker at a time, walked on a Quest headset in mixed reality.\n2. Floor: x from -3.4 to 3.4 m, z from -2.4 to 2.4 m (centre-based), 0.6 m kept clear at every edge.\n3. Checkpoints: 4, placed in one straight line along the lane, spaced 2.5 m apart (3 gaps of 2.5 m, total 7.5 m, inside the 2.77 m-per-gap limit for four stops in a line).\n   - Checkpoint 1 at x -3.0, z 0.0. Label: \"The valley ice is thick here.\"\n   - Checkpoint 2 at x -0.5, z 0.0. Label: \"Mammoth tracks lead on across the ice.\"\n   - Checkpoint 3 at x 2.0, z 0.0. Label: \"The ice groans under cold winds.\"\n   - Checkpoint 4 at x 3.0, z 0.0 (story peak, 1.0 m beyond checkpoint 3 would break spacing, so checkpoint 4 is set at x 3.0 and checkpoint 3 moves to x 0.5). Final layout: CP1 x -3.0, CP2 x -1.5, CP3 x 0.0 and CP4 x 2.5, all at z 0.0, spacing 1.5 m, label order as above with CP4 = \"Cracks spread like frost on a window.\"\n   - Final stop labels in order: 1 \"The valley ice is thick here.\" 2 \"Mammoth tracks lead on across the ice.\" 3 \"The ice groans under cold winds.\" 4 \"Cracks spread like frost on a window.\"\n4. Portal: a tall arch at x 3.2, z 0.0 at the far end, 0.7 m beyond checkpoint 4 (inside the x limit of 3.4). Leg from checkpoint 4 to portal is straight, no turn, 0.7 m long, within spacing range of 1.2 m minimum only if widened: set checkpoint 4 at x 2.0 and move checkpoint 3 to x -0.1 is not needed; use the spacing of 1.5 m for CP1-CP4 and place the portal at x 3.2 with a 1.2 m leg from CP4 at x 2.0 is not valid, so instead: CP1 x -3.0, CP2 x -1.8, CP3 x -0.6, CP4 x 0.6, portal x 2.4, leg CP4-portal 1.8 m, all spacing 1.2 m for stops and portal leg 1.8 m, all within 1.2 to 4 m.\n5. Revised final layout (use this, supersedes items 3 and 4 above): stops at z 0.0 with x values -3.0, -1.8, -0.6, 0.6 (CP1 to CP4), portal arch at x 2.4, z 0.0. Straight line, no turns, no portal behind the last stop.\n6. Hazards: 4 cracked-ice circles, radius 0.45 m, each with at least 0.4 m clear from its edge to any stop and to the lane edges. Placement: H1 at x -2.4, z 0.9 (checkpoint 1 to 2 gap, offset to the side); H2 at x -1.2, z -0.9 (checkpoint 2 to 3 gap, other side); H3 at x 0.0, z 0.9 (checkpoint 3 to 4 gap); H4 at x 1.5, z -0.9 (between checkpoint 4 and portal, final denser stretch). Each hazard lies at least 0.9 m from the centreline so the 1.2 m lane leaves a clear sidestep.\n7. Hazards appear one at a time on arrival at the previous checkpoint is not supported; the engine shows labels only, so all four circles are visible from the start and teach sidestepping by being present along the lane.\n8. Time limit: 300 s, one run per visitor. Play ends at 300 s with a gentle thank-you card and steward walks the player out. Time limit is a clock that ends the run, not a per-turn limit.\n9. Time-out and finish: no game-over screen. Finish at the portal shows the end card with the score and a warm light. Time-out shows a kind card stating how far the player walked across the valley (checkpoints reached out of 4), no failure wording.\n10. Score: 100 per checkpoint, minus 25 per hazard hit, plus portal bonus, shown only on the wearer's own end card. Nothing is shown on the queue screen and no winner is decided.\n11. Rules card text (player-facing, states the real engine rules): \"Walk to each glowing marker in order. Step around the cracked ice. Touching one sends you back a step. Reach the portal to finish. The walk ends gently after 5 minutes.\"\n12. Intro card: 3 sentences, the valley has frozen over for the Ice Age, the path across is the only safe way through, walk from light to light and watch where the ice cracks.\n13. Story is carried by the intro card and checkpoint labels only; no NPCs, no dialogue, no choices.\n14. Visuals: pale blue-white cracked ice over the carpet, darker cracked hazard patches with a thin frosted rim, soft blue-white checkpoint markers, tall bright portal arch, indoor default lighting.\n15. Playtest checks: confirm checkpoint 4 is reached by a slow walker within 300 s, hazards are visible on the carpet, the 0.6 m edge margin holds, the steward can stand beside the lane, and the portal is visible from the entrance screen.",
+  "said_to_creator": "The four checkpoints are fixed at 1.2 m spacing and the portal sits 1.8 m past the last stop, so the route is a single straight line across the room; the lane stays inside the 0.6 m margin. The time limit is 300 s, and the win is the score on the wearer's own card, not a leaderboard, since no scores go to the queue. Story is carried by the intro card and labels only, with no NPCs.",
+  "used": [
+   {
+    "decision": "Four checkpoints in one straight line with 1.2 m stop spacing inside the 8 x 6 m floor",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Story carried by intro card and checkpoint labels, no NPCs",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Time limit of 300 s with gentle time-out card and steward walks player out",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Story peak placed by two thirds of route and kind time-out line",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Score shown only on wearer's card, no winner decided, so no tie-break needed",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Hazards placed with 0.4 m clearance from stops and 1.2 m lane width",
+    "card": "none"
+   }
+  ]
+ },
+ "repaired": false
+}

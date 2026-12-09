@@ -1,0 +1,137 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guard Rhythm Lab",
+  "description": "Five chess-piece puzzle boards for a lecture projector: read the guard rhythm, search for the safe path.",
+  "game": {
+   "title": "Guard Rhythm Lab",
+   "goal": "Capture the numbered targets in order on all 5 boards without ending a move on a square a guard attacks.",
+   "story": "Welcome to the Lab. Guards patrol on a steady beat, and every board adds one new idea. Count the rhythm, search the safe squares, and call out your best path.",
+   "rules": [
+    "You are the chess piece. Click a square to move as that piece moves.",
+    "Capture the numbered targets in order: 1, 2, 3 and so on.",
+    "Tables block lines. Cracked squares cannot be entered.",
+    "Guards step every 3.5 seconds. Never end a move on a square a guard attacks.",
+    "Each hit costs 5 seconds and one of 3 hearts. The clock counts up and there is no time limit.",
+    "Ranking: boards cleared first, then time with 5 s added per hit."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "One guard, one rhythm. Count it out loud.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Diagonals only. The guard still keeps time.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "Tables block the lines. Search around them.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Cracked floor. Some squares are gone for good.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "Everything at once. Most targets, most guards.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 4,
+     "beat": 3.5
+    }
+   ]
+  },
+  "art_change": "Dark high-contrast projector look: large clear grid, big piece, bright gold numbered targets, guard-attacked squares tinted red one beat ahead, chunky brown tables, white fracture lines on cracked squares.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Art note describes the high-contrast projector look; the tint and large target number are kept as the prototype states."
+   },
+   {
+    "what": "Story beats (one line per board)",
+    "how": "Each board uses the prototype's story line and piece: rook, bishop, rook, bishop, queen."
+   },
+   {
+    "what": "Flow with times",
+    "how": "Five boards with 2, 3, 4, 4 and 6 targets and 1, 1, 2, 2, 4 guards, tables and cracks as listed; all beats are 3.5 s."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the prototype's rules: ordered targets, blocked lines, 3.5 s beat, hits cost 5 s and a heart, no time limit."
+   },
+   {
+    "what": "Scoring",
+    "how": "Ranking is boards cleared first, then time plus 5 s per hit, as the engine does. Fewest moves is not a ranking in this engine, so the lecturer counts moves for discussion."
+   },
+   {
+    "what": "Ending",
+    "how": "Win is clearing all 5 boards; loss is losing 3 hearts. No limit stops the run at 8 minutes, so the lecturer stops at the slot end."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Gentle 3.5 s beat and rising counts keep the test about reading the pattern and the room's pace."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, rook, bishop, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks, targets",
+    "value": "as in the prototype flow",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards, then time plus 5 s per hit",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

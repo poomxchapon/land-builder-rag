@@ -1,0 +1,192 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Sir Alfie Rides Out",
+  "description": "A sunny storybook sword adventure where Sir Alfie and his dog Biscuit beat the Grumpy Dragon King.",
+  "game": {
+   "title": "Sir Alfie Rides Out",
+   "goal": "Clear four chapters and beat the Grumpy Dragon King.",
+   "story": "Sir Alfie is a brave little knight, and his dog Biscuit trots along beside him. Together they ride out past the road gate and the stone wall, dodge a forest boar, and find the golden keys. Then the Grumpy Dragon King wakes up, and only Alfie can show him who is brave!",
+   "rules": [
+    "Move with W, A, S and D. Aim with the mouse and swing the sword with a left click.",
+    "Click three times quickly for a combo. The third hit is the big one.",
+    "Press Space or right click to dash and dodge.",
+    "Clear each chapter to move on. In chapter 4, collect the two golden keys.",
+    "Biscuit finds a heart every 3 foes you beat. Pick it up to heal and hit harder for a short while.",
+    "You heal a little at the start of each chapter. If Alfie falls, the game ends and you can start again."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#c0c8d4",
+    "cape": "#d62839"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Grumpy Dragon King",
+    "intro": "The Grumpy Dragon King wakes. Sir Alfie, show him who is brave!"
+   },
+   "chapters": [
+    {
+     "title": "The Road Gate",
+     "line": "Sir Alfie and Biscuit meet three bandits on the road.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Stone Wall",
+     "line": "Stone guards lock shields at the gate. Biscuit keeps watch.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Forest Boar",
+     "line": "A forest boar charges. Dash to dodge, then strike with the third hit.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Golden Keys",
+     "line": "Collect two golden keys to open the dragon's hall. Biscuit fetches one.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 2,
+      "text": "Find the golden keys",
+      "color": "#f5c518",
+      "shape": "key"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.vars.hearts = {};\ngame.on('start', function () {\n  game.say('Sir Alfie Rides Out', 'Biscuit barks at the castle gate!');\n});\ngame.on('chapter', function (i) {\n  if (i > 0) {\n    game.heal(2);\n  }\n  game.vars.kills = 0;\n});\ngame.on('kill', function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.kills % 3 === 0) {\n    var id = game.item({x: e.x, z: e.z, tag: 'biscuit', color: '#ff6f91', shape: 'heart'});\n    game.vars.hearts[id] = true;\n    game.say('Woof!', 'Biscuit found a heart!');\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'biscuit') {\n    game.heal(2);\n    game.power(1.5, 8);\n    game.score(25);\n    game.fx(e.x, e.z, '#ff6f91');\n    game.say('Good dog!', 'Alfie feels brave!');\n  }\n});\ngame.on('win', function () {\n  game.say('Hooray!', 'Sir Alfie and Biscuit did it!');\n});"
+  },
+  "art_change": "The boss is the engine's fixed crowned warrior. It becomes the Grumpy Dragon King through its name and intro line only. There is no dragon model, no Biscuit model and no custom palette. The closest look is the forest theme with the keep scene in daylight.",
+  "followed": [
+   {
+    "what": "Look: bright storybook castle hill, friendly and not scary",
+    "how": "Forest theme, keep scene and day light give warm, bright colours. Alfie is a knight with silver armour and a red cape."
+   },
+   {
+    "what": "Chapter 1, The Road Gate: 3 grunts",
+    "how": "Chapter 1 has 3 grunts and a clear goal. It is the easiest start."
+   },
+   {
+    "what": "Chapter 2, The Stone Wall: 3 shields and 2 grunts",
+    "how": "Chapter 2 has 3 shield guards and 2 grunts, with the line about Biscuit keeping watch."
+   },
+   {
+    "what": "Chapter 3, The Forest Boar: 1 beast and 2 grunts, dash tip",
+    "how": "Chapter 3 has 1 beast and 2 grunts, and its line teaches the dash and the third hit."
+   },
+   {
+    "what": "Chapter 4, The Golden Keys: collect 2 keys, 1 grunt guards",
+    "how": "Chapter 4 has a collect goal of 2 golden keys with 1 grunt. It is the breather before the boss."
+   },
+   {
+    "what": "Boss intro: the Grumpy Dragon King",
+    "how": "The boss name and intro line are copied from the prototype. The boss is the engine's fixed crowned warrior."
+   },
+   {
+    "what": "Biscuit appears clearly in the story",
+    "how": "Biscuit is in the story lines and in the script, where he finds hearts every 3 foes."
+   },
+   {
+    "what": "Rules the player reads: WASD, mouse, 3-hit combo, dash",
+    "how": "The game card rules list the same controls and the combo, plus the dash and the keys."
+   },
+   {
+    "what": "Ending: if Alfie loses he can try again with health restored",
+    "how": "The engine ends the game when Alfie falls. The rules say so honestly, and the script heals a little at each chapter start and Biscuit's hearts help him survive."
+   },
+   {
+    "what": "Plan: 4 units, 0 hazards, no time limit, 1 player",
+    "how": "There are 4 chapters, then the boss. No time limit is set, and the script adds no hazards or timers."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, keep, day",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter foes and goals",
+    "value": "as prototype, clear and collect",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "Grumpy Dragon King",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "Biscuit heart every 3 kills",
+    "by": "default"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, silver and red",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "boss model",
+    "value": "fixed crowned warrior",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

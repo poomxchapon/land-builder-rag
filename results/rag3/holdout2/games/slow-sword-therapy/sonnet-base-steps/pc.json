@@ -1,0 +1,177 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Sir Steady and the Ember Dragon",
+  "description": "A calm, slow sword adventure for one young knight: three short chapters through a friendly forest, then one crowned foe.",
+  "game": {
+   "title": "Sir Steady and the Ember Dragon",
+   "goal": "Cross the forest, finish three chapters and defeat the Ember Dragon.",
+   "story": "Sir Steady is a patient knight. The forest gate is guarded, the shield gems have fallen, and the Ember Dragon, a large crowned warrior, waits at the end of the path. Walk at your own pace. There is no hurry, and the forest will wait for you.",
+   "rules": [
+    "W A S D walk. Move the mouse to point your sword. Left click swings it, and the third swing in a row is strong.",
+    "Space or right click dashes you away from danger.",
+    "A red ring on the floor means step out before it flashes.",
+    "You have 10 health. You get 2 back after each chapter, and a heart on the grass gives you 2 more.",
+    "If your health runs out, the adventure ends and you can try again.",
+    "Take all the time you need. Nothing here runs out."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#8a9aa8",
+    "cape": "#c0392b"
+   },
+   "speed": 0.6,
+   "boss": {
+    "name": "The Ember Dragon",
+    "intro": "The Ember Dragon wears a crown. Leave the red rings. Be brave, Sir Steady!"
+   },
+   "chapters": [
+    {
+     "title": "The Forest Gate",
+     "line": "Sir Steady, walk in. Click three times for a strong swing.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear",
+      "text": "Clear the path."
+     }
+    },
+    {
+     "title": "The Lost Gems",
+     "line": "The shield gems fell. Walk to each one. Press Space to dash.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Find 4 gems",
+      "color": "#e6b84a",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Ember Guard",
+     "line": "This guard serves the Ember Dragon. Go round and hit its side.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear",
+      "text": "Clear the bridge."
+     }
+    }
+   ],
+   "script": "game.on(\"chapter\", function(i){\n  var a = game.state.arena;\n  var x = game.rand(-a.w * 0.6, a.w * 0.6);\n  var z = game.rand(-a.d * 0.6, a.d * 0.2);\n  game.item({x: x, z: z, tag: \"heart\", color: \"#e8665a\", shape: \"heart\"});\n});\ngame.on(\"pickup\", function(e){\n  if (e.tag === \"heart\") {\n    game.heal(2);\n    game.fx(e.x, e.z, \"#ffd86b\");\n    game.say(\"Deep breath\", \"Well done, Sir Steady.\");\n  }\n});\ngame.on(\"cleared\", function(i){\n  game.heal(2);\n  game.say(\"Chapter finished\", \"Take a breath. Go on when you are ready.\");\n});\ngame.on(\"win\", function(){\n  game.say(\"You did it, Sir Steady\", \"The forest is calm again.\");\n});\ngame.on(\"lose\", function(){\n  game.say(\"Brave try, Sir Steady\", \"The forest will wait for you.\");\n});"
+  },
+  "art_change": "The engine has no custom palette, so the closest look is the forest theme in daylight with an orchard scene. The ember orange and cream text panels cannot be added, and the Ember Dragon is a large crowned warrior, not a dragon.",
+  "followed": [
+   {
+    "what": "Look: forest theme, warm and friendly, in daylight",
+    "how": "Forest theme, orchard scene (grass and fruit trees) and day light."
+   },
+   {
+    "what": "Final foe is a large crowned warrior called the Ember Dragon",
+    "how": "The boss is named The Ember Dragon with the intro line from the prototype; the engine's fixed boss calls grunts."
+   },
+   {
+    "what": "Chapter 1: The Forest Gate, 3 grunts, clear the path",
+    "how": "Chapter 1 has 3 grunts and a clear goal with the same line."
+   },
+   {
+    "what": "Chapter 2: The Lost Gems, 4 gems and 2 grunts",
+    "how": "Chapter 2 has a collect goal of 4 gold gems and 2 grunts."
+   },
+   {
+    "what": "Chapter 3: The Ember Guard, 1 shield and 2 grunts",
+    "how": "Chapter 3 has 1 shield foe and 2 grunts with a clear goal."
+   },
+   {
+    "what": "Enemy speed is 0.6, the slowest available",
+    "how": "Speed is set to 0.6."
+   },
+   {
+    "what": "Rules the player reads: keys, red rings, 10 health, 2 back after each chapter",
+    "how": "The rules list repeats them; the script heals 2 after each chapter."
+   },
+   {
+    "what": "No time limit, take all the time you need",
+    "how": "No timers or time goals are used, and the rules say to take all the time."
+   },
+   {
+    "what": "Nothing the player reads mentions scoring",
+    "how": "The goal, rules, story and script texts talk only about chapters, gems and the Ember Dragon."
+   },
+   {
+    "what": "End messages for win and for health running out",
+    "how": "The script says the prototype's win and try-again lines on win and lose."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, orchard, day",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "3 then the boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "heal 2 after each chapter, hearts on the grass",
+    "by": "prototype"
+   },
+   {
+    "field": "enemy speed",
+    "value": "0.6",
+    "by": "prototype"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, grey body, red cape",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "heart item each chapter",
+    "value": "extra gentle recovery",
+    "by": "default"
+   },
+   {
+    "field": "palette",
+    "value": "closest theme only",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

@@ -1,0 +1,94 @@
+{
+ "phase": "build",
+ "brief": {
+  "platform": "mr",
+  "concept": "Guests put on a headset and race across the empty dance floor through glowing gates while dodging hazards.",
+  "players": "Wedding guests aged 18 to 80, about 120 people, maybe 30 will try. One at a time, after a few drinks.",
+  "group_size": "One at a time",
+  "venue": "space",
+  "width_m": 7,
+  "depth_m": 7,
+  "indoor": true,
+  "environment": "The dance floor of the reception hall, 7 by 7 metres, polished wood. The bride wants it to be pink and gold with hearts everywhere.",
+  "session_minutes": 2,
+  "session_is": "attempt",
+  "session_about": false,
+  "session_by": "creator",
+  "play_mode": "race",
+  "constraints": "The game must stop at 9pm sharp when the first dance starts.",
+  "spectators": "A TV mirroring what the wearer sees, leaderboard shown on the TV, winner announced by the best man.",
+  "cutoff": "yes",
+  "cutoff_quote": "The game must stop at 9pm sharp when the first dance starts.",
+  "player_groups": [
+   "adults",
+   "seniors",
+   "unsteady"
+  ],
+  "ranking": "Fastest time on a leaderboard shown on the TV, winner announced by the best man. The prize is the first slice of cake."
+ },
+ "option": {
+  "genre": "runner",
+  "title": "Heart Gate Dash",
+  "pitch": "Each guest takes a turn alone on the dance floor and walks through 5 glowing gold gates in order along one gentle arc, ending at a portal. 4 heart-shaped hazards sit beside the lane, and touching one sends the guest back. Everything is pink and gold with hearts. Fastest time wins the first slice of cake.",
+  "theme": "Each guest takes a turn alone on the dance floor and walks through 5 glowing gold gates in order along one gentle arc, ending at a portal. 4 heart-shaped hazards sit beside the lane, and touching one sends the guest back. Everything is pink and gold with hearts. Fastest time wins the first slice of cake."
+ },
+ "prototype": {
+  "plan": {
+   "units": 5,
+   "hazards": 4,
+   "time_limit_s": 120,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  }
+ },
+ "history": [
+  {
+   "who": "creator",
+   "text": "I am a wedding planner and the couple want something unusual between dinner and dancing. Guests put on a headset and race across the empty dance floor through glowing gates while dodging hazards. The bride wants it to be pink and gold with hearts everywhere."
+  },
+  {
+   "who": "ai",
+   "text": "Which device will it run on?"
+  },
+  {
+   "who": "creator",
+   "text": "A Quest in mixed reality, with a TV mirroring what the wearer sees."
+  },
+  {
+   "who": "ai",
+   "text": "Where will it be played, and how big is the floor?"
+  },
+  {
+   "who": "creator",
+   "text": "The dance floor of the reception hall, 7 by 7 metres, polished wood."
+  },
+  {
+   "who": "ai",
+   "text": "Who will play it?"
+  },
+  {
+   "who": "creator",
+   "text": "Wedding guests aged 18 to 80, about 120 people, maybe 30 will try. One at a time, after a few drinks."
+  },
+  {
+   "who": "ai",
+   "text": "How long should it be, and what happens when time is up?"
+  },
+  {
+   "who": "creator",
+   "text": "Each go should be under 2 minutes. The game must stop at 9pm sharp when the first dance starts."
+  },
+  {
+   "who": "ai",
+   "text": "How is a winner decided?"
+  },
+  {
+   "who": "creator",
+   "text": "Fastest time on a leaderboard shown on the TV, winner announced by the best man. The prize is the first slice of cake."
+  },
+  {
+   "who": "creator",
+   "text": "Go with Heart Gate Dash."
+  }
+ ]
+}

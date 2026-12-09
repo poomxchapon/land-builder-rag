@@ -1,0 +1,146 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Vault Guard Sweep",
+    "genre": "tactics",
+    "pitch": "A knight leaps across 6 x 8 boards to capture targets in order while guards sweep attacked squares on a beat. Solving the boards reveals the code.",
+    "core_loop": "Read the guard pattern, plan a route through the sweep, capture the targets in order, and avoid hits that add 5 s to the clock.",
+    "why_it_fits": "Tactics is the only buildable genre with real guards moving on a beat and no floor needed. Its shared boards let a group take turns and compare times. The clock counts every board, which fits the 12-minute target, and the leaderboard ranks by boards cleared then time, which matches the wall of fame idea."
+   },
+   {
+    "title": "Corridor Run",
+    "genre": "runner",
+    "pitch": "A walking route of checkpoints labelled as vault rooms passed, with red hazard rings the guards sweep across. The portal ends the run before the lock closes.",
+    "core_loop": "Walk the route on the keys, step around hazard rings, and reach each checkpoint in order to earn points.",
+    "why_it_fits": "Runner suits the escape framing and has a real time limit. However, the longest course finishes in about 41 s, so the 720 s limit would rarely decide anything, and the brief asked for a central puzzle rather than a walk."
+   },
+   {
+    "title": "Sword Vault Chapters",
+    "genre": "battle",
+    "pitch": "Chapters of guards that walk in toward the player, cleared with the sword before a boss in the vault.",
+    "core_loop": "Move with WASD, aim with the mouse, and strike guards up close in each chapter, then defeat the crowned boss.",
+    "why_it_fits": "Battle offers the most action and tension, but the brief asks for a chess-piece puzzle that reveals a code, and a boss fight does not produce one."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Tactics is the only option that delivers the chess-piece puzzle, guards that step in time, and a code reveal the brief describes. It is also the only genre where the group can share boards and compare results on the wall of fame.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Battle is kept as a comparison option but does not produce a puzzle or a code, and the brief centres on a puzzle."
+   }
+  ],
+  "said_to_creator": "The tactics option runs on a mouse, not the arrow keys and Enter you described, because the engine plays tactics boards with the mouse. Also, the leaderboard ranks by boards cleared and then by total time, rather than time alone, so a group that clears all boards always beats one that clears fewer, even if it is faster. The 720 s length you asked for is kept as the planned session length, but the engine has no game time limit for tactics, so the clock simply counts up.",
+  "used": [
+   {
+    "decision": "Chose tactics as the genre because the brief needs chess-piece guards on a beat and a puzzle",
+    "card": "cs-shooting-wish"
+   },
+   {
+    "decision": "Kept three options that differ on genre, goal structure, group play and time",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Shared boards and a clock with the leaderboard for group comparison",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Used the tactics engine's fixed boards and clock rules to set the time and leaderboard",
+    "card": "[engine limit: tactics]"
+   },
+   {
+    "decision": "Offered runner as an option with its time limit reasoning",
+    "card": "st-escape"
+   },
+   {
+    "decision": "Noted the 41 s runner course length against the 720 s limit",
+    "card": "[engine limit: runner on PC]"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Vault Guard Sweep: Prototype\n\n## 1. Look\n- Six by eight board in dark slate and brass, like an old bank vault floor. Light squares are steel grey, dark squares are charcoal.\n- Targets are gold safe-deposit keys with numbers 1 to 4 on them. Guards are red-lit sentry figures. Attacked squares glow faint red and pulse on each guard beat.\n- The current target is outlined in bright gold and the next target is shown in the corner so spectators can follow on the shared screen.\n- The player piece is a brass knight. Hearts and the clock sit in a thin bar at the top of the terminal screen.\n\n## 2. Story beats\n- Board 1, \"The Lobby\": the knight slips past the front desk and collects keys in order. Simple setup, one guard.\n- Board 2, \"The Corridor\": the guards widen their sweep. A table blocks one line.\n- Board 3, \"The Vault Door\": cracked floor tiles appear. The knight must plan around them.\n- Board 4, \"The Final Lock\": the last keys are guarded by the most guards on the quickest beat. Clearing this board reveals the code for the next lock.\n\n## 3. Flow with times\n- 0:00 to 0:40: rules card on the terminal, one short read-aloud by the host.\n- 0:40 to 3:00: Board 1, knight piece, 2 targets, 1 guard, 0 tables, 0 cracks, guard beat 3.0 s.\n- 3:00 to 6:30: Board 2, knight piece, 3 targets, 2 guards, 1 table, 0 cracks, guard beat 2.5 s.\n- 6:30 to 10:00: Board 3, knight piece, 4 targets, 3 guards, 2 tables, 2 cracks, guard beat 2.0 s.\n- 10:00 to 10:10: Board 4, knight piece, 5 targets, 4 guards, 3 tables, 4 cracks, guard beat 1.5 s. Last board ends by about 610 s on a clean run, leaving time before the host's hint at minute 15.\n- 10:10: code reveal and leaderboard entry.\n\nHelpers at the screen call out threatened squares. The player at the keyboard can talk through moves with the group.\n\n## 4. Rules the player reads\n- You are the knight. Move it like a chess knight.\n- Capture the numbered keys in order, 1 then 2 then 3.\n- Never finish a move on a square a guard can attack when the guards step.\n- Each hit on a guard costs 5 seconds and 1 heart. You have 3 hearts.\n- The clock counts every board. There is no time limit in the game itself.\n\n## 5. Scoring\n- Ranking: boards cleared first, then total time including 5 s per hit.\n- Hits are listed at the end of each run.\n- Every group gets the same boards, so times can be compared directly.\n\n## 6. What happens at the end\n- A run ends when all boards are cleared or when the hearts run out.\n- The code for the next lock is shown on the final board's clear screen.\n- If a group is stopped by the room host before the run ends, the screen shows the boards cleared so far and the time on the clock. A stopped run is recorded only if at least one board was cleared; the host decides how it is shown on the wall of fame.\n\n## 7. Playtest questions\n- Can a group read the guard threat quickly enough on Board 1 with a 3.0 s beat?\n- Does the 1.5 s beat on Board 4 feel tense without being unfair to people who are new to chess moves?\n- Do helpers find it easy to call out the next target and the threatened squares from the side of the screen?\n- Does a full run finish near 10 minutes for an average group, and do groups who struggle still reach the end before minute 15?\n- Is the code reveal clear enough for the next lock?",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a tactics game, not a walking course: the player moves a chess knight across boards and avoids guard sweeps on a beat. There is no fighting and no walking. The engine has no time limit, so the game does not end itself at 12 minutes. The room host must stop it if needed, and the last board is set to finish near 10 minutes so most groups end cleanly. Your rule is that the winner is decided by total escape time; the engine ranks by boards cleared first, then time, with 5 seconds added per hit. Groups that clear all four boards will still be ordered by time. If a group is stopped before finishing, the screen shows their progress and it is recorded only if at least one board was cleared. Please confirm how you want stopped runs shown on the wall of fame.",
+  "used": [
+   {
+    "decision": "Tactics chosen as the genre with a knight piece, guards on a beat and ordered targets",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Four boards rising in pieces, targets, guards, tables, cracks and beat",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Targets as numbered keys captured in order, story-wrapped as a heist",
+    "card": "gn-tactics-story-wrap"
+   },
+   {
+    "decision": "Targets are keys taken in fixed order, not free-order collection",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "Board counts and beats chosen within engine ranges, no exact squares",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Last board ends near 610 s, stopped-run rule stated to the creator",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Shared screen shows current target and threatened squares for spectators and helpers",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Knight on a 6 x 8 board, no walking, no jumping; stated in the first line to the creator",
+    "card": "rv-wish-jump-climb"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics, 4 boards, 6 x 8 squares each, same boards for every player.\n2. Play mode: together, 1 player at the mouse at a time; helpers call out threats from the shared screen.\n3. Piece: knight on all boards, since the creator's approved piece is a knight and knight boards feel trickier.\n4. Board 1 (The Lobby): 2 targets, 1 guard, 0 tables, 0 cracked squares, guard beat 3.0 s.\n5. Board 2 (The Corridor): 3 targets, 2 guards, 1 table, 0 cracked squares, guard beat 2.5 s.\n6. Board 3 (The Vault Door): 4 targets, 3 guards, 2 tables, 2 cracked squares, guard beat 2.0 s.\n7. Board 4 (The Final Lock): 5 targets, 4 guards, 3 tables, 4 cracked squares, guard beat 1.5 s. Targets are captured in order 1 to 5 on every board.\n8. Guards step on the shared beat for each board; attacked squares glow red and pulse on each beat. Current target outlined in gold, next target shown in the corner.\n9. Hits: each hit on a guard costs 5 s and 1 heart; 3 hearts total; hits listed at end of run.\n10. Clock counts every board. No time limit in the engine. Target: last board clears by about 610 s on a clean run so the group is done well before the host hint at minute 15.\n11. Ranking: boards cleared first, then total time including 5 s per hit.\n12. Stopped runs: if the host stops a run, the screen shows boards cleared and clock time. A stopped run is recorded only if at least one board was cleared; host decides wall-of-fame display.\n13. Clear screen of Board 4 shows the code for the next lock. Run ends when all boards are cleared or hearts run out.\n14. Rules card on the terminal, one short read-aloud by the host, covering the 0:00 to 0:40 window.\n15. Rules text the player reads states only what the engine does: knight moves like chess, capture numbered targets in order, avoid finishing on a guard-attacked square when guards step, 5 s and 1 heart per hit, 3 hearts, clock counts every board.",
+  "said_to_creator": "This is a tactics build with four boards, because the engine has no fighting or walking course, so the chess-piece-past-guards idea maps directly onto it. The engine has no time limit, so the last board is planned to clear near 610 s and the host stops anything still running at minute 15. A stopped run is recorded only if at least one board was cleared, which is the one rule for stopped players you should confirm with your host. Mouse is the input on PC, not the arrow keys and Enter from your brief, because the tactics engine plays with a mouse click on a square.",
+  "used": [
+   {
+    "decision": "Four boards with 2 to 5 targets, 0 to 4 guards and beats of 3.0, 2.5, 2.0, 1.5 s from the approved prototype",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Guards at 1 on board 1, ramping to 4 on the final board",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Keep the knight piece on every board and use board story to set mood",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Targets captured in fixed order 1 to 5 as the collection",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "Shared boards and clear times so groups compete, with the current target and threats readable on the shared screen",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Stopped run rule: plan the last board to end by about 610 s and state what a stopped player sees",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Mouse input on PC instead of arrow keys and Enter, since the engine uses click-to-move on tactics boards",
+    "card": "none"
+   },
+   {
+    "decision": "Ranking by boards cleared then total time including hit penalties, matching the creator's wall of fame idea",
+    "card": "none"
+   }
+  ]
+ },
+ "repaired": false
+}

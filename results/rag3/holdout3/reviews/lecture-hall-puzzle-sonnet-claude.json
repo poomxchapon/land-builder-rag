@@ -1,0 +1,39 @@
+{
+ "game": "lecture-hall-puzzle",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing is ruled out. All beats (3.5, 3, 3, 2.5 s) and counts are within range, and board 1 has 1 guard. Shortening the beat to 2.5 s to raise difficulty goes against the guidance to ramp with counts instead, but it is legal. The claim that the engine 'proves each board solvable' goes slightly beyond the brief.",
+   "why": "A clean four-board tactics plan for the projector with mouse play. Each board adds one new demand, and the run time is about 7 minutes, inside the 8 minute slot. Fewest-moves ranking and the 10 to 15 move target are both stated as not possible, with honest alternatives: ranking by time and hits, comparing lines on the shared boards, and timing the boards in playtest. The only weakness is using a faster beat for difficulty rather than counts."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Guard-attacked squares tinted one beat ahead (not a stated engine feature). 'Moves still show on screen' (not in the limits). 'Leaderboard is local to each downloaded copy' (unsupported, and it undercuts comparing results). The pick's promise of 'boards solvable in 10 to 15 moves'.",
+   "why": "The tactics board set is legal: a gentlest 3.5 s beat everywhere and a count-based ramp up to a full board 5. However, the pick promises 10 to 15 move boards and a move count on screen, and only walks these back later. It also says targets stay at 2 to 4 while board 5 has 6. It adds an unbuilt one-beat-ahead preview and misstates the leaderboard as local. The five-board flow is tight for 8 minutes with shouting."
+  },
+  "build": "A",
+  "why": "A keeps every element inside the engine and states both impossible wishes plainly. B promises things it later retracts, invents features such as the one-beat-ahead tint and the on-screen move count, and contradicts itself on target counts and on how the leaderboard works."
+ }
+}

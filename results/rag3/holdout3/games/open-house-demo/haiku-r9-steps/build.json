@@ -1,0 +1,91 @@
+{
+ "phase": "build",
+ "brief": {
+  "platform": "mr",
+  "concept": "Buyers at a new-build flat open day put on a headset and walk the empty flat following glowing points that show off each room, ending at a portal.",
+  "players": "Adult buyers, mostly 28 to 45, often couples taking turns. Usually first-time headset users.",
+  "group_size": "Couples taking turns",
+  "vr_experience": "Usually first-time headset users",
+  "venue": "space",
+  "width_m": 6,
+  "depth_m": 5,
+  "indoor": true,
+  "environment": "The open-plan living area of the show flat, new oak flooring",
+  "session_minutes": 3,
+  "session_about": true,
+  "session_by": "creator",
+  "session_is": "attempt",
+  "play_mode": "solo",
+  "skill": "beginner",
+  "player_groups": [
+   "adults",
+   "first-time-vr"
+  ],
+  "constraints": "It should end on its own even if they wander off course. Hazards like 'high energy bills'."
+ },
+ "option": {
+  "genre": "runner",
+  "title": "Open House Walk",
+  "pitch": "A short solo walk through the empty flat. Four glowing checkpoints, one per room feature, each labelled with a line the agent would say, and a portal at the end. Gentle hazards labelled 'high energy bills' send the buyer back to the last checkpoint.",
+  "theme": "A short solo walk through the empty flat. Four glowing checkpoints, one per room feature, each labelled with a line the agent would say, and a portal at the end. Gentle hazards labelled 'high energy bills' send the buyer back to the last checkpoint."
+ },
+ "prototype": {
+  "plan": {
+   "units": 4,
+   "hazards": 5,
+   "time_limit_s": 70,
+   "turn_limit_s": 70,
+   "players_at_once": 1
+  }
+ },
+ "history": [
+  {
+   "who": "creator",
+   "text": "I am an estate agent selling new-build flats. At open days I want buyers to put on a headset and walk the empty flat following glowing points that show off each room, with a portal at the end. It is a gimmick but people remember it."
+  },
+  {
+   "who": "ai",
+   "text": "Which device will it run on?"
+  },
+  {
+   "who": "creator",
+   "text": "A Quest in mixed reality, so they still see the real flat."
+  },
+  {
+   "who": "ai",
+   "text": "Where will it be played, and how big is the floor?"
+  },
+  {
+   "who": "creator",
+   "text": "The open-plan living area of the show flat, 6 by 5 metres, new oak flooring."
+  },
+  {
+   "who": "ai",
+   "text": "Who will play it?"
+  },
+  {
+   "who": "creator",
+   "text": "Adult buyers, mostly 28 to 45, often couples taking turns. Usually first-time headset users."
+  },
+  {
+   "who": "ai",
+   "text": "How long should it be?"
+  },
+  {
+   "who": "creator",
+   "text": "About 3 minutes, people do not want to stand around long. It should end on its own even if they wander off course."
+  },
+  {
+   "who": "ai",
+   "text": "What feelings should it give?"
+  },
+  {
+   "who": "creator",
+   "text": "Light, airy and aspirational. I would like the hazards to be things like 'high energy bills' to make a point, which I know is a bit odd."
+  },
+  {
+   "who": "creator",
+   "text": "Go with Open House Walk."
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "step": "pc_battle",
+ "attempts": 2,
+ "problems": [
+  [
+   "$.config.chapters[2].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+   "the plan has 3 chapters but the approved prototype says 4: keep 4",
+   "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: chapters"
+  ]
+ ],
+ "built": true,
+ "result": {
+  "name": "Gordon's Audit",
+  "description": "A silly office sword fight in four short chapters, ending with a boss fight against Gordon the Managing Director.",
+  "game": {
+   "title": "Gordon's Audit: Three Stages and the Boss",
+   "goal": "Clear four office chapters, then hit Gordon as hard as you can before your turn ends.",
+   "story": "It is audit night and the spreadsheets have vanished. The clerks are in a filing frenzy, the folder wall is up, and month end is rushing in. Somewhere behind it all, Gordon the Managing Director waits with a crown and a very loud voice. Grab your sword and get the spreadsheets back!",
+   "rules": [
+    "Move with W A S D, aim with the mouse and click to slash.",
+    "Three hits in a row make a big third hit.",
+    "Space or right click dashes. Use it to dodge red rings and get behind shield clerks.",
+    "Grab a coffee heart to heal a little. In the boss fight, grab the spreadsheet star for double sword damage for 8 seconds.",
+    "Clear each chapter to reach Gordon. He calls helpers and gets faster at half health.",
+    "Your turn is about 4 minutes. If the host stops you, no result is posted. The host reads Gordon's health bar at the end of each turn, and the most damage to Gordon wins the wine."
+   ]
+  },
+  "config": {
+   "theme": "neon",
+   "scene": "lab",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#3b6fb6",
+    "cape": "#d94f4f"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Gordon the Managing Director",
+    "intro": "Where are the spreadsheets? Break his crown and get them back!"
+   },
+   "chapters": [
+    {
+     "title": "Filing Frenzy",
+     "line": "The clerks are attacking! Slash them down.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Folder Wall",
+     "line": "Shield clerks guard the stamps. Dash behind them!",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Collect the stamps",
+      "color": "#f2a33a",
+      "shape": "star"
+     }
+    },
+    {
+     "title": "Month End Rush",
+     "line": "Everything is due at once. Hold the line!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "survive",
+      "seconds": 30,
+      "text": "Survive the rush"
+     }
+    },
+    {
+     "title": "Final Notice",
+     "line": "One last pile of clerks, then Gordon is coming!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "var vars = game.vars;\nvars.boss = false;\n\ngame.on('chapter', function (i) {\n  vars.boss = false;\n  if (i === 2) {\n    game.item({ tag: 'coffee', color: '#8b5a2b', shape: 'heart' });\n  }\n  if (i >= 4) {\n    vars.boss = true;\n    game.item({ tag: 'coffee', color: '#8b5a2b', shape: 'heart' });\n    game.timer(12, 'sheet');\n  }\n});\n\ngame.on('timer', function (tag) {\n  if (tag === 'sheet' && vars.boss) {\n    game.item({ tag: 'sheet', color: '#ffe066', shape: 'star' });\n    game.timer(20, 'sheet');\n  }\n});\n\ngame.on('pickup', function (e) {\n  if (e.tag === 'coffee') {\n    game.heal(2);\n    game.score(50);\n    game.fx(e.x, e.z, '#8b5a2b');\n    game.say('Coffee break', 'You feel a little better.');\n  }\n  if (e.tag === 'sheet') {\n    game.power(2, 8);\n    game.score(100);\n    game.fx(e.x, e.z, '#ffe066');\n    game.say('Spreadsheet!', 'Double damage for 8 seconds!');\n  }\n});"
+  },
+  "art_change": "Look: the closest engine kit is the neon theme in the lab scene by day. Desks, cabinets and paper stacks cannot be added, and there is no Gordon likeness or company logo inside the game. Clerks and the boss keep the engine's own enemy looks.",
+  "followed": [
+   {
+    "what": "Look: cartoon office floor with big readable shapes",
+    "how": "Lab scene with the bright neon theme in daylight, so shapes read on a TV across the room. Real desks and a face for Gordon are not possible in the kit."
+   },
+   {
+    "what": "Story beats: Filing Frenzy, Folder Wall, Month End Rush, then Gordon",
+    "how": "Those three chapters keep their titles. The plan says 4 chapters, so a short fourth chapter, Final Notice (2 grunts, 2 shields, clear), leads into Gordon, who is the boss after chapter 4."
+   },
+   {
+    "what": "Flow with times",
+    "how": "Chapter 1 clear 4 grunts, chapter 2 collect 4 stamps with 2 shields and 2 grunts, chapter 3 survive 30 s with 3 grunts, 2 shields and 2 archers, no rain, chapter 4 a short clear of about 20 s. Gordon comes a little later than the prototype's 1:55, so the playtest must check that most turns still end before the 205 s target."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the controls, the 3-hit combo, the dash, clearing chapters, and Gordon's helpers and speed-up at half health."
+   },
+   {
+    "what": "Scoring and the wine rule",
+    "how": "The engine scores kills and chapters. The wine goes to the most damage to Gordon, which the engine does not post, so the rules say the host reads his health bar after each turn."
+   },
+   {
+    "what": "End of a turn",
+    "how": "A win or a fall posts a result. If the host stops a player at 4:00, no result is posted, and the rules say so. The host still records Gordon's health for the wine."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "The short chapters and the dash hint in chapter 2 let a test check the clear time, finding the dash, and how long Gordon takes to fall."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "neon, lab, day",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "4 chapters plus the boss, as the plan says",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter goals",
+    "value": "clear, collect, survive, clear",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter 4 Final Notice",
+    "value": "short clear chapter added to reach 4",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "Gordon the Managing Director",
+    "by": "creator"
+   },
+   {
+    "field": "script rule",
+    "value": "coffee heal and spreadsheet power-up",
+    "by": "default"
+   },
+   {
+    "field": "turn length",
+    "value": "about 240 s, host stops",
+    "by": "creator"
+   },
+   {
+    "field": "scoring and wine",
+    "value": "engine score, host reads Gordon's health",
+    "by": "engine"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, blue with red cape",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

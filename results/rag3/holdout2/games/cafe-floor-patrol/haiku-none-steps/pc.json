@@ -1,0 +1,128 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guard Dodge Chess Walk",
+  "description": "A solo chess-piece walk across a 6 x 8 board on the cafe floor, slipping past guards that step to a beat, with a weekly leaderboard.",
+  "game": {
+   "title": "Guard Dodge Chess Walk",
+   "goal": "Capture every target in order, avoiding the squares the guards attack, and clear all four boards as fast as you can.",
+   "story": "The cafe floor hides a quiet vault, and the night watch never sleeps. Step as a chess piece across the board, learn the rhythm of each guard, and slip through before the beat catches you. Clean solves earn bragging rights on this week's leaderboard.",
+   "rules": [
+    "You are the chess piece. Walk onto a square to move there, using the piece's own chess moves.",
+    "Guards step on every beat. Squares they attack are marked, so plan your route ahead.",
+    "Stepping onto an attacked square is a hit: 5 seconds are added to your time.",
+    "Capture the targets in the order shown to clear a board.",
+    "Ranking is boards cleared first, then total time. The leaderboard resets every Monday, and your best result is saved when your slot ends."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The watch is thin tonight. One guard walks the corridor, so learn the beat.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Two guards cross the hall on offset steps. Time your diagonals.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.2
+    },
+    {
+     "piece": "knight",
+     "story": "Cracked tiles and tables break up the floor. Leap past the patrol.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3
+    },
+    {
+     "piece": "queen",
+     "story": "The whole watch is awake. Reach the king before the last beat.",
+     "targets": 5,
+     "guards": 4,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3,
+     "king": true,
+     "target_piece": "rook"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Look",
+    "how": "The board is a 6 x 8 grid of about 0.67 m squares on the 4 x 5 m tiled floor, with guards and a gold goal as the prototype describes."
+   },
+   {
+    "what": "Story beats",
+    "how": "Boards rise from one guard up to four, and the last board has a king as the final target."
+   },
+   {
+    "what": "The flow, with times",
+    "how": "Four boards fit the 15 minute event. The engine has no time limit, so the clock counts up and the slot ends the session."
+   },
+   {
+    "what": "The rules the player reads",
+    "how": "Rules state the engine's real behaviour: a hit adds 5 seconds instead of ending the board, which differs from the prototype's capture rule."
+   },
+   {
+    "what": "Scoring",
+    "how": "Ranking is boards cleared then time with 5 s per hit. The engine has no base score or time bonus."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "The best result is saved at the end of the slot and the leaderboard resets every Monday."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Beats of 3 to 3.5 s and gentle early boards let testers judge readability, fairness and fit within 15 minutes."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3 to 3.5 s",
+    "by": "default"
+   },
+   {
+    "field": "guards, tables, cracks",
+    "value": "rising from 1 guard to 4",
+    "by": "default"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, knight, queen",
+    "by": "default"
+   },
+   {
+    "field": "scoring",
+    "value": "boards cleared, then time, +5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

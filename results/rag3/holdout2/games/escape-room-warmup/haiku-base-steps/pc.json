@@ -1,0 +1,142 @@
+{
+ "step": "pc_tactics",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 3 boards but the approved prototype says 1: keep 1"
+  ],
+  [
+   "$.config.boards: needs at least 3 items, has 1"
+  ],
+  [
+   "the plan has 3 boards but the approved prototype says 1: keep 1"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Vault Gambit Lobby Teaser",
+  "description": "A 5-minute chess time trial for groups in the lobby: guide a knight, a rook and a queen past beat-stepping guards to reveal a clue for the real room.",
+  "game": {
+   "title": "Vault Gambit",
+   "goal": "Capture the numbered targets in order on all three boards, then read the clue for the real room.",
+   "story": "Behind the lobby wall lies a vault of locked rooms. Slip a knight past the sentries, drive a rook along the cellar rails, then send the queen into the final chamber. Collect every relic in order and the last room reveals a clue for the real room. Your group shouts the moves, one person clicks.",
+   "rules": [
+    "Click a square to move your piece. It moves like the real chess piece: knight, then rook, then queen.",
+    "Capture the numbered targets in order: 1, then 2, then 3.",
+    "Guards step every 3.5 seconds and attack the squares they can reach. Do not end your move on a red square.",
+    "Each hit costs one heart (you have 3) and adds 5 seconds to your time.",
+    "The clock counts up. Groups are ranked by boards cleared first, then by time.",
+    "Staff stop each go at 5 minutes. A stopped go shows the board reached and a sad face, and still counts on the leaderboard."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "A locked vault corridor: the knight slips past a sentry to collect two relics in order.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "The cellar rails: the rook drives along the tracks and captures three keepers' signals in order.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "The final chamber: the queen takes the last four relics past two sentries and reveals the clue for the real room.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5
+    }
+   ]
+  },
+  "art_change": "Deep navy and warm brass palette with high-contrast light and dark squares; the closest built-in look will be used, with no custom logo inside the game.",
+  "followed": [
+   {
+    "what": "Three boards, one new piece each",
+    "how": "The plan has three boards: knight, rook, queen. The prototype's plan lists units 1, but its flow, story and decisions describe three boards and the engine needs at least 3, so three boards are built."
+   },
+   {
+    "what": "Board 1 knight, 2 targets, 1 guard, 0 tables",
+    "how": "Board 1 uses exactly these numbers."
+   },
+   {
+    "what": "Board 2 rook, 3 targets, 2 guards, 1 table, 1 cracked square",
+    "how": "Board 2 uses exactly these numbers."
+   },
+   {
+    "what": "Board 3 queen, 4 targets, 2 guards, 2 tables, 2 cracked squares",
+    "how": "Board 3 uses exactly these numbers and ends with the clue for the real room."
+   },
+   {
+    "what": "Guards held at 3.5 s on every board",
+    "how": "Every board uses a 3.5 s beat, the gentlest the engine allows. Difficulty rises through targets, tables and cracks."
+   },
+   {
+    "what": "Ranking by boards cleared then time",
+    "how": "This is the engine's own ranking, with 5 s added per hit. The rules text states it."
+   },
+   {
+    "what": "Play stopped by staff at 300 s",
+    "how": "The engine cannot end the game at 300 s, so staff stop it. Board 3 should finish by about 255 s. A stopped go shows the board reached and a sad face, and counts on the leaderboard."
+   },
+   {
+    "what": "Shared mouse with a shared screen",
+    "how": "One person clicks while the group calls moves. Spectators have no task inside the game."
+   },
+   {
+    "what": "Clue for the real room",
+    "how": "The clue is shown on screen after board 3 is cleared. Unlocking the real door is not something the game can do, so it is not promised."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, rook, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "targets, guards, tables, cracks",
+    "value": "2/1/0/0, 3/2/1/1, 4/2/2/2",
+    "by": "prototype"
+   },
+   {
+    "field": "attempt length",
+    "value": "300 s, staff stop",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time plus 5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "king",
+    "value": "none",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 1,
+ "config_units": 3
+}

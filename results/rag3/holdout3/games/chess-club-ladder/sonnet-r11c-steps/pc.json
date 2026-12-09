@@ -1,0 +1,150 @@
+{
+ "step": "pc_tactics",
+ "attempts": 2,
+ "problems": [
+  [
+   "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+  ]
+ ],
+ "built": true,
+ "result": {
+  "name": "Weekly Ladder",
+  "description": "A weekly six-board chess puzzle ladder for club members, solved alone at home with the mouse.",
+  "game": {
+   "title": "Weekly Ladder: Four Pieces, Six Boards",
+   "goal": "Clear as many boards as you can, capturing each numbered target in order without ending a move on a guarded square.",
+   "story": "The club's weekly ladder is here. Six boards wait, from a lone knight learning a guard's rhythm to a queen in a crowded final board. Guards step on a beat, so a capture that looks safe may not be safe a moment later. Plan well, then bring your result to Thursday's meeting.",
+   "rules": [
+    "Click a square to move your piece by its real chess move.",
+    "Capture the numbered targets in order.",
+    "Never end a move on a square a guard attacks. Guards step on a beat, so check where they will be.",
+    "Each hit adds 5 s to your time. You have 3 hearts.",
+    "The clock counts up across all boards and the game never stops by itself.",
+    "Club rule: stop when the club's time limit is reached and note the boards cleared and the time on the clock."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "The knight learns the guard's rhythm.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 1,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "A knight with tables in the way.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 2,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "The bishop on a diagonal.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "The rook and long lines.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "The queen with cracked ground.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 3
+    },
+    {
+     "piece": "queen",
+     "story": "The queen in a crowded final board.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3
+    }
+   ]
+  },
+  "art_change": "Plain muted wood or slate board, big readable target numbers, a clear tint on guarded squares, no particles or shakes, and a quiet strip above the board for clock, hearts and target number.",
+  "followed": [
+   {
+    "what": "Look: plain muted board, no flashy effects",
+    "how": "art_change asks for a quiet wood or slate look with a clear guarded-square tint and no effects, for older members."
+   },
+   {
+    "what": "Story beats: one caption per board naming its lesson",
+    "how": "Each board's story line is the caption from the prototype."
+   },
+   {
+    "what": "Flow: six boards at about 60 to 100 s each, finishing near 450 to 510 s",
+    "how": "Six boards in the prototype's order with counts and beats exactly as listed; difficulty comes from counts, not a fast beat."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the prototype's rules, but states that the game never stops by itself and that the club must stop players at its limit, without a number of seconds, because the engine has no time limit."
+   },
+   {
+    "what": "Scoring: boards cleared, then time with 5 s per hit",
+    "how": "The engine ranks this way. The club's order (boards, then fewest moves, then time) differs, as the engine does not count moves; members compare by hand on Thursday."
+   },
+   {
+    "what": "End: stopped players see nothing special",
+    "how": "The rules tell a stopped player to report boards cleared and the clock time by hand."
+   },
+   {
+    "what": "Plan numbers: 6 units, 0 hazards, no time limit, 1 player",
+    "how": "Six boards, no time limit in the config, solo play."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s early, 3 s on boards 5 and 6",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks, targets",
+    "value": "as listed per board",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, knight, bishop, rook, queen, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "club cut-off",
+    "value": "club rule, not engine",
+    "by": "creator"
+   },
+   {
+    "field": "art_change",
+    "value": "quiet look for older members",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

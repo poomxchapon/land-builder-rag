@@ -1,0 +1,153 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Hotel Secret Door Runner",
+    "genre": "runner",
+    "pitch": "Children walk a short ordered route across the 10 by 7 m ballroom floor, touching labelled clue checkpoints in story order while hazard circles send them back, ending at a portal that is the secret door.",
+    "core_loop": "Walk to the next clue checkpoint, read its label, dodge hazard circles, reach the portal before the 240 s stop.",
+    "why_it_fits": "A runner suits a walking floor game with a clear finish and an easy stop mid-turn. Checkpoint labels carry the clues, so no dialogue is needed. Ordered checkpoints match the 'follow clues from point to point' wish."
+   },
+   {
+    "title": "Clue Trail Timed Course",
+    "genre": "runner",
+    "pitch": "The same route, but the portal is placed at the far end so the full 240 s cap is the only clock, and the leaderboard ranks by first finish time. A second route variant uses a longer leg with a single turn.",
+    "core_loop": "Walk the route, follow labels, avoid hazards, and aim for the fastest time to the secret door.",
+    "why_it_fits": "It settles the unclear word 'winner' by time alone, matching the weekly leaderboard by best time. It differs from option one in how the route is shaped and in the time pressure."
+   },
+   {
+    "title": "Treasure Capture Tactics Trail",
+    "genre": "tactics",
+    "pitch": "Children solve a chess-piece puzzle on 6 by 8 boards to capture targets in order, with guards moving on a beat. Played on the floor in mixed reality with a 3 by 3 m minimum.",
+    "core_loop": "Move the player piece to capture each target in order while avoiding guards on a 3 to 3.5 s beat.",
+    "why_it_fits": "It tests a non-walking shape. It is ruled partly out by the floor's age and movement needs, so it stays here only as the breaking assumption."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The runner fits a walking floor game that children can stop mid-turn at 8:30pm, and checkpoint labels deliver the clue story. The route can be built within the floor limits and the 240 s attempt cap, and it fits the ages 6 to 12 the creator described.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "A sword battle with one fixed boss and melee combat does not match a clue-following walk to a secret door, and the creator's brief describes walking, not swinging."
+   }
+  ],
+  "said_to_creator": "The headset is a Quest, and Meta sets a minimum account age of 10 (it can differ by country), with an adult supervising. Your players are 6 to 12, so children under 10 need either a supervising adult on the headset account or a PC version played with the keyboard. Please confirm which you want. The winner will be ranked by best time on the leaderboard, as you asked, and the 240 second attempt cap ends play at each turn.",
+  "used": [
+   {
+    "decision": "Chose a runner with ordered checkpoints as the clue trail.",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "Used checkpoint labels to carry the clue text instead of NPC conversations.",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Kept the route inside the 10 by 7 m floor limits and the 240 s attempt cap.",
+    "card": "none"
+   },
+   {
+    "decision": "Flagged the Quest minimum age of 10 for players under 10.",
+    "card": "sp-quest-minimum-age-10"
+   },
+   {
+    "decision": "Chose the leaderboard by best time for the winner rule.",
+    "card": "none"
+   },
+   {
+    "decision": "Used short solo turns for a kids' club with rotating players.",
+    "card": "sp-make-one-headset-party-queues-part"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## 1. Look\n- Setting: the 10 by 7 m hotel ballroom parquet, seen through a Quest headset in mixed reality with the real room visible; only the floor is changed.\n- Palette: warm, friendly tones (soft gold, cream, teal). Bright, even light, as in the daytime room.\n- Scenery: a few friendly, still models beside the route (a lantern, a bookshelf, a painted door). No scares, no void floor.\n- Hazard circles: flat, soft-coloured rings on the floor (about 0.6 m radius), clearly spaced from the walking lane.\n- The secret door at the portal is a warm, inviting archway.\n\n## 2. Story beats (the order of checkpoint labels carries the story)\nIntro card (2 to 4 sentences): \"The hotel has a secret door nobody has opened in years. Follow the clues across the ballroom to find it. Watch out for the sleepy traps on the way.\"\n\nCheckpoint labels, in order (each is a line of story or an arrival verb, never a hand action):\n1. \"Find the first clue beside the lantern.\"\n2. \"Reach the painted bookshelf.\"\n3. \"Cross the old rug to see the dusty map.\" (key moment, placed before the last third so slow players meet it)\n4. \"Visit the window where the moon shines in.\"\n5. \"Pass the candle that was never lit.\"\n6. \"Enter the corridor of portraits.\"\n\nPortal: the secret door opens. Final card: a short, kind line about the secret door.\n\n## 3. Flow with times\n- 0:00 intro card (about 10 s).\n- 0:10 checkpoints 1 to 2: teach that hazard circles send the player back.\n- 1:00 checkpoint 3: the story turn and the key moment (the dusty map).\n- 2:00 checkpoints 4 to 5: denser hazards, then a calm stretch.\n- 3:00 checkpoint 6 and the walk to the portal.\n- 3:30 portal: secret door opens, score and time bonus.\n- 3:45 leaderboard.\n- 4:00 stop (240 s), regardless of progress.\n\n## 4. Rules the player reads\n- Walk to each checkpoint in the order shown. Touch a checkpoint to read its clue.\n- Keep out of the hazard circles: touching one sends you back.\n- Reach the secret door before time runs out.\n- Time is 4 minutes. If time runs out, your score counts.\n\n## 5. Scoring\n- +100 per checkpoint reached.\n- -25 per hazard hit.\n- Time bonus at the portal.\n- Leaderboard ranks by best time for a finished run (the creator's rule: first name and room number, best time wins). Runs cut off at 240 s rank by checkpoints reached, then by score; ties break on the time at the last checkpoint reached.\n\n## 6. What happens at the end\n- Finishing: the secret door opens, the score and time show, the child joins the leaderboard.\n- Time-out: the last card says how far they got in kind words (\"You found four clues, the secret door is close!\"). The helper walks them out.\n- Parents collect at 8:30pm; a stop mid-turn is always possible.\n\n## 7. Playtest questions\n- Can a 6-year-old read the labels in about 2 seconds?\n- Is the clean-run time longer than one 4-minute turn? (Check against the route length.)\n- Do the hazard circles feel fair from the child's walking view?\n- Does the key moment land before the last third?\n- Is the time-out card kind and clear?\n- Does a helper know how to walk a child out mid-turn?\n\n## Route check\nStops are placed inside the walking area (x -4.4 to 4.4 m, z -2.9 to 2.9 m) with 0.6 m clear at each edge. Spacing between stops is 1.8 to 6 m, and the route fits the 10.54 m diagonal limit. Hazard circles keep 0.7 m clear from every stop.",
+  "plan": {
+   "units": 6,
+   "hazards": 4,
+   "time_limit_s": 240,
+   "turn_limit_s": 240,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a walking course, so the child walks between checkpoints and keeps out of hazard circles; no jumping, climbing or fighting. The game takes 6 clue checkpoints and 4 hazard circles in a 240 s turn. A finished run ends at the secret door; a turn cut off at 240 s still counts its score and checkpoints reached, so the leaderboard works for children who do not finish. The engine scores +100 per checkpoint and -25 per hazard hit, so a child who reaches more checkpoints can still score lower after many hits; the leaderboard ranks by best time for finished runs and by checkpoints reached, then score, for cut-off runs. The engine has no sound beyond short tones, so the story is carried by the labels and the intro card.",
+  "used": [
+   {
+    "decision": "Walking course, runner genre, no jumps or fighting",
+    "card": "none"
+   },
+   {
+    "decision": "Time-out rule: score and checkpoints reached count, kind last card, helper walks child out",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Key moment (dusty map) placed at checkpoint 3, before the last third of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Checkpoint labels use arrival verbs (find, reach, cross, visit, pass, enter) and story lines",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Story told on intro card and in the order of checkpoint labels; no NPC dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Tie-break by time at last checkpoint; cut-off ranking by checkpoints reached then score",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Calm stretch after the denser hazards before the portal",
+    "card": "pt-flow-runner-5min"
+   },
+   {
+    "decision": "Gentle, no-scare look with a friendly, still scenery and a warm palette for children aged 6 to 12",
+    "card": "cs-make-each-checkpoint-a-bedtime-story"
+   },
+   {
+    "decision": "Single player, one walking at once, friends wait outside the floor",
+    "card": "pu-single-headset-birthday-race"
+   },
+   {
+    "decision": "Runner limits: 6 checkpoints inside the floor bounds, 1.8 to 6 m spacing, hazards 0.6 m radius with 0.7 m clear, 240 s stop",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walking player at a time, on the 10 x 7 m ballroom floor in Quest mixed reality.\n2. Time limit: 240 s, set as the turn limit; play stops at 240 s regardless of progress. A runner with a turn limit is allowed; no match-length limit is used.\n3. Checkpoints: 6 ordered checkpoints (plan units = 6), in the storyboard order: (1) lantern clue, (2) painted bookshelf, (3) old rug and dusty map (key moment), (4) window with moon, (5) unlit candle, (6) corridor of portraits. Each label is shown on arrival for about 2 s, with +100 and a short tone.\n4. Placement: all 6 stops inside x -4.4 to 4.4 m, z -2.9 to 2.9 m, with 0.6 m clear at each edge; no stop in a corner. Consecutive spacing between 1.8 and 6 m in straight-line distance, and the full route fits within the 10.54 m diagonal. Coordinates to be fixed by the builder and checked against these bounds.\n5. Portal: placed after checkpoint 6, its leg counted as part of the route and keeping the 1.8 to 6 m spacing; if the leg turns, it counts as a turn in the timing. Portal is a warm archway (visual only).\n6. Hazards: 4 flat soft-coloured rings, about 0.6 m radius, each keeping at least 0.7 m between its edge and any stop and clear of the 1.2 m walking lane. Hazard hit: -25 points and the player returns to the last checkpoint reached.\n7. Scenery: lantern, bookshelf, painted door, window, candle, portrait models as still, non-interactive props beside the route; animations, if any, loop continuously.\n8. Intro card (2 to 4 sentences, about 10 s) and final card (short kind line about the secret door) as specified in the approved prototype.\n9. Time-out card: kind line stating the checkpoints reached, e.g. \"You found four clues, the secret door is close!\"; helper walks the child out.\n10. Scoring: +100 per checkpoint, -25 per hazard hit, time bonus at portal. Leaderboard ranks finished runs by best time; runs cut off at 240 s rank by checkpoints reached, then by score, then by time at the last checkpoint reached.\n11. Flow timing: intro 0:00; checkpoints 1 to 2 by 0:10; checkpoint 3 near 1:00 (before the last third); checkpoints 4 to 5 near 2:00; checkpoint 6 and portal by 3:30; leaderboard 3:45; stop at 4:00.\n12. Playtest checks: label legibility at about 2 s, clean-run time versus one 240 s turn, hazard fairness from walking view, key moment before the last third, time-out card wording, helper walk-out procedure.\n13. Audio: none designed; only the built-in short tones are used.",
+  "said_to_creator": "The game is built as a runner with 6 ordered clue checkpoints, 4 hazard rings and a portal secret door, all within the ballroom floor limits. Each turn is 4 minutes and play stops at 4:00, so a parent collection at 8:30pm can always be handled mid-turn. Runs cut off at the time limit are ranked by checkpoints reached, then score, then time at the last checkpoint; the weekly leaderboard for finished runs still ranks by best time as you asked. The labels are story lines shown on arrival, and there are no voices or music, only short built-in tones.",
+  "used": [
+   {
+    "decision": "Runner genre, solo, one walking player, 240 s turn limit",
+    "card": "[cs-time-limit-range]"
+   },
+   {
+    "decision": "Story told through an intro card and ordered checkpoint labels, no NPC dialogue",
+    "card": "[cs-npc-dialogue-wish]"
+   },
+   {
+    "decision": "Six ordered checkpoints as the collection, scored +100 each",
+    "card": "[cs-inventory-wish]"
+   },
+   {
+    "decision": "Six checkpoints placed for a 10 x 7 m floor, spaced 1.8 to 6 m",
+    "card": "[gn-runner-checkpoints-by-size]"
+   },
+   {
+    "decision": "Key moment (dusty map) placed at checkpoint 3, before the last third; kind time-out card; score at cut-off counts",
+    "card": "[rv-race-not-finished]"
+   },
+   {
+    "decision": "Route kept short enough for a clean run to be longer than one turn; tie-break by time at last checkpoint; ranking by checkpoints then score is stated",
+    "card": "[rv-furthest-at-cutoff]"
+   },
+   {
+    "decision": "Stops within the walking area with 0.6 m edge margin; hazards 0.7 m from stops, 0.6 m radius; 1.2 m lane; portal leg counted as route",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Scenery loops only; no audio design beyond built-in tones",
+    "card": "engine limits"
+   }
+  ]
+ }
+}

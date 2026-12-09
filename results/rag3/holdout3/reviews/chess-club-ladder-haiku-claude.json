@@ -1,0 +1,39 @@
+{
+ "game": "chess-club-ladder",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 3,
+    "changed_silently": 4,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Staff stopping runs at home, since no staff are present when members play alone. The idea of 30 members taking turns on one device, which contradicts the brief and the engine's own copy per player.",
+   "why": "The boards are solid and ramp sensibly, with plain visuals that suit older members. But the build plan turns home solo play into turn-taking on one device with only a local leaderboard and no shared one. That silently changes wishes 5, 6 and 11. The weekly new set is never addressed. Later boards shorten the beat to 3.0 s, which goes against the advice to raise difficulty through counts rather than a faster beat. The dropped 10 minute limit and the dropped fewest-moves rule are both stated."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The claim that the 10-minute cutoff is applied by the game as a session clock, since the engine has no time limit. Staff stopping runs at 600 s at home. Option 2's per-board 10-minute limit, which was not picked.",
+   "why": "B keeps home solo play, a weekly identical set, a shared leaderboard and the Thursday reading. It holds a constant 3.5 s beat and raises difficulty through counts, as the engine advises. The visuals are calm and fit older members. Dropping fewest moves is stated. However, the pick note promises that the game applies the 600 s cutoff and marks boards unsolved, which the engine cannot do. The plan later contradicts this by handing the cutoff to staff, who are not present at home."
+  },
+  "build": "B",
+  "why": "B delivers almost every wish within the limits and follows the beat guidance. Its one flaw is a contradictory timer promise. A silently turns home solo play into one-device turn-taking with no shared leaderboard."
+ }
+}

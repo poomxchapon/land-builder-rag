@@ -1,0 +1,230 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Friday Quest",
+  "description": "A friendly sword quest for a whole class: six short chapters, then the Crown Warden. The hero is kept safe by crown magic.",
+  "game": {
+   "title": "Friday Quest: Sword and Crown",
+   "goal": "Clear the castle and break the Crown Warden's crown before the bell.",
+   "story": "The Crown of the castle has been taken over by sleepy guards, and only a brave hero with a sword can set it right. Fight through the courtyard, the bridge and the gate, climb the throne steps and wake the Crown Warden. Every child who plays helps the whole class win together.",
+   "rules": [
+    "Move with WASD, aim with the mouse, and click to swing your sword. Three hits in a row make a big finishing swing.",
+    "Space or right click dashes and dodges. Red rings are warnings, so dash out of them.",
+    "Shields block hits from the front, so attack from the side or behind.",
+    "Crown magic heals you when you are hit, so you cannot lose. Keep going!",
+    "Beat 5 enemies in a row and your sword glows with extra power for a short time.",
+    "The class wins together if the Crown Warden falls before the bell. If the bell rings first, your chapter and score are shown but do not count as a win."
+   ]
+  },
+  "config": {
+   "theme": "desert",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#3b6fd8",
+    "cape": "#e8b92f"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Crown Warden",
+    "intro": "The Crown Warden wakes. Break the crown before the bell!"
+   },
+   "chapters": [
+    {
+     "title": "The Courtyard",
+     "line": "Guards of the Crown are in the courtyard. Learn the three-hit combo to clear the way.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Bridge",
+     "line": "Shields block from the front. Dash behind them with Space.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather the blue gems",
+      "color": "#3b8fe8",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Gate",
+     "line": "A beast guards the gate. Use the dash to avoid the red rings.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 20,
+      "text": "Hold the gate"
+     }
+    },
+    {
+     "title": "The Garden Wall",
+     "line": "Stand in the golden ring to open the wall.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 12,
+      "text": "Stand in the golden ring"
+     }
+    },
+    {
+     "title": "The Stairs",
+     "line": "Protect the glowing crown stone while little guards rush in.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 20,
+      "text": "Guard the glowing stone"
+     }
+    },
+    {
+     "title": "The Throne Steps",
+     "line": "Something huge sits on the throne above the gate. Clear the last guards.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.glow = false;\ngame.on('start', function () {\n  game.say('Crown Magic', 'You heal when hit. Just keep swinging!');\n});\ngame.on('hurt', function (d) {\n  game.vars.streak = 0;\n  var s = game.state;\n  if (s.hp <= 2) {\n    game.heal(3);\n  } else {\n    game.heal(d);\n  }\n  game.fx(s.player.x, s.player.z, '#ffd84a');\n});\ngame.on('tick', function (dt) {\n  var s = game.state;\n  if (s.hp < s.maxHp * 0.4) {\n    game.heal(1);\n    game.fx(s.player.x, s.player.z, '#ffd84a');\n  }\n});\ngame.on('kill', function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  game.fx(e.x, e.z, '#ffffff');\n  if (game.vars.streak >= 5) {\n    game.vars.streak = 0;\n    game.power(2, 8);\n    game.say('Sword Glow!', 'Your sword is extra strong for a moment.');\n  }\n});\ngame.on('chapter', function (i) {\n  game.vars.streak = 0;\n});\ngame.on('win', function () {\n  game.say('The class wins!', 'The Crown is saved. Well done, everyone!');\n});"
+  },
+  "art_change": "Pastel-free bright cartoon look: the closest theme is desert with the keep scene in daylight, which gives warm sand and gold tones. No logo or custom character is added inside the game.",
+  "followed": [
+   {
+    "what": "Look: bright cartoon, no gore, enemies fall in sparkle",
+    "how": "Day light, keep scene, warm desert palette, and the script adds sparkle bursts on every kill. Nothing gory is made."
+   },
+   {
+    "what": "Story beats: Courtyard, Bridge, Gate, then the Crown Warden",
+    "how": "The first three chapters keep the prototype titles and lines. Three short extra chapters (Garden Wall, Stairs, Throne Steps) fill the approved plan of 6 chapters before the boss."
+   },
+   {
+    "what": "Plan: 6 units, 1 hazard, no time limit, 1 player at once",
+    "how": "There are 6 chapters. The red warning rings from the beast are the hazard. The battle has no engine time limit, and each chapter is kept short (about 20 s) so the boss starts around 2 minutes and a clean run ends by about 155 s."
+   },
+   {
+    "what": "Flow with times: 3-minute turns, session ends at 3:15",
+    "how": "The engine cannot stop at 180 s, so the teacher or a helper stops the turn. Short chapters let a child see the boss in time, and the next child continues from the chapter reached."
+   },
+   {
+    "what": "Rules the player reads: WASD, mouse, 3-hit combo, dash, shield, red rings",
+    "how": "All are in the rules list. Dash is on Space or right click as in the prototype."
+   },
+   {
+    "what": "Scoring: kills, 200 per chapter, boss 2000",
+    "how": "The engine scores kills and cleared chapters. The exact point values are the engine's own and may differ from the prototype's list. The score shows on the whiteboard."
+   },
+   {
+    "what": "Ending: win cheer, or stopped player sees chapter and score",
+    "how": "If the boss falls, the script shows a class-wins message. If the bell stops play, the chapter and score so far are shown and it does not count as a win."
+   },
+   {
+    "what": "Ideally impossible to lose (creator)",
+    "how": "The script heals the hero on every hit and tops up low health, so losing is very unlikely. In the engine this is a strong safety net, not an absolute guarantee."
+   },
+   {
+    "what": "Nothing scary and no winner: the class wins together",
+    "how": "Gentle enemies and sparkles only. The win message is for the whole class, with no ranking between children."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "desert",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "heal on hurt, streak power",
+    "by": "creator"
+   },
+   {
+    "field": "enemy mix",
+    "value": "grunt, shield, beast, swarm, bomber",
+    "by": "default"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

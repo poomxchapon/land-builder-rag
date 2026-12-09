@@ -1,0 +1,120 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Quiet Steps",
+  "description": "A calm chess-piece walk across three boards on the floor, with guards that step on a slow, steady beat.",
+  "game": {
+   "title": "Quiet Steps",
+   "goal": "Walk your piece to each target in order to clear every board, one calm step at a time.",
+   "story": "In a quiet palace, three pieces take turns to cross the halls. The rook, the bishop and the knight each walk their own way past the night watch. Take your time and plan each step.",
+   "rules": [
+    "Step onto a square and stay for about a third of a second to move there. Plan your next square.",
+    "Reach each target in order to clear the board and meet the next piece.",
+    "Do not finish a move on a square a guard can attack.",
+    "Guards move on a steady beat of 3 to 3.5 seconds, and you can always see it before you move.",
+    "You have 3 hearts. Stepping on an attacked square costs a heart and returns you to your last safe square.",
+    "Nothing counts down and nothing ends suddenly. Some squares may be small, so step with care."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The rook walks the straight halls of the palace.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "The bishop keeps to its diagonals past the palace gardens.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.2
+    },
+    {
+     "piece": "knight",
+     "story": "The knight leaps around the palace walls.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3,
+     "king": false
+    }
+   ]
+  },
+  "art_change": "Soft, low-contrast square tones with a calm muted tint for guard squares. No flashing or sudden colour changes. No logo or custom palette can be added, so the closest built-in theme is used.",
+  "followed": [
+   {
+    "what": "Look: board on the soft floor of the 4 x 4 m room",
+    "how": "The engine fits the 6 x 8 board to the floor with the 8-square side along the longer wall. Squares are about 0.5 m, so the rules card warns that some squares may be small."
+   },
+   {
+    "what": "Story beats: rook, bishop, knight boards",
+    "how": "Three boards use the rook, bishop and knight with 2, 3 and 4 targets and 1, 2 and 3 guards, each with its story line."
+   },
+   {
+    "what": "Flow: about 8 minutes, rules card first",
+    "how": "The rules card comes first, then the three boards with beats of 3.5 s, 3.2 s and 3 s. The game ends on a calm card."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list covers one-square steps, capture in order, attacked squares, the steady beat, 3 hearts and no countdown."
+   },
+   {
+    "what": "Scoring: silent, no ranking",
+    "how": "No score, points, ranking or leaderboard appears in any text. The engine counts silently and nothing public is shown."
+   },
+   {
+    "what": "Ending: calm end card, no sudden stop",
+    "how": "The end card shows boards cleared and a gentle message, and the player stays as long as they like. The engine has no time limit."
+   },
+   {
+    "what": "Solo, one player at a time, tablet for watchers",
+    "how": "One player walks at once and the others take turns. Watching on a tablet is optional and no ranking is shown."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "beats",
+    "value": "3.5, 3.2, 3 s",
+    "by": "prototype"
+   },
+   {
+    "field": "guards and targets",
+    "value": "1/2, 2/3, 3/4",
+    "by": "prototype"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "0",
+    "by": "default"
+   },
+   {
+    "field": "no countdown",
+    "value": "no time limit",
+    "by": "creator"
+   },
+   {
+    "field": "hearts and return to safe square",
+    "value": "3 hearts",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

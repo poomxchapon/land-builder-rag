@@ -1,0 +1,140 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Gordon's Gauntlet: Battle Chapters",
+    "genre": "battle",
+    "pitch": "A short sword battle in three chapters of grunts, shields and a few archers, then a crowned boss styled as Gordon who taunts with lines like 'Where are the spreadsheets?'. Each volunteer tries to deal as much damage to the boss as they can in about 4 minutes.",
+    "core_loop": "Clear each chapter by defeating its enemies with sword combos, then face the boss and chip at its health. Damage dealt in the turn decides the winner.",
+    "why_it_fits": "Battle gives a direct, cheerable hit-by-hit action that spectators can follow on the big screen, and the boss fight is the triumphant moment the creator wants. Chapters of grunts and shields teach the controls before the boss arrives."
+   },
+   {
+    "title": "Spreadsheet Chess Dash",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle on 6 x 8 boards where a knight or rook captures targets in order while guards sweep squares on a beat. Boards are the same for everyone, so volunteers can compare how many boards they clear.",
+    "core_loop": "Plan a route that captures each target before guards catch the piece, moving to the next board as each one is cleared.",
+    "why_it_fits": "Tactics suits a shared, comparable challenge, but it does not give the boss confrontation or the damage-to-Gordon framing, so it misses the creator's main wish."
+   },
+   {
+    "title": "Gordon's Walking Audit",
+    "genre": "runner",
+    "pitch": "A walk through checkpoints with hazard circles that send the player back, ending at a portal. Each volunteer walks the course on the PC with the keyboard while the room watches.",
+    "core_loop": "Walk from checkpoint to checkpoint, avoiding hazards, and reach the portal for the best score.",
+    "why_it_fits": "Runner gives a clear visual for spectators, but it has no boss and no damage to Gordon, so it drops the creator's main request."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Battle is the only option that puts the boss fight and the damage-to-boss contest at the center, which is what the creator asked for. Chapters of grunts before the boss give the new players a learning phase and build toward a clear, cheerable finish.",
+  "ruled_out": [],
+  "said_to_creator": "Each turn runs up to 240 seconds, but a battle has no time limit, so the turn ends when the volunteer's time is up and the damage total is recorded. The boss has a fixed look and behaviour in this tool, so Gordon's likeness can only supply the name and intro lines, not his appearance. The winner is decided by total damage to the boss in each turn, as you asked, and the game posts a result only when the turn ends.",
+  "used": [
+   {
+    "decision": "Battle genre chosen to fit a boss-damage contest",
+    "card": "gn-build-a-five-minute-battle-toward"
+   },
+   {
+    "decision": "Chapter 1 kept to grunts with a clear goal so new players can practise",
+    "card": "sp-untimed-practice-opening"
+   },
+   {
+    "decision": "Boss placed after the opening learning chapters",
+    "card": "gn-build-a-five-minute-battle-toward"
+   },
+   {
+    "decision": "Boss named and styled as Gordon with taunt lines",
+    "card": "none"
+   },
+   {
+    "decision": "Turn length kept at 240 s with no time limit in battle",
+    "card": "none"
+   },
+   {
+    "decision": "Tactics kept as a comparable option, not picked",
+    "card": "th-reuse-one-core-challenge-across-three"
+   },
+   {
+    "decision": "Runner option ruled to drop the boss wish",
+    "card": "none"
+   },
+   {
+    "decision": "Chapter count set to 3 within engine limits of 3 to 6",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Gordon's Gauntlet: Battle Chapters, prototype plan\n\n## 1. Look\n- PC battle theme, dark stone hall with warm torchlight, a clean arena floor, the hero seen from a third-person camera behind the shoulder.\n- Palette: deep grey stone, orange torch light, a gold crown on the boss, red warning rings.\n- Grunts are plain soldiers in grey, shields are heavier knights with large tower shields, the boss is a large crowned warrior in dark gold armour.\n- Key art prompt (English, for the picture maker): \"Third-person view from behind a sword-wielding hero in a dark stone hall, torchlight orange on the floor, a crowned armoured warrior raising a blade ahead, dust in the air, cinematic, one frame of real play, no text, logos or interface.\"\n\n## 2. Story beats\n- Intro card: \"Gordon's Gauntlet. The accounts hall is under attack. Clear the halls, then face the Crown of Ledgers.\"\n- Chapter 1 line: \"The first grunts guard the hall. Learn the three-hit sword combo.\"\n- Chapter 2 line: \"Shields block the way. Dash behind them to break their guard.\"\n- Chapter 3 line: \"The hall is quiet, the archers are gone. Gather the ledger scrolls before the Warden wakes.\" (collect goal, light chapter)\n- Chapter 4 line: \"The last wave. Hold the line, then face the boss.\"\n- Boss name: \"Gordon, the Crown of Spreadsheets\". Boss intro: \"Where are the spreadsheets? Break the crown and end the audit.\"\n\n## 3. Flow with times (target end about 205 s)\n- 0:00 to 0:10 intro card and controls (WASD, mouse aim, left click sword, Space dash).\n- 0:10 to 0:50 Chapter 1, clear goal, 4 grunts. Teaches the 3-hit combo.\n- 0:50 to 1:30 Chapter 2, clear goal, 2 shields and 2 grunts. Teaches the dash behind shields.\n- 1:30 to 1:50 Chapter 3, collect goal (3 ledger scrolls), 2 grunts only. Recovery chapter for tired arms.\n- 1:50 to 2:20 Chapter 4, clear goal, 4 grunts, 2 shields, rain off. Peak before the boss.\n- 2:20 onward boss arrives, about 48 health. Boss at T = 140 s is down at 152 s at the earliest; realistic kill takes several times that, so the boss fight is the last stage and must end by 205 s. If the boss is not down at 205 s, the game ends with the boss still standing and the result is posted as is.\n- Final 15 s: decisive rush, boss slams and grunts, then clear victory or time-out card.\n\nTimeline check: chapter 3 (light) sits directly before the boss, chapters 1 and 2 teach one verb each, no beast is used (so no beast in chapter 1 rule holds), no rain used.\n\n## 4. Rules the player reads\n- Move with W A S D, aim with the mouse, left click swings the sword. Third hit of a combo does double damage and reaches further.\n- Space or right click dashes and briefly dodges attacks.\n- Clear the enemies to clear a chapter. Collect the scrolls in chapter 3.\n- Defeat the boss to win. Turns are about 4 minutes; the game ends with the boss result or at the stop.\n\n## 5. Scoring\n- Kills: grunt 50, shield 80. Chapter cleared: 200 each. Boss: 2000 on defeat.\n- Damage to the boss is tracked for the wine winner; the boss score alone is 2000 only when defeated.\n- Win bonus for speed and health left.\n\n## 6. What happens at the end\n- Boss defeated: victory card, Gordon's line \"Fine. The spreadsheets are yours.\"\n- Time stop by staff at about 240 s: the game is not ended by the engine. Staff stop the turn, the player sees the current chapter or boss health bar, and the result is posted only when the game ends. Ask staff to stop the game with the menu key so the result is posted. Stopped results count for the wine rule by boss damage dealt so far, as the creator's rule says.\n- Ranking note for the creator: the engine posts a result only when the game ends, so a stopped turn posts only if staff end it cleanly.\n\n## 7. Playtest questions\n- Can a tired-arm player clear chapter 3 without repeated swings?\n- Does the dash make sense in chapter 2 when shields come?\n- Is the boss fight over by 205 s for a strong player?\n- Does the crowd cheer at the third hit and at the boss falling?\n- Do the grunts stay readable on a big TV from the back of the room?",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": 240,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a sword battle in four stages with Gordon as the fixed boss, which is what you asked for. Battle has no time limit in the engine, so the game will not stop itself at 4 minutes: plan the boss to finish by about 205 s and have staff end the game with the menu key at the stop. A stopped player's result posts only if the game is ended cleanly, and then counts for the wine rule by the boss damage dealt. Only the win counts the boss kill; the engine scores kills and cleared chapters, so the wine rule uses damage dealt to the boss, as you asked, but the engine posts that damage in the result.",
+  "used": [
+   {
+    "decision": "PC battle, third-person sword game with WASD, mouse aim, left click sword and Space dash",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Boss is Gordon as the fixed crowned warrior, name and intro set by the design, no new boss attacks",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Chapter 3 is a light collect chapter with 2 grunts directly before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Four chapters, no beast, no rain, clear goals with at most 4 grunts or 2 shields per chapter",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "decision": "Chapter 1 teaches the combo, chapter 2 teaches the dash, one verb per chapter",
+    "card": "pt-flow-battle-3min-pc"
+   },
+   {
+    "decision": "Boss ends by 205 s with a clear victory or time-out card, stop is handled by staff",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Five-minute arc: teaching, pressure, collect recovery, boss, decisive rush",
+    "card": "gn-build-a-five-minute-battle-toward"
+   },
+   {
+    "decision": "Key art prompt is one real frame with no text, logos or UI",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Story is a short intro card and chapter lines, no dialogue with NPCs",
+    "card": "cs-pc-fantasy-story"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle, PC, solo, one player at the controls, 30 taking turns on one device.\n2. Chapters: 4 grunt/shield chapters plus the boss, all melee with W A S D, mouse aim, left click sword, Space or right click dash.\n3. Chapter 1 (0:10 to 0:50): 4 grunts only, clear goal. Teaches the three-hit combo.\n4. Chapter 2 (0:50 to 1:30): 2 shields and 2 grunts, clear goal. Teaches dash behind shields. Total 4 enemies.\n5. Chapter 3 (1:30 to 1:50): collect goal, 3 ledger scrolls, 2 grunts only. Light recovery chapter.\n6. Chapter 4 (1:50 to 2:20): 4 grunts and 2 shields, clear goal, no rain. Total 6 enemies, under the 9 cap.\n7. No beast anywhere in this plan. No rain.\n8. Boss: name 'Gordon, the Crown of Spreadsheets', intro 'Where are the spreadsheets? Break the crown and end the audit.' Boss arrives at 2:20 (T = 140 s). Earliest down is T+12 = 152 s; the boss fight must finish by 205 s.\n9. Time limit: none in the engine (battle clock counts up). Staff stop the turn at about 240 s with the menu key.\n10. Stopped player: the engine posts a result only when the game ends. A stopped turn posts only if staff end it cleanly with the menu key. Result counts for the wine rule by boss damage dealt so far, as the creator stated.\n11. Score: grunt 50, shield 80, chapter cleared 200, boss 2000 on defeat, win bonus for speed and health left.\n12. Victory card: 'Fine. The spreadsheets are yours.'\n13. Final 15 s: boss slams and grunts keep coming, decisive rush to a clear victory or time-out card.\n14. Playtest: check chapter 3 for tired arms, dash readability in chapter 2, boss kill by 205 s for a strong player, crowd cheer at third hit and boss fall, grunt readability from the back of the room.",
+  "said_to_creator": "The engine has no time limit for battle games, so the game will not stop itself at 4 minutes; staff must stop each turn with the menu key around 240 s. The last chapter and the boss are planned to finish by about 205 s to leave room. A stopped turn posts a result only if staff end it cleanly, and it counts for the wine rule by boss damage dealt so far. Each chapter stays within the enemy limits, and no beast is used.",
+  "used": [
+   {
+    "decision": "Battle genre with grunt and shield chapters, boss fixed, Gordon as boss name and intro",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Chapter 1 grunts only; shields in chapter 2; no beast used",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Chapter enemy counts 4, 4, 2 (collect), 6, all under the PC cap of 9",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Boss end planned by 205 s, staff stop at 240 s, stopped result rule stated",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Five-minute arc: teach, mixed pressure, light recovery, decisive final rush",
+    "card": "gn-build-a-five-minute-battle-toward"
+   }
+  ]
+ }
+}
