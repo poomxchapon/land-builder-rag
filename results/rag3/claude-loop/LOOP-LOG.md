@@ -238,3 +238,26 @@ Made in the app copy while the second hold-out ran on the pinned copy; **not par
 Not built: the catalogue index of models; the three items the second hold-out's mechanical check found.
 
 Checks: rules 57 passed, timing 38, the app's tests 53. App commit `9f3ab3f`.
+
+### Round 11 (9 Dec 2026): the three things the second hold-out's check found
+Built before the third hold-out and measured by it (`../holdout3/RESULT.md`). App commit `c20a0c5`.
+
+| Found by the check | Cause | Done |
+|---|---|---|
+| 7 plans gave a number of boards or chapters outside 3 to 6 (1, 9, 24, 38) beside a text that said "5 boards" | The plan's fields were never explained to the designer: `units` is a bare name | The limits say, from the schema, what `plan.units` counts for the picked kind of game and its range, "the same number the text gives, and never a count of players, enemies, pieces, targets, turns or minutes" |
+| 3 walking courses had 14 to 16 hazards | The ceiling of 12 was in the schema and nowhere in the limits text | Printed, read from the schema |
+| 4 plans had a turn cutoff as long as the whole play | **The check was wrong, not the plans.** All four are solo games where the creator gave the length of one attempt, so one go is the whole play | The check now objects only to a cutoff longer than the whole play, or as long as the match when players take turns in a match. The limits also say when the field applies and to leave it empty otherwise. The second test's count with the corrected check is 22 of 60 without the base and 10 of 60 with it, reported beside the original 14 |
+
+### Third hold-out (9 Dec 2026): round 11 against round 9 on 30 new briefs
+Protocol before any brief. Designs with a number the engine cannot take: 4 of 60 (round 9), 0 of 60 (round 11); exact sign test p = 0.125, **not shown**. Reviewed overall score 6.22 and 6.12 (-0.11, p = 0.62): no difference. Counts written as ranges: 7 build plans to 0. Full result and limits: `../holdout3/RESULT.md`.
+
+**Build and play.** For the first time designs were built: every battle and tactics design through the tool's own build step, then played in the real engine by its test player in headless Chrome. Round 9: 4 of 20 refused (the four the check flagged), 14 played to the end. Round 11: none refused, 19 of 20 played to the end. On the second test's designs the base made little difference to whether a game runs (16 of 22 without it, 21 of 29 with it): the build step holds every design to the engine's ranges, so this count says whether a game runs, not whether it is the game the creator asked for.
+
+**Found by building, not by any review:** the battle engine crashed on a "collect" goal with the default item (a shape its art file never imported; repaired at app commit `a307e61`); the tactics test player gave up when a guard stood in its line (it now waits, `332738f`); and an exhaustive search of all 14,000 tactics board settings found one whose board cannot be won.
+
+### Round 12 (9 Dec 2026): the catalogue index, logged since round 7
+For a walking course, the designer is told which words of the brief have a ready model and which themed sets the library holds, read from the editor's own baked catalogue (1,925 models). The match is by what a model is (the end of its name) and its tags: a first version matched any word and found a "gear-tooth bridge" for "tooth". A word with no match is only "no model under that name"; "boat" does not find "ship". Built after the round 11 copy was pinned: **not measured.** App commit `dcb2d3a`. The code is in `src/catalog.mjs`; the catalogue itself is not published here.
+
+Not built: a decision on games outside the engines (send only method cards, or say so and stop); repairs for the one unwinnable tactics board and for walking courses, which the build-and-play script does not cover.
+
+Checks: rules 59 passed, timing 38, the app's tests 53.
