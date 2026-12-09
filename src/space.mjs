@@ -145,7 +145,10 @@ export function briefErrors(b, plan = {}, where = '') {
   const T = timingFacts({ brief: b || {} }), TL = plan.turn_limit_s ?? plan.turn_seconds;
   if (TL > 0) {
     if (f.turnS && !near(TL, f.turnS)) e.push(`${where}turn cutoff ${TL} s goes against the brief: the creator said a turn lasts ${f.turnS} s. Use ${f.turnS} s`);
-    else if (!f.turnS && f.sessionS && TL >= f.sessionS) e.push(`${where}turn cutoff ${TL} s is as long as the whole match (${f.sessionS} s): a turn is shorter than the match`);
+    // Round 11 (second hold-out's check): one go of a solo game or of "one attempt" IS the whole play, so a cutoff equal to it is no error.
+    // Only a match of turns needs a turn shorter than the match; a cutoff longer than the whole play is wrong in every case.
+    else if (!f.turnS && f.sessionS && TL > f.sessionS && !near(TL, f.sessionS)) e.push(`${where}turn cutoff ${TL} s is longer than the whole play (${f.sessionS} s): one go cannot last longer than that`);
+    else if (!f.turnS && f.sessionS && TL >= f.sessionS && f.turns && b.session_is !== 'attempt') e.push(`${where}turn cutoff ${TL} s is as long as the whole match (${f.sessionS} s): a turn is shorter than the match`);
   }
   const ruledOut = T.cutoff === 'no' || (T.cutoff === 'unknown' && T.hint === 'no' && !T.conflict);   // a confirmed no, or words that plainly say so with nothing against them
   if (ruledOut && (L != null || TL > 0)) e.push(`${where}the creator said there is no cutoff ("${T.evidence[0] || T.clue}"), and the plan has a ${L != null ? 'time limit of ' + L : 'turn cutoff of ' + TL} s. Set it to null. If a cutoff is really needed, keep the creator's choice and put the suggestion in a decision's "conflict" so the creator decides`);
