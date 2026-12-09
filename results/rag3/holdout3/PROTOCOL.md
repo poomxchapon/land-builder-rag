@@ -39,3 +39,17 @@ There is no arm without the base: that question was answered by the first two te
 - The check's own rule about turn cutoffs was changed between the tests (above). It is applied to both arms here, and the count under the old rule is reported beside it.
 - The two arms differ by rounds 10 and 11 together. This test cannot say which round did what, except through the rough text counts.
 - The reviewers read the round 11 limits text, which includes the hazard ceiling; that favours r11 on that one point.
+
+## Addendum (9 Dec 2026, 18:46 UTC): build the games and let the engine's test player finish them
+
+Written while the designs of this test are being made. No design of this test has been opened, checked or reviewed. Committed before the reviews start.
+
+Every earlier write-up ends with "nobody builds or plays the games". Part of that can be done by code, so it is added as a **secondary** measure (`build-play.mjs`), with no test of significance:
+
+- Every design that picked a **battle** or a **tactics** game is given to the tool's own build step: the app's build prompt (`ai/flows.mjs`) with the approved prototype, checked by the app's own schema and checks (`ai/schema.mjs`), with at most two repairs, as the app does. The model that answers is Claude Sonnet 5.5, not the app's usual model. A design whose plan the build step cannot follow is counted as **refused**.
+- Each game file that comes out is loaded into the real engine (`pc/battle.html`, `pc/tactics.html`) in headless Chrome and played by the engine's own test player (`?bot=1`), which makes real moves and cannot be hurt. Counted: games **played to the end**, and games that loaded and could not be finished.
+- Arms: r9, r11 and r11c. An r11c design that was not sent back is the r11 design and is not built a second time.
+
+**What this is not.** The test player cannot be hurt, so this says that a game loads and can be finished, not that it is fun, fair or of the right length. Walking courses are left out: their build step needs the 3D editor and the model catalogue in a browser. Mixed reality designs are run in the desktop preview of the same engine, not in a headset. No person plays anything.
+
+**Seen before this addendum was written.** The script was tried on two games of the second test (seven designs). Four built and three were refused, all three because the plan's count was outside 3 to 6. Of the four that built, three were played to the end and one crashed the engine: the battle engine's art file uses a torus shape it never imported, so a "collect" goal with the default item shape throws an error. That is a bug in the engine, not in a design. It is repaired in the working copy (app commit `a307e61`) and not in the two pinned copies. So every play is run twice and both are reported: on the round 11 engine as pinned, and on the same engine with that one import repaired. The same script is also run on all designs of the second test (`BUILD-holdout2.json`), which is after the fact there.
