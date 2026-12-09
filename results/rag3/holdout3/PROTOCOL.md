@@ -40,7 +40,7 @@ There is no arm without the base: that question was answered by the first two te
 - The two arms differ by rounds 10 and 11 together. This test cannot say which round did what, except through the rough text counts.
 - The reviewers read the round 11 limits text, which includes the hazard ceiling; that favours r11 on that one point.
 
-## Addendum (9 Dec 2026, 18:46 UTC): build the games and let the engine's test player finish them
+## Addendum (9 Dec 2026, 18:50 UTC): build the games and let the engine's test player finish them
 
 Written while the designs of this test are being made. No design of this test has been opened, checked or reviewed. Committed before the reviews start.
 
