@@ -1,0 +1,674 @@
+{
+ "id": "coral-guard",
+ "set": "battle",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 32.95,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15223,
+    "output": 3421,
+    "thinking": 0
+   },
+   "rag": [
+    "un-default-lighting",
+    "cu-underwater",
+    "th-target-feelings-guide-design-options",
+    "gn-battle-kids-ramp",
+    "sp-untimed-practice-opening",
+    "cs-pc-fantasy-story",
+    "gn-turn-taking-tactics-time-trial",
+    "gn-cross-example-one-world",
+    "cu-pirates"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 37.907,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16943,
+    "output": 4008,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-battle-boss-fixed",
+    "gn-battle-pc-controls",
+    "cs-key-art-ui-text",
+    "gn-make-battle-defense-readable-on-the",
+    "pt-pal-underwater",
+    "cu-pirates",
+    "pt-teach-by-doing-stage-one",
+    "sp-untimed-practice-opening",
+    "gn-battle-kids-ramp"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 73.121,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+    ]
+   ],
+   "usage": {
+    "input": 43687,
+    "output": 8849,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-beast-chapter-1",
+    "cs-time-limit-range",
+    "gn-battle-chapter1-grunts-only",
+    "gn-battle-pc-nine-cap",
+    "gn-battle-kids-ramp",
+    "cu-pirates"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Reef Guard: Save the Coral Nursery",
+    "pitch": "You are the youngest sea guard, and the baby corals are counting on you. Send the hungry crabs packing, replant loose coral pieces, and face Old Ribbon, the grumpy moray eel.",
+    "core_loop": "Spot who is coming, bonk crabs or dash clear of a red ring, rescue coral pieces, plant them in the nursery, get ready for the next visitors.",
+    "mechanics": "PC sword action with a 3-hit combo and a dash. 4 short chapters with 3 to 5 enemies each, then the boss. 1 clear: a few basic crabs, no timer, to learn the controls. 2 collect: gather 5 loose coral pieces and carry them to the nursery zone while shield crabs block from the front. 3 defend: protect the nursery for 40 s from one big crab and two basic crabs. 4 capture: hold the nursery zone against an easy mix, where planting a coral piece makes you faster for a few seconds. Then Old Ribbon, the moray eel. Enemies keep the engine's own look and the story calls them crabs and an eel; the coral pieces are simple shapes. There is no game time limit; chapters are kept short to aim for about 6 minutes. Story line: a coral is an animal, made of many tiny polyps.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy comes from being the guard the nursery depends on; challenge comes from choosing each moment between planting coral and stopping crabs.",
+    "environment_fit": "Played on a computer screen, so no real room is needed. The ice theme's cool light with the crystal cave scene is the closest fit to an undersea grotto; the engine has no water or reef scene for this genre.",
+    "players_fit": "Ages 8 to 11 get few enemies at a time, healing after each chapter, and a small set of controls: move, hit, dash. Defeated crabs are described as scuttling home.",
+    "theme": "Crystal cave scene in cool ice colours, told as an undersea coral grotto",
+    "lighting": "default",
+    "route": "Open arena with the coral nursery zone in the middle and enemies coming in from the edges",
+    "risks": [
+     "Enemies and boss keep the engine's own look, so children must accept from the story that they are crabs and an eel.",
+     "Carrying coral while enemies attack may be hard for the youngest players; a playtest should check the pace of chapters 2 and 3."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "collect",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Anyone passing the screen can follow the crabs closing in on the nursery and the final meeting with the eel.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Every chapter has a different goal, and plant-or-protect is a real choice that builds to a boss.",
+     "mr_fit": "The brief is PC, so this rates screen fit: mouse and keyboard action works, but the scene is a cave and not a true reef.",
+     "players_fit": "Gentle ramp and healing suit ages 8 to 11, though dash timing may take some children a few tries.",
+     "buildability": "Uses standard goals, zones and simple pickups; only the carry and speed-up rules need a script."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The concept is about protecting something from hungry creatures and a moray eel, which matches this genre's defend goal and boss most directly. The untimed first chapter teaches the controls, then every chapter asks for something new. It serves both fantasy and challenge while staying friendly.",
+    "sources": [
+     "gn-battle-kids-ramp",
+     "sp-untimed-practice-opening",
+     "gn-cross-example-one-world",
+     "th-target-feelings-guide-design-options"
+    ]
+   },
+   {
+    "title": "Tidepool Tactics",
+    "pitch": "Become a sea guard who moves like a chess piece. Reach each baby coral in the right order while crab patrols and a watchful moray sweep the reef.",
+    "core_loop": "Read the threatened squares, plan a path, move on a safe beat, reach the next coral in order.",
+    "mechanics": "4 boards of 6 x 8 squares, on which you are the piece. Board 1: rook, 2 coral targets, no guards, to learn moving. Board 2: bishop, 3 targets, 1 crab guard moving every 3.5 s. Board 3: knight, 3 targets, 1 guard every 3.5 s, with cracked squares as weak sand. Board 4: queen, 4 targets, 2 guards every 3 s and tables as rocks, with the last guard told as the moray. Targets and guards keep the engine's look. There is no time limit; a clock counts up for the leaderboard, and the aim is about 6 minutes. Story line: many corals get most of their food from tiny algae living inside them.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from planning and timing safe moves; fantasy comes from being the guard who slips past the patrols to tend each coral.",
+    "environment_fit": "Played on a computer screen, where the whole board and its threatened squares can be seen at once. No real room is needed.",
+    "players_fit": "Children of 8 to 11 can choose squares at their own thinking pace, and one new piece per board keeps the rules small. No chess knowledge is assumed, so the first board has no guards.",
+    "theme": "Reef puzzle told through story lines on the game's board",
+    "lighting": "default",
+    "route": "Short planned moves across each board, zig-zagging between ordered targets",
+    "risks": [
+     "Children who have never played chess may need time to learn the knight and bishop moves.",
+     "The moray is a patrolling guard, so it is less dramatic than a boss."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Someone beside the player could see the whole board and the squares to avoid.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Satisfying planning with a new piece each board, but a quieter kind of excitement.",
+     "mr_fit": "The brief is PC, so this rates screen fit: a board read at a glance suits a monitor.",
+     "players_fit": "Simple controls, but chess moves are new to some 8-year-olds.",
+     "buildability": "Uses only standard boards, pieces, guards and cracked squares, and code proves each board solvable."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "This answers the challenge feeling with thinking instead of fast hands, so it suits children who prefer puzzles. Protecting becomes outsmarting the patrols. The guard-free first board keeps the start simple, and each later board changes the piece.",
+    "sources": [
+     "sp-untimed-practice-opening",
+     "gn-turn-taking-tactics-time-trial",
+     "gn-cross-example-one-world"
+    ]
+   },
+   {
+    "title": "The Coral Keeper's Patrol",
+    "pitch": "Swim out on your first patrol as a sea guard. Follow the reef path, tend every nursery bed, avoid the crab patches, and pass the moray's cave to bring the reef home safe.",
+    "core_loop": "Follow the path to the next coral bed, steer around the danger circles, tend the bed, read the next piece of the story.",
+    "mechanics": "PC walking course played with WASD. 8 checkpoints touched in order: Report for duty, Check the baby corals, Sweep away the sand, Tend the staghorn bed, Greet the sea turtle, Pass the moray's cave, Tend the last bed, Ring the all-clear shell. 4 red hazard circles send you back to the last checkpoint: 3 crab patches, then 1 by the moray's cave. A portal ends the patrol. Time limit 360 s. Intro story fact: a coral is an animal, made of many tiny polyps.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy comes from a full reef around you and a guard's duties; challenge comes from steering past the hazards within the time.",
+    "environment_fit": "Played on a computer screen with no real room needed, so the world can be a full underwater reef of coral arches, kelp, jellyfish and giant clams.",
+    "players_fit": "WASD movement is easy for ages 8 to 11, and a mistake only sends you back one checkpoint.",
+    "theme": "Friendly underwater reef: coral arches, glowing kelp, jellyfish, giant clams and a whirlpool portal",
+    "lighting": "night",
+    "route": "Loop from the guard post around the reef and back to a whirlpool portal near the start",
+    "risks": [
+     "Crabs and the eel are danger circles to avoid, so you guard the nursery through story and not by defending it.",
+     "It offers the least challenge of the three for confident players."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "story",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No spectators are planned. Anyone looking on can enjoy the glowing reef and see which checkpoint comes next.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Beautiful and easy to follow, but protecting is only told in the story.",
+     "mr_fit": "The brief is PC, so this rates screen fit: the reef models give the truest underwater look of the three.",
+     "players_fit": "The simplest controls and the gentlest penalty for ages 8 to 11.",
+     "buildability": "Standard checkpoints and hazards with reef models; a full reef scene takes careful placing."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This is the option that looks most like the sea, with the simplest controls in the brief's spirit. It serves fantasy first and adds light challenge through hazards and the 6-minute limit. Night lighting lets the glowing reef pieces stand out on a screen.",
+    "sources": [
+     "cu-underwater",
+     "un-default-lighting",
+     "gn-cross-example-one-world"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Reef Guard: Save the Coral Nursery is the only one where the child actually defends the nursery from crabs and then faces the moray eel, so it serves both fantasy and challenge most fully."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Reef Guard: Save the Coral Nursery",
+  "logline": "You are the youngest sea guard: send hungry crabs scuttling home, replant loose coral, and face Old Ribbon the moray eel in a fight where every moment asks you to plant or protect.",
+  "pillars": [
+   "The nursery needs me: every chapter happens around the coral nursery in the middle",
+   "Plant or protect: from chapter 2, choose what matters most right now",
+   "Friendly but real challenge: few enemies, clear warnings, and a new task each chapter"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a crystal cave in cool ice light, told as an undersea grotto",
+   "mood": "Cool, bright, brave and friendly",
+   "prompt_style": "Stylized low-poly 3D, flat shaded, crystal cave with cool icy blue light, bright, friendly and adventurous mood for children",
+   "palette": [
+    "#0a4f8f",
+    "#5fb8e0",
+    "#e6fbff",
+    "#b9a5e8",
+    "#e63946"
+   ],
+   "palette_names": [
+    "Deep grotto blue",
+    "Ice crystal blue",
+    "Pale foam white",
+    "Coral piece lilac",
+    "Warning ring red"
+   ]
+  },
+  "key_art": {
+   "caption": "One coral piece left to plant, and a red ring at your feet: dash!",
+   "prompt": "Third-person view from behind and slightly above a young hero with a short sword, in a stylized low-poly flat-shaded crystal cave lit by cool icy blue light. The hero dashes out of a glowing red warning circle on the cave floor, towards a round pale glowing zone in the middle of the arena where a few simple lilac spheres rest. Two small basic humanoid enemies and one enemy with a shield walk in from the edges. Tall blue crystals frame the scene, bright and friendly mood, no blood. No text, logos or interface."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "First watch",
+    "caption": "Chapter 1. The nursery is yours to guard. Three basic crabs wander in, and there is no timer, so you can learn to hit and dash.",
+    "player_does": "Moves with WASD, aims with the mouse, lands the 3-hit combo and dashes out of red rings."
+   },
+   {
+    "beat": "middle",
+    "title": "Plant or protect",
+    "caption": "Chapter 2 asks you to bring 5 loose coral pieces home past two shield crabs and two basic crabs. In chapter 3 a big crab and two basic crabs come for the nursery, and you defend it for 40 seconds.",
+    "player_does": "Carries one coral piece at a time to the nursery zone and plants it, then steps between the big crab and the nursery."
+   },
+   {
+    "beat": "climax",
+    "title": "Hold the nursery",
+    "caption": "Chapter 4. Five enemies press in while you hold the nursery zone for 30 seconds in all. Loose coral lies outside it: leave to fetch a piece and you plant it for a short burst of speed, but the zone is unguarded while you are gone.",
+    "player_does": "Chooses between holding the zone and dashing out for coral, then uses the speed burst to push the crabs back."
+   },
+   {
+    "beat": "end",
+    "title": "Old Ribbon wakes",
+    "caption": "The grumpy moray eel of the story arrives with two crab helpers at a time. Below half health Old Ribbon gets faster and adds more rings. Win, and the nursery is safe.",
+    "player_does": "Dashes out of the slam rings, clears the helpers and lands the strong third hit on Old Ribbon."
+   }
+  ],
+  "hud": [
+   "Health",
+   "Chapter goal and progress (crabs left, coral planted, seconds to hold)",
+   "Boss health in the final fight",
+   "Clock counting up for the leaderboard"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: you are the youngest sea guard and the nursery needs you."
+   },
+   {
+    "t": "0:15",
+    "what": "Chapter 1, clear: 3 basic crabs, untimed, to learn move, hit and dash."
+   },
+   {
+    "t": "1:00",
+    "what": "Chapter 2, collect: the story line gives the coral fact, then carry 5 pieces to the nursery past 2 shield crabs and 2 basic crabs."
+   },
+   {
+    "t": "2:20",
+    "what": "Chapter 3, defend: protect the nursery for 40 s from 1 big crab and 2 basic crabs. The story line hints that something long is stirring in the cave."
+   },
+   {
+    "t": "3:20",
+    "what": "Chapter 4, capture: hold the nursery zone for 30 s against 2 basic, 2 shield and 1 tiny fast crab, with coral to plant for speed."
+   },
+   {
+    "t": "4:20",
+    "what": "Boss: Old Ribbon the moray eel, with red rings and crab helpers."
+   },
+   {
+    "t": "6:00",
+    "what": "Aimed finish: Old Ribbon swims home, the nursery is safe, and the clock shows your time."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Player start",
+     "x": 0.5,
+     "y": 0.72,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Coral nursery zone",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.13,
+     "kind": "goal"
+    },
+    {
+     "name": "Loose coral, left",
+     "x": 0.2,
+     "y": 0.45,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "Loose coral, right",
+     "x": 0.8,
+     "y": 0.45,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "Old Ribbon arrives",
+     "x": 0.5,
+     "y": 0.16,
+     "r": 0.12,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can an 8-year-old dash out of the red rings in time after chapter 1?",
+   "In chapters 2 and 4, do players really weigh planting against fighting, or ignore one of them?",
+   "Do children accept the enemies as crabs and the crowned boss as Old Ribbon, and does the boss still feel friendly?",
+   "Can players repeat the coral fact afterwards, and does one play take about 6 minutes?"
+  ],
+  "decisions": [
+   {
+    "what": "Story and enemies",
+    "choice": "A young sea guard protects the nursery from crabs, with the moray eel as the final boss",
+    "by": "creator",
+    "quote": "protects a coral nursery from hungry crabs and a moray eel"
+   },
+   {
+    "what": "What the enemies really look like",
+    "choice": "Crabs keep the engine's own enemy looks and coral pieces are simple shapes. Only names and story lines make them sea creatures.",
+    "by": "engine"
+   },
+   {
+    "what": "The boss fight",
+    "choice": "Old Ribbon is the engine's fixed boss, a large crowned warrior with red ring slams, 2 helpers every few seconds and a faster second half. We choose only the name and intro line.",
+    "by": "card",
+    "card": "gn-battle-boss-fixed",
+    "conflict": "You asked for friendly, and this boss looks more serious than a moray eel. A playful intro line softens it: \"Old Ribbon is awake and grumpy. Show him this nursery is guarded!\" Keep the boss as the eel?"
+   },
+   {
+    "what": "Controls",
+    "choice": "Move with WASD, aim with the mouse, left click for the 3-hit combo, Space or right click to dash. Coral is picked up and planted by walking, with no extra key.",
+    "by": "creator",
+    "quote": "simple controls"
+   },
+   {
+    "what": "How players learn",
+    "choice": "Chapter 1 is an untimed clear goal with only 3 basic crabs",
+    "by": "card",
+    "card": "sp-untimed-practice-opening"
+   },
+   {
+    "what": "Difficulty ramp",
+    "choice": "4 chapters with 3, 4, 3 and 5 enemies, one big crab in chapter 3, and 2 health healed after each chapter",
+    "by": "card",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "what": "The central choice",
+    "choice": "Plant or protect: carry coral in chapter 2. In chapter 4, planting a piece gives a few seconds of speed.",
+    "by": "option"
+   },
+   {
+    "what": "Carrying and timing numbers",
+    "choice": "One coral piece carried at a time, a 30 s hold in chapter 4 and a 5 s speed burst",
+    "by": "default"
+   },
+   {
+    "what": "The true coral fact",
+    "choice": "Shown as the chapter 2 story line: \"Reef coral is a colony of many tiny animals called polyps.\"",
+    "by": "creator",
+    "quote": "teach one true fact about coral"
+   },
+   {
+    "what": "Look and colours",
+    "choice": "Ice theme and crystal cave scene. The palette here guides the mood; the game uses the ice theme's own colours, with no water or reef scene.",
+    "by": "engine"
+   },
+   {
+    "what": "Session length",
+    "choice": "Aim for about 6 minutes through short chapters. There is no game time limit; the clock only counts up, so slower players may take longer.",
+    "by": "engine"
+   },
+   {
+    "what": "How defeat is told",
+    "choice": "Story lines say the crabs scuttle home and Old Ribbon swims home. The engine's own defeat effect does not change.",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "default",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "From the first line you are the sea guard, and the nursery in the middle is yours to protect."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Holding the zone against five enemies while deciding when to risk leaving for a speed-giving coral piece tests everything learned."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "end",
+    "how": "The youngest guard stands up to Old Ribbon, the creature the story hinted at, and saves the nursery."
+   }
+  ]
+ },
+ "build": {
+  "name": "Reef Guard: Save the Coral Nursery",
+  "description": "A young sea guard sends hungry crabs home, replants loose coral and faces Old Ribbon the moray eel.",
+  "game": {
+   "title": "Reef Guard: Save the Coral Nursery",
+   "goal": "Protect the coral nursery through 4 chapters, then send Old Ribbon the moray eel home.",
+   "story": "You are the youngest sea guard, and the baby corals are counting on you. Hungry crabs are coming to the nursery, and loose coral needs planting. Something long and grumpy is stirring deep in the grotto. Send the visitors scuttling home!",
+   "rules": [
+    "Move with WASD, aim with the mouse, left click to hit. The third hit in a row is the strongest.",
+    "Press Space or right click to dash out of red rings.",
+    "Chapter 2: touch a lilac coral piece to carry it, one at a time. Walk into the nursery circle to plant it. Plant 5 to finish the chapter.",
+    "Chapter 3: keep the big crab and its friends away from the nursery until it is safe.",
+    "Chapter 4: stand in the nursery zone until it is held. You can leave to fetch coral: each piece you plant makes you faster for a moment, but the zone is unguarded while you are gone.",
+    "You heal 2 health after each chapter. The clock only counts up, so play at your own pace."
+   ]
+  },
+  "config": {
+   "theme": "ice",
+   "scene": "crystal",
+   "hero": {
+    "look": "knight",
+    "body": "#5fb8e0",
+    "cape": "#0a4f8f"
+   },
+   "speed": 0.85,
+   "boss": {
+    "name": "Old Ribbon",
+    "intro": "Old Ribbon is awake and grumpy. Show him this nursery is guarded!"
+   },
+   "chapters": [
+    {
+     "title": "First Watch",
+     "line": "The nursery is yours to guard. Hit the three crabs and they will scuttle home. Dash out of red rings!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Plant or Protect",
+     "line": "Reef coral is a colony of many tiny animals called polyps. Carry 5 loose pieces home!",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Big Crab",
+     "line": "A big crab wants the nursery! Stand in its way. And listen: something long is stirring in the cave.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "defend",
+      "seconds": 40,
+      "text": "Protect the nursery",
+      "color": "#b9a5e8"
+     }
+    },
+    {
+     "title": "Hold the Nursery",
+     "line": "Stay in the nursery zone, or leave to fetch coral for a burst of speed. You choose!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "swarm",
+       "n": 1
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "capture",
+      "seconds": 30,
+      "text": "Hold the nursery zone",
+      "color": "#5fb8e0"
+     }
+    }
+   ],
+   "script": "var v = game.vars;\nv.ch = -1; v.carry = false; v.planted = 0; v.items = []; v.zone = null; v.x = 0; v.z = 0; v.r = 2.2;\n\nfunction clearItems() {\n  for (var i = 0; i < v.items.length; i++) { game.remove(v.items[i]); }\n  v.items = [];\n}\nfunction showCoral() {\n  clearItems();\n  var a = game.state.arena;\n  var off = Math.min(Math.max(a.w * 0.6, v.r + 2), a.w - 1);\n  var z = -a.d * 0.1;\n  var count = v.ch === 1 ? Math.min(2, 5 - v.planted) : 2;\n  var first = v.planted % 2 === 0 ? -1 : 1;\n  for (var i = 0; i < count; i++) {\n    var side = i === 0 ? first : -first;\n    v.items.push(game.item({ x: side * off, z: z + game.rand(-1, 1), tag: \"coral\", color: \"#b9a5e8\", shape: \"star\" }));\n  }\n}\nfunction showHud() {\n  if (v.ch === 1) {\n    game.hud((v.carry ? \"Carry it to the nursery circle! \" : \"Pick up a lilac coral piece. \") + \"Planted: \" + v.planted + \" / 5\");\n  }\n}\ngame.on(\"chapter\", function (i) {\n  clearItems();\n  if (v.zone) { game.remove(v.zone); v.zone = null; }\n  v.ch = i; v.carry = false; v.planted = 0; v.x = 0; v.z = 0;\n  game.hud(\"\");\n  if (i === 3) {\n    var g = game.state.goal;\n    if (g && typeof g.x === \"number\" && typeof g.z === \"number\") { v.x = g.x; v.z = g.z; }\n  }\n  if (i === 0 || i === 1 || i === 3) {\n    v.zone = game.zone({ x: v.x, z: v.z, r: v.r, tag: \"nursery\", color: \"#5fb8e0\" });\n  }\n  if (i === 1) { game.hold(); }\n  if (i === 1 || i === 3) { showCoral(); showHud(); }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag !== \"coral\" || v.carry || (v.ch !== 1 && v.ch !== 3)) { return; }\n  v.carry = true;\n  clearItems();\n  game.fx(e.x, e.z, \"#b9a5e8\");\n  showHud();\n});\ngame.on(\"tick\", function () {\n  if (!v.carry) { return; }\n  var p = game.state.player;\n  var dx = p.x - v.x, dz = p.z - v.z;\n  if (dx * dx + dz * dz > v.r * v.r) { return; }\n  v.carry = false;\n  v.planted += 1;\n  game.fx(v.x, v.z, \"#b9a5e8\");\n  if (v.ch === 3) {\n    game.speed(1.4, 5);\n    game.say(\"Coral planted!\", \"You are faster for 5 seconds\");\n    showCoral();\n  } else if (v.planted >= 5) {\n    v.ch = -1;\n    game.hud(\"\");\n    game.next();\n  } else {\n    showCoral();\n    showHud();\n  }\n});\ngame.on(\"win\", function () {\n  game.say(\"The nursery is safe!\", \"Old Ribbon swims home. Well done, sea guard.\");\n});"
+  },
+  "followed": [
+   {
+    "what": "Story and enemies",
+    "how": "The story, chapter lines and boss tell of a young sea guard, hungry crabs and Old Ribbon the moray eel."
+   },
+   {
+    "what": "What the enemies really look like",
+    "how": "Only names and lines make them sea creatures. Enemies keep the engine's looks, and coral pieces are lilac star shapes."
+   },
+   {
+    "what": "The boss fight",
+    "how": "The fixed engine boss is kept. Only its name and the approved playful intro line are set, and the script changes nothing in its fight."
+   },
+   {
+    "what": "Controls",
+    "how": "The rules list WASD, mouse, left click and Space or right click. Coral is picked up and planted by walking."
+   },
+   {
+    "what": "How players learn",
+    "how": "Chapter 1 is a clear goal with 3 grunts, no timer and a line that explains hitting and dashing."
+   },
+   {
+    "what": "Difficulty ramp",
+    "how": "4 chapters with 3, 4, 3 and 5 enemies, and one beast in chapter 3 only. The engine heals 2 after each chapter."
+   },
+   {
+    "what": "The central choice",
+    "how": "Chapter 2 has coral to carry past crabs. In chapter 4, leaving the zone for coral earns speed when it is planted."
+   },
+   {
+    "what": "Carrying and timing numbers",
+    "how": "The script allows one piece at a time and gives a 5 s burst. The chapter 4 goal is 30 s. The seconds live in the goals and script, not in the rules text. Chapter 2 counts 5 planted pieces in the script on top of a clear goal, because the engine's own collect goal has no carrying."
+   },
+   {
+    "what": "The true coral fact",
+    "how": "The chapter 2 line says: \"Reef coral is a colony of many tiny animals called polyps.\""
+   },
+   {
+    "what": "Look and colours",
+    "how": "Theme ice and scene crystal with the scene's own light. No water or reef is promised."
+   },
+   {
+    "what": "Session length",
+    "how": "Short chapters aim for about 6 minutes. There is no game time limit, and the rules say the clock only counts up."
+   },
+   {
+    "what": "How defeat is told",
+    "how": "The chapter 1 line says crabs scuttle home, and the win message says Old Ribbon swims home. The defeat effect is unchanged."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "ice, crystal",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "enemy ramp",
+    "value": "3, 4, 3, 5",
+    "by": "card",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "field": "chapter 1",
+    "value": "3 grunts, no rain",
+    "by": "card",
+    "card": "gn-battle-chapter1-grunts-only"
+   },
+   {
+    "field": "script rule",
+    "value": "carry and plant coral, speed burst",
+    "by": "prototype"
+   },
+   {
+    "field": "timers",
+    "value": "40 s defend, 30 s hold, 5 s burst",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter 2 goal type",
+    "value": "clear, held by script until 5 planted",
+    "by": "default"
+   },
+   {
+    "field": "enemy speed",
+    "value": "0.85",
+    "by": "default"
+   },
+   {
+    "field": "burst strength and zone size",
+    "value": "1.4 times, radius 2.2",
+    "by": "default"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, blue",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

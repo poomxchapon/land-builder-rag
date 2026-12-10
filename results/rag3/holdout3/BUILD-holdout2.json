@@ -1,0 +1,1097 @@
+{
+ "test": "holdout2",
+ "build_model": "claude-sonnet-5-5 with the app's build prompt and checks (app at c20a0c5)",
+ "all": {
+  "none": {
+   "designs": 22,
+   "built_first_try": 15,
+   "built_after_repair": 2,
+   "refused": 5,
+   "played_to_the_end": 12,
+   "loaded_but_not_finished": 5,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 29,
+   "built_first_try": 22,
+   "built_after_repair": 0,
+   "refused": 7,
+   "played_to_the_end": 18,
+   "loaded_but_not_finished": 4,
+   "units_differ_from_plan": 0
+  }
+ },
+ "battle": {
+  "none": {
+   "designs": 9,
+   "built_first_try": 6,
+   "built_after_repair": 2,
+   "refused": 1,
+   "played_to_the_end": 5,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 11,
+   "built_first_try": 8,
+   "built_after_repair": 0,
+   "refused": 3,
+   "played_to_the_end": 7,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  }
+ },
+ "tactics": {
+  "none": {
+   "designs": 13,
+   "built_first_try": 9,
+   "built_after_repair": 0,
+   "refused": 4,
+   "played_to_the_end": 7,
+   "loaded_but_not_finished": 2,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 18,
+   "built_first_try": 14,
+   "built_after_repair": 0,
+   "refused": 4,
+   "played_to_the_end": 11,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  }
+ },
+ "haiku": {
+  "none": {
+   "designs": 10,
+   "built_first_try": 5,
+   "built_after_repair": 1,
+   "refused": 4,
+   "played_to_the_end": 4,
+   "loaded_but_not_finished": 2,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 13,
+   "built_first_try": 7,
+   "built_after_repair": 0,
+   "refused": 6,
+   "played_to_the_end": 6,
+   "loaded_but_not_finished": 1,
+   "units_differ_from_plan": 0
+  }
+ },
+ "sonnet": {
+  "none": {
+   "designs": 12,
+   "built_first_try": 10,
+   "built_after_repair": 1,
+   "refused": 1,
+   "played_to_the_end": 8,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  },
+  "base": {
+   "designs": 16,
+   "built_first_try": 15,
+   "built_after_repair": 0,
+   "refused": 1,
+   "played_to_the_end": 12,
+   "loaded_but_not_finished": 3,
+   "units_differ_from_plan": 0
+  }
+ },
+ "rows": [
+  {
+   "game": "bakery-counter-knights",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 8,
+   "config_units": 6,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 6 boards but the approved prototype says 8: keep 8"
+   ],
+   "refused_for": [
+    "the plan has 6 boards but the approved prototype says 8: keep 8"
+   ]
+  },
+  {
+   "game": "bakery-counter-knights",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 5 of 6",
+    "units_played": 6,
+    "moves": 33,
+    "real_ms": 7626,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "bakery-counter-knights",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 33,
+    "real_ms": 7440,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "bakery-counter-knights",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 2 of 5",
+    "units_played": 5,
+    "moves": 6,
+    "real_ms": 3123,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "cafe-floor-patrol",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 31,
+    "real_ms": 5924,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "cafe-floor-patrol",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 1,
+   "config_units": 6,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 6 boards but the approved prototype says 1: keep 1"
+   ],
+   "refused_for": [
+    "the plan has 6 boards but the approved prototype says 1: keep 1"
+   ]
+  },
+  {
+   "game": "cafe-floor-patrol",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 58,
+    "real_ms": 9416,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-warmup",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 3,
+    "moves": 14,
+    "real_ms": 4354,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-warmup",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 1,
+   "config_units": 3,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 3 boards but the approved prototype says 1: keep 1"
+   ],
+   "refused_for": [
+    "the plan has 3 boards but the approved prototype says 1: keep 1"
+   ]
+  },
+  {
+   "game": "escape-room-warmup",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 3,
+    "moves": 20,
+    "real_ms": 4059,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "escape-room-warmup",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 3,
+    "moves": 21,
+    "real_ms": 5713,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "flatmates-troll-night",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 8,
+   "config_units": 6,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "$.game.rules: allows at most 6 items, has 7",
+    "the plan has 6 chapters but the approved prototype says 8: keep 8",
+    "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: scene"
+   ],
+   "refused_for": [
+    "the plan has 6 chapters but the approved prototype says 8: keep 8"
+   ]
+  },
+  {
+   "game": "flatmates-troll-night",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 24,
+   "config_units": 5,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 5 chapters but the approved prototype says 24: keep 24"
+   ],
+   "refused_for": [
+    "the plan has 5 chapters but the approved prototype says 24: keep 24"
+   ]
+  },
+  {
+   "game": "flatmates-troll-night",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "$.config.chapters[2].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+    "$.config.chapters[3].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+    "the plan has 4 chapters but the approved prototype says 5: keep 5"
+   ],
+   "play": {
+    "ok": false,
+    "outcome": "no report",
+    "error": "no report from the page in 220 s",
+    "page_errors": [
+     "exception: ReferenceError: tor is not defined\n    at orb (http://localhost:5199/pc/lp/battle-art.js:202:161)\n    at addItem (http://localhost:5199/pc/battle.html?preview=1&bot=1:175:137)\n    at startGoal (http:/"
+    ]
+   }
+  },
+  {
+   "game": "flatmates-troll-night",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "sim_seconds": 154,
+    "script": true,
+    "real_ms": 1030,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "hotel-lobby-gambit",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 49,
+    "real_ms": 11068,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "hotel-lobby-gambit",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 2 of 4",
+    "units_played": 4,
+    "moves": 6,
+    "real_ms": 3827,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "junior-chess-club",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 2,
+   "config_units": 2,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "$.config.boards: needs at least 3 items, has 2"
+   ],
+   "refused_for": [
+    "$.config.boards: needs at least 3 items, has 2"
+   ]
+  },
+  {
+   "game": "junior-chess-club",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 1,
+   "config_units": 6,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 6 boards but the approved prototype says 1: keep 1"
+   ],
+   "refused_for": [
+    "the plan has 6 boards but the approved prototype says 1: keep 1"
+   ]
+  },
+  {
+   "game": "junior-chess-club",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 12,
+   "config_units": 12,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 6 boards but the approved prototype says 12: keep 12"
+   ],
+   "refused_for": [
+    "$.config.boards: allows at most 6 items, has 12"
+   ]
+  },
+  {
+   "game": "junior-chess-club",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 57,
+    "real_ms": 9884,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-saga-night",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 175,
+    "script": true,
+    "real_ms": 978,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "library-saga-night",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 9,
+   "config_units": 6,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 5 chapters but the approved prototype says 9: keep 9"
+   ],
+   "refused_for": [
+    "the plan has 6 chapters but the approved prototype says 9: keep 9"
+   ]
+  },
+  {
+   "game": "library-saga-night",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "no report",
+    "error": "no report from the page in 220 s",
+    "page_errors": [
+     "exception: ReferenceError: tor is not defined\n    at orb (http://localhost:5199/pc/lp/battle-art.js:202:161)\n    at addItem (http://localhost:5199/pc/battle.html?preview=1&bot=1:175:137)\n    at startGoal (http:/"
+    ]
+   }
+  },
+  {
+   "game": "library-saga-night",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 38,
+   "config_units": 6,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "$.config.chapters[2].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+    "$.config.chapters[3].goal: give text, the few words the player reads for this goal (in the creator's language), for example \"Pick apples\"",
+    "the plan has 6 chapters but the approved prototype says 38: keep 38"
+   ],
+   "refused_for": [
+    "the plan has 6 chapters but the approved prototype says 38: keep 38"
+   ]
+  },
+  {
+   "game": "living-room-dragon",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 52,
+    "script": true,
+    "real_ms": 278,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "living-room-dragon",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 32,
+    "script": true,
+    "real_ms": 208,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "logic-seminar-boards",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 2 of 6",
+    "units_played": 6,
+    "moves": 6,
+    "real_ms": 3103,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "logic-seminar-boards",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 56,
+    "real_ms": 10128,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "logic-seminar-boards",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 31,
+    "real_ms": 8095,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "logic-seminar-boards",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 62,
+    "real_ms": 11333,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "pensioners-chess-corner",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 19,
+    "real_ms": 5898,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "pensioners-chess-corner",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 1,
+   "config_units": 4,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 4 boards but the approved prototype says 1: keep 1"
+   ],
+   "refused_for": [
+    "the plan has 4 boards but the approved prototype says 1: keep 1"
+   ]
+  },
+  {
+   "game": "pensioners-chess-corner",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "stuck",
+    "error": "a test player could not finish board 5 of 6",
+    "units_played": 6,
+    "moves": 29,
+    "real_ms": 8469,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "pensioners-chess-corner",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "moves": 28,
+    "real_ms": 7789,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "quiet-knight-board",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 3,
+    "moves": 20,
+    "real_ms": 5379,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "quiet-knight-board",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 6,
+    "moves": 45,
+    "real_ms": 10451,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "quiet-knight-board",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 40,
+    "real_ms": 9522,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "science-centre-heist",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "tactics",
+   "plan_units": 1,
+   "config_units": 3,
+   "built": false,
+   "attempts": 3,
+   "first_problems": [
+    "the plan has 3 boards but the approved prototype says 1: keep 1"
+   ],
+   "refused_for": [
+    "the plan has 3 boards but the approved prototype says 1: keep 1"
+   ]
+  },
+  {
+   "game": "science-centre-heist",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 3,
+    "moves": 31,
+    "real_ms": 5791,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "science-centre-heist",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "tactics",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "moves": 37,
+    "real_ms": 7484,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "scout-hall-quest",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 73,
+    "script": true,
+    "real_ms": 472,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "scout-hall-quest",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 6,
+   "config_units": 6,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 7,
+    "sim_seconds": 108,
+    "script": true,
+    "real_ms": 633,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "slow-sword-therapy",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 81,
+    "script": true,
+    "real_ms": 410,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "slow-sword-therapy",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 40,
+    "script": true,
+    "real_ms": 188,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "uncle-boss-birthday",
+   "designer": "haiku",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 2,
+   "first_problems": [
+    "the plan has 3 chapters but the approved prototype says 4: keep 4",
+    "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+   ],
+   "play": {
+    "ok": false,
+    "outcome": "no report",
+    "error": "no report from the page in 220 s",
+    "page_errors": [
+     "exception: ReferenceError: tor is not defined\n    at key (http://localhost:5199/pc/lp/battle-art.js:206:30)\n    at addItem (http://localhost:5199/pc/battle.html?preview=1&bot=1:175:137)\n    at startGoal (http://"
+    ]
+   }
+  },
+  {
+   "game": "uncle-boss-birthday",
+   "designer": "haiku",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 44,
+    "script": true,
+    "real_ms": 307,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "uncle-boss-birthday",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 37,
+    "script": true,
+    "real_ms": 196,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "uncle-boss-birthday",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 4,
+   "config_units": 4,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 5,
+    "sim_seconds": 45,
+    "script": true,
+    "real_ms": 279,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "wedding-reception-duel",
+   "designer": "sonnet",
+   "arm": "none",
+   "genre": "battle",
+   "plan_units": 3,
+   "config_units": 3,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": true,
+    "outcome": "win",
+    "error": "",
+    "units_played": 4,
+    "sim_seconds": 54,
+    "script": true,
+    "real_ms": 320,
+    "page_errors": []
+   }
+  },
+  {
+   "game": "wedding-reception-duel",
+   "designer": "sonnet",
+   "arm": "base",
+   "genre": "battle",
+   "plan_units": 5,
+   "config_units": 5,
+   "built": true,
+   "attempts": 1,
+   "first_problems": [],
+   "play": {
+    "ok": false,
+    "outcome": "no report",
+    "error": "no report from the page in 220 s",
+    "page_errors": [
+     "exception: ReferenceError: tor is not defined\n    at orb (http://localhost:5199/pc/lp/battle-art.js:202:161)\n    at addItem (http://localhost:5199/pc/battle.html?preview=1&bot=1:175:137)\n    at startGoal (http:/"
+    ]
+   }
+  }
+ ]
+}

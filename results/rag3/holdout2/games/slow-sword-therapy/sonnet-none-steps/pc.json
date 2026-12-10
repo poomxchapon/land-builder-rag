@@ -1,0 +1,181 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Quiet Knight",
+  "description": "A calm sword adventure in four short chapters, ending with one gentle dragon.",
+  "game": {
+   "title": "The Quiet Knight",
+   "goal": "Walk the road to the dragon and earn a new honour in every chapter.",
+   "story": "A young knight sets out on a quiet road toward the great dragon who guards the village hill. At the Gate, the Bridge and the Tower he earns an honour. At the end he meets the dragon and shows what a Quiet Knight can do. There is no hurry. Take all the time you want.",
+   "rules": [
+    "Move your knight and swing your sword at the foes who walk in slowly.",
+    "A red ring on the ground shows where an attack will land. Step out of it and you are safe.",
+    "Nothing runs out and there is no clock. Take all the time you want.",
+    "If you are hit, you are healed straight back, so you can simply try again.",
+    "Stand on the glowing rest stone to feel better and catch your breath.",
+    "Finishing a chapter always gives you its honour."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#9fb4c7",
+    "cape": "#c0504d"
+   },
+   "speed": 0.8,
+   "boss": {
+    "name": "The Old Dragon",
+    "intro": "The great dragon bows its head. It only wants to see if you are a true Quiet Knight."
+   },
+   "chapters": [
+    {
+     "title": "The Gate",
+     "line": "Practise your sword at the old gate and earn the Shield Honour.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Bridge",
+     "line": "Gather the glowing gems on the bridge and learn to step aside for the Steady Feet Honour.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather the gems",
+      "color": "#ffd166",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Tower",
+     "line": "Guard the tower light and earn the Brave Heart Honour.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "defend",
+      "seconds": 30,
+      "text": "Guard the tower light"
+     }
+    },
+    {
+     "title": "The Dragon's Hill",
+     "line": "Climb the last hill. The dragon is waiting at the top.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.k = 0;\ngame.on('start', function () {\n  game.say('The Quiet Knight', 'Take all the time you want.');\n});\ngame.on('chapter', function (i) {\n  game.vars.k = 0;\n  var w = game.state.arena.w;\n  game.zone({x: -w * 0.6, z: 4, r: 1.6, tag: 'rest', color: '#f4d9a6'});\n});\ngame.on('hurt', function (d) {\n  game.heal(d + 1);\n  game.say('Try again', 'You are doing fine.');\n});\ngame.on('kill', function (e) {\n  game.vars.k = game.vars.k + 1;\n  game.fx(e.x, e.z, '#ffd166');\n  game.heal(1);\n  if (game.vars.k === 2) {\n    game.say('Well done', 'Another gem lights up.');\n  }\n});\ngame.on('enter', function (z) {\n  if (z.tag === 'rest') {\n    game.heal(3);\n    game.fx(game.state.player.x, game.state.player.z, '#f4d9a6');\n  }\n});\ngame.on('cleared', function (i) {\n  game.say('Honour earned', 'Raise your sword, Knight.');\n});"
+  },
+  "art_change": "The engine fights in real time with free movement and a sword swing. It cannot wait for a key press, so the S, D and SPACE moves from the prototype become: step out of red rings and swing at foes. Foes walk in slowly and few at a time. No pause on each foe's move, no gem bar and no honour screen that waits for a key can be built. Hits heal back instantly instead.",
+  "followed": [
+   {
+    "what": "Look: calm storybook style, soft dawn colours, one foe at a time",
+    "how": "Calm forest colours in daylight with a knight hero. Foes are few and slow. A fully custom dawn palette cannot be built, so forest is the closest theme."
+   },
+   {
+    "what": "Story beats: four chapters, the dragon is the only boss",
+    "how": "Four chapters (Gate, Bridge, Tower, Dragon's Hill) with the same honours, then the Old Dragon as the single boss."
+   },
+   {
+    "what": "Flow and times: about 5 minutes, never enforced",
+    "how": "Each chapter has 2 to 3 foes or a short goal, and there is no time limit on play."
+   },
+   {
+    "what": "Rules the player reads: S, D and SPACE, take all the time you want",
+    "how": "The engine has no S, D or SPACE moves. The rules say to step out of red rings and swing the sword, and keep 'Take all the time you want'."
+   },
+   {
+    "what": "Scoring: no points, timer, grades, lives or leaderboard",
+    "how": "Nothing the player reads mentions points or ranking, and there is no clock. The script heals the hero after every hit, so he never loses."
+   },
+   {
+    "what": "Ending: honour appears, the knight raises his sword, nothing is lost",
+    "how": "After each chapter a message gives its honour. The engine cannot wait for a key press, so the next chapter follows on its own."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Unchanged. Question 1 (the keys) now asks whether he can find the movement and sword swing."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4, then the dragon",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "heal after hits, rest stone",
+    "by": "creator"
+   },
+   {
+    "field": "speed",
+    "value": "0.8",
+    "by": "default"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, defend",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "The Old Dragon",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

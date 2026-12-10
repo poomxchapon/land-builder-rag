@@ -38,10 +38,13 @@ const PHASE_CAT = { interview: ['uncertainty', 'space'], options: ['genre', 'the
  */
 export function retrieve(index, qvec, q, k = K[q.phase] || 6, all = false) {
   let n = 0; for (const x of qvec) n += x * x; n = Math.sqrt(n) || 1;
-  const b = q.brief || {}, plat = b.platform, genre = q.option?.genre, feel = new Set(b.feelings || []), kids = /kid|child|เด็ก|ป\.|อนุบาล|family|ครอบครัว/i.test(`${b.players} ${b.group_size}`);
+  // the Fortal venues are real floors walked in a group: the MR cards apply to them
+  const b = q.brief || {}, plat = b.platform === 'fortal' || b.platform === 'lane' ? 'mr' : b.platform, genre = q.option?.genre, feel = new Set(b.feelings || []), kids = /kid|child|เด็ก|ป\.|อนุบาล|family|ครอบครัว/i.test(`${b.players} ${b.group_size}`);
   const scored = index.cards.map((c, i) => { const v = index.vecs[i], t = c.tags || {}; let s = 0;
     for (let j = 0; j < v.length; j++) s += v[j] * qvec[j]; s /= n; const cos = s;
-    if (plat && t.platform?.length && !t.platform.includes(plat)) return { card: c, score: -1, cos, i };      // wrong platform: never
+    // a card tagged "fortal" holds only on the Fortal field (team play, roles): it is never sent to a PC or home MR brief (Claude review round 1, F5)
+    if (plat && t.platform?.length && !t.platform.includes(plat) && !t.platform.includes(b.platform)) return { card: c, score: -1, cos, i };      // wrong platform: never
+    if (!plat && t.platform?.length === 1 && t.platform[0] === 'fortal') return { card: c, score: -1, cos, i };
     if (genre && t.genre?.length && !t.genre.includes(genre)) s -= .12;                                      // about another genre
     else if (genre && t.genre?.includes(genre)) s += .05;
     if (t.phase?.includes(q.phase)) s += .04;

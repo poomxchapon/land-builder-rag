@@ -1,0 +1,157 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Vault Sweep",
+  "description": "A six-board chess-piece safe-cracking puzzle for The Vault escape room, played on one PC with arrow keys and Enter.",
+  "game": {
+   "title": "The Vault Sweep",
+   "goal": "Capture every numbered target in order on all 6 boards to reveal the code for the next lock.",
+   "story": "You are inside the bank vault terminal. Watchmen sweep the floor on a steady beat. Guide your piece across six floors, take each target in order, and the final lock will give up its code.",
+   "rules": [
+    "You control one chess piece (rook, knight or queen) and it moves like that piece in chess.",
+    "Capture the numbered targets in order: 1, then 2, then 3.",
+    "Guards sweep the squares they attack on each beat. Do not end a move on a red-marked square.",
+    "Each hit adds 5 s to your clock. The clock counts up and there is no time limit in the game.",
+    "Use the arrow keys to choose a square and Enter to move there. Your team can talk it through, one person types.",
+    "The room host stops play at the room's cut-off. A stopped run shows boards cleared and the clock, and only a finished run counts for the wall of fame."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Slip past the first camera and lift the brass ingot.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The watchmen change shifts. Take the second and third bonds before they turn.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Cracks in the floor. Hop over them to reach the ledger.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Two more crates to open, and the knight's jumps are your only way through.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 1,
+     "cracks": 3,
+     "beat": 2.5,
+     "target_piece": "bishop"
+    },
+    {
+     "piece": "queen",
+     "story": "The vault door is near. Use the queen's reach and the tables to block the sweep.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 0,
+     "beat": 2,
+     "target_piece": "knight"
+    },
+    {
+     "piece": "queen",
+     "story": "Last lock. Capture the final gold seals and the code appears.",
+     "targets": 4,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 1,
+     "beat": 2,
+     "king": true,
+     "target_piece": "rook"
+    }
+   ]
+  },
+  "art_change": "Dark steel-blue vault floor with brass borders. Amber numbered targets and red flashing threatened squares. The engine's own look is used, with no custom guard icons or fonts.",
+  "followed": [
+   {
+    "what": "Number of boards (plan units 6)",
+    "how": "Six boards in order: rook, rook, knight, knight, queen, queen, matching the story beats."
+   },
+   {
+    "what": "Guard beat per board",
+    "how": "3.5 s and 3.0 s on the rook boards, 2.5 s on the knight boards, 2.0 s on the queen boards, so it speeds up as it goes."
+   },
+   {
+    "what": "Hazards (plan hazards 4)",
+    "how": "The hardest board has 4 guards, the most the plan calls for."
+   },
+   {
+    "what": "No time limit in the game",
+    "how": "The clock only counts up. The engine cannot stop the game at 720 s, so the host stops it. The plan aims to clear board 6 by about 610 s."
+   },
+   {
+    "what": "Ranking by boards cleared, then time with 5 s per hit",
+    "how": "This is the engine's rule and the rules card says so. The wall of fame counts only finished runs, as the creator asked for total escape time."
+   },
+   {
+    "what": "Controls",
+    "how": "The creator wants arrow keys and Enter only. The prototype said mouse clicks, so the rules say arrows and Enter, following the creator."
+   },
+   {
+    "what": "Hearts and failing",
+    "how": "The prototype's 3 hearts are not in the tactics engine, so the rules do not promise them. Hits only add 5 s."
+   },
+   {
+    "what": "Look of guards and fonts",
+    "how": "Custom watchmen icons and sweep lines cannot be added. The engine's guards and red threatened squares are used."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 to 2.0 s",
+    "by": "prototype"
+   },
+   {
+    "field": "controls",
+    "value": "arrow keys and Enter",
+    "by": "creator"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "tables, cracks, target pieces",
+    "value": "per board counts",
+    "by": "default"
+   },
+   {
+    "field": "king on board 6",
+    "value": "true",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

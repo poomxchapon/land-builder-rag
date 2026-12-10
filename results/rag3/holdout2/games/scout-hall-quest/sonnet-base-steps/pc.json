@@ -1,0 +1,215 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Legend of the Troll King",
+  "description": "A six-chapter campfire legend fought in the real scout hall, one scout per chapter, ending with the Troll King.",
+  "game": {
+   "title": "The Legend of the Troll King",
+   "goal": "Clear every chapter of the legend and break the Troll King's crown.",
+   "story": "They say a king under the hill woke tonight. Six chapters of the old campfire legend lie between your patrol and his crown. Each scout takes a turn, so pass the sword on and tell the tale together.",
+   "rules": [
+    "Swing the right controller to strike. Step out of red rings. Walk, never run.",
+    "Finish the goal on screen to open the next chapter.",
+    "You have 10 health and get 2 back between chapters.",
+    "Glowing orange stars dropped by beaten foes give a little health and a short power boost.",
+    "If your health runs out, the legend ends and the score is posted. The next scout starts again from chapter 1.",
+    "If an adult stops the run at about 6 minutes, no result is posted. Benches: stay seated, cheer and call out where foes come from."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "dusk",
+   "hero": {
+    "look": "ranger",
+    "body": "#2f6b3a",
+    "cape": "#e8742c"
+   },
+   "speed": 0.8,
+   "boss": {
+    "name": "Troll King",
+    "intro": "Who wakes the hill? Stand firm, scout, and break his crown!"
+   },
+   "chapters": [
+    {
+     "title": "The King Wakes",
+     "line": "They say a king under the hill woke tonight.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Lost Badge Tokens",
+     "line": "The badge tokens are scattered. Bring them home.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather badge tokens",
+      "color": "#f2e6c9",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Crawling Woods",
+     "line": "The woods are crawling. Hold your nerve.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 6
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 20,
+      "text": "Hold your nerve"
+     }
+    },
+    {
+     "title": "Guard the Camp",
+     "line": "Guard the camp. The King's shields are here.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 20,
+      "text": "Protect the campfire"
+     }
+    },
+    {
+     "title": "Take the Hill",
+     "line": "Take the hill while arrows fly.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 15,
+      "text": "Hold the hilltop"
+     }
+    },
+    {
+     "title": "The Last Guard",
+     "line": "His last guard. Behind them, a crown.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.on('start', function(){\n  game.say('The Legend of the Troll King', 'Pass the sword on, scouts!');\n});\ngame.on('kill', function(e){\n  var a = game.state.arena;\n  if (game.rand(0, 1) < 0.3 && game.state.items.length < 3) {\n    var x = Math.max(-a.w + 0.5, Math.min(a.w - 0.5, e.x));\n    var z = Math.max(-a.d + 0.5, Math.min(a.d - 0.5, e.z));\n    game.item({x: x, z: z, tag: 'badge', color: '#f28a2e', shape: 'star'});\n  }\n});\ngame.on('pickup', function(e){\n  if (e.tag === 'badge') {\n    game.score(25);\n    game.heal(1);\n    game.power(1.5, 6);\n    game.fx(e.x, e.z, '#f28a2e');\n  }\n});\ngame.on('cleared', function(i){\n  game.heal(2);\n  game.say('Chapter cleared', 'Two health back. Next scout, get ready!');\n});\ngame.on('chapter', function(i){\n  if (i === game.state.chapters - 1) {\n    game.say('The Troll King', 'Break his crown!');\n  }\n});"
+  },
+  "art_change": "Campfire mood: the closest engine look is the forest theme at dusk in the orchard scene. The final foe uses the engine's large crowned warrior and is called the Troll King. The custom campfire palette and cards are not built into the game itself.",
+  "followed": [
+   {
+    "what": "Look: real scout hall, 5 x 5 m square, campfire palette, no tall scenery",
+    "how": "Forest theme at dusk with the low orchard scene; red stays for danger rings. The exact palette cannot be set in the engine."
+   },
+   {
+    "what": "Six chapters and a boss with the given goals and enemies",
+    "how": "Six chapters use clear, collect 3, survive 20 s, defend 20 s, capture 15 s and clear, then the Troll King."
+   },
+   {
+    "what": "Flow with swaps between scouts",
+    "how": "One chapter per scout, with a heal of 2 between chapters as a natural swap point. The engine has no handover pause, so the adult handles swaps."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list covers swing, walk, goals, 10 health with 2 back, the end of the legend and the benches."
+   },
+   {
+    "what": "Scoring for the whole patrol run",
+    "how": "Engine scoring is kept. Badge stars add 25 each. No rank prize."
+   },
+   {
+    "what": "Ending: win, fall, stopped at 6:00",
+    "how": "A fall posts a result and the next scout restarts from chapter 1. A stop by an adult posts no result. Both are stated in the rules."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "The script has no timers or holds, so the swap freeze and Troll King length can be tested as written."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, orchard, dusk",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "6 plus Troll King",
+    "by": "prototype"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, survive, defend, capture",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "badge stars and heal 2 between chapters",
+    "by": "default"
+   },
+   {
+    "field": "heal between chapters",
+    "value": "2",
+    "by": "prototype"
+   },
+   {
+    "field": "hero speed",
+    "value": "0.8",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none, adult stops at 6 min",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

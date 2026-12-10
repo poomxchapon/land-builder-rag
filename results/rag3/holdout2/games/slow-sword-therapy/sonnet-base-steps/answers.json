@@ -1,0 +1,164 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Sir Steady and the Ember Dragon",
+    "genre": "battle",
+    "pitch": "He is a patient knight crossing a friendly forest in three short chapters, then facing one final foe called the Ember Dragon, who appears as a large crowned warrior.",
+    "core_loop": "Move with W A S D, aim with the mouse and left click to swing. Chapter 1: meet a few slow grunts. Chapter 2: pick up lost shield gems with very few enemies about. Chapter 3: face a shield-bearer with a grunt or two. Then the final battle.",
+    "why_it_fits": "Settles 'sword adventure' as real sword fighting, kept gentle: the slowest enemy speed, small groups, no archers, bombers or beasts, no timed goals, and a lighter collecting chapter between fights. Played alone while you and his mum cheer, with nothing on a clock to end it."
+   },
+   {
+    "title": "The Knight's Quiet Quest",
+    "genre": "tactics",
+    "pitch": "He is a knight piece recovering the dragon's stolen treasures across three small boards, with you beside him to talk through each move.",
+    "core_loop": "Look at the board, say the plan aloud, click a square, and take the treasures in order while keeping clear of guards. Board 1 has no guards, board 2 has one slow guard, and board 3 has one guard and more treasures.",
+    "why_it_fits": "Settles 'at his own pace' as thinking before acting, with you calling hints, which may also give natural language practice. It has no sword swinging. Guards still move every 3.5 s while he thinks, it uses the mouse, and a time is shown at the end."
+   },
+   {
+    "title": "The Brave Walk to the Dragon's Gate",
+    "genre": "runner",
+    "pitch": "This tests whether he needs combat to feel like a knight: he walks a quest path, finding his armour piece by piece, to reach the dragon's gate.",
+    "core_loop": "Walk with the keyboard to six named checkpoints in order, from 'Find your helmet' to 'Raise your sword', stepping around a few still hazard circles, then enter the portal.",
+    "why_it_fits": "Settles 'overwhelming' by removing enemies altogether and using only movement keys. There is no clock cutoff, but there is no fighting and no dragon battle, a hazard sends him back, and a clean walk takes well under five minutes."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the only option that gives him sword fighting, chapters and a single final showdown, which are the heart of your idea. It can be kept calm through slow, small encounters.",
+  "ruled_out": [],
+  "said_to_creator": "1. The final boss cannot look or act like a dragon: it is always a large crowned warrior. I can only name it and write its introduction, so I would call it the Ember Dragon, a knight in a dragon's name. Also, aiming and swinging use the mouse (left click), with W A S D to move, so it is not keyboard only.\n2. Nothing on a clock will cut him off, but he can still be defeated if his health runs out, so the fights will be very gentle. I also cannot promise that progress is saved between sessions, so I would plan the whole adventure as one reward of about five minutes, with short chapters, instead of one chapter per session.",
+  "used": [
+   {
+    "decision": "Offer three shapes that differ in genre and goal, with one testing whether combat is needed",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Short, gentle chapter ramp with few enemies",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "decision": "A light collecting chapter between fights",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Collecting chapter uses gems picked up in any order",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "Give him the role of a patient knight",
+    "card": "th-mda-fantasy"
+   },
+   {
+    "decision": "No archers, bombers or beasts, and the slowest enemy speed of 0.6",
+    "card": "none"
+   },
+   {
+    "decision": "Boss keeps its fixed look and only takes a dragon name",
+    "card": "battle engine limits"
+   },
+   {
+    "decision": "No time limit and no timed goals",
+    "card": "none"
+   },
+   {
+    "decision": "Tactics guards at the gentlest 3.5 s beat with very few of them",
+    "card": "tactics engine limits"
+   },
+   {
+    "decision": "Runner option kept to walking, ordered checkpoints and hazards",
+    "card": "runner engine limits"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Sir Steady and the Ember Dragon: prototype\n\n## 1. Look\n- Forest theme, warm and friendly, in daylight.\n- Palette: moss green ground, cream text panels, soft gold for shield gems, ember orange for the final chapter's story. Red is kept for danger rings on the floor.\n- Short text cards with one idea per sentence, so you can read them aloud together.\n- The final foe is a large crowned warrior called the Ember Dragon. It does not look like a dragon, fly or breathe fire.\n\n## 2. Story beats\n| Stage | Title | Line the player reads | Goal text | Contents |\n|---|---|---|---|---|\n| Chapter 1 | The Forest Gate | \"Sir Steady, walk in. Click three times for a strong swing.\" | \"Clear the path.\" | 3 grunts |\n| Chapter 2 | The Lost Gems | \"The shield gems fell. Walk to each one. Press Space to dash.\" | \"Find 4 gems.\" | 4 gems, 2 grunts |\n| Chapter 3 | The Ember Guard | \"This guard serves the Ember Dragon. Go round and hit its side.\" | \"Clear the bridge.\" | 1 shield, 2 grunts |\n| Final battle | The Ember Dragon | \"The Ember Dragon wears a crown. Leave the red rings. Be brave, Sir Steady!\" | Defeat the Ember Dragon | Fixed boss, which calls grunts |\n\nEnemy speed is 0.6, the slowest available. Each stage adds one thing: the combo, then gathering and dashing, then going round a shield, then putting them together.\n\n## 3. Flow (a guide only, nothing is timed)\n- 0:00 Title card and keys, read together.\n- 0:20 Chapter 1.\n- 1:15 Chapter 2, the calm one.\n- 2:15 Chapter 3.\n- 3:15 Final battle.\n- About 5:00 End card and cheers.\n\nHe may take much longer, and the clock never ends the game.\n\n## 4. Rules the player reads\n- **W A S D**: walk.\n- **Mouse**: point your sword.\n- **Left click**: swing. The third swing in a row is strong.\n- **Space** or **right click**: dash away.\n- **Red ring**: step out before it flashes.\n- You have 10 health. You get 2 back after each chapter.\n- If your health runs out, the adventure ends. You can try again.\n- Take all the time you need.\n\n## 5. Scoring\nThe player's cards, goals and story never mention scoring. Progress is told as chapters finished, gems found and the Ember Dragon defeated. The engine still counts silently and posts a result when the game ends. No leaderboard is part of this design.\n\n## 6. What happens at the end\n- **Win:** \"You did it, Sir Steady. The forest is calm again.\" You and his mum cheer.\n- **Health runs out:** \"Brave try, Sir Steady. The forest will wait for you.\"\n\n## 7. Playtest questions\n1. Can he walk and aim at the same time, or does he need a practice moment with you?\n2. Does he have time to leave a red ring before it flashes, especially in the final battle?\n3. Does the boss with its called grunts, and its faster second half, feel brave or overwhelming?\n4. Does he understand \"hit its side\" at the shield guard?\n5. How long does a whole game take him, and are his hands tired by the end?\n6. Afterwards, does he sound proud and calm? Which moment does he talk about?",
+  "plan": {
+   "units": 3,
+   "hazards": 8,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. Your final dragon will be a large crowned warrior named the Ember Dragon, because the boss's look and attacks are fixed. It slams red rings, calls 2 grunts every few seconds and speeds up below half health, so it will be much busier than the chapters. Nothing is timed, but the game does end if his health runs out, so sit with him for the first try.\n\n2. I can't promise saving between sessions, so don't count on one chapter per visit. I have planned the whole adventure as one reward of about five minutes, longer if he likes. The engine also counts points and posts a result at the end, although the story and rules never mention them.",
+  "used": [
+   {
+    "decision": "Forest theme, three short chapters with small groups and no beast",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "decision": "Final foe is a named crowned warrior with no flying or fire",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Boss foreshadowed in chapter 3 and its intro written as a call to action",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Gem collecting chapter with few enemies between the fights",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Each chapter line carries the hint for what is new",
+    "card": "gn-battle-line-as-hint"
+   },
+   {
+    "decision": "Controls limited to walk, aim, combo and dash",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Red ring rule: leave before it flashes",
+    "card": "gn-make-battle-defense-readable-on-the"
+   },
+   {
+    "decision": "Enemy speed 0.6, no time limit, health and ending rules as the engine has them",
+    "card": "none"
+   },
+   {
+    "decision": "No scoring words in anything the player reads",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. **Game setup:** genre battle, PC, keyboard and mouse, solo, 1 player. Forest theme in daylight. Title: \"Sir Steady and the Ember Dragon\". Time limit null, turn limit null. No leaderboard.\n2. **Pace:** enemy speed 0.6 for the whole game. No survive, defend or capture goals, so no stage has a timer.\n3. **Look:** moss green ground, cream text panels, soft gold shield gems, ember orange for the final story card. Use red only for danger rings. Use large, clear text, with one idea per sentence.\n4. **Title card:** \"Sir Steady and the Ember Dragon. Take all the time you need.\" Show the keys large: W A S D, mouse, left click, Space.\n5. **Chapter 1, \"The Forest Gate\":** goal type clear. Foes: 3 grunts. Line: \"Sir Steady, walk in. Click three times for a strong swing.\" Goal text: \"Clear the path.\"\n6. **Chapter 2, \"The Lost Gems\":** goal type collect, 4 shield gems. Foes: 2 grunts. Line: \"The shield gems fell. Walk to each one. Press Space to dash.\" Goal text: \"Find 4 gems.\"\n7. **Chapter 3, \"The Ember Guard\":** goal type clear. Foes: 1 shield and 2 grunts. Line: \"This guard serves the Ember Dragon. Go round and hit its side.\" Goal text: \"Clear the bridge.\"\n8. **Final battle:** boss.name \"The Ember Dragon\". boss.intro: \"The Ember Dragon wears a crown. Leave the red rings. Be brave, Sir Steady!\" The fight is the engine's fixed one: a large crowned warrior with 48 health that slams red rings, calls 2 grunts every few seconds, and below half health gets faster with extra rings.\n9. **Totals:** 3 chapters, 8 enemies before the boss (3, 2, 3). No swarm, archer, bomber or beast.\n10. **Rules the player reads:**\n    - W A S D: walk.\n    - Mouse: point your sword.\n    - Left click: swing. The third swing in a row is strong.\n    - Space or right click: dash away.\n    - Red ring: step out before it flashes.\n    - You have 10 health. You get 2 back after each chapter.\n    - If your health runs out, the adventure ends. You can try again from the start.\n    - Take all the time you need.\n11. **End cards:** Win: \"You did it, Sir Steady. The forest is calm again.\" Loss: \"Brave try, Sir Steady. The forest will wait for you.\"\n12. **Wording check:** story, goals, rules and HUD text never mention score, points, bonus, ranking or time. The engine counts silently.\n13. **Length:** aim for about 5 minutes for the whole adventure. This is a guide only.\n14. **Playtest:**\n    - Can he walk and aim together?\n    - Can he leave a red ring in time?\n    - Do the boss's called grunts and faster second half feel overwhelming?\n    - Does he understand \"hit its side\"?\n    - How long does a full game take, and are his hands tired?",
+  "said_to_creator": "This is a real sword adventure, but the \"Ember Dragon\" is a large crowned warrior. It does not look like a dragon, fly or breathe fire.\n\n- **One chapter per session:** the plan runs all three chapters and the final battle as one adventure, aimed at about five minutes. It has no saving or chapter picking, so use the whole adventure as the reward after a session. He may take longer than five minutes, and nothing will cut him off.\n- **Being slow:** there is no clock limit, but enemy hits still cost health. If it runs out, he starts again from the beginning. The final battle is the hardest part: the boss keeps calling helpers and speeds up halfway, so watch how he copes there. The engine also counts a score silently, with a bonus for speed on a win. The game's text never mentions it, and I suggest you don't either.",
+  "used": [
+   {
+    "decision": "Three chapters followed by one final boss, with at most 9 enemies in each chapter",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Small groups of 3, 2 and 3 enemies in a friendly forest",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "decision": "Grunts only in chapter 1, then the shield guard in chapter 3",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "No beast at all, to keep the game calm for his reaction times",
+    "card": "none"
+   },
+   {
+    "decision": "Enemy speed 0.6 and no timed goals",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Boss sets only a name and intro, and is described as a crowned warrior",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Moves limited to walking, aiming, the 3-hit combo and dash",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "A collect chapter as the calm middle stage",
+    "card": "none"
+   },
+   {
+    "decision": "No score wording in anything the player reads",
+    "card": "none"
+   }
+  ]
+ }
+}

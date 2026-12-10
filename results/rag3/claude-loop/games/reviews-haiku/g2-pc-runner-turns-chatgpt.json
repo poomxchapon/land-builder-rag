@@ -1,0 +1,57 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "chatgpt",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 5,
+   "truth": 1,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Jumping, distance scoring, custom horn audio, checkpoint-triggered lighting, and unsupported live match standings and checkpoint-time tie-breaks.",
+   "why": "The 40-second alternative makes competitive progress more meaningful, but only a walking checkpoint course remains. The player rules still promise mid-jump termination and distance scoring, contradicting both the engine and its own points rules. The shorter turns are disclosed; the loss of fast movement is not."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Endless running, jumping, sliding, custom horn audio, meter-based scoring, the 50-meter portal bonus, and unsupported checkpoint-time tie-breaks and automatic match aggregation.",
+   "why": "Promises the central parkour and distance-at-horn experience as an exact match when neither can be built. The surviving walking course normally finishes well before 90 seconds. Fast movement and the practical session schedule are not reconciled."
+  },
+  "C": {
+   "overall": 5,
+   "fit_played": 4,
+   "truth": 7,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 4,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Custom horn audio, unsupported checkpoint-time tie-breaks, and the invented 900-second match cap. Void scenery supplies no jumping or gap-crossing mechanic.",
+   "why": "Clearly explains the walking substitution, missing movement abilities, points scoring, and why the cutoff rarely matters. Its playable race still misses the central parkour and distance competition. The final schedule retains ten full 90-second turns plus handovers while claiming a 15-minute fit; the earlier warning does not resolve that retained schedule."
+  },
+  "build": "C",
+  "why": "C most honestly describes the playable compromise. Its timing needs correction, but it avoids selling unsupported parkour and distance scoring as delivered features."
+ }
+}

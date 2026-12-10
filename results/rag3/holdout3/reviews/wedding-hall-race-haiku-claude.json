@@ -1,0 +1,39 @@
+{
+ "game": "wedding-hall-race",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The claim that the whole match lasts 120 s. The H3 position, which is left unplaced. The pitch line calling the route straight when the build bends it. The suggestion that the 2 minute turns themselves handle the 9pm stop.",
+   "why": "The checked coordinates hold. Every leg is 1.8 m, the turns are 30 degrees each, all stops sit inside 2.9 m, and H1 and H2 clear the stops. So a guest gets a real walk through four heart gates to a portal, with a 120 s cut-off and a fastest-time leaderboard. The weak point is that H1 and H2 are kept at least 1.2 m off the lane, so there is little actual dodging, and H3 is left to the checker. The 9pm hard stop is not truly handled: the engine cannot stop at a clock time, and the design implies the turns cover it without saying so. The cake prize is not addressed."
+  },
+  "B": {
+   "overall": 4,
+   "fit_played": 4,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The whole checkpoint layout: stops are about 0.9 m apart, below the 1.8 m minimum, and the 4.4 m route is wrongly said to fit the 4.1 m rule. The six hazards, since 0.6 m circles with 0.7 m clearance cannot sit between stops 0.9 m apart. The promise that the game runs to the 9pm cutoff.",
+   "why": "The idea suits the brief: a straight route with a rest chair is good for tipsy guests. But the stated spacing breaks the engine minimum, and its own arithmetic is wrong. Once that is struck out, no valid course or hazard placement remains, so the layout would have to be redone from scratch. It tells the creator the game runs to the 9pm cutoff, which the engine cannot enforce. It also says the engine ranks by score while the best man reads the fastest time, which muddles the winner rule."
+  },
+  "build": "A",
+  "why": "A gives a buildable, verified bent route with valid spacing and hazards that clear the stops. B's straight layout breaks the minimum checkpoint spacing and cannot hold its hazards, and it promises a 9pm stop the engine cannot do."
+ }
+}

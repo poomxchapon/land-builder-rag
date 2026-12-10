@@ -1,0 +1,153 @@
+{
+ "options": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "rv-wish-play-together",
+    "via": "rule: the creator asked for it: \"I will give a free bookmark to whoever is top each month.\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-gamers-ramp",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "th-formal-players-objectives",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-turn-taking-tactics-time-trial",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-escalate-chapters-before-the-boss",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "pt-flow-battle-3min-pc",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: the option text says \"climb\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-battle-boss-fixed",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-pc-controls",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-proto-genre-honesty",
+    "via": "rule: said \"dragon\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-style-heroic-fantasy",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-battle-3min-pc",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-battle-8min",
+    "via": "flow template nearest to 10 min",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator did not say whether a clock can end a run before the player finishes"
+   }
+  ]
+ },
+ "build": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-beast-chapter-1",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-pc-nine-cap",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-boss-fixed",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-pc-controls",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-fantasy-story",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ }
+}

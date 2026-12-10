@@ -1,0 +1,145 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Crown Breaker: Friday Night Gauntlet",
+    "genre": "battle",
+    "pitch": "Four punishing chapters of mixed enemies lead to the crowned warrior boss. Chapters alternate clear and survive goals, with shields and a beast early enough to bleed health before the boss. Names and intro card are made for the channel, so chat knows the boss by name.",
+    "core_loop": "Fight a chapter at high enemy speed, spend health, get a 2.2 s pause and 2 health back, then repeat until the boss. Die and start again, learning each chapter and the boss's patterns.",
+    "why_it_fits": "Settles 'brutal' as a steep ramp that ends at the fixed boss (48 health, at least 12 s of clean hits, in practice many times that). No time limit, so failing over and over is the fun, and the clock counting up gives chat a stat to watch."
+   },
+   {
+    "title": "Gauntlet Lite: Boss Rush Feel",
+    "genre": "battle",
+    "pitch": "Three short, dense chapters at the enemy cap with fast enemies and a beast in chapter 2, so the player reaches the boss quickly and retries often. Each retry is a few minutes, giving chat many boss attempts per stream.",
+    "core_loop": "Clear a chapter with 9 enemies, survive another, then face the boss. Fast resets mean more rage moments per hour.",
+    "why_it_fits": "Settles 'chat can watch me suffer' as many short attempts. It differs from option one in length and goal mix, trading a long build-up for more boss fights."
+   },
+   {
+    "title": "Knight's Gambit: Chat Watches the Board",
+    "genre": "tactics",
+    "pitch": "Six boards of 6 x 8 with guards on a beat, ending on a queen board with 4 guards, 6 targets and cracked squares. It breaks the assumption that the stream needs a sword fight, testing whether slow thinking under pressure is also good viewing.",
+    "core_loop": "Click squares to capture targets in order while guards move every 1.5 s. Hits add 5 s and 3 hearts limit mistakes. Viewers see the same boards and can call hints out loud.",
+    "why_it_fits": "Settles 'brutal' as pressure on decisions rather than reflexes. It has no boss and no sword, so it drops the creator's main wish. It is here to test the assumption, not to be picked."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps the sword fight, the chapters and the big boss the creator asked for, at the harshest settings the engine allows. No time limit fits the three-hour stream.",
+  "ruled_out": [],
+  "said_to_creator": "1) Viewer voting on the boss's moves cannot be built. The boss's look and behaviour are fixed, and viewers can only watch, so the nearest thing is chat calling advice out loud while you fight. 2) Brutal is made with the chapters and the boss's fixed 48 health: I will use fast enemies, shields, a beast after chapter 1, and a 2.2 s pause between chapters that gives +2 health and cannot be removed. I can set only the boss's name and intro, not its moves.",
+  "used": [
+   {
+    "decision": "Battle genre with four chapters then the fixed boss",
+    "card": "gn-build-boss-chapters-from-four-waves"
+   },
+   {
+    "decision": "Four chapters fit a long stream with retries and no time limit",
+    "card": "gn-battle-chapters-by-session"
+   },
+   {
+    "decision": "Alternate clear and survive goals, lighter chapter before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Three options differ on genre, goal structure and length; one tests the main assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Viewer voting not built; viewers watch only, solo play",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Beast not in chapter 1, enemy speed and counts within caps, boss health 48",
+    "card": "Engine limits: battle"
+   },
+   {
+    "decision": "Tactics option uses 6 boards, 4 guards, beat 1.5 s and mouse play",
+    "card": "Engine limits: tactics"
+   },
+   {
+    "decision": "Difficulty ramp for experienced PC players",
+    "card": "cs-pc-gamers"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Crown Breaker: Friday Night Gauntlet (prototype)\n\n1. **Look.** Dark arena with torchlight and a gold-and-crimson palette, so the red boss rings read clearly on the stream capture. Enemies are large and high contrast for 300 viewers. Key art prompt: over-the-shoulder view of a lone swordsman dashing out of a glowing red ring toward a huge crowned warrior in a torch-lit stone arena, grunts closing in, sparks from a sword swing, no text, logos or interface.\n\n2. **Story beats.** Chat meets the boss by name from the intro card. Chapter lines foreshadow him: chapter 3 says 'The Crown Breaker's hound is loose. Dash its charge, then land the third hit.' Boss name: The Crown Breaker. Boss intro: 'Chat has watched you bleed all night. Dash the red rings, land the third hit, break the crown.'\n\n3. **Flow (4 chapters, then the boss, speeds set per chapter).**\n   - Ch1, clear: 6 grunts, speed 1.0. Teaches the 3-hit combo and dash.\n   - Ch2, survive 30 s: 7 enemies, grunts and shields, speed 1.1. The third hit breaks shields.\n   - Ch3, clear: 9 enemies, grunts, shields and 1 beast (14 health), speed 1.2. The densest chapter and the first health drain.\n   - Ch4, survive 40 s: 5 enemies, grunts and shields, speed 1.3. The lightest chapter, kept low because the boss adds grunts.\n   - Each cleared chapter gives a fixed 2.2 s pause and +2 health (engine rule, cannot be changed).\n   - Boss: 48 health. A first-time clear is roughly 8 minutes in. The boss is down 12 s after arrival at the very earliest, in practice many minutes. Below half health he gets faster with extra rings.\n   - Dying restarts the run. The clock counts up with no limit, so 3 hours of attempts fit.\n\n4. **Rules the player reads.** WASD to move, mouse to aim, left click for the sword. Every third hit of a combo does double damage and reaches further. Space or right click dashes and briefly dodges attacks, so use it to leave red rings. The boss slams red rings, calls grunts every few seconds, and gets faster below half health. You have 10 health. Clear chapters end when every enemy is down. Survive chapters end when the timer runs out.\n\n5. **Scoring.** Kills: grunt 50, shield 80, beast 400, boss 2000. 200 per cleared chapter. A win adds a bonus for speed and health left. A result is posted only when the game ends.\n\n6. **End.** Beat the boss and the victory screen shows score and clock time. Die and the run ends, then you restart from chapter 1. Assumed: nothing cuts the session from outside, and you stop whenever you choose.\n\n7. **Playtest questions.** Is chapter 3 too punishing before the boss? Does chat read the red rings on the capture? Does the first win take about 20 attempts or about 100? Is chapter 4 a good breather or too dull?",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Two things to know. 1) Viewer voting on the boss's moves cannot be built: the boss is one fixed fight and only his name and intro are yours. Chat can still watch the red rings, the health drain and the count-up clock, and you can run your own chat votes outside the game, for example which chapter line to read. 2) I assumed no one stops the session and the only end is a win or your choice to quit. The 30 s and 40 s timers are chapter goals, not a game time limit. The 2.2 s pause and +2 health between chapters cannot be removed.",
+  "used": [
+   {
+    "decision": "Four chapters then the fixed boss, with a 2.2 s pause between them",
+    "card": "gn-build-boss-chapters-from-four-waves"
+   },
+   {
+    "decision": "Boss name and intro written as a call to action, foreshadowed in chapter 3",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Dash and third hit taught in chapter lines, no other moves promised",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Alternate clear and survive, with a light chapter 4 before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Ramp of speed 1.0 to 1.3 and enemy mixes, beast not in chapter 1",
+    "card": "pt-flow-battle-8min"
+   },
+   {
+    "decision": "Key art prompt describes one frame and ends with no text, logos or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "No time limit, count-up clock, plan time_limit_s null, assumption stated",
+    "card": "none"
+   },
+   {
+    "decision": "Viewer voting dropped because the boss is fixed, and the creator is told",
+    "card": "gn-battle-boss-fixed"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre battle, PC, solo, 1 player at once. plan.units = 4 chapters, then the one fixed boss. plan.hazards = 0. plan.time_limit_s = null. plan.turn_limit_s = null.\n2. Title: Crown Breaker: Friday Night Gauntlet. Theme: dark torch-lit stone arena, gold and crimson palette, large high-contrast enemies so red rings read on the stream capture.\n3. Chapter 1: goal clear, 6 enemies (grunt 6), speed 1.0. Teaches the 3-hit combo and the dash. No beast.\n4. Chapter 2: goal survive, 30 s, 7 enemies (grunt 4, shield 3), speed 1.1. The third hit breaks shields.\n5. Chapter 3: goal clear, 9 enemies (grunt 4, shield 4, beast 1), speed 1.2, 3 foe entries. Chapter line: 'The Crown Breaker's hound is loose. Dash its charge, then land the third hit.' First health drain.\n6. Chapter 4: goal survive, 40 s, 5 enemies (grunt 3, shield 2), speed 1.3. Kept light because the boss adds grunts.\n7. Engine pause after each cleared chapter: 2.2 s and +2 health (fixed, not changeable).\n8. Boss: name 'The Crown Breaker'. Intro: 'Chat has watched you bleed all night. Dash the red rings, land the third hit, break the crown.' Boss has 48 health, fixed behaviour: slams red rings, calls grunts every few seconds, faster with extra rings below half health. Earliest down 12 s after arrival, in practice many minutes.\n9. Player: 10 health, WASD move, mouse aim, left click sword (3-hit combo, third hit double damage and longer reach), Space or right click dash with brief dodge. Melee only.\n10. Score: grunt 50, shield 80, beast 400, boss 2000, 200 per cleared chapter, win bonus for speed and health left. Result posted only when the game ends. Death restarts from chapter 1. The clock counts up on screen with no limit and shows on the victory screen.\n11. Ending assumption: nothing cuts the session from outside; the creator stops whenever they choose.\n12. Playtest: chapter 3 difficulty, red ring readability on capture, attempts to first win, chapter 4 pacing.",
+  "said_to_creator": "Viewer voting on the boss's moves cannot be built: the boss is one fixed fight and only its name and intro are set. Stand-ins are the named boss and intro card, plus the visible count-up clock and score for chat to follow. I also assumed nothing cuts your session from outside, so you stop whenever you choose; tell me if you want a different ending.",
+  "used": [
+   {
+    "decision": "Four chapters then the one fixed boss, 2.2 s pause and +2 health between chapters",
+    "card": "gn-build-boss-chapters-from-four-waves"
+   },
+   {
+    "decision": "Chapter 1 is grunts only, beast first appears in chapter 3",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Enemy counts 6, 7, 9, 5 with at most 3 foe entries per chapter, all within the 9 cap, and chapter 4 kept light before the boss",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Boss name and intro only, foreshadowed in the chapter 3 line, no invented boss attacks, so no viewer voting",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Rules and chapter lines use only the combo and dash, no other moves",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Survive timers 30 s and 40 s, speeds 1.0 to 1.3, no game time limit, hazards 0, time_limit_s null",
+    "card": "none"
+   },
+   {
+    "decision": "Assumed no outside cutoff of the session and said so to the creator",
+    "card": "none"
+   }
+  ]
+ },
+ "repaired": false
+}

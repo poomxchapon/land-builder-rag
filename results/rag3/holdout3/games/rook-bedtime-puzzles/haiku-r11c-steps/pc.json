@@ -1,0 +1,153 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Rook Lanes",
+  "description": "A calm chess-piece puzzle game on a wooden board: capture the lanterns in order and steer clear of the night watch, with no clock.",
+  "game": {
+   "title": "Rook Lanes: one piece, one guard, no clock",
+   "goal": "Light every lantern in order, from 1 upward, without ending a move on a danger square.",
+   "story": "The palace lanterns have gone dark, and only you can light them again. Each board gives you a new piece to play, from the battering cart to the leaping frog. The night watch walks slowly, so take all the time you like and plan each step.",
+   "rules": [
+    "Click a green ring to move there.",
+    "Capture the orange numbers in order, 1 first.",
+    "Never finish on a red square. Light orange squares show where danger will be after the next guard step.",
+    "Guards step on a slow beat, and nothing ever rushes you.",
+    "You have 3 hearts. A hit costs one heart and sends you back to the last safe square.",
+    "Nothing ends the game except you closing it."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "As the battering cart, charge along the straight halls and gather the lanterns in order.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "rook"
+    },
+    {
+     "piece": "bishop",
+     "story": "As the monk, slip along the diagonal halls and light the lanterns while the night watch strolls by.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "As the hero, sweep in every direction and keep clear of the palace guards.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "As the frog, leap over the walls and mind the cracked floor.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2.5
+    },
+    {
+     "piece": "rook",
+     "story": "As the battering cart again, charge the long halls past the night watch and around the tables.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 2
+    },
+    {
+     "piece": "knight",
+     "story": "As the frog once more, leap through the dark palace and light the last lantern.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 1.5,
+     "king": true
+    }
+   ]
+  },
+  "art_change": "Warm wooden board seen from above in cream, walnut brown and muted sage. The closest built-in look is used; no custom logo or mascot is added.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Top-down wooden 6 x 8 board with green move rings, orange numbered targets, red danger squares and light orange next-step danger, in calm cream, walnut and sage tones."
+   },
+   {
+    "what": "Story beats",
+    "how": "Each board has one story line naming the piece's role (cart, monk, hero, frog), and guards are only called the night watch or palace guards."
+   },
+   {
+    "what": "Flow with times",
+    "how": "Six boards that start with a guard-free rook rehearsal and build up guards, targets, cracks, tables and a faster beat. There is no timer, so Theo can think as long as he likes."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules card lists clicking rings, capturing in order, avoiding red squares, light orange warnings, a slow beat, 3 hearts, and no end except closing the game."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine counts hits and time silently. Nothing the player reads mentions points, scores, ranks or a leaderboard."
+   },
+   {
+    "what": "End",
+    "how": "The last board is followed by a calm cleared screen with all the lanterns lit and a way to replay any board, with no ranking shown."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "The easy start, slow beat, colour cues and pawn-free boards are kept so the playtest can check them."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s down to 1.5 s",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, targets, tables, cracks",
+    "value": "rising each board",
+    "by": "prototype"
+   },
+   {
+    "field": "king",
+    "value": "true on board 6 only",
+    "by": "default"
+   },
+   {
+    "field": "target_piece on board 1",
+    "value": "rook",
+    "by": "default"
+   },
+   {
+    "field": "pieces per board",
+    "value": "rook, bishop, queen, knight, rook, knight",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

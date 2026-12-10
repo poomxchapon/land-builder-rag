@@ -1,0 +1,39 @@
+{
+ "game": "flatmates-troll-night",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Custom boss look (ember-cracked Ember Warden) and the three-phase boss with rising telegraph speed: the boss look and behaviour are fixed. Struck the red-orange telegraph arcs, parry, dodge, stagger and strike-only-in-recovery rules: the boss has no parry window. Struck the audio sting and sword trail. Struck the 480 s turn and time limit: there is no time limit and the clock counts up. Struck '8 units, 12 hazards'. Struck the leaderboard order of furthest chapter, then score, then time, and the automatic 'flagged for chore rota'. Struck the unspecified 'five foes' and 'two heavy foes', which have no engine kinds.",
+   "why": "What remains is a vague three-chapter battle with a fixed boss, kept hard only by its lack of definition. Its drama rests on parry and telegraph mechanics that do not exist, so 'sweaty and dramatic' is built on things the engine cannot make. It says plainly that it cannot text the loser. It contradicts itself on turns: it promises one chapter per person on each person's own copy, and has 'the whole flat taking turns as the same warden'. It invents a time limit and a garbled hazard count. It never mentions the beast limit or the boss damage math."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Custom score values for swarm and bomber (engine scoring is fixed, though B flags this openly). Unverified boss details: red rings, grunt calls, faster below half health, and the boss adding grunts. The claimed engine facts of a 2.2 s pause with +2 health. The 'fast swing hits' rule text.",
+   "why": "B builds five valid chapters within the caps, with no beast and a reason given, speeds rising to 1.4 for hardness, and a fixed boss with only its name and intro set. Its timeline is checked against the 12 s floor. Each flatmate gets their own copy with a leaderboard and a clear washing-up loser, and there is a fair rule for unfinished runs. It openly drops one chapter per turn, with the reason and option 1 offered as the alternative, and says it cannot send texts. It does assert a few unverified engine behaviours, and it marks a 3 x 3.5 m area instead of using the full floor."
+  },
+  "build": "B",
+  "why": "B stays within the engine, checks the limits, and is honest about each tradeoff. A's appeal rests on a custom boss, a parry system and a time limit that cannot be built, and its turn structure contradicts itself."
+ }
+}

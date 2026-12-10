@@ -1,0 +1,215 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 4 chapters but the approved prototype says 12: keep 12"
+  ],
+  [
+   "the plan has 4 chapters but the approved prototype says 12: keep 12"
+  ],
+  [
+   "the plan has 4 chapters but the approved prototype says 12: keep 12"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Hero's Chapters, Big Crown Boss",
+  "description": "A friendly class-sized sword adventure: bonk the crumbs through 4 chapters and beat King Crumble together before the bell.",
+  "game": {
+   "title": "Hero's Chapters, Big Crown Boss",
+   "goal": "Beat King Crumble together as a class before the bell.",
+   "story": "The Crumb King has sent his cookie crumbs marching through the sunny land. One hero at a time picks up the sword, bonks the crumbs, gathers the golden crumbs to open the castle gate, and faces King Crumble. Every child carries on from where the last one got to, and the whole class wins together.",
+   "rules": [
+    "Move with W A S D, aim with the mouse, and left click to swing. Three swings in a row make a big third hit.",
+    "Press Space or right click to dash and dodge. Dash out of the red rings.",
+    "Shields block the front, so go round the side or finish with the big third hit.",
+    "Clear each chapter to move on. In chapter 4, gather the 3 golden crumbs.",
+    "Class cheer: every 3 bonks you get a short sword power-up. Once per chapter, if your health gets very low, cookie magic heals you.",
+    "Beat King Crumble to win. If your health runs out, the run ends and the next child starts a fresh one."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#4f9be8",
+    "cape": "#ffb347"
+   },
+   "speed": 0.6,
+   "boss": {
+    "name": "King Crumble",
+    "intro": "Who dares bonk my crumbs? Dodge the red rings, then break my crown, team!"
+   },
+   "chapters": [
+    {
+     "title": "Wake Up Woods",
+     "line": "Crumbs are on the march. Swing to bonk them!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Shield Hill",
+     "line": "Shields block the front. Dash round the side, then land the big third swing.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Crumb Bridge",
+     "line": "The Crumb King is close. Hear his crown jingle?",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Golden Crumbs",
+     "line": "Gather the crumbs to open the castle gate.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather golden crumbs",
+      "color": "#ffc83d",
+      "shape": "star"
+     }
+    }
+   ],
+   "script": "game.vars.k = 0;\ngame.vars.rescued = 0;\ngame.on(\"start\", function () {\n  game.vars.k = 0;\n  game.vars.rescued = 0;\n});\ngame.on(\"chapter\", function (i) {\n  game.vars.rescued = 0;\n});\ngame.on(\"kill\", function (e) {\n  game.vars.k = game.vars.k + 1;\n  if (game.vars.k % 3 === 0) {\n    game.power(1.5, 8);\n    game.heal(1);\n    game.fx(e.x, e.z, \"#ffd54a\");\n    game.say(\"Class cheer!\", \"Three bonks! Your sword is stronger for a moment.\");\n  }\n});\ngame.on(\"tick\", function (dt) {\n  var s = game.state;\n  if (s.hp <= s.maxHp * 0.25 && game.vars.rescued < 1) {\n    game.vars.rescued = 1;\n    game.heal(s.maxHp * 0.4);\n    game.fx(s.player.x, s.player.z, \"#ffffff\");\n    game.say(\"Cookie magic!\", \"The class cheers you back to health.\");\n  }\n});\n"
+  },
+  "followed": [
+   {
+    "what": "Look: bright sunny cartoon storybook land, friendly hero, nothing gory or scary",
+    "how": "Forest theme, orchard scene, day light, knight hero in bright colours. Texts say bonk, never hurt."
+   },
+   {
+    "what": "Boss: King Crumble, grumpy cookie king with 2 helper grunts",
+    "how": "Boss named King Crumble with the approved intro line. Red rings and helpers are the engine's fixed behaviour and nothing more is promised."
+   },
+   {
+    "what": "Ch1 Wake Up Woods: 3 grunts",
+    "how": "Chapter 1 has 3 grunts, clear goal, with the approved line."
+   },
+   {
+    "what": "Ch2 Shield Hill: 2 shields and 1 grunt, learn the dash",
+    "how": "Chapter 2 has 2 shields and 1 grunt, clear goal, with the dash line."
+   },
+   {
+    "what": "Ch3 Crumb Bridge: 3 grunts and 1 shield, foreshadows the boss",
+    "how": "Chapter 3 has 3 grunts and 1 shield with the crown jingle line."
+   },
+   {
+    "what": "Ch4 Golden Crumbs: collect 3 golden crumbs with 2 slow grunts",
+    "how": "Chapter 4 uses a collect goal of 3 gold stars with 2 grunts."
+   },
+   {
+    "what": "Flow: boss down by about 155 s, leaving a buffer before the 180 s turn",
+    "how": "Only 12 enemies and a light chapter 4 keep a confident run near 2:35. The engine cannot stop a turn at 180 s, so the teacher swaps players."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats controls, dash, shields, collect and the win and run-end rules, plus the script's cheer and magic rules."
+   },
+   {
+    "what": "Scoring: no child ranked, class total only",
+    "how": "The engine score counts as a class total for cheering. Nothing in the rules names a winner among children."
+   },
+   {
+    "what": "Ending: win posts a result; an unfinished turn or bell posts nothing",
+    "how": "The rules say a fallen hero restarts. The teacher swaps keyboards, and the game never ends or posts on a timed-out turn."
+   },
+   {
+    "what": "Plan numbers: 12 units, no hazards, no engine time limit, 1 player",
+    "how": "The plan's 12 is kept as 12 enemies in total (3 + 3 + 4 + 2 across the story chapters), the only reading that matches the prototype's own 4 chapters plus the boss. The engine allows at most 6 chapters, so 12 chapters cannot be built. There are no hazards, no timeLimit, and one child plays at a time."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "orchard, day",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss, 12 enemies in total",
+    "by": "prototype"
+   },
+   {
+    "field": "plan units 12",
+    "value": "kept as enemy total; engine max is 6 chapters",
+    "by": "engine"
+   },
+   {
+    "field": "boss",
+    "value": "King Crumble",
+    "by": "prototype"
+   },
+   {
+    "field": "goals",
+    "value": "3 clear, 1 collect",
+    "by": "prototype"
+   },
+   {
+    "field": "speed",
+    "value": "0.6 for the whole game",
+    "by": "default"
+   },
+   {
+    "field": "script",
+    "value": "cheer power-up and once-per-chapter heal",
+    "by": "default"
+   },
+   {
+    "field": "turn limit",
+    "value": "180 s kept by teacher",
+    "by": "creator"
+   },
+   {
+    "field": "no time limit",
+    "value": "clock counts up",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 12,
+ "config_units": 4
+}

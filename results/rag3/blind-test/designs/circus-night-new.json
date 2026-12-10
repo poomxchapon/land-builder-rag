@@ -1,0 +1,672 @@
+{
+ "id": "circus-night",
+ "set": "battle",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 37.973,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15171,
+    "output": 3699,
+    "thinking": 0
+   },
+   "rag": [
+    "un-default-lighting",
+    "cs-pc-fantasy-story",
+    "cs-pc-gamers",
+    "gn-turn-taking-tactics-time-trial",
+    "pu-family-pc-home",
+    "un-pc-skip-space-questions",
+    "pt-grade-challenge-axes-apart",
+    "sp-untimed-practice-opening",
+    "cu-pirates"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 40.438,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16814,
+    "output": 4004,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-battle-boss-fixed",
+    "gn-battle-pc-controls",
+    "cs-key-art-ui-text",
+    "pt-rev-impossible-ask",
+    "cs-pc-fantasy-story",
+    "st-battle-foe-meaning",
+    "cs-pc-gamers",
+    "pt-ka-pc-battle-camera",
+    "pt-grade-challenge-axes-apart"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 80.566,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.config.script: the script may only use the game object and plain JavaScript. Remove \"fetch\"",
+     "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+    ]
+   ],
+   "usage": {
+    "input": 43877,
+    "output": 9727,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-beast-chapter-1",
+    "cs-time-limit-range",
+    "gn-battle-chapter1-grunts-only",
+    "gn-battle-pc-nine-cap",
+    "cs-pc-gamers",
+    "cs-pc-fantasy-story"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Big Top Brawl",
+    "pitch": "You are the circus lion's understudy, the last defender on show night. Bonk the thief's wind-up gang, snatch their winding keys, and stop them carrying off the tent.",
+    "core_loop": "Read the danger ring, dash clear, hit back, then choose: fight on or run a key to the tent.",
+    "mechanics": "Four chapters, then a boss, about 95 s each. 1) Warm-up: beat 4 grunts, no timer. 2) Stolen Props: collect 6 props while swarms chase you. 3) Save the Tent: defend the core for 60 s. Fallen enemies drop golden keys, and carrying one to the tent zone repairs it, but you leave the fight to do it. 4) Take Back the Ring: hold the centre zone against shields and bombers. Boss: Baron Tick-Tock, the thief. Up to 8 enemies in a chapter, at gentle speeds. Keys, repairs and a short speed boost called Applause come from the game's own script. Nobody bleeds.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy: you are the hero protecting your circus family. Challenge: every chapter asks for a new skill, and the key run is a real choice under pressure.",
+    "environment_fit": "Third person on the shared computer with mouse and keyboard. The village scene at dusk gives a warm fairground-edge backdrop, with the forest theme as the friendliest colours. No real space is needed.",
+    "players_fit": "Chapter 1 teaches the controls without a clock, and each chapter is a short turn with one goal, so a parent and a child of 7 can swap at each break.",
+    "theme": "Storybook circus night: village scene at dusk, forest theme colours",
+    "lighting": "evening",
+    "route": "A round arena with the tent core at the hub. Players run out to enemies and keys, then back to the centre.",
+    "risks": [
+     "The hero and enemies keep the engine's own looks: the circus animals, clockwork gang and tent live in the story, names and simple shapes, not new models.",
+     "Mouse aim and dash together may be hard for a 7-year-old, so chapter 4 and the boss may need an older hand."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No audience is planned. Family members waiting for a turn can see the red rings and the tent on the screen, and can call out 'dash!' or 'grab the key!'.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Defending a tent from a gang is the concept itself, and the key run adds a choice.",
+     "mr_fit": "Platform fit: made for mouse and keyboard on PC, though action controls are busy.",
+     "players_fit": "Short chapters are easy to hand over, but the late fights are demanding at age 7.",
+     "buildability": "Uses standard goals, kinds and script parts, but circus looks are limited."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The brief is about defending a tent from a gang, and battle is the only genre with a defend goal and a boss thief. Each chapter raises a different demand, which keeps the challenge fresh and gives a clear moment to pass the keyboard.",
+    "sources": [
+     "pt-grade-challenge-axes-apart",
+     "sp-untimed-practice-opening",
+     "cs-pc-fantasy-story",
+     "un-pc-skip-space-questions"
+    ]
+   },
+   {
+    "title": "The Great Clockwork Caper",
+    "pitch": "Each circus animal has its own way of moving, and the thief's guards tick around the ring like a clock. Outthink them and take back the stolen treasures, one board at a time.",
+    "core_loop": "Watch the guards' beat, plan a path, land on the next treasure in order.",
+    "mechanics": "Four boards of 6 x 8 squares, about 2 minutes each, with a new animal role on each. 1) The Elephant (rook): 2 targets, 0 guards. 2) The Monkey (knight): 3 targets, 1 guard on a 3.5 s beat. 3) The Acrobat Fox (bishop): 4 targets, still 1 guard, plus tables and cracked squares. 4) The Lion (queen): 5 targets, 3 guards on a 2.5 s beat to corner the gang. The clock only counts up for the leaderboard.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge: each board adds one new kind of thinking. Fantasy: every piece is a different circus animal with its own move.",
+    "environment_fit": "The whole board fits on the shared computer screen, so the next target and the threatened squares are readable from the sofa. It uses no real space.",
+    "players_fit": "One person drives while the family plans aloud, and each board is a complete turn to hand over. Board 1 has no guards, so a 7-year-old can learn how a piece moves.",
+    "theme": "Cheerful circus ring told through board names and story lines",
+    "lighting": "studio",
+    "route": "Zig-zag hops across a 6 x 8 board from target to target",
+    "risks": [
+     "The pieces stay chess pieces: the animals exist in the story lines, and the thief is outwitted rather than fought.",
+     "Children who do not know chess moves may need an adult's help on the knight and bishop boards."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No audience is planned. Whoever is waiting sees the whole board and can point out safe squares before the guard ticks.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Satisfying puzzles, but less slapstick than chasing off a gang.",
+     "mr_fit": "Platform fit: the full board reads clearly on one shared screen.",
+     "players_fit": "Boards are perfect turns, but piece moves need explaining at age 7.",
+     "buildability": "Every number is inside the board limits, and code proves each board solvable."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Giving each animal a different piece makes the hand-over part of the story: a new driver becomes a new animal. Guards and obstacles rise on separate boards, so it stays a challenge without being hard in every way at once.",
+    "sources": [
+     "pu-family-pc-home",
+     "gn-turn-taking-tactics-time-trial",
+     "pt-grade-challenge-axes-apart",
+     "sp-untimed-practice-opening"
+    ]
+   },
+   {
+    "title": "Tiptoe Through the Tent",
+    "pitch": "The thief has locked every exit and set his clockwork traps. Be the smallest circus mouse, slip past them all, ring the alarm and wake the whole show.",
+    "core_loop": "Reach the next circus friend, steer around the traps, keep the escape going.",
+    "mechanics": "Eight checkpoints in order, each one a friend to wake, such as 'Wake the sleepy lion' and 'Ring the show bell'. Six hazard circles are spilled springs, banana skins and wind-up traps, and touching one sends you back to the last checkpoint. The finish portal is the ring curtain. Time limit 480 s, with score for checkpoints and a time bonus.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy: you wander through a toy-bright circus as a mouse in the story. Challenge: gaps between the traps get tighter and a time bonus rewards clean runs.",
+    "environment_fit": "Played with WASD on the computer, with no real floor needed. Colourful low-poly scenery and animated rides can dress the loop and make it the most circus-looking of the three.",
+    "players_fit": "WASD movement is the simplest control for a 7-year-old. The checkpoints make easy places to swap drivers, and a mistake costs only a short walk back.",
+    "theme": "Toy-box fairground with candy colours, animals and animated rides",
+    "lighting": "evening",
+    "route": "One big loop around the ring, starting at the stable and ending at the ring curtain",
+    "risks": [
+     "The thief's gang are traps and scenery, so players dodge them instead of defending the tent.",
+     "The clock does not stop while the keyboard changes hands."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "escape",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No audience is planned. Family members nearby can spot the next friend on screen and warn of the traps ahead.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Charming and silly, but with less action and no showdown with the thief.",
+     "mr_fit": "Platform fit: simple WASD works well, though it was designed around walking.",
+     "players_fit": "The easiest controls for age 7 and gentle penalties.",
+     "buildability": "Plain checkpoints and hazards, depending on suitable scenery in the catalog."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "It is the gentlest way into the same story and can show the most circus scenery. It trades the fight for an escape, so it suits a family whose youngest player would struggle with combat.",
+    "sources": [
+     "pu-family-pc-home",
+     "un-default-lighting",
+     "un-pc-skip-space-questions"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Big Top Brawl is my pick because it is the only option where you truly defend the tent and face the thief, with a fresh challenge and a natural hand-over at each chapter."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Big Top Brawl",
+  "logline": "You are the lion's understudy, the last defender on show night: dodge the thief's wind-up gang, bonk them to a standstill, and choose when to leave the fight and run a golden key home to save the tent.",
+  "pillars": [
+   "Fight on or run the key: the tent always needs you in two places",
+   "Funny, never bloody: wind-up bandits and a very pompous thief",
+   "One goal per chapter, so the family can swap seats"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a storybook village at dusk in the soft greens of the forest theme",
+   "mood": "Warm, cheeky and brave, like the last minutes before the show",
+   "prompt_style": "stylized low-poly 3D, flat shaded, storybook village clearing at dusk, soft green and warm amber light, playful heroic mood",
+   "palette": [
+    "#2F4A3A",
+    "#6FA85B",
+    "#F2B84B",
+    "#D94F3D",
+    "#5B4A73",
+    "#F6E7C8"
+   ],
+   "palette_names": [
+    "Dusk forest",
+    "Meadow green",
+    "Golden key",
+    "Warning red",
+    "Evening violet",
+    "Lantern cream"
+   ]
+  },
+  "key_art": {
+   "caption": "The understudy steps out of the red ring and swings the big third hit at Baron Tick-Tock.",
+   "prompt": "Low third-person camera 2.5 metres behind and slightly above a single low-poly hero with a sword, mid-swing in a wide third combo strike, facing one large crowned warrior boss on the far side of a round grassy village clearing at dusk. A glowing red warning ring lies on the ground between them, and two small simple foot soldier enemies stand in the distance. Low-poly cottages and trees around the clearing, soft green and warm amber evening light, stylized flat shaded 3D, playful heroic mood, no blood, no text, logos or interface"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Chapter 1: Warm-up",
+    "caption": "The lion has lost his roar, so the understudy goes on. Four wind-up bandits stroll into the ring, and nothing is on a clock. Demand: learn to swing and dash.",
+    "player_does": "Moves with WASD, aims with the mouse, steps out of red rings and beats 4 grunts with the 3-hit combo."
+   },
+   {
+    "beat": "middle",
+    "title": "Chapters 2 and 3: Props, then the tent",
+    "caption": "First, tiny wind-up mice chase you while you recover 6 stolen props. Next, the gang attacks the tent for 60 seconds. Fallen bandits drop golden keys that repair it, but every key run leaves the tent unguarded. Demands: choose a route, then choose what to protect.",
+    "player_does": "Collects 6 props among swarms. Then defends the tent core against grunts for 60 s, deciding when to carry a key to the tent zone."
+   },
+   {
+    "beat": "climax",
+    "title": "Boss: Baron Tick-Tock",
+    "caption": "Chapter 4 wins back the centre ring from tin guards and fizzing bombers. Then the thief himself arrives: 'Your tent is mine! Try to stop my clock!' He slams red rings, calls bandits and speeds up below half health. Demand: use everything you learned.",
+    "player_does": "Holds the centre zone against shields and bombers, then dashes clear of the Baron's rings and lands the double-damage third hit."
+   },
+   {
+    "beat": "end",
+    "title": "The show goes on",
+    "caption": "The Baron winds down with a last silly tick, and the tent is safe. The closing words thank the understudy for saving the circus family.",
+    "player_does": "Sees the win and the time on the leaderboard, then hands the keyboard over for another try."
+   }
+  ],
+  "hud": [
+   "Hero health",
+   "Chapter goal and progress",
+   "Tent health (chapter 3)",
+   "Countdown for the timed goal (chapter 3)",
+   "Applause speed boost while active",
+   "Boss health"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Chapter 1, Warm-up: beat 4 grunts with no countdown. Easy turn for a 7-year-old. Swap seats after it."
+   },
+   {
+    "t": "1:35",
+    "what": "Chapter 2, Stolen Props: collect 6 props while swarms chase. An Applause star gives a short speed boost. Swap seats after it."
+   },
+   {
+    "t": "3:10",
+    "what": "Chapter 3, Save the Tent: defend the core for 60 s against grunts, with key runs to repair it. Swap seats after it."
+   },
+   {
+    "t": "4:45",
+    "what": "Chapter 4, Take Back the Ring: hold the centre zone against shields and bombers, with another Applause star to help. Its story line warns that the Baron is coming."
+   },
+   {
+    "t": "6:20",
+    "what": "Boss, Baron Tick-Tock: dodge rings, beat the bandits he calls and strike back. He gets faster below half health."
+   },
+   {
+    "t": "8:00",
+    "what": "The show goes on: win message and time on the leaderboard. About 8 minutes is the target, as no timer ends the game."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Hero starts here",
+     "x": 0.5,
+     "y": 0.82,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Tent core and key zone (ch 3), ring to hold (ch 4)",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.14,
+     "kind": "goal"
+    },
+    {
+     "name": "Stolen props, left side (ch 2)",
+     "x": 0.2,
+     "y": 0.55,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Stolen props, right side (ch 2)",
+     "x": 0.8,
+     "y": 0.55,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Applause star (ch 2 and 4)",
+     "x": 0.7,
+     "y": 0.76,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Baron Tick-Tock enters",
+     "x": 0.5,
+     "y": 0.16,
+     "r": 0.11,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a 7-year-old read a red ring and dash out of it in time during chapter 1?",
+   "In chapter 3, do players really hesitate between fighting on and running a key, or is one choice always better?",
+   "Can a family swap seats between chapters without confusion or being hit during the change?",
+   "Does the whole game, boss included, finish in about 8 minutes for a first-time family?"
+  ],
+  "decisions": [
+   {
+    "what": "Story and sides",
+    "choice": "The circus defends its tent from a thief, Baron Tick-Tock, and his wind-up gang",
+    "by": "creator",
+    "quote": "the circus animals defend their tent from a thief and his clockwork gang"
+   },
+   {
+    "what": "Tone",
+    "choice": "Bonks and silly names, and enemies wind down instead of being hurt",
+    "by": "creator",
+    "quote": "no blood, funny"
+   },
+   {
+    "what": "Handing over the keyboard",
+    "choice": "Each chapter is a short turn with one goal, and you swap at the break. One person plays at a time.",
+    "by": "creator",
+    "quote": "easy to hand over between chapters"
+   },
+   {
+    "what": "The central choice",
+    "choice": "In chapter 3, fight on or carry a golden key to repair the tent",
+    "by": "option"
+   },
+   {
+    "what": "Different demand per chapter",
+    "choice": "Swing and dash, then route choice, then protecting two things, then holding ground",
+    "by": "card",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "what": "Who the enemies are",
+    "choice": "Grunts are wind-up bandits, swarms are wind-up mice, shields are tin guards and bombers are fizzing toys",
+    "by": "card",
+    "card": "st-battle-foe-meaning"
+   },
+   {
+    "what": "Circus looks",
+    "choice": "The hero, enemies, boss and tent core keep the engine's own looks, with no lion model or striped tent. The circus lives in names, story lines and simple pickup shapes. Colours come from the forest theme, so the palette shown is only a guide.",
+    "by": "engine"
+   },
+   {
+    "what": "Boss behaviour",
+    "choice": "A large crowned warrior slams red rings, calls 2 grunts every few seconds and gets faster below half health. Only his name and intro line are ours.",
+    "by": "engine"
+   },
+   {
+    "what": "Difficulty",
+    "choice": "Gentle enemy speed of 0.7 to 0.9, and from 4 enemies in chapter 1 up to 8 at most in any chapter",
+    "by": "default"
+   },
+   {
+    "what": "Session length",
+    "choice": "Four chapters and the boss at about 95 s each. Battle has no game time limit, so a family may finish sooner or later than 8 minutes.",
+    "by": "default"
+   },
+   {
+    "what": "Hero controls",
+    "choice": "WASD, mouse aim, a 3-hit sword combo and a dash. The third hit does double damage.",
+    "by": "card",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "what": "Applause boost",
+    "choice": "A star pickup in chapters 2 and 4 that makes you faster for about 5 s",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "The story makes you the understudy who must step up when the lion cannot, with the circus family counting on you."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "middle",
+    "how": "The props ask for a clever route, then the key run makes you choose between the fight and the tent."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The Baron tests dodging and timing together, and he speeds up below half health."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "end",
+    "how": "You are thanked as the hero who saved the tent, and the show can go on."
+   }
+  ]
+ },
+ "build": {
+  "name": "Big Top Brawl",
+  "description": "The lion's understudy defends the circus tent from Baron Tick-Tock and his wind-up gang, and chooses when to leave the fight and run a golden key home.",
+  "game": {
+   "title": "Big Top Brawl",
+   "goal": "Beat the wind-up gang over 4 chapters, save the tent, then wind down Baron Tick-Tock.",
+   "story": "It is show night, and the lion has lost his roar. Baron Tick-Tock, a very pompous thief, has come with his clockwork gang to carry off the tent. You are the lion's understudy and the last defender on duty. Bonk the bandits until they wind down, run their golden keys home, and let the show go on!",
+   "rules": [
+    "Move with WASD, aim with the mouse, swing your sword and dash out of red rings. The third hit of a combo does double damage.",
+    "Each chapter has one goal. Swap seats when a chapter ends: one person plays at a time.",
+    "Chapter 3: the tent has a glowing pole and a canvas. Keep the pole alive until the countdown ends. Bandits close to the tent also tear the canvas, and at 0% the tent is lost.",
+    "Chapter 3: bandits that wind down drop golden keys, which bounce away toward the edge. Carry a key back to the gold circle to repair the canvas by 25%. While you run, nobody guards the tent!",
+    "Chapters 2 and 4: grab the Applause star to move faster for a short while.",
+    "The clock only counts up for the leaderboard. The Baron keeps calling 2 bandits at a time and gets faster below half health."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "village",
+   "light": "dusk",
+   "speed": 0.8,
+   "boss": {
+    "name": "Baron Tick-Tock",
+    "intro": "Your tent is mine! Try to stop my clock!"
+   },
+   "chapters": [
+    {
+     "title": "Warm-up",
+     "line": "The lion has lost his roar, so you are on! Bonk four wind-up bandits. No rush.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Stolen Props",
+     "line": "Wind-up mice have scattered our props! Pick your route and grab all six.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 6
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "collect",
+      "n": 6,
+      "text": "Recover the stolen props",
+      "color": "#D94F3D",
+      "shape": "crate"
+     }
+    },
+    {
+     "title": "Save the Tent",
+     "line": "The gang is at the tent! Fight on, or run a golden key home to repair it?",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "defend",
+      "seconds": 60,
+      "text": "Defend the tent"
+     }
+    },
+    {
+     "title": "Take Back the Ring",
+     "line": "Tin guards and fizzing toys hold our ring. Win it back, the Baron is coming!",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 4
+      },
+      {
+       "kind": "bomber",
+       "n": 4
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "capture",
+      "seconds": 20,
+      "text": "Hold the centre ring",
+      "color": "#F2B84B"
+     }
+    }
+   ],
+   "script": "var v = game.vars;\nfunction reset() {\n  v.ch = -1; v.tent = 100; v.carry = 0; v.keys = 0; v.extra = 0; v.calm = 0; v.hud = ''; v.lost = false;\n}\nfunction show() {\n  var t = 'Tent canvas ' + Math.ceil(v.tent) + '%';\n  if (v.carry > 0) { t += ' - run the key to the gold circle!'; }\n  else if (v.keys > 0) { t += ' - fight on, or grab a golden key?'; }\n  else { t += ' - bonk bandits for golden keys'; }\n  if (t !== v.hud) { v.hud = t; game.hud(t); }\n}\nreset();\ngame.on('start', function () { reset(); });\ngame.on('chapter', function (i) {\n  reset();\n  v.ch = i;\n  game.hud('');\n  var a = game.state.arena;\n  if (i === 1 || i === 3) {\n    game.item({ x: a.w * 0.4, z: a.d * 0.52, tag: 'applause', color: '#F6E7C8', shape: 'star' });\n  }\n  if (i === 2) {\n    v.zone = game.zone({ x: 0, z: 0, r: 2.4, tag: 'tent', color: '#F2B84B' });\n    show();\n  }\n});\ngame.on('kill', function (e) {\n  if (v.ch !== 2 || v.keys >= 2) { return; }\n  var a = game.state.arena;\n  var r = Math.min(a.w, a.d) * 0.7;\n  var ang = game.rand(0, 6.28);\n  v.keys += 1;\n  game.fx(e.x, e.z, '#F2B84B');\n  game.item({ x: Math.cos(ang) * r, z: Math.sin(ang) * r, tag: 'key', color: '#F2B84B', shape: 'key' });\n  show();\n});\ngame.on('pickup', function (p) {\n  if (p.tag === 'applause') {\n    game.speed(1.4, 5);\n    game.say('Applause!', 'The crowd loves you: faster for a short while');\n  }\n  if (p.tag === 'key' && v.ch === 2) {\n    v.keys = Math.max(0, v.keys - 1);\n    v.carry += 1;\n    show();\n  }\n});\ngame.on('tick', function (dt) {\n  if (v.ch !== 2 || v.lost) { return; }\n  var s = game.state, near = 0, i, e;\n  for (i = 0; i < s.enemies.length; i++) {\n    e = s.enemies[i];\n    if (e.x * e.x + e.z * e.z < 7.8) { near += 1; }\n  }\n  v.tent = Math.max(0, v.tent - Math.min(near, 2) * dt);\n  v.calm = s.enemies.length === 0 ? v.calm + dt : 0;\n  if (v.calm > 4 && v.extra < 3) {\n    v.extra += 1; v.calm = 0;\n    game.enemy('grunt', 0, -s.arena.d * 0.8);\n  }\n  var p = s.player;\n  if (v.carry > 0 && p.x * p.x + p.z * p.z < 5.8) {\n    v.tent = Math.min(100, v.tent + 25 * v.carry);\n    game.score(50 * v.carry);\n    v.carry = 0;\n    game.fx(0, 0, '#F2B84B');\n    game.say('Tent repaired!', 'Good as new. Nearly.');\n  }\n  show();\n  if (v.tent <= 0) { v.lost = true; game.lose('The gang rolled up the tent!'); }\n});\ngame.on('cleared', function (i) {\n  if (i === 2) {\n    v.ch = -1;\n    if (v.zone) { game.remove(v.zone); v.zone = null; }\n    var items = game.state.items.slice(), k;\n    for (k = 0; k < items.length; k++) {\n      if (items[k].tag === 'key') { game.remove(items[k].id); }\n    }\n    game.hud('');\n  }\n});\ngame.on('win', function () {\n  game.say('The show goes on!', 'Thank you, understudy. You saved the circus family.');\n});"
+  },
+  "followed": [
+   {
+    "what": "Story and sides",
+    "how": "The story card, chapter lines and boss intro tell of the circus defending its tent from Baron Tick-Tock and his wind-up gang."
+   },
+   {
+    "what": "Tone",
+    "how": "Bandits are bonked until they wind down, the thief is pompous, and no text mentions blood or wounds."
+   },
+   {
+    "what": "Handing over the keyboard",
+    "how": "Four chapters with one goal each, and a rule says to swap seats when a chapter ends. One person plays at a time."
+   },
+   {
+    "what": "The central choice",
+    "how": "In chapter 3 the script sends dropped keys toward the edge, and carrying one to the tent zone repairs 25% of the canvas. The script has no way to heal the engine's core, so it keeps this separate canvas health and the rules explain both."
+   },
+   {
+    "what": "Different demand per chapter",
+    "how": "Clear 4 grunts, collect 6 props among swarms, defend the tent with key runs, then hold the centre against shields and bombers."
+   },
+   {
+    "what": "Who the enemies are",
+    "how": "Chapter lines name wind-up bandits (grunts), wind-up mice (swarms), tin guards (shields) and fizzing toys (bombers)."
+   },
+   {
+    "what": "Circus looks",
+    "how": "Forest theme and village scene at dusk with the engine's own hero, enemies and core. The circus lives in the words and in crate, key and star pickups."
+   },
+   {
+    "what": "Boss behaviour",
+    "how": "Only his name and intro line are set. The last rule says he calls 2 bandits at a time and speeds up below half health, and the script adds nothing to the boss fight."
+   },
+   {
+    "what": "Difficulty",
+    "how": "Speed is 0.8. Chapters list 4, 6, 5 and 8 enemies. In chapter 3 the script can add at most 3 more grunts, one at a time, only when the ring is empty, so it lists 5 to stay within 8."
+   },
+   {
+    "what": "Session length",
+    "how": "Four chapters and the boss, aimed at about 95 s each for 8 minutes. No game time limit; only chapter 3 has its 60 s countdown, and holding the centre takes 20 s inside the zone."
+   },
+   {
+    "what": "Hero controls",
+    "how": "The first rule gives WASD, mouse aim, the sword combo with its double-damage third hit, and the dash."
+   },
+   {
+    "what": "Applause boost",
+    "how": "The script places one star in chapters 2 and 4 that gives 1.4 times speed for 5 s. The rules say 'a short while'."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "prototype"
+   },
+   {
+    "field": "scene and light",
+    "value": "village, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter goals",
+    "value": "clear, collect 6, defend 60 s, capture",
+    "by": "prototype"
+   },
+   {
+    "field": "capture seconds",
+    "value": "20",
+    "by": "default"
+   },
+   {
+    "field": "foes",
+    "value": "4, 6, 5, 8; no beast",
+    "by": "prototype"
+   },
+   {
+    "field": "speed",
+    "value": "0.8",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "carry golden keys to repair the tent",
+    "by": "prototype"
+   },
+   {
+    "field": "script numbers",
+    "value": "25% repair, up to 2% torn per second, 0% loses, up to 3 extra grunts",
+    "by": "default"
+   },
+   {
+    "field": "boss moves",
+    "value": "red rings, calls 2 grunts, faster below half",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

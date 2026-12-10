@@ -1,0 +1,588 @@
+{
+ "id": "balcony-herbs",
+ "set": "mr",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 37.626,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12441,
+    "output": 3683,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 40.13,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13874,
+    "output": 4269,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 47.71,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15281,
+    "output": 5226,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Rooftop Wakes Slowly",
+    "pitch": "After work, you step onto a rooftop herb garden at dusk and stroll from one herb bed to the next. Each has its own colour and its own remembered smell, and nothing can go wrong.",
+    "core_loop": "Walk slowly to the next herb bed, pause for a breath, take in its colour and imagine its smell, then stroll on.",
+    "mechanics": "Walking course with 6 checkpoints in order, one herb each: mint (fresh green), lemon balm (yellow), lavender (violet), rosemary (blue), thyme (pink), basil (deep green). Each label invites a pause, such as \"Mint: breathe in\". Walked as two slow circuits of three beds, ending at a garden-gate portal. No hazards, no time limit, solo. About 4 minutes with a pause of around 25 seconds at each bed.",
+    "feelings": [
+     "submission",
+     "sensation"
+    ],
+    "feelings_how": "Nothing to fail and no clock gives the rest; one colour and one named smell at a time gives the senses a single thing to enjoy.",
+    "environment_fit": "After 0.6 m of margin, the 4 x 5 m floor leaves about 2.8 x 3.8 m, less in front of the bench, enough for a small loop with a clear 1.2 m path. The soft evening light suits the dusk colours and the room's walls become the edge of the roof. The bench side stays free of route and models.",
+    "players_fit": "Tired adults, some new to VR, need only to walk and pause. The floor is flat and the pace is their own, so socks are fine.",
+    "theme": "Low-poly rooftop herb garden: planters, pots and small flowers, one colour family for each bed",
+    "lighting": "evening",
+    "route": "A small loop walked twice, three herb beds on each round, finishing at the garden gate",
+    "risks": [
+     "The headset makes no smells: the labels can only evoke them. Real herb pots on the bench would be an optional extra.",
+     "The route is short, so a player who does not pause could finish in under 2 minutes."
+    ],
+    "axes": {
+     "aesthetic": "submission",
+     "loop": "tour",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No spectators are planned. Anyone passing through would see someone strolling quietly round the room and stopping to breathe.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Soothing and pretty, but deliberately has little surprise.",
+     "mr_fit": "A slow loop fits 4 x 5 m and soft light; the short route is the limit.",
+     "players_fit": "Matches adults unwinding after work, with no score, no hurry and socks.",
+     "buildability": "Uses only checkpoints, labels, scenery and a portal."
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "The concept is a walk, and the walking course is the only genre that can carry it with no opponent and no way to fail. Giving each bed one colour and one smell keeps the creator's idea of a garden waking one sense at a time.",
+    "sources": []
+   },
+   {
+    "title": "The Gardener's Stepping Stones",
+    "pitch": "The rooftop is laid out in stepping stones, and you are a chess piece drifting across it. Work out a quiet path to each sleeping herb and wake them in order.",
+    "core_loop": "Look at the stones, choose a move in your head, step onto the square and reach the next herb.",
+    "mechanics": "Chess-piece board game with 3 easy boards of 6 x 8 squares, one for each herb family: mint, lavender, basil. You are a rook, then a bishop, then a knight. The herbs are the targets, reached in a set order. Guards are told as drowsy garden cats: few, on a slow beat, with the squares they watch to be avoided. No time limit; the clock only counts up. Solo.",
+    "feelings": [
+     "submission",
+     "sensation"
+    ],
+    "feelings_how": "A light puzzle pushes the working day out of mind, and each solved board is a small, satisfying arrival at the next herb.",
+    "environment_fit": "The board lies on the clear floor away from the bench. With margins of 0.6 m, squares are about 0.45 m, close to one small step. Soft indoor light keeps the squares readable, and the room itself stays visible around the board.",
+    "players_fit": "Adults who relax with a puzzle can think standing still. Moves are single careful steps, safe in socks.",
+    "theme": "Stepping-stone board with a herb-garden story; pieces and guards keep the engine's own look",
+    "lighting": "evening",
+    "route": "Short zigzag moves across the board, in an order the player plans",
+    "risks": [
+     "Squares of about 0.45 m are tight, and knight or long moves may need a wide step or a walk across other squares.",
+     "Guards on a beat bring mild pressure, which pulls against \"no hurry\"; the herb theme lives mostly in the story lines."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "explore",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Someone in the room would see the player stand, think and take a careful step.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Pleasant for puzzle lovers, but tired minds may not want planning.",
+     "mr_fit": "The board fits 4 x 5 m only with small squares.",
+     "players_fit": "Slow steps suit socks; guards on a beat are less restful.",
+     "buildability": "Standard boards, but garden visuals are limited to the kit."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Some people unwind by giving the mind one small, absorbing thing to do. This option offers that with short moves in a small room, at the cost of some of the garden's colour and calm.",
+    "sources": []
+   },
+   {
+    "title": "Dusk Keeper of the Orchard",
+    "pitch": "You are the keeper of a rooftop orchard at dusk. Gather fallen colours, carry them home to a glowing circle, and gently sweep away the last shadow so the garden can wake.",
+    "core_loop": "Gather a coloured token, carry it to the circle in the middle, and watch for the occasional shadow.",
+    "mechanics": "Sword-action game with 3 short chapters, then the boss. Chapter 1 (mint green) and chapter 2 (lavender violet): collect coloured shapes and carry them to a zone. Chapter 3 (basil and gold): hold the central zone while a few basic enemies walk in slowly. Boss: one slow shadow with red warning rings to step out of. Own rules: carry, zone, colour by chapter. No time limit, solo, planned for about 4 minutes.",
+    "feelings": [
+     "sensation",
+     "submission"
+    ],
+    "feelings_how": "Colour gathered in the hand and brought home gives the senses something to do; the first two chapters are made of slow, repeated, easy gestures.",
+    "environment_fit": "Play stays near the middle of the 4 x 5 m floor, with items kept off the bench side. The evening living room suits a dusk orchard scene. Arm swings need a clear space, so lamps and tables nearby should be moved.",
+    "players_fit": "For adults who shake off the working day by moving their arms. Enemies are few and slow, and steps are short for socks.",
+    "theme": "Forest theme in the orchard scene at dusk; items are simple coloured shapes standing for herbs",
+    "lighting": "evening",
+    "route": "Hub: short trips out from a central circle and back",
+    "risks": [
+     "Even a soft sword fight with a boss works against the wish to relax, and stepping out of rings in socks could slip on a smooth floor.",
+     "Herbs are only simple shapes, and enemies keep their own look, so the garden feeling is weakest here."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "collect",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Anyone nearby should stay out of the play area, and would see gathering, carrying and slow sword sweeps.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 2,
+     "players_fit": 2,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Gathering is pleasant, but the fight breaks the mood.",
+     "mr_fit": "Sword swings and a bench in a 4 x 5 m living room leave little spare space.",
+     "players_fit": "Combat suits \"no hurry\" and \"safe in socks\" poorly.",
+     "buildability": "Carry and zone rules are supported but need a script and careful softening."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "It is here as a real contrast: relaxing by moving the body and gathering colour with the hands. It keeps the one-colour-at-a-time idea through its chapters, but the boss that every sword game has makes it the furthest from the brief.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Rooftop Wakes Slowly is the only option that is truly a walk, with no opponent, no clock and nothing to fail, and it fits the room and socks best."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Rooftop Wakes Slowly",
+  "logline": "After work you step onto a rooftop herb garden at dusk and stroll from herb to herb, meeting one colour and one remembered smell at a time, with nothing to fail and nowhere to rush.",
+  "pillars": [
+   "One colour and one remembered smell at a time",
+   "Nothing can go wrong and nothing hurries you",
+   "Short, flat, slow steps that feel safe in socks"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: simple wooden planters, clay pots and small flowers, one colour family for each bed",
+   "mood": "Quiet, warm, unhurried dusk",
+   "prompt_style": "Stylized low-poly 3D, flat shaded, rooftop herb garden at dusk, warm soft light, wooden planters, calm and uncluttered",
+   "palette": [
+    "#8ED9A5",
+    "#F2D65C",
+    "#9B7FD1",
+    "#5F8FC9",
+    "#E79AB8",
+    "#2F6B46"
+   ],
+   "palette_names": [
+    "Mint green",
+    "Lemon balm yellow",
+    "Lavender violet",
+    "Rosemary blue",
+    "Thyme pink",
+    "Basil deep green"
+   ]
+  },
+  "key_art": {
+   "caption": "Lavender, the third bed: the living room is still there, but the floor is now a rooftop at dusk.",
+   "prompt": "First-person view through a mixed reality headset in a real living room in soft evening light, real walls and a low bench along the left wall clearly visible. Only the floor is replaced, by warm flat rooftop tiles. Standing on a clear path, the viewer looks slightly down at a low central island of low-poly wooden planters, with violet lavender closest and green mint, yellow lemon balm, blue rosemary, pink thyme and deep green basil around it. A small wooden garden gate stands at the near end of the room. Stylized flat shaded low-poly models, calm dusk mood, no people."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Onto the roof",
+    "caption": "The floor of your living room becomes warm rooftop tiles. Low herb beds stand together in the middle, and your own walls are the edge of the roof. The first stop reads \"Mint: breathe in\".",
+    "player_does": "Takes a few slow steps to the mint and pauses for a breath."
+   },
+   {
+    "beat": "middle",
+    "title": "The first slow round",
+    "caption": "Cool green mint, then bright yellow lemon balm, then violet lavender. Each stop offers one colour to look at and one smell to remember.",
+    "player_does": "Strolls around the island, pausing for about 25 seconds at each of three beds."
+   },
+   {
+    "beat": "climax",
+    "title": "The second round, all the colours",
+    "caption": "Blue rosemary, pink thyme and deep green basil. At the basil, the last label says \"Basil: look back at every colour\", and the whole garden lies before you.",
+    "player_does": "Pauses at the last three beds, then stands still at the basil and takes in all six colours."
+   },
+   {
+    "beat": "end",
+    "title": "Through the garden gate",
+    "caption": "A few steps from the basil, the garden gate is open. The evening is yours again.",
+    "player_does": "Walks slowly through the gate to finish, whenever ready."
+   }
+  ],
+  "hud": [
+   "The label of the current herb stop, such as \"Lavender: let your shoulders drop\"",
+   "A soft marker on the next stop"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card in two short sentences, then look around the rooftop from the start point."
+   },
+   {
+    "t": "0:20",
+    "what": "Round one begins. Mint, fresh green: breathe in."
+   },
+   {
+    "t": "0:55",
+    "what": "Lemon balm, yellow: think of warm lemon."
+   },
+   {
+    "t": "1:30",
+    "what": "Lavender, violet: let your shoulders drop."
+   },
+   {
+    "t": "2:05",
+    "what": "Round two begins past the start. Rosemary, blue: remember a kitchen."
+   },
+   {
+    "t": "2:40",
+    "what": "Thyme, pink: slow down a little more."
+   },
+   {
+    "t": "3:15",
+    "what": "Basil, deep green: look back at every colour."
+   },
+   {
+    "t": "3:50",
+    "what": "Walk through the garden gate and finish at about 4:00. Slower or faster is fine."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.66,
+     0.88
+    ],
+    [
+     0.85,
+     0.7
+    ],
+    [
+     0.85,
+     0.14
+    ],
+    [
+     0.25,
+     0.14
+    ],
+    [
+     0.25,
+     0.66
+    ],
+    [
+     0.25,
+     0.88
+    ],
+    [
+     0.85,
+     0.88
+    ],
+    [
+     0.85,
+     0.4
+    ],
+    [
+     0.85,
+     0.14
+    ],
+    [
+     0.25,
+     0.14
+    ],
+    [
+     0.25,
+     0.4
+    ],
+    [
+     0.4,
+     0.88
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Start",
+     "x": 0.66,
+     "y": 0.88,
+     "r": 0.05,
+     "kind": "start"
+    },
+    {
+     "name": "1 Mint",
+     "x": 0.85,
+     "y": 0.7,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "2 Lemon balm",
+     "x": 0.85,
+     "y": 0.14,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "3 Lavender",
+     "x": 0.25,
+     "y": 0.66,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "4 Rosemary",
+     "x": 0.85,
+     "y": 0.4,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "5 Thyme",
+     "x": 0.25,
+     "y": 0.14,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "6 Basil",
+     "x": 0.25,
+     "y": 0.4,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Garden gate",
+     "x": 0.4,
+     "y": 0.88,
+     "r": 0.05,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do players pause at each bed without being told how long, or do they finish in under 2 minutes?",
+   "Does naming a herb and showing its colour bring its smell to mind?",
+   "Is it clear that the second round goes to three new beds, and is the gate understood as the end?",
+   "Do players in socks feel safe on the path, especially along the bench side?"
+  ],
+  "decisions": [
+   {
+    "what": "Pressure",
+    "choice": "No time limit, no hazards, and no points shown or mentioned",
+    "by": "creator",
+    "quote": "no score, no hurry"
+   },
+   {
+    "what": "Footing",
+    "choice": "Flat floor, slow walking, no drop effect and no models on the path",
+    "by": "creator",
+    "quote": "safe in socks"
+   },
+   {
+    "what": "Route and stops",
+    "choice": "Six herb beds, three on each of two slow rounds, ending at a garden gate",
+    "by": "option"
+   },
+   {
+    "what": "What \"waking up\" means in the build",
+    "choice": "The marker and label move from one herb to the next. The beds have their colours from the start and do not bloom or change when touched.",
+    "by": "engine"
+   },
+   {
+    "what": "Smells",
+    "choice": "The headset makes no smell. Labels only evoke it, and real herb pots would be an optional extra outside the game.",
+    "by": "engine"
+   },
+   {
+    "what": "Order of stops",
+    "choice": "Stops count only in order, and the gate finishes the walk only after the basil",
+    "by": "engine"
+   },
+   {
+    "what": "Where the bench is",
+    "choice": "Assumed along the left wall and about 0.4 m deep. The path centre stays 1 m from that wall and 0.6 m from the others. Tell us if it is elsewhere.",
+    "by": "default"
+   },
+   {
+    "what": "Where the beds stand",
+    "choice": "In a low central island of about 1.2 x 2.6 m, leaving a clear 1.2 m path all around",
+    "by": "default"
+   },
+   {
+    "what": "The climax",
+    "choice": "A quiet look back at all six colours from the basil, instead of a surprise",
+    "by": "default"
+   },
+   {
+    "what": "Length",
+    "choice": "About 4 minutes with a suggested pause of around 25 seconds at each bed. Nothing enforces the pause, so a brisk walker finishes sooner.",
+    "by": "option"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "submission",
+    "beat": "middle",
+    "how": "A slow stroll with long pauses, nothing to fail and no clock lets the working day fall away."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "climax",
+    "how": "After meeting each colour and remembered smell alone, the player sees all six together in the dusk light."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Rooftop Wakes Slowly",
+  "description": "A quiet evening stroll through a rooftop herb garden, one colour and one remembered smell at a time.",
+  "game": {
+   "title": "The Rooftop Wakes Slowly",
+   "goal": "Stroll from herb to herb, pause at each one, then leave through the garden gate whenever you are ready.",
+   "story": "The working day is over, and your living room floor has become a rooftop herb garden at dusk. Meet six herbs slowly, one colour and one remembered smell at a time.",
+   "rules": [
+    "Walk slowly to the soft marker on the next herb.",
+    "Pause there for about 25 seconds if you like. Nothing makes you hurry.",
+    "There are 6 herbs, met in order over two slow rounds of three.",
+    "Nothing can go wrong: there are no hazards and no time limit.",
+    "The smells are yours to remember. The garden shows you the colours.",
+    "After the basil, walk to the garden gate to finish."
+   ],
+   "timeLimit": null
+  },
+  "lighting": "evening",
+  "spectator_plan": "No spectators are planned, so no moment depends on being watched. Anyone passing through should stay outside the walking floor and would simply see someone strolling and pausing.",
+  "layout_brief": "OVERVIEW. A calm MR walking course on Quest 3 in passthrough, played by one adult (30 to 60, some new to VR) in socks, in an indoor living room in the evening with soft light. The real walls and furniture stay visible and act as the edge of the roof; only the floor changes. Floor 4 m wide (x, left to right) by 5 m deep (y, far wall y=0 to near wall y=5). 6 checkpoints, 0 hazards, no time limit, solo, lighting preset evening. One play is about 4 minutes. No void floor, no drop, no steps or ramps, no moving rides, no sudden effects. No visible text may mention score, points or ranking.\n\nGROUND. Flat, warm terracotta and pale wood rooftop tiles, matte, with a low-contrast pattern. Nothing on the ground looks like a hole, a step or a ledge.\n\nBENCH (ASSUMED POSITION). A real low bench is assumed along the left wall, x 0 to 0.4. Put no models and no route there. The left path centre is at x=1.0, which is 1 m from that wall. If the bench is elsewhere, the layout must be moved to suit before play.\n\nROUTE SHAPE. A rectangular loop around a central island, walked twice, three stops on each round. Path centre lines: right x=3.4, left x=1.0, far y=0.6, near y=4.4. Every centre line is at least 0.6 m from the edges. Arithmetic: right lane x 2.8 to 4.0 = 1.2 m; left lane x 0.4 to 1.6 = 1.2 m; far lane y 0 to 1.2 = 1.2 m; near lane y 3.8 to 5.0 = 1.2 m. All four lanes are completely free of models.\n\nISLAND. All beds stand in x 1.6 to 2.8, y 1.2 to 3.8 (1.2 x 2.6 m), in two columns 0.6 m wide, back to back. No part may overhang a lane. Planters are about 0.35 m high and plants reach at most 0.7 m, so all six colours can be seen over one another from the basil.\n\nSPAWN. (2.64, 4.4), facing right (+x) along the near lane toward the first corner, with the island on the player's left and the first marker ahead and to the left. From the spawn the player sees clear warm tiles, the low island and its colours, and their own walls beyond. Nothing stands within 0.6 m of the spawn.\n\nCHECKPOINTS, IN ORDER, WITH EXACT LABELS. Each is a soft flat marker on the lane centre, radius about 0.3 m, beside its own bed.\nRound one:\n1. (3.4, 3.5) \"Mint: breathe in\". Bed x 2.2 to 2.8, y 2.6 to 3.5, fresh green #8ED9A5.\n2. (3.4, 0.6) \"Lemon balm: think of warm lemon\". Bed x 2.2 to 2.8, y 1.2 to 1.65, yellow #F2D65C, at the far right corner of the island.\n3. (1.0, 3.3) \"Lavender: let your shoulders drop\". Bed x 1.6 to 2.2, y 2.6 to 3.5, violet #9B7FD1.\nRound two:\n4. (3.4, 2.0) \"Rosemary: remember a kitchen\". Bed x 2.2 to 2.8, y 1.7 to 2.5, blue #5F8FC9.\n5. (1.0, 0.6) \"Thyme: slow down a little more\". Bed x 1.6 to 2.2, y 1.2 to 1.65, pink #E79AB8, at the far left corner of the island.\n6. (1.0, 2.0) \"Basil: look back at every colour\". Bed x 1.6 to 2.2, y 1.7 to 2.5, deep green #2F6B46, with its plants kept lowest (at most 0.5 m) so the view across the island is open.\n\nWALKING ORDER. Spawn (2.64, 4.4), corner (3.4, 4.4), stop 1 (3.4, 3.5), stop 2 (3.4, 0.6), corner stop (1.0, 0.6) passed without counting, stop 3 (1.0, 3.3), corner (1.0, 4.4), near lane past the spawn to (3.4, 4.4), stop 4 (3.4, 2.0), corner (3.4, 0.6), stop 5 (1.0, 0.6), stop 6 (1.0, 2.0), corner (1.0, 4.4), portal (1.6, 4.4). Only the next stop is highlighted, and stops count only in order. Length: round one about 9.7 m, lavender to basil about 11.1 m, basil to gate about 3.0 m, total about 24 m. Six pauses of 25 s = 150 s, the intro 20 s, and about 70 s of walking at roughly 0.35 m/s = 240 s. The pauses are only suggested.\n\nPORTAL. The garden gate at (1.6, 4.4), on the near lane. It finishes the walk only after the basil; round one passes over it with no effect. Keep it a soft marker on the floor with no solid posts in the lane. Its gate dressing, a small open wooden garden gate at most 1.0 m high, stands wholly inside the island's near end at x 1.6 to 2.1, y 3.6 to 3.8, beside the portal.\n\nHAZARDS. None: 0 hazards, no red circles anywhere.\n\nHERO PIECES. The six-colour island is the hero, and the open gate is the second. Use low-poly, flat-shaded wooden planters, a few clay pots and small flowers. Each bed keeps strictly to its one colour family. The beds have full colour from the start and do not bloom or change when touched; waking up is the marker and label moving on.\n\nKEEP CLEAR. All four lanes, the spawn, the portal, the bench side and the air above the lanes: no hanging models, strings or arches. No other decor is needed.\n\nCLIMAX AND VIEWING. The key moment is standing still at stop 6, turning to face the island (+x) and seeing all six colours in the dusk light. There are no spectators, so no side needs staging; the second key moment is the gate, reached by a slow walk down the left lane.",
+  "followed": [
+   {
+    "what": "Pressure",
+    "how": "timeLimit is null, hazards are 0, and no player text mentions points. The rules say nothing can go wrong."
+   },
+   {
+    "what": "Footing",
+    "how": "The layout brief asks for flat matte tiles, no drop, no steps, and all four lanes free of models."
+   },
+   {
+    "what": "Route and stops",
+    "how": "Six checkpoints: mint, lemon balm and lavender on round one, rosemary, thyme and basil on round two, then the gate."
+   },
+   {
+    "what": "What \"waking up\" means in the build",
+    "how": "Beds have full colour from the start. Only the marker and label move on to the next herb."
+   },
+   {
+    "what": "Smells",
+    "how": "Labels evoke the smells, and one rule says they are the player's to remember. No real pots are required."
+   },
+   {
+    "what": "Order of stops",
+    "how": "Stops count only in order, and the portal finishes the walk only after the basil."
+   },
+   {
+    "what": "Where the bench is",
+    "how": "Assumed at the left wall, 0.4 m deep. The left path centre is 1 m from that wall and the others are 0.6 m from theirs. The brief says to move the layout if the bench is elsewhere."
+   },
+   {
+    "what": "Where the beds stand",
+    "how": "A low 1.2 x 2.6 m island at x 1.6 to 2.8, y 1.2 to 3.8, with a clear 1.2 m path all around."
+   },
+   {
+    "what": "The climax",
+    "how": "Checkpoint 6 reads \"Basil: look back at every colour\", and low planting keeps all six colours in view."
+   },
+   {
+    "what": "Length",
+    "how": "About 240 s: 20 s intro, six suggested pauses of 25 s and about 70 s of slow walking. Nothing enforces the pauses."
+   }
+  ],
+  "counts": {
+   "checkpoints": 6,
+   "hazards": 0
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "null",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "evening",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "0",
+    "by": "prototype"
+   },
+   {
+    "field": "order of stops",
+    "value": "in order, gate last",
+    "by": "engine"
+   },
+   {
+    "field": "bench position",
+    "value": "left wall, assumed in prototype",
+    "by": "prototype"
+   },
+   {
+    "field": "exact bed sizes and heights",
+    "value": "plants at most 0.7 m",
+    "by": "default"
+   },
+   {
+    "field": "far path line",
+    "value": "y 0.6, sketch showed 0.7",
+    "by": "default"
+   },
+   {
+    "field": "gate dressing",
+    "value": "inside island, lane clear",
+    "by": "default"
+   },
+   {
+    "field": "ground look",
+    "value": "terracotta and pale wood tiles",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

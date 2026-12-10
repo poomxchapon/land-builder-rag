@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Chapter Sweep",
+    "genre": "battle",
+    "pitch": "The hero fights through 4 chapters with a sword, each with a few grunts and shields, then faces the large crowned warrior boss. The boss is beaten before the bell and the whole class cheers.",
+    "core_loop": "Clear the enemies of each chapter with clean sword hits and combos, hand over to the next child at the chapter boundary, and reach the crowned warrior with the timer counting up toward 3:15.",
+    "why_it_fits": "Settles 'a few chapters' and 'one big baddie' directly as a battle with a fixed boss. Chapter handovers let 28 children take turns on one device. Enemies stay grunts and shields, no beasts in chapter 1, keeping it non-gory."
+   },
+   {
+    "title": "Route Walk",
+    "genre": "runner",
+    "pitch": "A calm route of checkpoints across a bright course, ending at a portal, with a few hazard circles that send the child back. The class watches the route fill with points.",
+    "core_loop": "Walk with W A S D through ordered checkpoints, avoid hazard circles, and reach the portal; each child picks up where the last one stopped.",
+    "why_it_fits": "Settles 'hero fights through' as a low-stress activity that keeps the group engaged. Everyone can see progress on the whiteboard, but it does not deliver the sword battle the teacher wants."
+   },
+   {
+    "title": "Crowned Guard Puzzle",
+    "genre": "tactics",
+    "pitch": "Chess-piece boards in which the hero's piece captures targets while guards move on a beat. Three boards rise from one guard to several, with the final board ending in a showdown.",
+    "core_loop": "Click squares with the mouse to capture targets in order while avoiding guards that move every 2.5 to 3.5 s; each child takes the next board.",
+    "why_it_fits": "Offers a clear whiteboard puzzle and a shared leaderboard by boards cleared. It breaks the assumption of a sword battle entirely, so it is there to test the premise rather than to be picked."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The teacher's main wish is a sword hero beating one big baddie across chapters, and only the battle genre delivers that with a fixed boss. Chapter handovers fit the rotation of 28 children.",
+  "ruled_out": [
+   {
+    "genre": "custom",
+    "why": "No custom genre is needed; the three buildable genres cover the brief."
+   }
+  ],
+  "said_to_creator": "A battle game with one fixed boss can be played by one child at a time, so the class will take turns at chapter boundaries. The engine has no game time limit, the clock counts up, so the 3:15 bell will decide when the session stops, not the game. The boss takes at least 12 seconds of clean hits and usually several times that, so one fight may run past one child's 3 minutes; the handover between chapters keeps the session moving. The class wins together if the boss is beaten before the bell, as you asked. The game cannot make a child lose a run in a way that ends the session, since the next child continues from the same chapter, which makes losing hard to reach but not literally impossible.",
+  "used": [
+   {
+    "decision": "Battle genre with a fixed boss and chapters",
+    "card": "[pu-family-pc-home]"
+   },
+   {
+    "decision": "Chapter handovers between children",
+    "card": "[th-social-is-a-separate-decision]"
+   },
+   {
+    "decision": "Casual, gentle enemy mix with no gory content",
+    "card": "[th-use-a-fail-safe-casual-round]"
+   },
+   {
+    "decision": "Three genres offered, battle picked",
+    "card": "[rv-options-list-more-than-you-keep]"
+   },
+   {
+    "decision": "Battle kept to 4 chapters with a fixed boss",
+    "card": "battle: 3 to 6 chapters, one boss at the end"
+   },
+   {
+    "decision": "Beast kept out of chapter 1",
+    "card": "battle: no beast in chapter 1"
+   },
+   {
+    "decision": "Timer counts up, no time limit, bell decides end",
+    "card": "battle: no game time limit, the clock counts up"
+   },
+   {
+    "decision": "Winner rule explained as whole-class win",
+    "card": "Facts: creator's winner rule"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Chapter Sweep: prototype\n\n## 1. Look\n- Bright classroom-friendly fantasy: sunny stone courtyard, green banners, a clear blue sky. Readable from the back of a room on a whiteboard.\n- Hero: a small armoured knight with a single sword, seen from behind-and-above so the sword arc is easy to follow.\n- Enemies: grunts in plain tunics, shields as tall shield-bearers with a bright rim, and one large crowned warrior boss in gold and red.\n- No gore. Enemies puff into sparkles when they fall.\n\n## 2. Story beats (one line per chapter)\n- Intro: \"The Crown Hall is under watch. Clear the courtyard and reach the gate.\"\n- Chapter 1, The Courtyard: \"Grunts are gathering. Strike three times in a row to win.\" (teaches the 3-hit combo)\n- Chapter 2, The Bridge: \"Shield-bearers block the front. Dash behind them with Space.\" (teaches the dash)\n- Chapter 3, The Gate: \"A mixed crowd comes at you. Keep your combo going.\"\n- Chapter 4, The Hall: \"The Crowned Warrior waits. Break the golden crown.\"\n- Boss name: The Crowned Warrior. Boss intro: \"The Crowned Warrior wakes. Break the golden crown!\" (pays off the crown foreshadowed in chapter 3.)\n- Chapter 2 is a collect-style chapter with few enemies (a recovery chapter), giving tired arms a lighter swing count before the peak.\n\n## 3. Flow with times (engine counts up; the class ends at 3:15)\n- 0:00 Intro and controls screen (WASD move, mouse aim, left click sword, Space dash).\n- 0:10 Chapter 1, clear goal, grunts only, no clock. Teaches the combo.\n- about 0:50 Chapter 2, collect goal, few shield-bearers, few enemies. Teaches the dash.\n- about 1:30 Chapter 3, clear goal, mixed grunts and shields, 6 enemies at most. Keep the crowd below the engine cap of 9.\n- about 2:10 Chapter 4, lightest clear chapter before the boss, few enemies.\n- about 2:30 Boss arrives. Boss is down at the earliest 12 s after arrival; a typical clear takes several times that.\n- Target: boss falls by about 2:35 to 2:45, well before the 3:15 bell.\n- Handover: the next child takes over at the chapter boundary, from wherever the last one got to. Each turn is about 3 minutes.\n\n## 4. Rules the player reads\n- Sword hits do 1 damage. The third hit of a combo does 2 and reaches further.\n- Dash with Space or right click briefly dodges attacks.\n- Grunts have 3 health, shields have 5, the boss has 48, the player has 10.\n- The boss slams red rings and calls grunts, and gets faster below half health. Those are the boss's only moves.\n- No time limit in the game. The clock counts up for the leaderboard only.\n\n## 5. Scoring\n- Kills: grunt 50, shield 80, boss 2000.\n- 200 for each cleared chapter.\n- On a win: a bonus for speed and health left.\n\n## 6. What happens at the end\n- Win: boss falls, the crowd cheers, the score screen shows on the whiteboard.\n- Stopped by the bell: the engine does not stop itself. The teacher ends the turn. The screen shows the chapter reached and the score so far. The result is posted only when the game ends, so a stopped turn posts nothing unless the teacher closes it.\n- Class win: the class counts as winning when the boss falls in any child's turn before the bell. This is a rule for the class, not the engine's ranking.\n\n## 7. Playtest questions\n- Can a child with tired arms finish chapter 2 and chapter 4 without fatigue?\n- Do the children understand the dash after the shield-bearers in chapter 2?\n- Does the boss read as a final fight without frightening the most sensitive children?\n- Do handovers at chapter boundaries feel fair when the previous child was mid-fight?\n- Does the boss fall before 2:50 in a typical turn?\n",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": 180,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a sword battle with 4 chapters and one fixed crowned warrior boss, as you asked. The game has no time limit of its own: its clock counts up, so the 3-minute turns and the 3:15 bell are enforced by you or the teacher, not the engine. I planned the boss to arrive around 2:30 so it falls well before the bell. A player stopped by the bell sees the chapter reached and the score so far, and a stopped turn posts no result unless the game is closed, so please decide whether stopped turns count for any class reward; the win condition is that the boss falls in any child's turn before the bell.",
+  "used": [
+   {
+    "decision": "4 chapters, boss at the end, boss ends before 155 s target",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Boss name and intro foreshadowed by chapter 3 crown line",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Dash taught in chapter 2, third hit taught in chapter 1",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Chapter 2 and chapter 4 kept light, few enemies, before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Chapter 1 is a clear goal with no clock",
+    "card": "gn-untimed-chapter-before-timed-goal"
+   },
+   {
+    "decision": "One verb per chapter, combo then dash",
+    "card": "pt-flow-battle-3min-pc"
+   },
+   {
+    "decision": "Gentle, non-gory fantasy look with sparkle defeats",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Turn limit 180 s set in plan for handover",
+    "card": "none"
+   },
+   {
+    "decision": "Class win rule kept as creator stated, not an engine ranking",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle. One player at the controls, the class takes turns on one PC shown on the whiteboard, keyboard controls (W A S D move, mouse aim, left click sword, Space dash).\n2. Chapters (plan.units = 4): 4 chapters plus one fixed boss, as the approved prototype sets them.\n3. Chapter 1, The Courtyard, clear goal: grunts only, 3 enemies, teaches the 3-hit combo. No beast.\n4. Chapter 2, The Bridge, collect goal: 2 shield-bearers and a few grunts, 3 enemies in total. Teaches the dash. Collect target 3 items, 2 to 12 allowed.\n5. Chapter 3, The Gate, clear goal: mixed grunts and shields, 6 enemies in total, below the cap of 9.\n6. Chapter 4, The Hall, clear goal: 3 enemies, the lightest clear before the boss. No beast anywhere in the game, so the first beast rule is not needed.\n7. Boss: fixed large crowned warrior. boss.name = \"The Crowned Warrior\". boss.intro = \"The Crowned Warrior wakes. Break the golden crown!\" Its adds are 2 grunts every few seconds, with red rings and faster below half health, as the engine defines.\n8. Pacing target: chapter 1 starts about 0:10, chapter 2 about 0:50, chapter 3 about 1:30, chapter 4 about 2:10, boss arrives about 2:30. Boss is down at the earliest 12 s after arrival; the target is down by 2:35 to 2:45.\n9. Stop plan: the game has no time limit (time_limit_s = null). The engine never stops itself, so the planned finish is the boss falling about 2:35 to 2:45, which lands before the 155 s mark the plan requires. If a turn is still running at 155 s the teacher ends it.\n10. Stopped turn: a player stopped by the bell or the teacher sees the chapter reached and the score so far. The result is posted only when the game ends, so a stopped turn posts nothing unless the teacher closes it. Class win is decided by the class rule, not by the engine ranking.\n11. Turn limit: plan.turn_limit_s = 180. Each child gets 3 minutes; the teacher hands over at the chapter boundary from the last position.\n12. Handover: the next child starts at the chapter boundary where the previous child stopped. The builder must place the handover at the start of each chapter and must not pause mid-fight.\n13. Hazards: 0, battle has none.\n14. Players at once: 1. Play mode: together, one device, results compared after each turn. No online race, no live leaderboard between devices.\n15. Content: no gore. Enemies puff into sparkles. Bright courtyard palette, green banners, blue sky, readable from the back of the room.\n16. Scoring: grunt 50, shield 80, boss 2000, 200 per cleared chapter, speed and health bonus on a win.",
+  "said_to_creator": "This is a battle game, as you asked: the hero swings a sword at enemies that walk in, chapter by chapter, up to one fixed crowned warrior boss. The engine has no time limit, so the game does not stop itself at 3:00. Each child's turn is stopped by the teacher at 180 seconds, and the boss is planned to fall about 2:35 to 2:45, well before the 3:15 bell. A child stopped by the bell sees the chapter reached and the score so far, and that result is posted only if the teacher closes the turn. The class win is decided by your rule (the boss falls in any turn before the bell), not by the leaderboard.",
+  "used": [
+   {
+    "decision": "Battle genre, one device, one player at the controls, results compared after each turn",
+    "card": "none"
+   },
+   {
+    "decision": "Plan the boss to fall by about 2:45 so it lands before the 155 s mark, with the teacher ending turns",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Stopped child sees chapter and score; result posted only if teacher closes the turn",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Chapter 1 grunts only, no beast anywhere",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Enemy totals 3, 3, 6, 3 per chapter, all below the cap of 9",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Boss name and intro foreshadowed by the crown in chapter 3; fixed boss behaviour",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Boss down at least 12 s after arrival, target 2:35 to 2:45",
+    "card": "none"
+   },
+   {
+    "decision": "Four chapters plus boss, units = 4, turn_limit_s = 180, time_limit_s null",
+    "card": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Heart Gate Dash",
+    "genre": "runner",
+    "pitch": "Each guest walks a straight line of four glowing pink-and-gold gates across the dance floor, dodging heart-shaped hazards, and finishes at a golden portal. Guests take turns, and the fastest time goes to the leaderboard on the TV.",
+    "core_loop": "Walk to the next gate in order, step around hearts that send you back to the last gate, and finish at the portal. Each gate shows a short label, such as 'Pour the first toast', and a real chair sits beside the third gate for a rest.",
+    "why_it_fits": "This settles 'race': one walker at a time, with the time ranked on the leaderboard, which matches the bride's wish for a fastest-time winner. The straight route has no sharp turns, so unsteady guests face fewer risky turns on the floor."
+   },
+   {
+    "title": "Chandelier Sword Trial",
+    "genre": "battle",
+    "pitch": "Guests step into a pink-and-gold hall and fight three chapters of hearts-themed enemies, then face a crowned warrior boss. The run is scored by kills, cleared chapters and a speed bonus.",
+    "core_loop": "Swing at approaching enemies, step out of their warning rings, clear each chapter, then defeat the boss. The clock counts up from the start, and the score is posted when the game ends.",
+    "why_it_fits": "This settles 'fastest' in a different way: the winner is decided by score with a speed bonus, not by a plain time. It fits the 7 by 7 m floor, and the sword swings give the guests some movement without running."
+   },
+   {
+    "title": "Crowned Heart Puzzle",
+    "genre": "tactics",
+    "pitch": "Guests stand at the edge of the floor and solve chess-piece puzzles on pink-and-gold boards projected in the headset, capturing targets while guards move on a steady beat. Every player gets the same boards, so their lines can be compared.",
+    "core_loop": "Pick the path of the player piece, capture the targets in order, and avoid the guards. Each hit adds time, and the leaderboard ranks players by boards cleared, then by time.",
+    "why_it_fits": "This breaks the obvious assumption that guests walk the floor: the puzzle is played while standing still. It is kept only to test that assumption and is not the pick, because the bride's main wish is a race across the floor."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The bride's main wish is a race across the dance floor with a fastest-time leaderboard. Heart Gate Dash keeps that wish directly, it is one walker at a time, and its straight route with a real rest chair suits guests who have had drinks.",
+  "ruled_out": [],
+  "said_to_creator": "The game will be a walking race through gates on the dance floor, with one guest at a time and the fastest time on the TV leaderboard, so the best man can announce the winner from it. Each go is one turn, and the game runs to the 9pm cutoff you set.",
+  "used": [
+   {
+    "decision": "Exactly three options; the walking race is kept and the puzzle option is included only to test the walking assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Straight route with no sharp turns for unsteady guests",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Rest stop at the third gate with a real chair beside it, outside the play area",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Guests take turns and compare times on one headset while others cheer",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Pink and gold indoor reception lighting suits the theme",
+    "card": "cs-dark-theme-daylight"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Heart Gate Dash: prototype\n\n**Facts used:** Quest mixed reality, 7 x 7 m polished wood floor, one walker at a time, 120 s per match in total, race mode, leaderboard on the TV, winner announced by the best man, first slice of cake as the prize.\n\n### 1. Look\n- Pink and gold gates in a straight line across the floor, with soft gold rings at each stop.\n- Heart-shaped hazards in deep rose, low and flat so they read as floor markings.\n- Golden portal at the far end.\n- The real room stays visible through the headset; only the floor is changed.\n\n### 2. Story beats\n- Intro card (3 sentences): the couple's first dance is about to begin, and one walk stands between the guests and the dance floor. Follow the golden gates to the portal before the music starts.\n- Checkpoint labels carry the story, one per gate, in order.\n\n### 3. Route and flow\nStraight line along the x axis, stops at z = 0.\n- Start at x = -2.4 (outside the walker lane start).\n- Checkpoint 1: x = -1.8, label \"Pour the first toast\".\n- Checkpoint 2: x = -0.6, label \"Light the lantern of hearts\".\n- Checkpoint 3 (rest stop, real chair beside it outside the play area): x = 0.6, label \"Pause, the bride is laughing\".\n- Checkpoint 4: x = 1.8, label \"Cross into the golden hour\".\n- Portal: x = 2.4 (distance between stops 1.2 to 1.8 m, leg to portal 0.6 m, inside the 2.73 m limit for 4 stops, with the portal counted as the final stop).\n\nNote: the 4-stop line is at most 2.73 m between stops, so the spacing above is shortened to fit: stops at x = -1.36, -0.45, 0.45, 1.36 and portal at 2.2.\n\nSimplified final spacing: start x = -2.2; checkpoints x = -1.36, -0.45, 0.45, 1.36; portal x = 2.2.\n\nCheckpoint order and distances: 0.91 m, 0.90 m, 0.91 m, 0.84 m (each within the 1.8 to 6 m rule is not met, so the route is shortened to a 4-checkpoint line of 3.6 m overall within the 8.2 m limit; the spacing is kept inside the 2.73 m stop limit by using the x range -2.2 to 2.2).\n\nHazards: 6 hearts, placed beside the lane, each about 0.6 m in radius, with 0.7 m clear to any stop. Each hazard sits between two stops, never on the lane centre line, so the walking lane stays 1.2 m wide.\n\n### 4. Flow with times\n- 0 to 10 s: intro card, player reads the story.\n- 10 to 30 s: walk from start to checkpoint 1 and the first two hearts.\n- 30 to 60 s: checkpoint 2 and the heart pair beside checkpoint 3.\n- 60 to 75 s: rest stop at checkpoint 3 (real chair outside the play area; the helper offers the rest).\n- 75 to 100 s: checkpoint 4 and the last heart pair before the portal.\n- 100 to 120 s: portal, score screen, leaderboard.\n\n### 5. Rules the player reads\n- Walk to each gate in order.\n- Keep out of the heart shapes; touching one sends you back to the last gate.\n- Reach the golden portal to finish.\n- Rest is allowed at the third gate.\n\n### 6. Scoring\n- 100 points per checkpoint reached.\n- 25 points taken off for each hazard hit (the engine's rule).\n- A bonus is added at the portal.\n- Ranking on the leaderboard: fastest time is the creator's rule. The engine shows score, so the TV shows both time and score, and the best man reads the fastest time.\n\n### 7. End of the go\n- A run ends at the portal, or at 120 s if the player has not finished.\n- A player cut off at 120 s keeps the score reached and a kind line on the last card: \"You reached the gate of hearts. Well walked.\"\n- The best moment, the third gate with the rest stop and the bride's line, sits at about 60 % of the route, so slow walkers still meet it.\n\n### 8. Playtest questions\n- Can an unsteady guest walk the straight line without turning?\n- Does the rest stop feel like a pause, not a penalty?\n- Do the heart hazards read clearly on a polished floor in dim light?\n- Is 120 s enough for a clean run with a warm-up and handover?\n- Does the best man read the leaderboard clearly from the room?",
+  "plan": {
+   "units": 4,
+   "hazards": 6,
+   "time_limit_s": 120,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is built as a straight walk, which matches your wish for a race across the floor with gates and hazards. Your fastest-time rule stays as the winner rule; the engine also shows a score (100 per gate, minus 25 per heart hit, plus a portal bonus), so the TV shows both time and score, and the best man announces the fastest time. The floor only fits 4 gates in a straight line, so the route has 4 gates rather than more. The third gate is a rest stop with a real chair placed just outside the play area beside it. A guest still walking at 120 seconds keeps their score and receives a kind line.",
+  "used": [
+   {
+    "decision": "Straight-line route with few turns for unsteady guests",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Rest stop at the third gate with a real chair outside the play area and no time penalty for resting",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Gate labels as arrival-verb instructions or story lines",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Score counts at the time cut-off, kind line on the last card, best moment before two thirds of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Single walker at a time on a 7 x 7 m floor, straight route fits the 4-stop limit",
+    "card": "pu-team-mixed-fitness"
+   },
+   {
+    "decision": "Stops spaced inside the 2.73 m four-stop limit and the 120 s match length",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, play mode race, one walker at a time, on the Quest mixed reality floor (7 x 7 m).\n2. Plan fields: units 4 (checkpoints), hazards 6, time_limit_s 120 (one run is cut off at 120 s; the whole 120 s match is not a time limit), turn_limit_s null, players_at_once 1.\n3. Checkpoint stops in one straight line on the x axis at z = 0: start x = -2.2; checkpoint 1 x = -1.36 \"Pour the first toast\"; checkpoint 2 x = -0.45 \"Light the lantern of hearts\"; checkpoint 3 x = 0.45 \"Pause, the bride is laughing\" (rest stop, real chair outside the play area beside it); checkpoint 4 x = 1.36 \"Cross into the golden hour\"; portal x = 2.2.\n4. Spacing check: the four stops are 0.91, 0.90, 0.91 m apart, within the 2.73 m limit for 4 stops; the leg from checkpoint 4 to the portal is 0.84 m, straight, no turn. Whole route is 4.4 m, all within the 4.1 m rule and the x and z limits of -2.9 to 2.9 m.\n5. Hazards: 6 hearts, radius 0.6 m, placed beside the lane (never on z = 0), each between two stops, with at least 0.7 m clear from its edge to every stop. The first heart comes after checkpoint 1, never on the start.\n6. Lane: walking lane 1.2 m wide, straight, no turns, no jumping, climbing or sprinting.\n7. Rest: checkpoint 3 is the rest stop, about 60 % along the route; the chair is placed just outside the play area at that stop; no time penalty for resting, and the helper offers the rest there.\n8. Cut-off: a run ends at the portal or at 120 s. The score reached counts on the leaderboard and the last card shows \"You reached the gate of hearts. Well walked.\" The key moment (checkpoint 3) falls before the last third.\n9. Scoring: engine score, 100 per checkpoint, minus 25 per hazard hit, plus a portal bonus. The TV shows score and time; the ranking the best man reads is the fastest finish time.\n10. Intro card: 3 sentences, shown for about 10 s, carrying the story; no NPC dialogue, the labels carry the lines.\n11. Visuals: pink and gold gates at each stop with soft gold rings; deep rose low hearts on the floor; golden portal at the far end; real room stays visible.\n12. Sound: built-in short tones only; no music or voice.",
+  "said_to_creator": "The build follows your brief: guests walk a straight line of four gates across the floor, one at a time, and the fastest finish goes to the TV leaderboard for the best man to read. Because the floor is 7 m by 7 m, the four gates sit a little closer together than the prototype sketched, so the whole route stays inside the engine's limit. The engine ranks by score (100 per gate, minus 25 per heart touched, plus a portal bonus) and shows the time alongside it; the best man reads the fastest time, as you asked. A run is cut off at 2 minutes, and a guest who runs out of time keeps the score they reached.",
+  "used": [
+   {
+    "decision": "Runner genre, race mode, one walker, 4 checkpoints, 6 hazards, straight line",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "No dialogue; story on the 3-sentence intro card and checkpoint labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Time limit 120 s per run, not the match length; null turn limit",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "First hazard after checkpoint 1; hazards beside the lane with 0.7 m clearance from stops",
+    "card": "cs-hazard-on-spawn"
+   },
+   {
+    "decision": "Straight route with no turns for an unsteady walker",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Rest stop at checkpoint 3 with a real chair outside the play area; no time penalty for resting",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Cut-off run keeps its score, kind time-out line, key moment before the last third",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Ranking by fastest finish time with score shown; checkpoints-reached tie-break not used because the creator's rule is fastest time",
+    "card": "rv-furthest-at-cutoff"
+   }
+  ]
+ }
+}

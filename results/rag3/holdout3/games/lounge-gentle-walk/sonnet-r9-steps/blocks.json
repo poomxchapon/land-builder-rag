@@ -1,0 +1,205 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-space-min",
+    "via": "rule: if the game is a battle: space 4 m <= 4",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"carer\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "sp-players-first-time-vr",
+    "via": "rule: first time in a headset",
+    "rests_on": "named"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-seniors-centre",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-runner-calm-tour",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pu-calm-tour-route",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-solo-relaxation",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"carer\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "pt-flow-mr-first-time",
+    "via": "rule: first time in a headset",
+    "rests_on": "named"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-seniors-centre",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pu-calm-tour-route",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "gn-runner-calm-tour",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pu-team-mixed-fitness",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pu-measure-calm",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-runner-5min",
+    "via": "flow template nearest to 6 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-too-many-checkpoints-small",
+    "via": "rule: space 4 m <= 6.2",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-route-crowded-corner",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"carer\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "sp-players-first-time-vr",
+    "via": "rule: first time in a headset",
+    "rests_on": "named"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-seniors-centre",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-runner-calm-tour",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ }
+}

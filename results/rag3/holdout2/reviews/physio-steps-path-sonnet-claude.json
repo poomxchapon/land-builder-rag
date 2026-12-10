@@ -1,0 +1,39 @@
+{
+ "game": "physio-steps-path",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 4,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Three selectable paths in one game, each with its own portal (no branching or choosing). 5 and 6 checkpoints (the limit is 3 to 4). Spacing of 0.5 to 0.6 m (minimum 0.81 m). Hazard radius 0.15 m (it is about 0.35 m). Portals at y 3.45 to 3.65, outside the usable floor. Custom per-path messages, a rest screen and hiding points. One 300 s clock that runs across paths and restarts. Per-patient record keeping as specified.",
+   "why": "The safety thinking is careful, but almost every concrete number breaks the engine limits. Once struck, only a generic runner in the room is left. The cross-path five-minute stop and the path menu are set out as Musts the tool cannot build. The pick does flag them as unconfirmed, which saves some truth points."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Possibly the 25-point hazard penalty and the speed bonus wording, if the engine does not score that way. Nothing structural.",
+   "why": "The coordinates check out: legs of about 0.95 m, a 2.86 m straight line, and hazard edges about 0.6 m from the line and more than 0.3 m from every stop. It says plainly that the 300 s limit covers one run only, so the therapist must time the whole session, and that week-to-week times must be logged by hand. The hazards sit well off the line, so they add little challenge, and the speed bonus slightly works against 'never rushed', though B flags it for testing."
+  },
+  "build": "B",
+  "why": "B is a buildable, correctly measured, low-turn stepping path that is honest about the session limit and record keeping. A's layout and its session-clock and path-choice features cannot be built."
+ }
+}

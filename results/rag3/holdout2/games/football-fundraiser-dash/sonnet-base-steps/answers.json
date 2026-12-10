@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Cup Final Lap",
+    "genre": "runner",
+    "pitch": "A 60-second dash round a route laid out like a football pitch, past corner flags, halfway line and penalty spots, with tackle circles in the way and the goal as the final portal.",
+    "core_loop": "Take your turn, run 10 checkpoints in order with the keyboard, slip past tackles that send you back, reach the goal and post your score for the next challenger to beat.",
+    "why_it_fits": "Settles 'shaped like the pitch' as a long lap of the markings. Turns are quick, the crowd can follow the route, and tighter tackle gaps late on give a last-minute cup final scramble."
+   },
+   {
+    "title": "Touchline Gaffer",
+    "genre": "runner",
+    "pitch": "A zigzag attack from your own box to the far goal through staggered lines of defenders, while a teammate or parent watches and shouts which way to go. The limit stays at 60 seconds.",
+    "core_loop": "One person runs, one calls the gaps. Weave through each defensive line, reach the checkpoint behind it, then face a tighter line.",
+    "why_it_fits": "Settles 'chaotic' as noise around the laptop: kids can run while dads yell. Only the runner gets the score entry. It changes the route and brings in a helper."
+   },
+   {
+    "title": "Golden Boot Sprint",
+    "genre": "runner",
+    "pitch": "A short counter-attack with no cutoff: a few checkpoints, a straight break for goal, and the quickest, cleanest finish tops the board.",
+    "core_loop": "Sprint, dodge, score, see your time bonus, pay another pound to shave off seconds.",
+    "why_it_fits": "Settles 'record' as speed. It tests the assumption that a 60-second limit is needed, and gives faster queues, but it drops your timed turn."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps everything you asked for: a pitch-shaped checkpoint dash, traps, a goal finish, 60-second turns and a leaderboard. It is also simple enough for a six-year-old to start, while a clean fast run gives competitive dads something to chase.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You want a quick checkpoint dash with 60-second turns. Battle is a sword fight with no time limit."
+   },
+   {
+    "genre": "tactics",
+    "why": "You want it fast and chaotic on the keyboard, with 60-second turns. Tactics is a mouse-played board puzzle with no time limit."
+   }
+  ],
+  "said_to_creator": "1. The score is points, not a checkpoint count: +100 per checkpoint, -25 per hazard step, and +300 plus a time bonus for finishing. The highest score at 4pm can still win the signed ball. 2. Even the longest course takes only about 41 seconds to run cleanly, so many players will finish before the 60-second cutoff. I have kept 60 seconds; if you want the clock to bite harder, you could choose about 40. For separate entries, have each player use a different name, such as first name plus ticket number, and try two same-surname entries on the laptop before the fete.",
+  "used": [
+   {
+    "decision": "Three runner shapes, differing in route, helper and time, with one testing the 60-second assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Battle and tactics ruled out because neither can have a time limit",
+    "card": "none"
+   },
+   {
+    "decision": "Hard stop at 60 seconds with a visible countdown",
+    "card": "th-sixty-second-party-round"
+   },
+   {
+    "decision": "Everyone takes turns on the same course on one laptop with a local leaderboard",
+    "card": "th-keep-versus-rounds-short-symmetric-and"
+   },
+   {
+    "decision": "10 checkpoints for the pitch lap, within the 4 to 10 limit and 99 m longest route",
+    "card": "none"
+   },
+   {
+    "decision": "Runner chosen as accessible for mixed-age casual players on PC",
+    "card": "gn-cross-pc-genres"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Cup Final Lap: prototype decisions\n\n## 1. Look\n- Bright afternoon match: striped green grass, white lines marking the route like a pitch, corner flags and club-colour bunting where the models allow.\n- Tackle circles in hot red or orange, so a 6-year-old can tell them from the white lines at a glance.\n- The finish portal is framed with goalposts as scenery.\n\n## 2. Story beats\nLast minute of the cup final: one lap of the pitch, then put yourself in the net. Checkpoint labels, in order:\n1. \"Kick-off! The crowd is on its feet.\"\n2. \"Corner flag. Keep going!\"\n3. \"Past our own goal. All clear.\"\n4. \"Second corner. The dads are watching.\"\n5. \"Halfway line. Push forward!\"\n6. \"Corner won!\"\n7. \"The penalty spot. Hold your nerve!\" (key moment)\n8. \"Last corner flag.\"\n9. \"Edge of the box. Tackles flying!\"\n10. \"Centre spot. The goal is in sight!\"\n\n## 3. Course and flow\n**Route:** a pitch about 16 m x 18 m. Start on the centre spot, go out to the left touchline, round the corners, in to the far penalty spot, out to the last corner, back through the centre and into the goal. It has 10 checkpoints, legs of about 4 to 9 m, and is about 90 m long. A clean run takes about 37 s.\n\n**Tackles (15 circles), by leg (leg 11 runs to the goal):**\n- Leg 1: none, so everyone scores.\n- Legs 2 to 5: one each, learning to steer round.\n- Legs 6 and 7: two each, weaving into the penalty spot.\n- Leg 8: one, a breather.\n- Leg 9: two with a tighter gap.\n- Leg 10: one on a short leg.\n- Leg 11: three, a zig-zag in front of goal.\n\nEvery gap stays wide enough to pass.\n\n**One go (times are estimates for a steady player):**\n- Before the clock: type your entry name and read the rules.\n- 0 to 12 s: checkpoints 1 to 3.\n- 12 to 28 s: checkpoints 4 to 7.\n- 28 to 37 s or later: checkpoints 8 to 10 and the goal.\n- 60 s: any run still going stops.\n- After: score, leaderboard, next challenger.\n\n## 4. Rules the player reads\n- Move with the keyboard. Reach the checkpoints in order.\n- Red tackle circles send you back and cost 25 points.\n- Each checkpoint is worth 100 points.\n- Score in the goal for 300 more, plus a time bonus.\n- You have 60 seconds. If time runs out, your score still counts.\n- Enter your first name and ticket number, for example \"Sam 14\".\n\n## 5. Scoring and the winner\n- The leaderboard score decides: 100 per checkpoint, minus 25 per tackle, plus 300 and a time bonus at the goal.\n- Each player has their own ticket number, so shared surnames and first names stay separate.\n- Highest score at 4pm wins the signed ball. If the top score is tied, the tied players have one more go each.\n\n## 6. End of a go\n- Goal: \"GOAL! What a finish!\" with the score and leaderboard.\n- Time-up: \"Full time! Great run, your score is on the board.\" The checkpoints reached show how far they got.\n- The helper then starts the next player.\n\n## 7. Playtest questions\n1. Can a 6-year-old reach checkpoint 3 without help?\n2. How fast is a competitive adult's best run, and do top scores bunch together?\n3. Do players know which checkpoint is next?\n4. Does the final zig-zag feel frantic but fair?\n5. Can the crowd follow the pitch shape on the laptop screen?\n6. How long does a go take including name entry, and how many goes fit before 4pm?",
+  "plan": {
+   "units": 10,
+   "hazards": 15,
+   "time_limit_s": 60,
+   "turn_limit_s": 60,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Your dash has no sprint or jump: players move at one steady speed with the keys, and the rush comes from the clock and tighter tackles near the end. The goal is the finish portal with goalposts planned around it as scenery.\n\n1. I kept your 60 seconds, but a clean run takes about 37, so many players will finish before time is up. The winner is therefore decided by the leaderboard score (100 per checkpoint, minus 25 per tackle, plus 300 and a time bonus for finishing), not by checkpoint count alone.\n2. If you would rather have the clock cut players off, you could choose a go of about 35 seconds. Otherwise nothing needs changing.",
+  "used": [
+   {
+    "decision": "Pitch-shaped route with 10 checkpoints, legs within 9 m, about 90 m and 37 s clean",
+    "card": "Engine limits: runner on PC"
+   },
+   {
+    "decision": "Tackles build up leg by leg, with one breather and a final zig-zag",
+    "card": "none"
+   },
+   {
+    "decision": "Key moment at the penalty spot, checkpoint 7",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Score at time-out counts, with a kind full-time line",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Checkpoint labels are story lines that ask for no action the player cannot do",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Leaderboard score decides, with a replay for a tied top score",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Rules shown before play, then score and next go",
+    "card": "pt-fast-competitive-hud-and-retry-loop"
+   },
+   {
+    "decision": "First name plus ticket number for each entry",
+    "card": "none"
+   },
+   {
+    "decision": "Keep the 60 s limit and tell the creator it will often not cut players off",
+    "card": "Engine limits: runner on PC"
+   },
+   {
+    "decision": "Matchday look with high-contrast tackle circles and goalposts as scenery",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Cup Final Lap: build plan\n\n1. **Game settings:** genre runner, PC keyboard, solo, one player at a time. `game.timeLimit` = 60 (seconds). 10 checkpoints, 15 hazards of about 0.8 m radius, 1 portal.\n\n2. **Layout (x, z in metres; start is the centre spot at 0, 0; own goal end is negative z):**\n\n| Point | Position | Leg length | Label |\n|---|---|---|---|\n| CP1 | -7, 0 | 7.0 | Kick-off! The crowd is on its feet. |\n| CP2 | -8, -8 | 8.1 | Corner flag. Keep going! |\n| CP3 | 0, -8 | 8.0 | Past our own goal. All clear. |\n| CP4 | 8, -8 | 8.0 | Second corner. The dads are watching. |\n| CP5 | 8, 0 | 8.0 | Halfway line. Push forward! |\n| CP6 | 8, 8 | 8.0 | Corner won! |\n| CP7 | 0, 6 | 8.2 | The penalty spot. Hold your nerve! |\n| CP8 | -8, 8 | 8.2 | Last corner flag. |\n| CP9 | -3, 3 | 7.1 | Edge of the box. Tackles flying! |\n| CP10 | 0, 0 | 4.2 | Centre spot. The goal is in sight! |\n| Portal | 0, 8.8 | 8.8 | Goal |\n\nThe route is about 84 m, and a clean run takes about 35 s.\n\n3. **Tackle circles (x, z):**\n   1. Leg 1: none.\n   2. Leg 2: (-7.2, -4).\n   3. Leg 3: (-4, -7.7).\n   4. Leg 4: (4, -8.3).\n   5. Leg 5: (7.7, -4).\n   6. Leg 6: (7.6, 2.7) and (8.4, 5.3).\n   7. Leg 7: (5.1, 7.7) and (2.8, 6.3).\n   8. Leg 8: (-4, 7.3).\n   9. Leg 9, the tighter weave: (-5.8, 6.65) and (-5.2, 4.35).\n   10. Leg 10: (-1.2, 1.8).\n   11. Leg 11, the zig-zag at goal: (0.5, 2.2), (-0.5, 4.2) and (0.5, 6.9).\n\n4. **Look:** bright afternoon, striped green grass, and white pitch lines where the models allow. Tackle circles are hot red. Add corner flags at the four corners, club-colour bunting outside the route, and goalposts framing the portal. Keep scenery off the legs, and keep tall items low or outside the pitch so the crowd can see the route.\n\n5. **Rules card:**\n   1. Use the keys to reach the checkpoints in order: +100 each.\n   2. Red tackle circles send you back: -25 each.\n   3. Score in the goal: +300 and a time bonus.\n   4. 60 seconds. If time runs out, your score still counts.\n   5. Enter first name and ticket number, like \"Sam 14\".\n\n6. **End cards:**\n   - Goal: \"GOAL! What a finish!\" with score and leaderboard.\n   - Time-up: \"Full time! Great run, your score is on the board.\" Show the checkpoints reached.\n\n7. **Fete running (helper's note):**\n   - Each go gets its own leaderboard entry, using name and ticket number.\n   - At 4pm the highest score wins the signed ball.\n   - Players tied on the top score have one more go each.\n   - The helper collects the pound and starts the next player.\n\n8. **Test before the fete:**\n   - A 6-year-old reaches CP3 without help.\n   - Every tackle can be passed, especially on legs 9 and 11.\n   - The next checkpoint is obvious where the route crosses the middle.\n   - Two entries with the same first name or surname stay separate.\n   - Time one full turn, including name entry.",
+  "said_to_creator": "Your dash is built as a race against the clock at one steady speed: there is no sprint button, so players gain time by taking tight lines and dodging tackles.\n\n1. **Score and time:** the leaderboard shows points, not just a checkpoint count (100 per checkpoint, -25 per tackle, +300 and a time bonus for a goal). I have it deciding the winner by that score, as in the approved prototype.\n2. **60 seconds:** a clean lap is about 35 seconds (the route came out at about 84 m), so many players will finish before full time. I've kept your 60 seconds, which gives young children more room. Deciding by score works with it. If you want the clock to cut more runs short, you could choose a turn of about 40 seconds instead.",
+  "used": [
+   {
+    "decision": "60 s time limit, written in seconds and equal to one turn",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Score at time-out counts, with a kind full-time card showing checkpoints reached",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Key moment at the penalty spot, checkpoint 7 of 10",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Winner decided by score rather than checkpoints reached, with a replay for ties",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Five short rules matching the engine's scoring",
+    "card": "gn-runner-scoring"
+   },
+   {
+    "decision": "10 checkpoints, legs of 4.2 to 8.8 m, 0.8 m hazards, about 35 s clean run",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Pitch-shaped coordinates and tackle positions",
+    "card": "none"
+   },
+   {
+    "decision": "Pitch look, bunting and goalposts as scenery",
+    "card": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"talk\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-space-min",
+    "via": "rule: if the game is a battle: space 3.5 m <= 4",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-platform-not-a-target",
+    "via": "rule: the creator asked for it: \"Ideally the game would text them the chore rota.\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-fitness-challenge",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-couple-date",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-office-team-building",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "gn-replace-shooter-request-with-sword-battle",
+    "via": "dense",
+    "rests_on": "document"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-stopped-from-outside",
+    "via": "rule: play can end before the finish (the creator said \"if you die you're done for the round\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-battle-boss-fixed",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-no-running",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-anchor-mr-sword-combat-to-the",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-fitness-challenge",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-keep-mr-sword-combat-grounded-and",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "cs-couple-date",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pu-fit-battle-intervals",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-stopped-from-outside",
+    "via": "rule: play can end before the finish (the creator said \"if you die you're done for the round\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-beast-chapter-1",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-six-cap",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-boss-fixed",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-fitness-challenge",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-keep-mr-sword-combat-grounded-and",
+    "via": "dense",
+    "rests_on": "document"
+   }
+  ],
+  "open_questions": []
+ }
+}

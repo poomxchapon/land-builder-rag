@@ -1,0 +1,591 @@
+{
+ "id": "circus-night",
+ "set": "battle",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 40.123,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12276,
+    "output": 3771,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 30.104,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13951,
+    "output": 3177,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 77.801,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+    ]
+   ],
+   "usage": {
+    "input": 39119,
+    "output": 9250,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Big Top Brawl",
+    "pitch": "You are the bravest animal in the circus, and tonight a thief's clockwork gang is after the tent's treasures. Bonk the gang, bring back the stolen props and face the thief in a silly final showdown.",
+    "core_loop": "Read the gang's moves, dash clear of the red rings, land a 3-hit combo, finish the chapter goal, pass the mouse to the next person.",
+    "mechanics": "Third-person sword action in 4 short chapters and a boss. Each chapter has one goal and a story line naming the animal whose turn it is: 1) Lion: beat every gang member (grunts). 2) Monkey: collect the stolen juggling balls and carry them to the ring zone, with tiny fast swarm enemies in the way. 3) Elephant: defend the tent's centre pole (the core) from shield carriers and bombers. 4) Bear: hold the stage zone while warning rings fall from the sky. Boss: the thief. Own rule: picking up popcorn makes you faster for a short while. Planned pace is about 85 s a chapter, 100 s for the boss and 40 s in total for swaps, so about 8 minutes. There is no time limit; the clock only counts up for the leaderboard.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy: the story casts each player as a different circus hero. Challenge: every chapter adds one new enemy kind or goal, and the boss tests them all.",
+    "environment_fit": "Played on one computer with mouse and keyboard, with no real room to plan for. It uses the village scene at dusk with the desert theme's warm light, the closest match to a circus evening, and avoids dark scenes where young players could lose sight of the warning rings.",
+    "players_fit": "One person plays at a time and each chapter is a full turn with its own goal, so a family can swap at every chapter break. A 7-year-old can take the first chapter and an older player the boss.",
+    "theme": "Circus evening in a village square, warm desert light, funny story lines, no blood",
+    "lighting": "evening",
+    "route": "An open arena: the player moves between the tent core in the middle, the ring zone and the stage zone while the gang comes in from the edges",
+    "risks": [
+     "The engine has no circus tent, animal heroes or clockwork looks for this kind of game: the hero and enemies keep their own models, so the circus lives in the story lines, names, goals and items.",
+     "Combo, dash and camera together may be hard for a 7-year-old, so chapter 1 must be very gentle."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "The brief plans no audience. Family members waiting for their turn can watch the screen, call out red rings and see how the last chapter ended before they take over.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Action, changing goals and a boss answer both fantasy and challenge, and defending the tent is the actual play.",
+     "mr_fit": "Scored as fit to the PC platform: mouse and keyboard action works well, but the stock scene only suggests a circus.",
+     "players_fit": "Chapter breaks suit handing over, but the controls are the most demanding of the three for age 7.",
+     "buildability": "All goals, enemy kinds and the pick-up rule are in the battle kit; the chapter timing needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The concept is about defending a place from a gang and its leader, and this kind of game has a defend goal, enemy kinds and a boss to carry it. Four short chapters give natural points to change player, and the one new idea per chapter keeps the challenge rising within 8 minutes.",
+    "sources": []
+   },
+   {
+    "title": "The Ringmaster's Gambit",
+    "pitch": "The clockwork gang patrols the ring like wind-up toys, always on the beat. Become the circus animals, each with its own way of moving, and outsmart the gang one board at a time.",
+    "core_loop": "Look at the board, work out the order, move on the safe beat, capture each target, pass the computer on.",
+    "mechanics": "You are a chess piece on a 6 x 8 board, over 5 boards. The story gives each piece an animal: 1) the horse is a knight, 2) the monkey is a bishop, 3) the elephant is a rook, 4) the horse returns with cracked squares, 5) the lion is a queen for the thief's last board. On each board you capture the targets in a set order and stay off the squares the guards attack; the guards move on a beat. Code proves that every board can be solved. Planned pace is about 85 s a board plus 55 s in total for swaps, so about 8 minutes. There is no time limit; the clock only counts up for the leaderboard.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge: every board is a fair puzzle with a solution to find. Fantasy: each animal's character is the way it moves.",
+    "environment_fit": "Played on one computer, where the whole board can be seen at once and moves are simple to make. No real room is involved. Bright, even light keeps the squares and danger areas easy to read.",
+    "players_fit": "Every board is a separate turn, and thinking matters more than fast hands, so children and adults start level. Children who do not know chess need the first board to teach the move.",
+    "theme": "A circus ring told as a chess board, with clockwork guards on patrol",
+    "lighting": "studio",
+    "route": "Back-and-forth moves across a 6 x 8 board, in the order of the targets",
+    "risks": [
+     "The pieces and guards keep their chess look: the animals and clockwork gang exist only in the story lines.",
+     "A 7-year-old who has never played chess may get stuck on the knight, so an adult may need to help."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "The brief plans no audience. Anyone waiting for a turn can see the whole puzzle on the screen and quietly plan or suggest the next move.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Clever and satisfying, but it has less slapstick than the funny circus story asks for.",
+     "mr_fit": "Scored as fit to the PC platform: a board seen whole on one screen is very readable.",
+     "players_fit": "Perfect handover between boards, but chess moves are a hurdle at age 7.",
+     "buildability": "Pieces, guards, cracked squares and solvable boards are exactly what this engine makes."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "A clockwork gang that moves on a beat is a natural story for guards that move on a beat, so the theme explains the rules. Separate boards make handing over clean, and the challenge is in thinking, with no violence to soften.",
+    "sources": []
+   },
+   {
+    "title": "The Great Tent Rescue",
+    "pitch": "The thief has scattered the circus treasures and left wind-up traps everywhere. Trot through a colourful circus as its animals, put every act back together and get the show ready before the curtain rises.",
+    "core_loop": "Spot the next act, find a safe way round the traps, reach it, read its funny line, go on.",
+    "mechanics": "A walking course played with WASD: 8 checkpoints in order, each a rescue told by its label, such as \"Wake the lion\", \"Right the juggling balls\" and \"Wind the thief's getaway car backwards\". There are 5 hazards, red circles dressed as clockwork traps, which send you back to the last checkpoint. The finish portal is the tent's main entrance, where the story says the thief is caught. Time limit 480 s. Score: checkpoint +100, hazard -25, finish +300 plus a time bonus. Every second checkpoint is the suggested moment to swap player, about 2 minutes each.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy: you move through the circus world itself, act by act. Challenge: the gaps between traps get narrower as the curtain time approaches.",
+    "environment_fit": "Played on one computer with no real room, so the course can wind inwards through a full circus built from the scenery library. Bright noon light keeps the red circles clear.",
+    "players_fit": "Walking is the simplest control of the three, so a 7-year-old can play a whole turn alone, and mistakes cost only a short step back.",
+    "theme": "A sunny low-poly circus with a tent, animals, toys and rides, and silly clockwork traps",
+    "lighting": "noon",
+    "route": "A spiral from the circus fence past 8 acts to the big tent in the middle",
+    "risks": [
+     "There is no fighting: the gang appears only as traps and scenery, so defending the tent is told more than played.",
+     "The clock keeps running during swaps, and there are no real chapters, so handing over is less clean."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "story",
+     "social": "solo",
+     "route": "spiral"
+    },
+    "spectator_view": "The brief plans no audience. Family members waiting for their turn can watch the circus come back act by act on the screen and point out the next safe gap.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Charming and funny, but the challenge is mild and there is no showdown with the thief.",
+     "mr_fit": "Scored as fit to the PC platform: simple WASD walking and the most circus on screen.",
+     "players_fit": "Easiest controls for age 7, but weaker swap points than chapters or boards.",
+     "buildability": "8 checkpoints and 5 hazards are well within the engine; exact animal models depend on the library."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This is the option where the circus can be seen rather than imagined, because a walking course can use the scenery library. It serves the youngest players best and keeps the tone light, at the price of a softer challenge.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Big Top Brawl is my pick because it is the only one where you really defend the tent and face the thief, and its short chapters give a family clean moments to hand over."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Big Top Brawl",
+  "logline": "You are the circus's bravest animals, one hero per chapter, bonking a thief's clockwork gang, saving the props and facing the thief in a silly showdown made for passing the mouse around the family.",
+  "pillars": [
+   "Every chapter is a new circus hero's turn",
+   "Read the red ring, dash, then bonk",
+   "Funny, bloodless and easy to hand over"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a village square at dusk in the warm light of the desert theme",
+   "mood": "Warm, cheeky and brave, like the last minutes before a circus show",
+   "prompt_style": "stylized low-poly 3D, flat shaded, village square at dusk, warm amber desert light, playful and bloodless action",
+   "palette": [
+    "#F2A64A",
+    "#D9583B",
+    "#F7DFA8",
+    "#7A4E3A",
+    "#4B4A7C"
+   ],
+   "palette_names": [
+    "Lantern amber",
+    "Warning red",
+    "Popcorn cream",
+    "Village wood",
+    "Dusk violet"
+   ]
+  },
+  "key_art": {
+   "caption": "The Elephant's turn: hold the centre pole while the clockwork gang closes in!",
+   "prompt": "Third-person game view from behind and slightly above a small low-poly hero with a sword, standing beside a glowing core in the middle of a village square at dusk. Low-poly shield-carrying enemies and a round bomber close in from the edges, and a red warning ring glows on the ground near the hero, who is about to dash. Simple wooden houses behind, warm amber light, violet evening sky, flat shaded, playful, no blood, no text, no logos."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The Lion goes first",
+    "caption": "Chapter 1. The thief's clockwork gang creeps into the square. The story line says it is the Lion's turn, and only a few basic gang members come, slowly.",
+    "player_does": "Learns to move, dash and swing the 3-hit combo, and beats every gang member."
+   },
+   {
+    "beat": "middle",
+    "title": "Juggling balls and the centre pole",
+    "caption": "Chapters 2 and 3. The Monkey carries the stolen juggling balls to the ring zone past tiny fast pests. Then the Elephant protects the tent's centre pole from shield carriers and bombers.",
+    "player_does": "Carries balls to the zone, grabs popcorn for speed, then gets behind shields and stops bombers before they reach the pole."
+   },
+   {
+    "beat": "climax",
+    "title": "The Bear's stage and the thief",
+    "caption": "Chapter 4 and the boss. The Bear holds the stage zone while warning rings drop from the sky. Then the thief steps out: \"Ladies and gentlemen, I am stealing the show!\"",
+    "player_does": "Steps out of falling rings and back into the stage zone, then dodges the thief's moves and answers with combos."
+   },
+   {
+    "beat": "end",
+    "title": "The show goes on",
+    "caption": "The thief is bonked, the treasures are safe and the last line invites everyone to the show. The total time goes to the leaderboard.",
+    "player_does": "Reads the funny ending, checks the time and decides with the family who starts the next run."
+   }
+  ],
+  "hud": [
+   "Hero health",
+   "Chapter goal and progress",
+   "Centre pole health (chapter 3)",
+   "Popcorn speed timer",
+   "Boss health (final showdown)",
+   "Clock counting up"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Chapter 1, Lion: story line, then beat every basic gang member (about 85 s, then a 10 s swap)"
+   },
+   {
+    "t": "1:35",
+    "what": "Chapter 2, Monkey: carry the juggling balls to the ring zone among fast little pests (about 85 s, then a 10 s swap)"
+   },
+   {
+    "t": "3:10",
+    "what": "Chapter 3, Elephant: defend the centre pole from shield carriers and bombers (about 85 s, then a 10 s swap)"
+   },
+   {
+    "t": "4:45",
+    "what": "Chapter 4, Bear: hold the stage zone under falling warning rings (about 85 s, then a 10 s swap)"
+   },
+   {
+    "t": "6:20",
+    "what": "Boss: the thief's intro line, then the final showdown (about 100 s)"
+   },
+   {
+    "t": "8:00",
+    "what": "Funny ending line, total time and leaderboard"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Hero start",
+     "x": 0.5,
+     "y": 0.85,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Centre pole (core, chapter 3)",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Ring zone (juggling balls, chapter 2)",
+     "x": 0.22,
+     "y": 0.55,
+     "r": 0.1,
+     "kind": "story"
+    },
+    {
+     "name": "Stage zone (chapter 4)",
+     "x": 0.78,
+     "y": 0.55,
+     "r": 0.12,
+     "kind": "story"
+    },
+    {
+     "name": "The thief",
+     "x": 0.5,
+     "y": 0.18,
+     "r": 0.1,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a 7-year-old finish chapter 1 without someone else taking the mouse?",
+   "Do new players see the red rings and dash in time, above all in chapter 4?",
+   "Is the break between chapters long and clear enough to change player?",
+   "Do players feel like circus animals from the story lines alone, and does a run take about 8 minutes?"
+  ],
+  "decisions": [
+   {
+    "what": "Tone",
+    "choice": "Silly story lines and bonks, with no blood anywhere",
+    "by": "creator",
+    "quote": "no blood, funny"
+   },
+   {
+    "what": "Changing player",
+    "choice": "Each chapter is a full turn with one goal, and the player changes at the chapter break",
+    "by": "creator",
+    "quote": "easy to hand over between chapters",
+    "conflict": "The pace leaves only about 10 s per swap, and a swap that takes longer adds to the clock. A quick family may place higher on the leaderboard just for swapping fast. Keep the swaps in the clock?"
+   },
+   {
+    "what": "Youngest player",
+    "choice": "Designed for families from age 7, with the gentlest fight first",
+    "by": "creator",
+    "quote": "aged 7 and up",
+    "conflict": "Moving, camera, dash and combo together are demanding at 7. Safer: the youngest plays chapter 1 and an older player takes the later chapters. Keep every chapter open to all?"
+   },
+   {
+    "what": "Chapters and goals",
+    "choice": "4 chapters (beat all, carry balls, defend the pole, hold the stage), then the thief as boss",
+    "by": "option"
+   },
+   {
+    "what": "Popcorn",
+    "choice": "Picking up popcorn makes the hero faster for a short while",
+    "by": "option"
+   },
+   {
+    "what": "Scene and light",
+    "choice": "Village scene at dusk with the warm desert theme, the closest match to a circus evening",
+    "by": "option"
+   },
+   {
+    "what": "Difficulty curve",
+    "choice": "Chapter 1 has few, slow basic enemies, and each later chapter adds a new goal or threat",
+    "by": "default"
+   },
+   {
+    "what": "Climax",
+    "choice": "The falling rings on the stage lead straight into the thief's showdown",
+    "by": "default"
+   },
+   {
+    "what": "Circus look",
+    "choice": "The hero and enemies keep their own models: no animal bodies, clockwork looks or tent. Balls and popcorn are simple shapes, and the circus lives in names, goals and story lines. The palette above is a guide, as the theme sets the colours",
+    "by": "engine"
+   },
+   {
+    "what": "Clock",
+    "choice": "No time limit: the clock only counts up for the leaderboard",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "The first story line casts the player as the Lion, and each new chapter names another circus hero to become."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Holding the stage under falling rings, then beating the thief, tests the dodging and combos learned in earlier chapters."
+   }
+  ]
+ },
+ "build": {
+  "name": "Big Top Brawl",
+  "description": "A funny, bloodless circus brawl for one computer: four animal heroes, four turns, one very silly thief.",
+  "game": {
+   "title": "Big Top Brawl",
+   "goal": "Finish four circus turns, then bonk the thief before he steals the show.",
+   "story": "Tonight the circus is in the village square, and a thief wants its treasures. His clockwork gang is creeping in from every side. Lion, Monkey, Elephant and Bear each take one turn to defend the tent. Pass the mouse at each chapter break, and let the bravest of you face the thief!",
+   "rules": [
+    "Each chapter is one hero's turn: Lion, Monkey, Elephant, Bear. Pass the mouse at the chapter break.",
+    "See a red ring? Dash clear of it, then bonk with a 3-hit combo.",
+    "Monkey: carry 6 juggling balls, one at a time, to the glowing ring zone.",
+    "Elephant: keep the centre pole standing until the attack is over. Bear: hold the stage while warning rings fall.",
+    "Popcorn makes you faster for a short while.",
+    "The clock only counts up for the leaderboard, and swaps count too."
+   ]
+  },
+  "config": {
+   "theme": "desert",
+   "scene": "village",
+   "light": "dusk",
+   "hero": {
+    "look": "nature",
+    "body": "#F2A64A",
+    "cape": "#D9583B"
+   },
+   "speed": 0.85,
+   "boss": {
+    "name": "The Show Thief",
+    "intro": "Ladies and gentlemen, I am stealing the show!"
+   },
+   "chapters": [
+    {
+     "title": "The Lion Goes First",
+     "line": "Lion, it is your turn! Shake your mane and bonk the clockwork gang.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Monkey's Juggling Act",
+     "line": "Monkey, your turn! They threw your juggling balls all over the square.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Elephant's Centre Pole",
+     "line": "Elephant, your turn! If the centre pole falls, the tent lands on our heads.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 85,
+      "text": "Protect the centre pole",
+      "color": "#F2A64A"
+     }
+    },
+    {
+     "title": "The Bear Takes the Stage",
+     "line": "Bear, your turn! Hold the stage, and mind the falling rings.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "capture",
+      "seconds": 55,
+      "text": "Hold the stage",
+      "color": "#F7DFA8"
+     }
+    }
+   ],
+   "script": "var v = game.vars;\nv.ch = -1; v.pop = 0; v.popWait = 6; v.more = 8; v.carry = false; v.balls = 0; v.done = false; v.ring = null; v.flip = 0; v.last = '';\nvar NEED = 6;\nvar spots = [[0.5, -0.5], [0.1, 0.6], [0.6, 0.4], [-0.1, -0.6], [0.65, 0], [0.2, -0.3]];\nvar goals = ['Beat the clockwork gang', '', 'Protect the centre pole', 'Hold the stage', 'Bonk the thief'];\nfunction find(tag) {\n  var a = game.state.items;\n  for (var i = 0; i < a.length; i++) { if (a[i].tag === tag) return a[i]; }\n  return null;\n}\nfunction show() {\n  var t = '';\n  if (v.ch === 1) t = (v.carry ? 'Carry the ball to the ring zone ' : 'Pick up a juggling ball ') + v.balls + '/' + NEED;\n  if (v.pop > 0 && v.ch >= 0) t = (t || goals[v.ch] || '') + ' | Popcorn speed ' + Math.ceil(v.pop) + 's';\n  if (t !== v.last) { v.last = t; game.hud(t); }\n}\ngame.on('chapter', function (i) {\n  v.ch = i; v.pop = 0; v.popWait = 6; v.more = 8; v.carry = false; v.last = '';\n  game.hud('');\n  var p = find('popcorn'); if (p) game.remove(p.id);\n  var b = find('ball'); if (b) game.remove(b.id);\n  if (v.ring) { game.remove(v.ring); v.ring = null; }\n  if (i === 1) {\n    v.balls = 0; v.done = false;\n    game.hold();\n    var a = game.state.arena;\n    v.ring = game.zone({ x: -0.56 * a.w, z: 0.1 * a.d, r: 2, tag: 'ring', color: '#F7DFA8' });\n  }\n  show();\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'popcorn') { v.pop = 6; v.popWait = 12; game.speed(1.4, 6); game.fx(e.x, e.z, '#F7DFA8'); }\n  if (e.tag === 'ball') { v.carry = true; game.fx(e.x, e.z, '#D9583B'); }\n  show();\n});\nfunction deliver() {\n  v.carry = false; v.balls++; game.score(50);\n  game.fx(game.state.player.x, game.state.player.z, '#F2A64A');\n  if (v.balls >= NEED && !v.done) { v.done = true; game.say('All six balls!', 'The juggling act is saved.'); game.next(); }\n}\ngame.on('tick', function (dt) {\n  var s = game.state, a = s.arena, i;\n  if (v.ch < 0) return;\n  if (v.pop > 0) v.pop = Math.max(0, v.pop - dt);\n  v.popWait -= dt;\n  if (v.popWait <= 0 && v.pop <= 0 && !find('popcorn')) { game.item({ tag: 'popcorn', color: '#F7DFA8', shape: 'star' }); v.popWait = 12; }\n  if (v.ch === 1 && !v.done) {\n    if (!v.carry && !find('ball')) { var q = spots[v.balls % spots.length]; game.item({ x: q[0] * a.w, z: q[1] * a.d, tag: 'ball', color: '#D9583B', shape: 'orb' }); }\n    if (v.carry) { for (i = 0; i < s.zones.length; i++) { if (s.zones[i].tag === 'ring' && s.zones[i].inside) { deliver(); break; } } }\n  }\n  v.more -= dt;\n  if (v.more <= 0 && !(v.ch === 1 && v.done)) {\n    v.more = 8; v.flip = 1 - v.flip;\n    var x = (v.flip ? 0.85 : -0.85) * a.w, z = -0.8 * a.d, n = s.enemies.length;\n    if (v.ch === 1 && n < 3) game.enemy('swarm', x, z);\n    if (v.ch === 2 && n < 4) game.enemy(v.flip ? 'shield' : 'bomber', x, z);\n    if (v.ch === 3 && n < 2) game.enemy('grunt', x, z);\n  }\n  show();\n});\ngame.on('cleared', function (i) { if (i !== 1 && i === v.ch) { v.ch = -1; v.pop = 0; game.hud(''); } });\ngame.on('win', function () { game.say('The show goes on!', 'Treasures safe, thief bonked. Everyone is invited!'); });"
+  },
+  "followed": [
+   {
+    "what": "Tone",
+    "how": "Every story line is silly, enemies are bonked, and nothing mentions blood."
+   },
+   {
+    "what": "Changing player",
+    "how": "Each chapter is one hero's turn with one goal, and its opening line names the hero. The script cannot pause the game, so the swap uses the engine's chapter break and stays in the clock. The 10 s swap is not guaranteed and needs a playtest."
+   },
+   {
+    "what": "Youngest player",
+    "how": "Chapter 1 is the gentlest, with five basic enemies and the pace set to 0.85. Every chapter stays open to all."
+   },
+   {
+    "what": "Chapters and goals",
+    "how": "4 chapters: beat all, carry 6 balls by script, defend the pole for 85 s, hold the stage for 55 s. Then the thief. The engine places the stage zone, so it may not sit at the sketch's right side. Chapter lengths of about 85 s are estimates to playtest."
+   },
+   {
+    "what": "Popcorn",
+    "how": "The script drops popcorn, which gives 1.4 times speed for 6 s, with the seconds shown on the objective line. The rules say only that it lasts a short while."
+   },
+   {
+    "what": "Scene and light",
+    "how": "Scene is village, light is dusk and theme is desert."
+   },
+   {
+    "what": "Difficulty curve",
+    "how": "Grunts first, then fast pests and carrying, then shields and bombers with a pole to protect, then falling rings. A few grunts join chapter 4 because every chapter needs enemies."
+   },
+   {
+    "what": "Climax",
+    "how": "Chapter 4 has falling rings and leads straight into the boss with the approved intro line."
+   },
+   {
+    "what": "Circus look",
+    "how": "Hero and enemies keep their own models. Balls are orbs and popcorn is a star shape. The circus lives in names, goals and lines, with palette colours on the hero, items and zones."
+   },
+   {
+    "what": "Clock",
+    "how": "No time limit is set, and the rules say the clock only counts up and includes swaps."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme, scene and light",
+    "value": "desert, village, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4, then the boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script rules",
+    "value": "carry balls, popcorn speed",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "boss intro",
+    "value": "stealing the show",
+    "by": "prototype"
+   },
+   {
+    "field": "goal amounts",
+    "value": "6 balls, 85 s, 55 s",
+    "by": "default"
+   },
+   {
+    "field": "enemy counts",
+    "value": "5, 4, 4, 3 plus reinforcements",
+    "by": "default"
+   },
+   {
+    "field": "chapter 4 enemies",
+    "value": "grunts",
+    "by": "default"
+   },
+   {
+    "field": "pace and popcorn",
+    "value": "0.85; 1.4x for 6 s",
+    "by": "default"
+   },
+   {
+    "field": "hero look, boss name, ball score",
+    "value": "nature, The Show Thief, 50",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

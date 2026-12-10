@@ -1,0 +1,40 @@
+{
+ "id": "tea-house",
+ "w": "claude",
+ "arm": {
+  "A": "old",
+  "B": "new",
+  "C": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "players": 8,
+   "challenge_variety": 5,
+   "brief": 8,
+   "coherence": 8,
+   "strength": "It shows the legal squares and the next guest on the board, a strong aid for older players new to chess. The table count grows steadily from 1 to 4.",
+   "weakness": "Two of five boards use the queen, the easiest piece, so the last two boards add little new. The bishop board does not say that every guest must stand on the bishop's colour."
+  },
+  "B": {
+   "overall": 8,
+   "players": 7,
+   "challenge_variety": 8,
+   "brief": 8,
+   "coherence": 8,
+   "strength": "Each board asks for something new: straight lines, routing around tables, diagonals, the knight's jump, then a combined queen finale. Numbered guests make the serving order very clear.",
+   "weakness": "The HUD does not show legal squares, which matters most for the knight on board 4. That makes this board a likely sticking point for seniors new to chess."
+  },
+  "C": {
+   "overall": 5,
+   "players": 6,
+   "challenge_variety": 4,
+   "brief": 6,
+   "coherence": 5,
+   "strength": "Every board has a story line that names who has come for tea (old friends, a family, the neighbours). This gives the room a warm social feel, and it promises code checks that every board can be solved.",
+   "weakness": "The climax is a queen with 6 guests and no tables, which is trivially easy, and board 3 is also an empty queen board. The mechanics hedge that guards are 'kept to the fewest', which contradicts the all-zero config."
+  },
+  "build": "B",
+  "why": "B has the clearest progression with real variety while staying gentle, with no guards, cracks or limits. Its numbers, rules and story agree. Adding A's legal-square display would fix its main weakness."
+ }
+}

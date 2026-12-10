@@ -1,0 +1,153 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Croissant Chess Walk",
+  "description": "A solo chess-piece puzzle for the bakery PC: capture pastries in order and avoid guards across 6 boards.",
+  "game": {
+   "title": "Croissant Chess Walk",
+   "goal": "Clear all 6 boards by capturing the pastries in numbered order without being caught, as fast as you can.",
+   "story": "The bakery is open and the trays are ready. You are a little croissant that moves like a chess piece. Collect the pastries in order, slip past the night watch, mind the cracked tiles and use the cafe tables as cover. Take your time, nothing counts down.",
+   "rules": [
+    "Click a square to move your croissant like the chess piece shown.",
+    "Capture the pastries in the numbered order.",
+    "Never end a move on a square a guard attacks. Shaded squares show the danger.",
+    "Guards move on a beat. Cracked squares and tables change where you can go.",
+    "You have 3 hearts. A hit costs a heart and adds 5 seconds to your time.",
+    "There is no time limit. Ranking is boards cleared first, then time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "Morning Rush: a quiet first tray. Learn how the croissant moves and the capture order.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The Night Watch: the watchman walks the aisles. Stay out of his lines.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "Cracked Tiles: the old floor has loose tiles. Step with care.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 3,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Cafe Corner: regulars sit at tables that block the sightlines. Use them as cover.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3,
+     "target_piece": "bishop"
+    },
+    {
+     "piece": "bishop",
+     "story": "Busy Saturday: more pastries, more watchers, the hardest run of the day.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 0,
+     "cracks": 3,
+     "beat": 2.5,
+     "target_piece": "rook"
+    },
+    {
+     "piece": "queen",
+     "story": "Last Tray: the final board with the most pastries and the most guards.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3.5,
+     "king": true,
+     "target_piece": "knight"
+    }
+   ]
+  },
+  "art_change": "Warm bakery palette: cream and toasted-brown squares, butter-yellow target highlight, muted red on threatened squares. The player is a croissant. The closest the engine allows is the standard board look with these colours as far as the kit supports.",
+  "followed": [
+   {
+    "what": "Look: warm bakery palette, croissant piece, readable from across the counter",
+    "how": "Art note asks for the warm palette and large high-contrast squares; the engine keeps its own piece models, so the croissant look is only as close as the kit allows."
+   },
+   {
+    "what": "Story beats for boards 1 to 6",
+    "how": "Each board story line uses the prototype's name and idea, in the same order."
+   },
+   {
+    "what": "Flow: about 6.5 minutes, boards rising in difficulty",
+    "how": "Board 1 has 2 targets and no guards, then guards, cracks and tables are added step by step up to board 6."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The six rules list states movement, capture order, threatened squares, the beat, hearts and no time limit."
+   },
+   {
+    "what": "Scoring: boards cleared first, then time with 5 s per hit",
+    "how": "Matches the engine ranking and is written in the rules."
+   },
+   {
+    "what": "Ending and leaderboard",
+    "how": "Run ends after board 6 or when hearts run out; the engine shows the result and leaderboard."
+   },
+   {
+    "what": "Plan: 6 boards, no time limit, 1 player",
+    "how": "6 boards, no clock, solo play."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 to 2.5 s",
+    "by": "default"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, bishop, rook, knight, bishop, queen",
+    "by": "default"
+   },
+   {
+    "field": "board 6 beat",
+    "value": "3.5 s",
+    "by": "prototype"
+   },
+   {
+    "field": "leaderboard",
+    "value": "engine ranking",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

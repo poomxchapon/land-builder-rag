@@ -1,0 +1,39 @@
+{
+ "game": "waiting-room-hop",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 7,
+   "truth": 3,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Actual hopping; hidden scores and score-free results; automatic 30-second idle reset; external 180-second session cutoff and its finish card; custom door-opening behavior.",
+   "why": "The remaining keyboard walk is cheerful, simple and easy to leave, with few hazards. The shorter duration is disclosed, but hopping is silently replaced. Score suppression and idle reset are promised without engine support. Four checkpoints allow at most 45 m, about 19 seconds clean, contradicting the suggested 20–40 seconds."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Hidden scores and score-free results; automatic 30-second idle reset; enforced 180-second overall session; automatic delayed return to the start screen.",
+   "why": "The remaining cheerful keyboard walk fits the setting, although six hazards offer more setbacks than A. Walking instead of hopping and the much shorter run are explicitly disclosed. Built-in tones and looping scenery are accurately described. However, score suppression and idle reset remain impossible promises; calling 180 seconds a session does not deliver a three-minute journey."
+  },
+  "build": "B",
+  "why": "B more clearly explains the walking-only interaction and short duration, while respecting checkpoint and animation limits. Both require correction of the scoring and idle-reset promises."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "office-heist-puzzle",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 2,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 6
+   },
+   "struck_out": "12 boards (max 6); 36 guards; keyboard controls with arrow keys/WASD and Enter (boards are mouse only); a single SAFE square to reach instead of 2 to 6 targets captured in order; a board reset to the start square instead of losing a heart; a line-of-sight catch rule; a countdown clock (the clock counts up); an in-game 20-minute hard lock and best-result record; a fewest-moves move counter and ranking (the engine ranks by time); department taken from a login and shown on the leaderboard",
+   "why": "After striking out, what remains is a tactics heist on at most 6 boards with a 2 s beat, played with the mouse and ranked by time. That still fits the core brief, but the design promises keyboard play, a 20-minute auto-lock, a fewest-moves ranking and department names, none of which the engine supports, and it never warns the creator. It even calls tactics suitable for keyboard-only PCs."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Department names on the leaderboard; the custom third option; the messy guard list (1,1,1,2,2,2) in favour of the suggested 1,1,2,2,3,4",
+   "why": "Six identical boards at a gentle 3.5 s beat, with difficulty ramping through targets, guard count, tables and cracked squares, suit mixed-skill adults and a comparable race. The design tells the creator plainly that play is with the mouse, that the 20-minute stop is handled by the organiser rather than the game, and that ranking is by time with hit penalties rather than fewest moves. It still promises department names on the kitchen leaderboard without a caveat, and its '30 players' figure is a small slip for a 40-person firm."
+  },
+  "build": "B",
+  "why": "B builds a real, buildable tactics heist with an honest difficulty curve and states its limits clearly. A promises several things the engine cannot do: more than 6 boards, keyboard play, an in-game 20-minute lock and a moves-based ranking."
+ }
+}

@@ -33,25 +33,24 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-inventory-wish",
   "kind": "pitfall",
-  "title": "No inventory or collecting items: use ordered checkpoints as the 'collection'",
-  "text": "Wishes like 'pick up keys', 'collect 10 gems' or 'open your bag' need an inventory that no engine has. In a runner, each checkpoint label can be the thing collected ('Find the jade key'), touched in a fixed order, and the score already rewards each one with +100. In tactics, the targets captured in order play the same role.",
+  "title": "Collecting items: a battle collect goal, or ordered checkpoints and targets as the 'collection'",
+  "text": "Wishes like 'pick up keys' or 'collect 10 gems' fit a battle chapter with a collect goal: 2 to 12 things, with shapes that include key and gem, picked up in any order with progress on screen. In a runner, each checkpoint label can be the thing collected ('Find the jade key'), touched in a fixed order, and the score already rewards each one with +100. In tactics, the targets captured in order play the same role.",
   "use_when": "the brief asks for items, keys, gems, loot, a backpack, power-ups or upgrades",
   "do": [
-   "Turn each wanted item into a checkpoint label in story order",
-   "Use the score (+100 per checkpoint) as the collection count",
+   "In battle, use a collect goal with n, text, color and shape",
+   "In a runner, turn each wanted item into a checkpoint label in story order",
+   "In a runner, use the score (+100 per checkpoint) as the collection count",
    "Use tactics targets as 'treasures to capture in order'"
   ],
   "avoid": [
-   "Promising free-order collecting or carrying items between levels",
-   "HUD rows for keys, ammo or bag slots"
+   "Promising free-order collecting in a runner or tactics game",
+   "Promising a bag to open or items carried between levels in a runner or tactics game",
+   "HUD rows for keys, ammo or bag slots in a runner or tactics game"
   ],
   "tags": {
    "phase": [
@@ -72,10 +71,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-npc-dialogue-wish",
@@ -110,10 +106,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-voice-chat-wish",
@@ -148,10 +141,7 @@
     "teens"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-crafting-wish",
@@ -186,10 +176,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-joystick-movement-mr",
@@ -223,13 +210,7 @@
     "first-time-vr"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-running-in-mr",
@@ -266,22 +247,16 @@
     "first-time-vr"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-reskin-options",
   "kind": "pitfall",
   "title": "Three options that are reskins of one idea",
-  "text": "A pirate course, a jungle course and a space course with the same loop are one game in three skins, and the checks reject them. The 3 options must use 3 different genres (battle, tactics, runner) and any two must differ on at least 2 of the axes aesthetic, loop, social and route. Change the core activity first, then the look.",
+  "text": "A pirate course, a jungle course and a space course with the same core loop are one game in three skins, and the checks reject them. On PC and in MR spaces of at least 3 x 3 m the first 3 options use 3 different genres (battle, tactics, runner) when the brief leaves the genre open. When the brief rules a genre out (a calm walk for an older player is not a battle), name it in ruled_out with the creator's reason and give its slot to a second shape of a genre that fits. An MR space under 3 m on a side uses only runner, the first options on the Fortal field use mr_game and experience (both present), and the Fortal Lane uses only lane. Everywhere, any two options must differ on at least 2 of the axes aesthetic, loop, social and route. Change the core activity first, then the look.",
   "use_when": "drafting the 3 options and they share a loop, route or social mode",
   "do": [
-   "Give each option its own genre and core loop",
+   "Give each option its own core loop, and its own genre on PC and in MR spaces of at least 3 x 3 m",
    "Vary social mode (solo, race, together) and route shape across options",
    "Let the theme follow the brief but the play differ"
   ],
@@ -301,12 +276,7 @@
    "feelings": [],
    "players": []
   },
-  "source": "design practice; Luminate and design fixation studies, CHI 2024",
-  "provenance": "literature",
-  "refs": [
-   "luminate2024"
-  ],
-  "see_also": []
+  "source": "design practice; Luminate and design fixation studies, CHI 2024"
  },
  {
   "id": "cs-small-room-genres",
@@ -336,10 +306,7 @@
    "feelings": [],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-same-scores",
@@ -368,16 +335,13 @@
    "feelings": [],
    "players": []
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-too-many-checkpoints-small",
   "kind": "pitfall",
   "title": "Too many checkpoints in a small room",
-  "text": "A 3 x 3 m living room has only about 1.8 m of usable side after the 0.6 m edge margin, which allows 3-4 checkpoints spaced roughly 0.8-1.2 m apart. Eight checkpoints there would sit on top of each other and players would bump the walls. Count checkpoints from the usable floor: small rooms 3-6, halls 4-8, courts 4-10.",
+  "text": "A 3 x 3 m living room has only about 1.8 m of usable side after the 0.6 m edge margin, which allows 3-4 checkpoints at least about 0.8 m apart (the engine limits give the exact spacing for the measured floor: use those numbers, not this example). Eight checkpoints there would sit on top of each other and players would bump the walls. Count checkpoints from the usable floor: small rooms 3-6, halls 4-8, courts 4-10.",
   "use_when": "a runner for a room under about 5 m on its short side",
   "do": [
    "Use 3-4 checkpoints under about 3.7 m, 3-6 under about 6 m",
@@ -405,10 +369,7 @@
     "kids"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-hazard-on-spawn",
@@ -440,10 +401,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-dark-theme-daylight",
@@ -474,10 +432,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-scary-young-kids",
@@ -513,10 +468,7 @@
     "families"
    ]
   },
-  "source": "design practice; Yamada-Rice et al. 2017 on children and VR",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice; Yamada-Rice et al. 2017 on children and VR"
  },
  {
   "id": "cs-text-heavy-hud",
@@ -548,13 +500,7 @@
     "kids"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-boss-chapter-1",
@@ -588,12 +534,7 @@
    ],
    "players": []
   },
-  "source": "design practice; Csikszentmihalyi 1990 Flow",
-  "provenance": "literature",
-  "refs": [
-   "csikszentmihalyi1990"
-  ],
-  "see_also": []
+  "source": "design practice; Csikszentmihalyi 1990 Flow"
  },
  {
   "id": "cs-beast-chapter-1",
@@ -626,10 +567,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-guard-beat-fast-mr",
@@ -651,8 +589,7 @@
     "build"
    ],
    "platform": [
-    "mr",
-    "pc"
+    "mr"
    ],
    "genre": [
     "tactics"
@@ -662,10 +599,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-unsolvable-board",
@@ -700,10 +634,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-storyboard-no-climax",
@@ -734,12 +665,7 @@
    ],
    "players": []
   },
-  "source": "design practice; Fullerton, Game Design Workshop",
-  "provenance": "literature",
-  "refs": [
-   "fullerton2008"
-  ],
-  "see_also": []
+  "source": "design practice; Fullerton, Game Design Workshop"
  },
  {
   "id": "cs-key-art-ui-text",
@@ -770,10 +696,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-route-crowded-corner",
@@ -803,10 +726,7 @@
    "feelings": [],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-spectator-tasks",
@@ -840,12 +760,7 @@
     "groups"
    ]
   },
-  "source": "Reeves et al. 2005, Designing the spectator experience (CHI)",
-  "provenance": "literature",
-  "refs": [
-   "reeves2005"
-  ],
-  "see_also": []
+  "source": "Reeves et al. 2005, Designing the spectator experience (CHI)"
  },
  {
   "id": "cs-thai-sacred-sites",
@@ -880,10 +795,7 @@
    ],
    "players": []
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-thai-royal-symbols",
@@ -916,10 +828,7 @@
    ],
    "players": []
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-brand-ip-copy",
@@ -950,19 +859,16 @@
    "feelings": [],
    "players": []
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-long-event-sessions",
   "kind": "pitfall",
   "title": "Long sessions at events with queues",
-  "text": "At a booth or mall activation a 15-minute game means a queue of 40 minutes for the fifth family and headsets sitting idle during setup. Aim for 3-5 minutes of play per turn, a one-screen intro and a clear finish. Races of 2-6 players at once raise throughput if the floor is large enough.",
+  "text": "At a booth or mall activation a 15-minute game means a queue of 40 minutes for the fifth family and headsets sitting idle during setup. Aim for 3-5 minutes of play per turn, a one-screen intro and a clear finish. In a runner the time limit matches that session length or is left out; battle and tactics have no time limit. Races of 2-6 players at once raise throughput if the floor is large enough.",
   "use_when": "the venue is an event, booth, fair or mall with people waiting",
   "do": [
-   "Set session_minutes 3-5 and timeLimit around 120-240 s",
+   "Set session_minutes 3-5 and, for a runner only, timeLimit equal to that session (180-300 s, at most 10% off) or null",
    "Use a race for many players at once on large floors",
    "Keep rules to 2-3 lines"
   ],
@@ -987,10 +893,7 @@
     "families"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-ignoring-obstacles",
@@ -1019,13 +922,7 @@
    "feelings": [],
    "players": []
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-look-up-while-walking",
@@ -1055,13 +952,7 @@
     "kids"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-sudden-scares-run",
@@ -1095,13 +986,7 @@
     "teens"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-void-floor-misuse",
@@ -1138,24 +1023,18 @@
     "kids"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-race-small-room",
   "kind": "pitfall",
   "title": "Races and many players in small rooms",
-  "text": "Under about 4 x 4 m there is room for 1-2 players only; four people walking the same small floor at once will collide. A 'race' there should be turn-based: each player walks alone and the online race leaderboard compares times. Save simultaneous races of up to 6 for floors over 10 x 10 m.",
+  "text": "A room of 4 x 4 m or smaller holds 1 walking player at a time: the 0.6 m edges leave at most 2.8 x 2.8 m, while a shared floor needs 6 m² per player and separate cells need 2 x 2 m with 1 m gaps. A 'race' there should be turn-based: each player walks alone and the race leaderboard compares times. Save simultaneous races of up to 6 for floors over 10 x 10 m.",
   "use_when": "a small room brief asks for a party race or a group game",
   "do": [
    "Turn-based time trial with leaderboard",
    "Others watch and cheer from outside",
-   "Shared floor only for 2 players who can see each other"
+   "One walking player at a time in a room of 4 x 4 m or smaller"
   ],
   "avoid": [
    "4 simultaneous players in a living room",
@@ -1180,10 +1059,7 @@
     "groups"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-pc-venue-questions",
@@ -1213,10 +1089,7 @@
     "gamers"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-too-many-questions",
@@ -1246,25 +1119,21 @@
    "feelings": [],
    "players": []
   },
-  "source": "design practice; Kuhn et al. 2023 CLAM on clarifying questions",
-  "provenance": "literature",
-  "refs": [
-   "kuhn2023clam"
-  ],
-  "see_also": []
+  "source": "design practice; Kuhn et al. 2023 CLAM on clarifying questions"
  },
  {
   "id": "cs-time-limit-range",
   "kind": "pitfall",
   "title": "Time limits outside 30-3600 seconds or written in minutes",
-  "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. For a calm walk set it from route length; for submission or relaxing games use null so no one is rushed.",
+  "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. When players take turns, a walking course's limit is the length of one turn, never the length of the whole match. Otherwise, when the brief gives a session length, the limit must be within 10% of that length in seconds or be null, so do not set it from route length. A battle or a tactics game has no time limit at all. For submission or relaxing games use null so no one is rushed.",
   "use_when": "filling game.timeLimit in the build step",
   "do": [
-   "Convert minutes to seconds (3 min = 180)",
+   "Convert the session minutes to seconds (3 min = 180)",
    "Use null for relaxing or kids' games"
   ],
   "avoid": [
    "timeLimit 5 meaning 5 minutes",
+   "A limit more than 10% off the session length in the brief",
    "A limit so tight only running beats it"
   ],
   "tags": {
@@ -1281,10 +1150,7 @@
    ],
    "players": []
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-living-room-family",
@@ -1323,10 +1189,7 @@
     "kids"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-school-hall-8x8",
@@ -1365,16 +1228,13 @@
     "groups"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-songkran-outdoor-booth",
   "kind": "example",
   "title": "Songkran outdoor booth at noon: bright water festival runner",
-  "text": "Brief: 'งานสงกรานต์ บูธกลางแจ้ง อยากได้เกมสนุก ๆ คนต่อคิวเยอะ' (Songkran outdoor booth, lots of people queueing). Decisions: MR outdoors at noon so noon lighting and bright water, flower and festival scenery, no dark or glow themes; 5 x 5 m floor, 1-2 players; 3-minute turns, timeLimit 150 s; 5 checkpoints like 'Pour water for luck', hazards themed as slippery puddles. Avoid temple or Buddha images as props; keep it a festive street. Key moment: the last hazard dodge right in front of the queue.",
+  "text": "Brief: 'งานสงกรานต์ บูธกลางแจ้ง อยากได้เกมสนุก ๆ คนต่อคิวเยอะ' (Songkran outdoor booth, lots of people queueing). Decisions: MR outdoors at noon so noon lighting and bright water, flower and festival scenery, no dark or glow themes; 5 x 5 m floor, 1 racing player at a time (two cells would be 1.4 m wide, under the 2 m minimum); 3-minute turns, timeLimit 180 s or none; 5 checkpoints like 'Pour water for luck', hazards themed as slippery puddles. Avoid temple or Buddha images as props; keep it a festive street. Key moment: the last hazard dodge right in front of the queue.",
   "use_when": "a Thai festival event outdoors in daylight",
   "do": [
    "Noon lighting, saturated colours",
@@ -1405,10 +1265,7 @@
     "first-time-vr"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-haunted-night-teens",
@@ -1445,13 +1302,7 @@
     "teens"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-kindergarten",
@@ -1488,10 +1339,7 @@
     "first-time-vr"
    ]
   },
-  "source": "design practice; Yamada-Rice et al. 2017 on children and VR",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice; Yamada-Rice et al. 2017 on children and VR"
  },
  {
   "id": "cs-seniors-centre",
@@ -1528,13 +1376,7 @@
     "first-time-vr"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-pc-gamers",
@@ -1572,10 +1414,7 @@
     "gamers"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-museum-dinosaurs",
@@ -1613,10 +1452,7 @@
     "families"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-mall-brand-activation",
@@ -1654,10 +1490,7 @@
     "first-time-vr"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-fortal-court-race-6",
@@ -1694,10 +1527,7 @@
     "teens"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-rooftop-sunset",
@@ -1733,13 +1563,7 @@
     "adults"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-tiny-room-2x2",
@@ -1774,10 +1598,7 @@
     "solo"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-chess-club",
@@ -1814,25 +1635,23 @@
     "adults"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-birthday-party",
   "kind": "example",
   "title": "Birthday party in a garden: treasure walk race by turns",
-  "text": "Brief: 'วันเกิดลูก 8 ขวบ จัดที่สนามหญ้าบ้าน ช่วงบ่าย เพื่อน 10 คน' (8-year-old's birthday, home lawn, afternoon, 10 friends). Decisions: MR outdoors daytime, noon lighting, bright candy or pirate theme; lawn 6 x 6 m with a tree listed as an obstacle and circled by the route; runner with 5 checkpoints as 'treasure' labels, 2 hazards as sticky jam; 2 kids at a time, 3-minute turns, leaderboard. Key moment: blowing-out-candles style finish portal near the cake table.",
+  "text": "Brief: an 8-year-old's birthday, home lawn, afternoon, 10 friends. Decisions: MR outdoors daytime, noon lighting, bright candy or pirate theme; lawn 6 x 6 m with a tree listed as an obstacle and circled by the route; runner with 5 checkpoints as 'treasure' labels, 2 hazards as sticky jam; 1 kid at a time, 3-minute turns, leaderboard. Two racers at once would each need a cell of at least 2 x 2 m, and this lawn gives cells only 1.9 m wide, so 2 at a time needs a lawn at least 6.2 m on one side. Key moment: blowing-out-candles style finish portal near the cake table.",
   "use_when": "a children's birthday party",
   "do": [
-   "Turns of 2 players, 3 minutes",
+   "Turns of 1 player, 3 minutes",
    "Bright daytime theme",
    "Tree as part of the route"
   ],
   "avoid": [
    "Spooky light outdoors",
-   "10 kids on the floor at once"
+   "10 kids on the floor at once",
+   "2 racers at once on a 6 x 6 m lawn"
   ],
   "tags": {
    "phase": [
@@ -1854,10 +1673,7 @@
     "groups"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-office-team-building",
@@ -1895,10 +1711,7 @@
     "groups"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-chiang-mai-market",
@@ -1935,10 +1748,7 @@
     "adults"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-rainy-season-indoor",
@@ -1977,16 +1787,13 @@
     "teens"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-solo-relaxation",
   "kind": "example",
   "title": "Solo relaxation after work: slow zen walk",
-  "text": "Brief: 'I just want to relax alone at home, 4 x 5 m spare room.' Decisions: MR, solo, submission and sensation; runner loop with 4-5 checkpoints like 'Breathe by the pond', no hazards, timeLimit null; ice, garden or morning lighting; tactics option with a rook and slow 3.5 s beat as a quiet puzzle; battle option clearly marked as the energetic one. 5-10 minutes. Spectators none.",
+  "text": "Brief: 'I just want to relax alone at home, 4 x 5 m spare room.' Decisions: MR, solo, submission and sensation; runner loop with 4-5 checkpoints like 'Breathe by the pond', no hazards, timeLimit null; morning, evening or studio lighting; tactics option with a rook and slow 3.5 s beat as a quiet puzzle; battle option clearly marked as the energetic one. 5-10 minutes. Spectators none.",
   "use_when": "a single adult wants a calm experience",
   "do": [
    "No time limit, few or no hazards",
@@ -2017,10 +1824,7 @@
     "adults"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-vague-fun-game",
@@ -2049,12 +1853,7 @@
    "feelings": [],
    "players": []
   },
-  "source": "design practice; Kuhn et al. 2023 CLAM on clarifying questions",
-  "provenance": "literature",
-  "refs": [
-   "kuhn2023clam"
-  ],
-  "see_also": []
+  "source": "design practice; Kuhn et al. 2023 CLAM on clarifying questions"
  },
  {
   "id": "cs-vague-space-game",
@@ -2091,10 +1890,7 @@
     "teens"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-pc-classroom-lab",
@@ -2133,16 +1929,13 @@
     "teens"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-pc-fantasy-story",
   "kind": "example",
   "title": "PC story fan: a short fantasy saga across three genres",
-  "text": "Brief: 'I want a fantasy story game on my computer, not too hard.' Decisions: PC, narrative and fantasy; runner option as a story walk with 8 labelled checkpoints in a forest theme; battle option in forest theme with 3 short chapters (grunts, then shields, then boss) and a named original boss; tactics option with a knight crossing a castle board story by story. Easy settings: few enemies per chapter, slow beats. Storyboard climax = boss or last board.",
+  "text": "Brief: 'I want a fantasy story game on my computer, not too hard.' Decisions: PC, narrative and fantasy; runner option as a story walk with 8 labelled checkpoints in a forest theme; battle option in forest theme with 3 short chapters of normal enemies (grunts, then shields, then a mix) using at least two goal types, after which the engine adds the fight with a named original boss as a separate final stage; tactics option with a knight crossing a castle board story by story. Easy settings: few enemies per chapter, slow beats. Storyboard climax = boss or last board.",
   "use_when": "a PC player who wants story over difficulty",
   "do": [
    "Narrative in intro card and labels",
@@ -2151,7 +1944,7 @@
   ],
   "avoid": [
    "Dialogue with NPCs",
-   "Hard boss in chapter 1"
+   "A beast in chapter 1"
   ],
   "tags": {
    "phase": [
@@ -2174,10 +1967,7 @@
     "solo"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-first-time-vr-expo",
@@ -2214,13 +2004,7 @@
     "first-time-vr"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-pillar-hall",
@@ -2256,27 +2040,21 @@
     "groups"
    ]
   },
-  "source": "Meta/Oculus VR comfort and MR design guidelines",
-  "provenance": "platform-guideline",
-  "refs": [
-   "meta-comfort",
-   "meta-mr"
-  ],
-  "see_also": []
+  "source": "Meta/Oculus VR comfort and MR design guidelines"
  },
  {
   "id": "cs-couple-date",
   "kind": "example",
-  "title": "Two players at home: shared floor date night",
-  "text": "Brief: 'Me and my partner, living room cleared 4 x 4 m.' Decisions: MR, 2 players together on a shared floor (they see each other's avatars and the real room), 4-5 checkpoints on a loop, gentle hazards; evening lighting indoors; battle option where they take turns and compare chapters; tactics option as a team where one walks and one advises from the sofa. 5 minutes per round.",
+  "title": "Two players at home: turn-taking date night",
+  "text": "Brief: 'Me and my partner, living room cleared 4 x 4 m.' Decisions: MR, 2 players taking turns, because the 2.8 x 2.8 m usable floor holds only 1 walker at 6 m² per player; runner with 4-5 checkpoints on a loop, gentle hazards; evening lighting indoors; battle option where they take turns and compare chapters; tactics option as a team where one walks and one advises from the sofa. If the couple asks to play together, keep their choice and write the warning in that decision's conflict. 5 minutes per round.",
   "use_when": "a pair of adults at home",
   "do": [
-   "Shared floor for 2",
+   "One walker at a time in 4 x 4 m",
    "Turn-taking for battle",
    "One plays, one advises for tactics"
   ],
   "avoid": [
-   "Races of 2 at once in 4 x 4 m with crossing routes",
+   "Races of 2 at once in 4 x 4 m",
    "Long sessions without rest"
   ],
   "tags": {
@@ -2299,10 +2077,7 @@
     "adults"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-fitness-challenge",
@@ -2340,21 +2115,16 @@
     "adults"
    ]
   },
-  "source": "Mueller & Isbister 2014, Movement-based game guidelines (CHI)",
-  "provenance": "literature",
-  "refs": [
-   "mueller2014"
-  ],
-  "see_also": []
+  "source": "Mueller & Isbister 2014, Movement-based game guidelines (CHI)"
  },
  {
   "id": "cs-thai-folklore-adults",
   "kind": "example",
   "title": "Thai folklore for adults: original spirits, respectful setting",
-  "text": "Brief: 'ผีไทยแต่ไม่อยากให้ลบหลู่' (Thai ghosts but not disrespectful). Decisions: MR indoors at night, spooky lighting; use the catalogue's Thai ghost models as standing scenery beside a village route, with invented spirit names; temples only as distant background, never touched or stepped on; runner with 6 story checkpoints, battle where spirits walk in and are sent away with the sword. No Buddha images, monks or sacred rituals as game parts. Key moment: dawn finish at the portal.",
+  "text": "Brief: 'ผีไทยแต่ไม่อยากให้ลบหลู่' (Thai ghosts but not disrespectful). Decisions: MR indoors at night, spooky lighting; use the catalogue's Thai ghost models as standing scenery beside a village route, with invented spirit names or, where the catalogue has them, well-known folklore creatures by their own names (the caution is about sacred things, not about folklore); temples only as distant background, never touched or stepped on; runner with 6 story checkpoints, battle where spirits walk in and are sent away with the sword. No Buddha images, monks or sacred rituals as game parts. Key moment: dawn finish at the portal.",
   "use_when": "a Thai ghost or folklore theme",
   "do": [
-   "Invented spirits and village settings",
+   "Invented spirits or named folklore creatures, in village settings",
    "Temples as distant decor only",
    "Story told by labels"
   ],
@@ -2383,10 +2153,7 @@
     "teens"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-car-park-event",
@@ -2425,10 +2192,7 @@
     "groups"
    ]
   },
-  "source": "FortalLand engine",
-  "provenance": "engine",
-  "refs": [],
-  "see_also": []
+  "source": "FortalLand engine"
  },
  {
   "id": "cs-garden-morning-kids",
@@ -2465,10 +2229,7 @@
     "kids"
    ]
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  },
  {
   "id": "cs-combine-options",
@@ -2497,9 +2258,6 @@
    "feelings": [],
    "players": []
   },
-  "source": "design practice",
-  "provenance": "design-practice",
-  "refs": [],
-  "see_also": []
+  "source": "design practice"
  }
 ]

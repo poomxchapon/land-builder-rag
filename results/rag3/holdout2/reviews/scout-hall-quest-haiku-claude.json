@@ -1,0 +1,39 @@
+{
+ "game": "scout-hall-quest",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 1,
+    "changed_silently": 2,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The 'fast swing hits harder' rule (damage comes from the third hit of a combo); the shield 'hit from the side' rule; ember stones 'dropped by fallen foes'; the invented boss behaviour details; the beast 'charges only after chapter 1' condition; the implied hand-off where the next scout continues the same run (each turn is a fresh full run)",
+   "why": "A real battle build: three chapters with allowed enemy counts and goals, the troll as the name of the fixed boss, a sensible MR floor layout, and a timeline checked against the 12 s boss floor. It quietly turns 'one chapter per scout' into a full short run per scout. It also implies the next scout continues a beaten scout's adventure, which the engine cannot do. The camping-badge reward is ignored and the 18-scout session length is not addressed. Some rules it states (fast swing, side hits) are not engine mechanics."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 2,
+   "wishes": {
+    "delivered": 6,
+    "changed_and_said": 1,
+    "changed_silently": 3,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "The 6-minute time limit (the engine has none); the 0:30 to 5:00 timeline stretched over a walk of under a minute; the troll silhouette and troll roar (tones only, no custom sound); the top-down route map and position on the wall; the team recap replay; campfire lines beyond the 2 s checkpoint labels; per-scout chapter stretches; the sword-wielding hero avatar; hazard placement with no coordinates",
+   "why": "It picks a runner for a creator who asked for sword fights and a troll battle. Saying swords become flavour is honest, but most of what is left is impossible: a time limit, a stretched timeline, audio, a wall map, a recap and a troll silhouette. With those struck, players get a short walk with no chapters and no troll. There are no coordinates, distance checks or chapter structure."
+  },
+  "build": "A",
+  "why": "A delivers the actual sword chapters and troll boss within engine limits, with only a few silent changes. B abandons the core combat and fills the gap with features the engine cannot build."
+ }
+}

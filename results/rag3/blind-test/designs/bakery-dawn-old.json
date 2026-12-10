@@ -1,0 +1,639 @@
+{
+ "id": "bakery-dawn",
+ "set": "mr",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 40.567,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14579,
+    "output": 4100,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-car-park-event",
+    "cs-chess-club",
+    "cs-vague-space-game",
+    "sp-use-short-solo-turns-for-a",
+    "sp-players-teens",
+    "sp-turn-one-headset-into-a-party",
+    "pu-single-headset-birthday-race",
+    "th-single-headset-short-race",
+    "st-voice-teens"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 48.059,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16479,
+    "output": 5051,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-haunted-night-teens",
+    "cs-car-park-event",
+    "cu-fit-runner-routes",
+    "pt-flow-runner-8min",
+    "cs-seniors-centre",
+    "sp-create-mr-scares-without-provoking-a",
+    "pu-single-headset-birthday-race",
+    "pt-flow-runner-5min",
+    "rv-own-cell-per-racer"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 53.112,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17372,
+    "output": 5655,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-car-park-event",
+    "cs-fortal-court-race-6",
+    "sp-create-mr-scares-without-provoking-a",
+    "cs-birthday-party",
+    "sp-size-small",
+    "cu-fit-runner-routes"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Before First Light",
+    "pitch": "The village wakes in three minutes and the bakery is bare. Walk six stops from cold oven to open door, in order, before the sun beats you.",
+    "core_loop": "Spot the next stop, pick a clean line past the spills, reach it, check the clock, go again.",
+    "mechanics": "Walking course with 6 checkpoints in baking order: \"Wake the oven\", \"Knead the dough\", \"Let it rise\", \"Bake it dark\", \"Fill the shelves\", \"Open the shutters\". Each stop has its own scenery and its own approach: a straight walk, a wide curve, a gap between spills, a sharp turn, a long diagonal, then the shop front. 3 hazards (spilled flour, hot embers, a dropped tray) send you back to the last checkpoint and cost 25 points. The portal is the shop door. Time limit 180 s, which stands for the sunrise; the light itself does not change during play. Solo turns with scores to compare.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Challenge comes from order, clean steps and the clock; sensation comes from six distinct stops and a full bakery front in warm morning light at the end.",
+    "environment_fit": "The loop stays inside the 4.8 x 4.8 m left after a 0.6 m safety edge on the 6 x 6 m floor, and it bends inside the pillar corner so nothing stands on the pillar. Morning light and warm colours stay readable in mixed afternoon light. It avoids glow and dark effects.",
+    "players_fit": "Teens get a score to beat, terse labels and a quick restart. Touch-the-next-stop rules are clear even for those new to VR.",
+    "theme": "A low-poly village bakery street at dawn: brick oven, flour sacks, bread shelves, shuttered shop front",
+    "lighting": "morning",
+    "route": "One loop of 6 stops around the floor, inside the pillar corner, ending at the shop door on the sofa side",
+    "risks": [
+     "The sun cannot rise during play: the countdown has to carry the sunrise.",
+     "A 6 x 6 m loop is short, so confident players may finish early and play for the time bonus."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "race",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "Friends on the sofa, assumed to be outside the floor, see the careful steps around each spill and the finish coming towards them. They follow scores and answer with silent thumbs up or a quiet clap.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Clock, order and spills give tension, but a short loop limits replay depth.",
+     "mr_fit": "It fits 6 x 6 m and uses a light that survives the afternoon; the pillar costs some floor.",
+     "players_fit": "Comparable scores suit 14 to 17 year olds, though a bakery may look gentle to some.",
+     "buildability": "Checkpoints, hazards, portal and a 180 s limit are all standard walking course parts."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "The concept is a race through an order, and a walking course is the only type here with ordered stops and a real 180 s limit. Giving every stop its own scenery and approach answers the wish that each one feels different. Quiet solo turns with scores keep the friends on the sofa involved.",
+    "sources": [
+     "sp-players-teens",
+     "st-voice-teens",
+     "th-single-headset-short-race"
+    ]
+   },
+   {
+    "title": "The Baker's Gambit",
+    "pitch": "You are the chess piece on the bakery floor. Claim each item in the set order while the night watch patrols, and beat your friends' best time.",
+    "core_loop": "Read the guards, plan a legal move, walk onto the square, capture the next target.",
+    "mechanics": "Chess-piece game with 3 boards on a 6 x 8 grid, each with a different piece: rook for \"Stock the pantry\", bishop for \"Lay the counter\", knight for \"Dress the window\". Targets stand for bakery goods, captured in a set order: 2, then 3, then 4. Guards grow from 1 to 3 and move every 3.5 s, then 3 s on the last board; their attacked squares must be avoided. Cracked squares and tables shape the routes. There is no time limit: the clock counts up for the leaderboard, aiming for about 3 minutes in total.",
+    "feelings": [
+     "challenge"
+    ],
+    "feelings_how": "Challenge comes from planning legal moves in order while guards keep moving and the clock counts up.",
+    "environment_fit": "Inside the safety edge the 6 x 8 board has squares of about 0.6 m at most, slightly less if it must shift away from the pillar corner. The flat, bright board reads well in mixed light, and walking square by square keeps the movement calm.",
+    "players_fit": "Teens can show off a smart line and a faster time, and 3 s guards give pressure without rushing their feet.",
+    "theme": "A village bakery told through the story lines, on the standard chess board with its standard pieces and guards",
+    "lighting": "morning",
+    "route": "Zig-zag moves across a 6 x 8 board set clear of the pillar",
+    "risks": [
+     "Squares of 0.6 m or less are tight, and the pillar may shrink them further.",
+     "The bakery lives mostly in the words, and anyone who does not know chess moves needs time to learn them."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "Friends on the sofa see pauses, sudden straight walks and knight-shaped turns. They can guess the next move by pointing silently, with no called hints.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Satisfying for planners, but it delivers little of the sensation the brief asks for.",
+     "mr_fit": "Walking the board is natural, yet 6 x 6 m and a pillar make the squares small.",
+     "players_fit": "Solo time-chasing suits teens, with a learning cost for non-chess players.",
+     "buildability": "Pieces, guards and ordered targets are built in, but bakery models are not."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "The right order becomes a planning puzzle, because targets must be captured in sequence. A new piece on each board makes each stop demand a different way of moving. It is also the quietest option, which suits the no-shouting rule.",
+    "sources": [
+     "cs-chess-club",
+     "sp-players-teens"
+    ]
+   },
+   {
+    "title": "Hold the Bakehouse",
+    "pitch": "Something wants the bread before dawn. Stock the bakehouse, guard the oven, outlast the dark and face the Crust King at sunrise.",
+    "core_loop": "Read the rings, step clear, strike what walks in, finish the chapter's job.",
+    "mechanics": "Sword action with 3 short chapters then a boss; the right controller is the sword. Chapter 1, collect: pick up flour and loaves, shown as simple shapes, and carry them to a counter zone in the set order. Chapter 2, defend: protect the oven core from basic and tiny fast enemies. Chapter 3, survive: last until the sunrise timer ends while warning rings fall. Boss: the Crust King. There is no overall time limit; the clock counts up, and the chapters are kept short to aim for about 3 minutes.",
+    "feelings": [
+     "challenge",
+     "sensation"
+    ],
+    "feelings_how": "Challenge comes from reading rings and protecting the oven; sensation comes from swinging a sword as enemies walk into the real room.",
+    "environment_fit": "Enemies come from the edges of the 6 x 6 m floor while the player stays near the middle, with zones kept away from the pillar corner. A bright village by day reads well in mixed light. Slow enemies and stepping, not running, suit an indoor room.",
+    "players_fit": "A sword, a boss and a time to beat look cool in front of friends, and the story keeps a dry, confident voice.",
+    "theme": "The village scene by day with forest colours; enemies keep their standard look",
+    "lighting": "morning",
+    "route": "Hub: a central oven core with short steps out to carry zones and back",
+    "risks": [
+     "Sword swings need a clear arm's reach from the pillar and the sofa.",
+     "Fighting can overshadow the bakery, and 3 minutes is tight for three chapters and a boss."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "Friends on the sofa, kept outside the floor and beyond sword reach, see swings, sidesteps and the boss fight. They react with quiet claps and compare times between turns.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Three different jobs and a boss give variety, though combat moves away from pure setting out.",
+     "mr_fit": "Enemies entering a 6 x 6 m room work well, with care needed around the pillar.",
+     "players_fit": "Bold action and a boss are a strong match for teens performing for friends.",
+     "buildability": "Ordered carrying needs a custom script, and the length needs tuning to reach 3 minutes."
+    },
+    "confidence": "low",
+    "genre": "battle",
+    "why": "It turns the race against sunrise into a last stand, the boldest reading of challenge and sensation. Carry, defend and survive make each chapter feel different in the body. It trades some of the bakery for spectacle, so it is a real contrast to the other two.",
+    "sources": [
+     "sp-players-teens",
+     "st-voice-teens"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Before First Light carries your idea most directly: six different stops in a fixed order, a true 180-second race against sunrise, and a finish your friends can see from the sofa."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Before First Light",
+  "logline": "You are the village's youngest baker, walking six very different stops from cold oven to open shop door in the right order, with clean steps and three minutes before sunrise.",
+  "pillars": [
+   "Right order, clean line: read the floor, then step",
+   "Six stops, six looks and six ways to approach them",
+   "The countdown is the sunrise, and friends follow it quietly"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a village bakery street with brick, timber, flour sacks and bread shelves",
+   "mood": "Crisp, warm and a little urgent, like the last minutes before opening",
+   "prompt_style": "stylized low-poly 3D, flat shaded, village bakery at early morning, warm brick and crust colours against pale blue, soft clear morning light, no glow effects",
+   "palette": [
+    "#B5533C",
+    "#E0A458",
+    "#F6E7CB",
+    "#6B4A35",
+    "#8FB8D0",
+    "#D7352B"
+   ],
+   "palette_names": [
+    "Oven brick",
+    "Golden crust",
+    "Flour cream",
+    "Dark timber",
+    "Early sky",
+    "Spill red"
+   ]
+  },
+  "key_art": {
+   "caption": "One clean step between flour and embers, with the clock running.",
+   "prompt": "First-person view at standing eye height through a mixed reality headset in a real youth club room, real walls and a plain real pillar near the far corner visible, mixed afternoon light, friends sitting on a sofa outside the play area. Only the floor is replaced, by warm low-poly village cobbles. Just ahead, two flat red circles lie on the floor with a wide clear gap between them, one holding spilled white flour and the other scattered orange embers. Beyond the gap stands a low-poly wooden rack of rising dough loaves, with a brick oven to the left and a timber bakery shop front to the side. Stylized flat shaded low-poly models at real scale, soft morning light, brick red, golden crust and cream colours."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Cold oven",
+    "caption": "The countdown starts at 3:00. A brick oven stands straight ahead at stop 1, \"Wake the oven\". A wide curve then leads to the flour-dusted table at stop 2, \"Knead the dough\".",
+    "player_does": "Walks straight to the oven, then follows the open curve to the table, with no hazards yet."
+   },
+   {
+    "beat": "middle",
+    "title": "Flour and embers",
+    "caption": "Spilled flour lies on one side and hot embers on the other, with a clear 1.2 m gap between them. Past it stands the tall dough rack, stop 3, \"Let it rise\".",
+    "player_does": "Slows down, picks a line through the middle and steps through cleanly to the rack."
+   },
+   {
+    "beat": "climax",
+    "title": "The turn and the long diagonal",
+    "caption": "A right-angle turn inside the pillar corner reaches the dark bread stack at stop 4, \"Bake it dark\". Then the longest walk of the game crosses the floor past the dropped tray to the shelves at stop 5, \"Fill the shelves\".",
+    "player_does": "Turns sharply, then walks the diagonal past the tray while the last part of the countdown runs."
+   },
+   {
+    "beat": "end",
+    "title": "Open for the village",
+    "caption": "Stop 6, \"Open the shutters\", stands at the bakery front on the sofa side, with its full bread display in morning colours. The shop door beside it is the finish.",
+    "player_does": "Touches stop 6, walks through the door and reads the score and time bonus."
+   }
+  ],
+  "hud": [
+   "Countdown from 3:00, named as the sunrise in the intro",
+   "Score",
+   "Stops reached out of 6",
+   "Label of the next stop"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "The intro card has been read: the countdown starts and the player walks straight to stop 1, Wake the oven."
+   },
+   {
+    "t": "0:20",
+    "what": "A wide open curve to stop 2, Knead the dough."
+   },
+   {
+    "t": "0:45",
+    "what": "The gap between spilled flour and hot embers, then stop 3, Let it rise."
+   },
+   {
+    "t": "1:20",
+    "what": "The sharp turn inside the pillar corner to stop 4, Bake it dark."
+   },
+   {
+    "t": "1:45",
+    "what": "Climax: the long diagonal past the dropped tray to stop 5, Fill the shelves."
+   },
+   {
+    "t": "2:20",
+    "what": "Stop 6, Open the shutters, at the bakery front on the sofa side."
+   },
+   {
+    "t": "2:35",
+    "what": "Through the shop door: score and time bonus. These times are a careful pace; quick players finish sooner."
+   },
+   {
+    "t": "3:00",
+    "what": "Sunrise: the time limit ends any run still on the floor."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.15,
+     0.85
+    ],
+    [
+     0.15,
+     0.5
+    ],
+    [
+     0.13,
+     0.28
+    ],
+    [
+     0.25,
+     0.15
+    ],
+    [
+     0.45,
+     0.27
+    ],
+    [
+     0.67,
+     0.38
+    ],
+    [
+     0.86,
+     0.38
+    ],
+    [
+     0.86,
+     0.6
+    ],
+    [
+     0.35,
+     0.8
+    ],
+    [
+     0.6,
+     0.86
+    ],
+    [
+     0.85,
+     0.86
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Start",
+     "x": 0.15,
+     "y": 0.85,
+     "r": 0.05,
+     "kind": "start"
+    },
+    {
+     "name": "1 Wake the oven",
+     "x": 0.15,
+     "y": 0.5,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "2 Knead the dough",
+     "x": 0.25,
+     "y": 0.15,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Spilled flour",
+     "x": 0.5,
+     "y": 0.13,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "Hot embers",
+     "x": 0.4,
+     "y": 0.42,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "3 Let it rise",
+     "x": 0.67,
+     "y": 0.38,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "4 Bake it dark",
+     "x": 0.86,
+     "y": 0.6,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Dropped tray",
+     "x": 0.6,
+     "y": 0.54,
+     "r": 0.05,
+     "kind": "danger"
+    },
+    {
+     "name": "5 Fill the shelves",
+     "x": 0.35,
+     "y": 0.8,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Shop door, past 6 Open the shutters (sofa beyond this edge)",
+     "x": 0.85,
+     "y": 0.86,
+     "r": 0.05,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Does the countdown alone feel like a sunrise, or do players expect the light to change?",
+   "How long do a careful first run and a confident second run take on this short loop?",
+   "Can players describe how each of the six stops felt different, in look and in approach?",
+   "Do players keep clear of the real pillar during the sharp turn to stop 4?"
+  ],
+  "decisions": [
+   {
+    "what": "Story and goal",
+    "choice": "Walk the bakery's stops in baking order before the sunrise countdown ends",
+    "by": "creator",
+    "quote": "a race against sunrise to set out a village bakery in the right order"
+   },
+   {
+    "what": "How the stops differ",
+    "choice": "Six separate scenery pieces and six approaches: straight, curve, gap, sharp turn, diagonal, shop front",
+    "by": "creator",
+    "quote": "every stop must feel different"
+   },
+   {
+    "what": "Noise",
+    "choice": "No task or rule needs a raised voice",
+    "by": "creator",
+    "quote": "no shouting"
+   },
+   {
+    "what": "Length and stops",
+    "choice": "6 stops, 3 hazards and a 180 s limit",
+    "by": "option"
+   },
+   {
+    "what": "Sequence and labels",
+    "choice": "Each stop is named after a baking step, so the labels carry the order",
+    "by": "card",
+    "card": "cu-fit-runner-routes"
+   },
+   {
+    "what": "What hazards do",
+    "choice": "A red circle sends you back to the last stop and costs 25 points. A stop gives 100, the finish 300 plus a time bonus",
+    "by": "engine"
+   },
+   {
+    "what": "What cannot change during play",
+    "choice": "The light stays on the morning preset and the bakery is fully dressed from the start. Players touch stops; they do not carry or place bread",
+    "by": "engine"
+   },
+   {
+    "what": "Pillar position and clear path",
+    "choice": "Assumed at the top right of the plan, with nothing on it. The path is planned 1.2 m wide and at least 0.6 m from the floor edge. Please check the real corner",
+    "by": "default"
+   },
+   {
+    "what": "Where the sofa is and what friends do",
+    "choice": "Assumed outside the floor, beyond the bottom edge of the plan, facing the finish. Friends give a silent thumbs up or a quiet clap, and players tell them their scores",
+    "by": "default"
+   },
+   {
+    "what": "Palette and climax",
+    "choice": "Brick, crust and cream with red kept for spills. The long diagonal is the climax because it is the longest walk, late in the countdown",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 3,
+   "time_limit_s": 180,
+   "lighting": "morning",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The sharp turn and the long diagonal past the tray ask for clean steps while the last part of the countdown runs."
+   },
+   {
+    "feeling": "sensation",
+    "beat": "end",
+    "how": "The shop front fills the view at real size, with a full bread display in warm morning colours."
+   }
+  ]
+ },
+ "build": {
+  "name": "Before First Light",
+  "description": "A solo three-minute MR walk through six bakery stops in baking order, before the sunrise countdown ends.",
+  "game": {
+   "title": "Before First Light",
+   "goal": "Reach all 6 stops in baking order, then walk through the shop door before the 180 s countdown ends.",
+   "story": "You are the village's youngest baker, and the oven is cold. Six stops stand between you and an open shop. Follow the baking order, step cleanly past the spills and reach the door. When the countdown ends, the sun is up.",
+   "rules": [
+    "Touch the 6 stops in order, from Wake the oven to Open the shutters.",
+    "You have 180 s. The countdown is the sunrise; the light itself stays the same.",
+    "The 3 red circles are spills: flour, embers and a tray. Step on one and you go back to the last stop and lose 25 points.",
+    "Each stop gives 100 points. The shop door gives 300 plus a time bonus.",
+    "Walk, don't run. You only touch stops; there is nothing to carry.",
+    "One player at a time. Friends stay off the floor and cheer without shouting."
+   ],
+   "timeLimit": 180
+  },
+  "lighting": "morning",
+  "spectator_plan": "Friends sit on the sofa, assumed to be outside the floor beyond the bottom edge, facing the finish. They see the diagonal past the dropped tray come towards them, then the last steps through the shop door. They give a silent thumbs up or a quiet clap, and players tell them their scores.",
+  "layout_brief": "VENUE AND MODE: MR on Quest 3 passthrough, in an indoor youth club with mixed afternoon light. The floor is 6 x 6 m. The real room, pillar and friends stay visible; only the floor changes. Solo, 1 player walking at once, so one cell uses the whole floor. Coordinates are metres: x right 0 to 6, y down 0 to 6, matching the approved top-down sketch. Positions are nudged from the sketch where needed so the full 1.2 m path stays 0.6 m from every edge. Lighting preset: morning. No void floor, no glow effects. Time limit 180 s, 6 checkpoints, 3 hazards, 1 portal.\n\nTHEME: stylized low-poly, flat-shaded village bakery street at early morning. Oven brick #B5533C, golden crust #E0A458, flour cream #F6E7CB, dark timber #6B4A35, early sky #8FB8D0. Spill red #D7352B is reserved for hazards. The bakery is fully dressed from the start and nothing changes during play.\n\nPILLAR (assumed, the creator must check the real corner): top right. Keep x 4.6 to 6.0, y 0 to 1.4 completely empty, with no models, checkpoints or hazards. If the pillar is in another corner, mirror the layout while keeping the finish on the sofa side.\n\nROUTE: one loop bending inside the pillar corner. Centreline stays within x 1.2 to 4.8 and y 1.2 to 4.8, with 0.6 m clear on each side. Checkpoint and hazard circles have a 0.3 m radius.\nSpawn (1.2, 4.8), facing up the plan.\nCheckpoint 1 \"Wake the oven\" (1.2, 3.2): straight walk of 1.6 m, no hazard.\nCheckpoint 2 \"Knead the dough\" (1.6, 1.2): open curve through (1.2, 1.9), about 2.1 m, no hazard.\nCheckpoint 3 \"Let it rise\" (4.0, 2.28): walk of about 2.6 m through the gap between two spills.\nCheckpoint 4 \"Bake it dark\" (4.8, 3.6): right-angle turn through (4.8, 2.28), about 0.8 + 1.3 = 2.1 m, no hazard.\nCheckpoint 5 \"Fill the shelves\" (2.1, 4.8): long diagonal of about 2.95 m, the longest walk and the climax.\nCheckpoint 6 \"Open the shutters\" (3.6, 4.8): walk of 1.5 m along the bakery front, no hazard.\nPortal, the shop door (4.8, 4.8): 1.2 m after checkpoint 6.\n\nHAZARDS: all are flat red circles with a small low model inside the circle.\nHazard 1, spilled flour (3.18, 0.92), on segment 2 to 3, on the top side of the path.\nHazard 2, hot embers (2.42, 2.61), on segment 2 to 3, on the lower side. The centres are about 1.85 m apart; minus two 0.3 m radii, the clear gap is about 1.25 m. Embers are painted red, not glowing.\nHazard 3, dropped tray (3.5, 3.15), on segment 4 to 5, on the upper side of the diagonal. Its centre is about 0.94 m from the centreline, so its edge is about 0.64 m away.\n\nHERO PIECES: each stop has a different piece, all outside the 1.2 m path, inside the floor and facing the player.\nStop 1: brick oven, 0.5 deep x 1.0 wide x 1.7 m tall, at (0.3, 2.7), ahead on the left from spawn and turned towards it.\nStop 2: flour-dusted table with dough and sacks, 1.2 x 0.45 x 0.8 m tall, at (1.6, 0.3).\nStop 3: tall dough rack, 0.6 x 0.4 x 1.7 m tall, at (4.1, 1.25), clear of the pillar zone.\nStop 4: dark bread stack, 0.5 x 0.8 x 1.2 m tall, at (5.7, 3.6).\nStop 5: bread shelves, 1.0 x 0.4 x 1.5 m tall, at (2.1, 5.7).\nStop 6 and finish: bakery front with open shutters and a full bread display, 2.8 m wide x 0.5 m deep x 2.2 m tall, centred at (4.3, 5.7), facing into the floor. Its shop door lines up with the portal at x 4.8. This is the sensation moment and the richest piece.\n\nKEEP CLEAR: the centre of the floor, the full path, the pillar zone and the space around the portal. Any small filler goes in the outer strip only, never in the path. No prop stands on a hazard or checkpoint.\n\nFROM SPAWN: the oven and checkpoint 1 read first, up the left side, with the dough table behind. The bakery front is to the right, along the bottom edge. Keep low props near spawn so the view stays open.\n\nSPECTATORS: friends on a sofa, assumed outside the floor beyond the bottom edge (y above 6). Key moments for them are the diagonal past the dropped tray, walking towards the sofa, and the last walk to the portal at (4.8, 4.8). They have no task on the floor, and nothing needs a raised voice.",
+  "followed": [
+   {
+    "what": "Story and goal",
+    "how": "The goal, story and rules ask for the 6 stops in baking order before the sunrise countdown ends."
+   },
+   {
+    "what": "How the stops differ",
+    "how": "The layout gives 6 different scenery pieces and 6 approaches: straight, curve, gap, sharp turn, diagonal, shop front."
+   },
+   {
+    "what": "Noise",
+    "how": "The last rule and the spectator plan use quiet support only; no task needs a raised voice."
+   },
+   {
+    "what": "Length and stops",
+    "how": "6 checkpoints, 3 hazards and a 180 s limit in the counts, rules and layout."
+   },
+   {
+    "what": "Sequence and labels",
+    "how": "Six baking-step labels, in order, from Wake the oven to Open the shutters."
+   },
+   {
+    "what": "What hazards do",
+    "how": "The rules state the return to the last stop, minus 25, 100 per stop, and 300 plus a time bonus at the door."
+   },
+   {
+    "what": "What cannot change during play",
+    "how": "Morning light stays fixed, the bakery is fully dressed from the start, and the rules say players only touch stops."
+   },
+   {
+    "what": "Pillar position and clear path",
+    "how": "The assumed top right corner is left empty, with a 1.2 m path 0.6 m from the edges, and a note to check the real corner."
+   },
+   {
+    "what": "Where the sofa is and what friends do",
+    "how": "The sofa is assumed beyond the bottom edge facing the finish; friends give a thumbs up or quiet clap and hear the scores."
+   },
+   {
+    "what": "Palette and climax",
+    "how": "Brick, crust and cream with red only on spills; the diagonal to stop 5 is the longest walk, at about 2.95 m."
+   }
+  ],
+  "counts": {
+   "checkpoints": 6,
+   "hazards": 3
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "180",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "morning",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "labels",
+    "value": "baking steps in order",
+    "by": "card",
+    "card": "cu-fit-runner-routes"
+   },
+   {
+    "field": "scoring and hazard return",
+    "value": "+100, -25, +300 plus time bonus",
+    "by": "engine"
+   },
+   {
+    "field": "pillar and sofa position",
+    "value": "assumed in the prototype, to check",
+    "by": "prototype"
+   },
+   {
+    "field": "exact positions",
+    "value": "sketch nudged to keep the path clear",
+    "by": "default"
+   },
+   {
+    "field": "hero piece sizes",
+    "value": "0.5 to 2.8 m wide",
+    "by": "default"
+   },
+   {
+    "field": "walking rule",
+    "value": "walk, don't run",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

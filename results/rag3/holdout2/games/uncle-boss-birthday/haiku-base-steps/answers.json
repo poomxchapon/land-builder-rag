@@ -1,0 +1,185 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Arjun's Quest: Forest Road",
+    "genre": "battle",
+    "pitch": "A friendly forest-themed sword adventure in 4 short chapters of grunts and shield-bearers, with one beast late and a large crowned warrior as the fixed boss, named by the design (e.g. 'The Crowned Oak King').",
+    "core_loop": "Chapter by chapter, swing at enemies with left click, mix clear chapters with one collect chapter that has few enemies, then face the boss at the end. Turns are compared on the same enemies and boss.",
+    "why_it_fits": "Settles 'fights his way through' and 'big boss' directly. Chapter ramp and the light chapter before the boss keep arms fresh for a 9-year-old and a crowd of friends taking turns. Nothing bloody, fits the heroic, silly tone."
+   },
+   {
+    "title": "Crown Road Runner",
+    "genre": "runner",
+    "pitch": "A walking forest course of 6 to 8 labelled checkpoints ending at the crowned boss's portal, with hazard circles that send the player back.",
+    "core_loop": "Walk with W A S D to each checkpoint in order, avoid hazards, reach the portal. Score rewards clean legs and speed.",
+    "why_it_fits": "Settles 'walks through' in a low-effort way, but the boss is only a portal, so it weakens the 'big boss' moment the creator asked for."
+   },
+   {
+    "title": "The Crown Board",
+    "genre": "tactics",
+    "pitch": "A knight crosses 4 chess-style boards in order, capturing targets while guards move on a beat, ending at a crowned-king board.",
+    "core_loop": "Click squares to plan a route, capture targets in order, avoid guards. Every player sees the same boards and compares lines.",
+    "why_it_fits": "Settles 'sword' poorly because the piece is a knight, not a swordsman. Mouse clicking is slow for a room of kids shouting at the screen."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Battle is the only shape where Arjun swings a sword and fights a boss at the end, which is his main wish. Its ramp and a light chapter before the boss let a whole party of kids reach the boss within a 10-minute turn.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "The creator's wish is a sword battle; a chess-piece puzzle does not give the sword fight, so it stays out of the main pick."
+   }
+  ],
+  "said_to_creator": "Each turn is capped at 600 s, but a course can only take about 41 s to run, so the cutoff will rarely decide a winner; the battle has no time limit, so turns will end when the boss is beaten or the 10 minutes are up. The boss will be a large crowned warrior with a fixed look; Uncle Ravi's face cannot be placed on it. Players will be playing one at a time, and friends will take turns and compare results on the same enemies and boss; the game cannot offer shared tasks or voice chat between friends. Should I go ahead with the forest battle and name the boss?",
+  "used": [
+   {
+    "decision": "Chose battle with forest theme, 4 chapters, one late beast, grunts and shields",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "decision": "Placed a collect chapter with few enemies before the boss and kept chapter counts low",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Named turns as take-turns on the same enemies and boss, ruled out shared tasks and voice",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Favoured wonder and heroic story over difficulty for the child audience",
+    "card": "th-target-feelings-guide-design-options"
+   },
+   {
+    "decision": "Listed three shapes that differ on genre, goal structure and turn-based comparison",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Kept the 600 s turn and explained the 41 s runner limit as a note",
+    "card": "none"
+   },
+   {
+    "decision": "Boss is a fixed large crowned warrior, cannot use Ravi's face",
+    "card": "none"
+   },
+   {
+    "decision": "Battle chapter count and enemy totals within engine limits",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Arjun's Quest: Forest Road (battle prototype)\n\n## 1. Look\n- Sunlit forest road, green canopy, soft gold light, mossy stones along the path.\n- Hero: a young knight with a plain sword and round wooden shield look.\n- Enemies: goblin-like grunts, armoured shield-bearers, one forest beast, all cartoon-friendly with no blood.\n- Boss: a large crowned warrior, the Crowned Oak King, wearing a bark-and-gold crown.\n- Palette: greens, warm browns, gold accents. Bright and silly, never grim.\n\n## 2. Story beats\n- Intro card: the road into the forest is haunted by the Oak King's followers. Arjun must cut through them.\n- Ch1: a few grunts line the road. Learn the sword.\n- Ch2: shield-bearers block the path. Use the third hit to break through.\n- Ch3: a forest beast blocks the road. Use the dash to dodge its red rings.\n- Ch4 (collect chapter): gather 4 glowing acorns along the path with few enemies. A breather before the final push.\n- Boss line (foreshadowed in Ch3 and Ch4): \"The Crowned Oak King wakes. Break the bark crown!\"\n\n## 3. Flow with times (target ends by 510 s)\n- 0:00 intro card.\n- 0:20 Ch1 clear: 3 grunts.\n- 1:30 Ch2 clear: 4 enemies, grunts and shields.\n- 2:45 Ch3 clear: 1 beast plus 2 grunts.\n- 4:00 Ch4 collect acorns: 4 acorns, 2 grunts only.\n- 5:00 Boss: Crowned Oak King arrives.\n- ~6:00 Boss down (at the earliest T+12 s, in practice several times that).\n- 8:30 results shown, well before the 600 s cut-off.\n\n## 4. Rules the player reads\n- Move with W A S D, aim with the mouse, left click swings the sword.\n- Third hit of a combo does double damage and reaches further.\n- Space or right click dashes and briefly dodges attacks.\n- Clear each chapter to move on. Collect the acorns in Ch4.\n- Defeat the Crowned Oak King to win.\n\n## 5. Scoring\n- Kills: grunt 50, shield 80, beast 400, boss 2000.\n- 200 per cleared chapter.\n- Win bonus for speed and health left.\n- The engine's clock counts up; there is no time limit in the engine.\n\n## 6. What happens at the end\n- Win: boss falls, results posted, leaderboard updated.\n- Lose: player falls, game ends, result posted.\n- Stopped by the adult at the party cut-off: the game is still running when stopped. The stopped player sees the \"paused\" screen with their current score, and their result does not count on the leaderboard unless the game ended on its own.\n\n## 7. Playtest questions\n- Is the third hit clearly the big moment for a 9-year-old?\n- Does the dash feel easy to find and use in the beast chapter?\n- Does the acorn chapter feel like a real break and not a waste of time?\n- Does the Oak King arrive in time to finish before the cake?\n- Do the friends find the boss fight exciting when they watch?",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": 600,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a battle game, so Arjun fights through chapters with a sword and then faces the Crowned Oak King, a large crowned warrior standing in for Uncle Ravi, since the engine cannot put a real face on the boss. The engine has no time limit for battle games, so the plan ends by about 510 s and the adult must stop play at 600 s; a stopped player's result will not count on the leaderboard.",
+  "used": [
+   {
+    "decision": "Battle genre with a fixed boss, named Crowned Oak King, with an intro line",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Foreshadow the boss in Ch3 and Ch4 and write the intro as a call to action",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Ch1 has only grunts, no beast or rain",
+    "card": "cs-boss-chapter-1"
+   },
+   {
+    "decision": "Shield in Ch2, beast in Ch3, dash mentioned in beast chapter",
+    "card": "cs-boss-chapter-1"
+   },
+   {
+    "decision": "Ch4 is a collect chapter with few enemies placed just before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Third hit as the big moment, dash for beast rings, no new moves",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Plan ends by about 510 s, stopped-player rule stated",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Flow timeline of 8 minutes shaped to PC with chapter pacing",
+    "card": "pt-flow-battle-8min"
+   },
+   {
+    "decision": "Theme as forest road and acorns, no magic or new weapons",
+    "card": "pt-proto-genre-honesty"
+   },
+   {
+    "decision": "Boss is a crowned warrior, not a flying or fire-breathing dragon",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "4 chapters, 3 to 4 enemies each, 1 beast in Ch3 only",
+    "card": "none"
+   },
+   {
+    "decision": "Scoring follows engine values for kills and chapters",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle. Platform: PC, keyboard and mouse (W A S D move, mouse aim, left click sword, Space or right click dash). Play mode: race, 1 player at the controls.\n2. Title: Arjun's Quest: Forest Road. Theme: sunlit forest road, green canopy, gold light, mossy stones.\n3. Intro card (0:00): 'The road into the forest is haunted by the Oak King's followers. Arjun must cut through them.'\n4. Chapters: 4 total (within 3 to 6).\n5. Chapter 1 (0:20 target): grunts only, 3 enemies. Teaches the sword. No beast.\n6. Chapter 2 (1:30 target): 4 enemies, mix of grunts and shields (shield-bearers block the path; the third hit breaks through).\n7. Chapter 3 (2:45 target): 1 beast plus 2 grunts, 3 enemies total. Beast introduced here (allowed from chapter 3). Dash dodges the beast's red rings.\n8. Chapter 4 (4:00 target): collect chapter. Goal type collect, 4 glowing acorns (within 2 to 12). 2 grunts only, enemy count 2, low pressure.\n9. Boss: the Crowned Oak King, one fixed fight, arrives at about 5:00 (300 s). Down no earlier than about 312 s; expected several times that. Engine adds grunts during the fight; the chapter before (Ch4) stays well below the 9-enemy cap.\n10. Boss name: Crowned Oak King. Boss intro line (foreshadowed in Ch3 and Ch4): 'The Crowned Oak King wakes. Break the bark crown!'\n11. Enemy counts stay under 9 in every chapter; no chapter exceeds 3 foe entries.\n12. Rules shown to player: W A S D move; mouse aims; left click swings; third hit of a combo does double damage and reaches further; Space or right click dashes and briefly dodges; clear each chapter to advance; collect the 4 acorns in Ch4; defeat the Crowned Oak King to win.\n13. Scoring as engine: kills grunt 50, shield 80, beast 400, boss 2000; 200 per cleared chapter; win bonus for speed and health left. Clock counts up; no engine time limit.\n14. Ending: win = boss falls, result posted, leaderboard updated. Lose = player falls, result posted, game ends.\n15. Party cut-off at 510 s target: the design ends with the boss reached by about 300 s and expected defeat well before 510 s, leaving time for results (around 8:30 at most).\n16. Stopped from outside at the cut-off: the game is still running and the engine does not end it. The stopped player sees the 'paused' screen with current score. Their result does not count on the leaderboard unless the game ended on its own.\n17. Spectators: friends watch the screen and the leaderboard; boss fight is the crowd moment.\n18. Playtest checks: third-hit moment clarity, dash discoverability in Ch3, acorn chapter pacing, boss timing before cake, spectator excitement.",
+  "said_to_creator": "This is a sword battle game in 4 chapters ending with the Crowned Oak King, played on the PC with keyboard and mouse. Uncle Ravi's face is not built in: the boss is a large crowned warrior, which the tool allows, so the boss stays the same each time for comparisons. The boss will be finished well before the cake: it arrives about 5 minutes in, and a boss kill takes at least 12 seconds and usually longer. The game has no timer of its own, so someone must stop it at 10 minutes. If the cake is cut while a player is still fighting, that player sees the paused screen with their current score, and their result does not count on the leaderboard unless the game ended on its own.",
+  "used": [
+   {
+    "decision": "Game genre battle, PC keyboard and mouse, race mode, one player at controls",
+    "card": "none"
+   },
+   {
+    "decision": "4 chapters, within 3 to 6",
+    "card": "none"
+   },
+   {
+    "decision": "Chapter 1 grunts only, no beast",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Chapter 2 mix of grunts and shields, 4 enemies",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Chapter 3 beast introduced, 3 enemies total",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Chapter 4 collect chapter with 4 acorns and 2 grunts as breather",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Boss fixed as Crowned Oak King with foreshadowing intro line",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Boss arrives at about 300 s, ends well before 510 s cut-off",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Stopped player sees paused screen and result does not count unless game ended on its own",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Boss named not Uncle Ravi; boss is a large crowned warrior",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Timeline checked against minimum boss takedown of 12 s",
+    "card": "none"
+   },
+   {
+    "decision": "Enemy counts kept under the 9-enemy engine cap per chapter",
+    "card": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "cafe-floor-patrol",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 9,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Very little. The rules-card line 'stand on a legal square for a moment' is an unverified input detail. The staff paper routine is outside the engine but honestly framed. Everything else fits: 6 boards, 3.5 s beat, at most 2 guards on board 1, the maximum counts on board 6, and 16 guards in total.",
+   "why": "A correctly uses tactics on the Quest floor in mixed reality. Players move as chess pieces past guards on a beat, using four pieces on steadily fuller boards, and everyone gets the same boards, so serious players can compare lines. The 15 minute timeline is realistic. A states the two real gaps plainly: there is no save at slot end and the Monday reset is not confirmed. It also notes that the fixed boards can be learned over the week."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 3,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 5,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The claim that tactics cannot be played on the floor in mixed reality is false, so the whole pick rests on an error. The layout breaks the runner limits: the origin is a corner instead of the centre, the coordinates fall outside x -1.4..1.4 and z -1.9..1.9, there are 6 stops that are not 1.2 to 4 m apart in a straight line, hazards are 0.25 m instead of about 0.45 m, and the bent waypoint lines go through narrow gaps. Also struck: the custom send-back behaviour, the slot timer and time-left display, the save at slot end, the automatic Monday reset, the ranking only finished runs by fastest time, and the 'safer long way round' choice in option 3.",
+   "why": "B drops the chess-piece movement and the beat guards because of a misreading of the tool, even though tactics fits this floor. What survives is a short walk to checkpoints with static circles, which is not brainy for serious board gamers. B is honest that the core features are lost, but the reason it gives is false. It also builds in a slot timer and a save at slot end that cannot be built, and its coordinates do not fit the engine."
+  },
+  "build": "A",
+  "why": "A delivers the creator's actual idea within the real limits and is honest about the saving and reset gaps. B abandons the core idea on a false premise and specifies a runner layout that breaks the runner limits."
+ }
+}

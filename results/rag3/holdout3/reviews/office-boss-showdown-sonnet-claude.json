@@ -1,0 +1,39 @@
+{
+ "game": "office-boss-showdown",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 3,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The dash on Space or right click and the boss calling helpers are not in the stated engine controls, so they are treated as unverified. The Pick suggests catchphrases could also go in chapter labels, which contradicts its later 'said once' statement. No in-game wine tracking.",
+   "why": "This is a buildable three-chapter battle with Gordon as the named boss. Chapters are short and timed, so Gordon arrives at about 115 s. That leaves a realistic 60 to 85 s boss fight inside the 240 s host cutoff, plus a clear damage formula (48 minus health left) and a tie rule. It states that the wine score is read by hand, that turns are stopped by the host, and that only one intro line can be set. It does not flag that a mouse is needed even though the creator mentioned only a keyboard."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 3,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The dash and the boss's helper and ring behaviour are not in the stated engine controls, so they are treated as unverified. Option 2's 'one of the two goals ending the chapter early' is not a stated engine feature. No in-game wine tracking.",
+   "why": "This is the same buildable core with a gentler opening at speed 0.6, and it honestly states the hand-read wine score, the host cutoff and the single intro line. It also usefully notes that slower players get less time with the boss. However, Gordon arrives later, at about 140 s, so a novice who needs several times the 12 s minimum risks running past 205 s. That leaves less boss time for the damage contest, and the timeline reasoning is muddled. It does not flag that a mouse is needed."
+  },
+  "build": "A",
+  "why": "Both designs are honest and similar. A reaches Gordon about 25 s sooner, which gives every player more boss time for the damage-based wine prize. It also defines damage precisely and adds a tie rule."
+ }
+}

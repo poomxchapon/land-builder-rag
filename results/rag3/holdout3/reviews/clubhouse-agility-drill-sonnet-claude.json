@@ -1,0 +1,39 @@
+{
+ "game": "clubhouse-agility-drill",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 8,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The roughly 39.4 m route, which is longer than the about 30 m this floor suits and risks most players timing out under the 60 s cap. Hazards centred on the leg lines, which likely break the 1.2 m walking lane. The tactics option framed as a footwork test.",
+   "why": "A is the right genre, with ordered markers, hazard defenders, a portal and a 60 s cap. The leg lengths and the 144 degree zigzag turns are computed correctly. However, the route is too long for a walking pace, and A itself says players slower than 0.65 m/s will fail, so the core drill may mostly produce timeouts. The hazards sit on the leg lines, so the walking lanes may not be valid. A is honest about score-based ranking and says a timeout is not a bare fail. It ties the TV time to the weekly drinks."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The wrong spacing band it quotes (2.5 to 9 m instead of 1.8 to 6 m, though every leg fits the true band). The claim that tactics has no body movement, which is false in mixed reality. The pacing assumption of 1.0 to 1.2 m/s, above the assumed 0.5 to 1 m/s walking pace.",
+   "why": "B's route checks out: 7 markers, legs from 2.61 to 5.73 m, a total of about 31 m, and a portal leg that changes direction without going out and back. It has 10 hazards, all at least 0.79 m from the edge of any stop, so a 60 s finish is realistic and the turns are sharp. B states that the leaderboard is score-based, so the coach must record times himself. It says running cannot be detected and that the slowest-three rule is run outside the game. Its weaknesses are the empty prototype section, a misquoted spacing band and a wrong reason for ruling out tactics."
+  },
+  "build": "B",
+  "why": "B delivers a buildable course of about 31 m that players can realistically finish inside the 60 s cap, and its stop spacings are verified. A's 39 m route with hazards on the lane lines risks frequent timeouts and invalid lanes. Both designs are honest about the score-based leaderboard."
+ }
+}

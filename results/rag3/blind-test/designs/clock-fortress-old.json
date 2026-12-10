@@ -1,0 +1,696 @@
+{
+ "id": "clock-fortress",
+ "set": "battle",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 28.272,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15051,
+    "output": 2575,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-gamers",
+    "cs-pc-fantasy-story",
+    "th-formal-players-objectives",
+    "th-reuse-one-core-challenge-across-three",
+    "gn-battle-chapters-by-session",
+    "gn-turn-taking-tactics-time-trial",
+    "gn-battle-gamers-ramp",
+    "th-ten-minute-phase-escalation",
+    "pt-flow-battle-8min"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 22.922,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16879,
+    "output": 2350,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-fantasy-story",
+    "pt-flow-battle-8min",
+    "pt-sb-battle-beats",
+    "gn-escalate-chapters-before-the-boss",
+    "pt-flow-battle-3min-pc",
+    "gn-build-a-five-minute-battle-toward",
+    "gn-battle-boss-fixed",
+    "cs-pc-gamers",
+    "th-setup-payoff-combat-window"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 27.907,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 19408,
+    "output": 2968,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-gamers",
+    "gn-build-a-five-minute-battle-toward",
+    "gn-battle-gamers-ramp",
+    "gn-make-battle-defense-readable-on-the",
+    "cs-pc-fantasy-story",
+    "st-example-battle"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Before the Twelfth Strike",
+    "pitch": "You are the clockmaker, sword in hand, climbing through a giant clock whose wind-up soldiers have turned on you. Six chapters, each a different fight, then the Midnight Regulator itself before the bell tolls twelve.",
+    "core_loop": "Read the chapter goal, fight the wind-up soldiers with 3-hit combos and dashes, finish the goal, go one gear higher.",
+    "mechanics": "Battle genre on PC (third person, sword 3-hit combo, dash). 6 chapters then the boss, about 10-12 min total. Ch1 clear: grunts. Ch2 collect: pick up 5 loose brass gears while swarms harass. Ch3 survive 60 s with rain (falling cog rings). Ch4 defend the mainspring core against shields and bombers. Ch5 hold the escapement zone against archers and a beast with rain. Ch6 clear at the cap of 9: shield + beast + swarm. Script rule: a 'rewind key' power-up gives a short speed boost. Boss: the Midnight Regulator. Score adds bonuses for speed and health left; the clock only counts up.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Every chapter changes the goal and enemy mix, so skill is tested in new ways; you are the clockmaker saving your own creation.",
+    "environment_fit": "PC game, no real room: played at a desk with mouse and keyboard, dark theme inside a lab/keep scene by night reads like brass gears in shadow.",
+    "players_fit": "Experienced action players aged 18-40 want combined threats, a real ramp and a score to beat.",
+    "theme": "dark theme, ruined keep scene at night dressed as clockwork",
+    "lighting": "night",
+    "route": "arena, chapter by chapter",
+    "risks": [
+     "Enemies keep their standard look, so 'wind-up soldiers' live in story and labels, not new models.",
+     "12 minutes with 6 chapters is tight if players die often; needs a playtest."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators by brief; anyone nearby watches the screen and the final time and health score.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Six different chapter goals match 'every chapter plays differently'.",
+     "mr_fit": "PC platform: sword and dash suit mouse and keyboard; no venue limits.",
+     "players_fit": "Experienced 18-40 action players want a hard gamer ramp to cap 9.",
+     "buildability": "All from the battle kit; the rewind key power-up is a simple script rule."
+    },
+    "confidence": "high",
+    "genre": "battle",
+    "why": "The creator asked for a clockmaker fighting soldiers, which is sword action. Six chapters fit 12 minutes for keen players, and varied goals answer 'every chapter plays differently' while the ramp keeps it hard but fair.",
+    "sources": [
+     "gn-battle-chapters-by-session",
+     "gn-battle-gamers-ramp",
+     "cs-pc-gamers",
+     "th-ten-minute-phase-escalation"
+    ]
+   },
+   {
+    "title": "The Escapement Gambit",
+    "pitch": "The clock's floor is a 6 x 8 board of brass tiles, and you are a single chess piece slipping past soldiers that tick on the beat. Capture the loose gears in order before twelve.",
+    "core_loop": "Study the guards' attacked squares, plan a path, move between beats, capture the next gear.",
+    "mechanics": "Tactics genre: 6 boards on 6 x 8. Board 1 knight with 2 guards on a 3 s beat; boards 2-3 bishop and rook, cracked squares; boards 4-5 queen with 3 guards at 2 s; board 6 knight, 3 guards at 1.5 s, tables. Targets in set order, each board proven solvable. Clock counts up for a best time.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Hard planning against a ticking beat; you outwit your own clockwork.",
+    "environment_fit": "PC screen shows the whole board, so attacked squares read clearly at a desk.",
+    "players_fit": "Suits players who like hard thinking, but action fans may miss the fighting.",
+    "theme": "brass clockwork board in a dark keep",
+    "lighting": "night",
+    "route": "6 x 8 board",
+    "risks": [
+     "Not the sword fight the concept describes.",
+     "Slow thinkers may need longer than 12 minutes."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "escape",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "Friends at the screen can follow the threatened squares and shout hints.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Beat pressure plus piece changes keep each board different.",
+     "mr_fit": "PC board view is very readable.",
+     "players_fit": "Action players asked for a fight, not a puzzle.",
+     "buildability": "Code builds and proves the boards."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Gives 'hard but fair' in its purest form: every board is proven solvable. Changing pieces per board keeps each chapter different.",
+    "sources": [
+     "gn-turn-taking-tactics-time-trial",
+     "cs-pc-gamers"
+    ]
+   },
+   {
+    "title": "Race the Pendulum",
+    "pitch": "Sprint through the gearworks with WASD, dodging swinging hazards, and reach the bell chamber before the clock strikes twelve.",
+    "core_loop": "Run to the next checkpoint, read the hazards, dodge, keep the time.",
+    "mechanics": "Runner genre: 9 checkpoints (mainspring, escapement, gear trains, bell), 12 hazards (crushing cog circles) denser in the last third, portal at the bell. Time limit 720 s. Solo speedrun; score +100 checkpoint, -25 hazard, finish +300 plus time bonus.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "The real countdown to twelve makes the fantasy tense; dense hazards test precision.",
+    "environment_fit": "PC: WASD movement, no room needed; night light makes glowing brass stand out.",
+    "players_fit": "Fine for a speedrun, but lacks combat these action players expect.",
+    "theme": "sci-fi and toy clockwork scenery, gears and bells",
+    "lighting": "night",
+    "route": "spiral up the clock tower",
+    "risks": [
+     "No combat: the soldiers can only be scenery.",
+     "A hazard only sends you back, which may feel light for hardcore players."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "race",
+     "social": "solo",
+     "route": "spiral"
+    },
+    "spectator_view": "Viewers watch the timer and near-misses on screen.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Speedrun is fun but simple compared with combat.",
+     "mr_fit": "WASD runner works well on PC.",
+     "players_fit": "No fighting for action fans.",
+     "buildability": "Plain runner course."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "The only option that uses the 12-minute deadline literally as a timer. It is a lighter, easy-to-build alternative.",
+    "sources": [
+     "cs-pc-gamers",
+     "th-ten-minute-phase-escalation",
+     "th-formal-players-objectives"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Before the Twelfth Strike is the sword fight the creator described, with six chapters that each play differently and a hard but fair ramp to a boss."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Before the Twelfth Strike",
+  "logline": "You are the clockmaker, sword in hand, cutting through six chapters of rebel wind-up soldiers inside your giant clock to stop the Midnight Regulator before it strikes twelve.",
+  "pillars": [
+   "Every chapter plays differently: a new goal and a new enemy mix each time",
+   "Hard but fair: threats are telegraphed by red rings, skill wins",
+   "You are the clockmaker: you know this machine and you take it back"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, brass clockwork in a ruined keep",
+   "mood": "Tense, ticking, midnight brass in shadow",
+   "prompt_style": "stylized low-poly 3D, flat shaded, dark night lighting, brass and copper clockwork in shadow, cold blue moonlight, red warning rings, tense heroic mood",
+   "palette": [
+    "#1B1E2B",
+    "#B8862F",
+    "#E3C16F",
+    "#3E6A8A",
+    "#D8342C",
+    "#EDE6D6"
+   ],
+   "palette_names": [
+    "Midnight shadow",
+    "Old brass",
+    "Polished gold",
+    "Moon steel",
+    "Warning red",
+    "Clock-face ivory"
+   ]
+  },
+  "key_art": {
+   "caption": "The clockmaker dashes through falling cog rings to hold the escapement zone.",
+   "prompt": "Third-person PC action game camera behind and slightly above a lone clockmaker hero with a sword, mid-dash, in a ruined stone keep at night dressed with giant brass gears and a huge clock face on the back wall; armored soldiers, a shield bearer and a large charging brute close in; glowing red warning rings fall on the stone floor around the hero; cold blue moonlight with warm brass highlights; stylized low-poly flat-shaded 3D; no text, no logos, no UI."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The clock turns",
+    "caption": "Chapter 1: grunt soldiers march in. Chapter 2: grab 5 loose brass gears while swarms nip at you.",
+    "player_does": "Learns the 3-hit combo on grunts, then dashes between swarms to collect gears."
+   },
+   {
+    "beat": "middle",
+    "title": "Gears under pressure",
+    "caption": "Chapter 3: survive 60 s of falling cog rings. Chapter 4: defend the mainspring against shields and bombers. Chapter 5: hold the escapement against archers and a beast.",
+    "player_does": "Dashes out of red rings, hits shields from the side, kills bombers before they reach the core, grabs the rewind key for speed."
+   },
+   {
+    "beat": "climax",
+    "title": "The Midnight Regulator",
+    "caption": "After a 9-enemy chapter 6, the Regulator wakes, slams red rings and calls soldiers; below half health it gets faster.",
+    "player_does": "Reads the rings, dashes out, and lands full combos in the openings."
+   },
+   {
+    "beat": "end",
+    "title": "The bell stays silent",
+    "caption": "The arena calms; time, health left and score are shown.",
+    "player_does": "Reads the result and decides to try again for a faster time."
+   }
+  ],
+  "hud": [
+   "Health",
+   "Chapter and goal",
+   "Goal progress (gears, seconds, core health, zone)",
+   "Boss health bar",
+   "Run timer counting up",
+   "Score"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: the clock has turned on its maker; controls shown"
+   },
+   {
+    "t": "0:20",
+    "what": "Chapter 1 clear: grunts, learn the combo"
+   },
+   {
+    "t": "1:30",
+    "what": "Chapter 2 collect: 5 brass gears with swarms"
+   },
+   {
+    "t": "3:00",
+    "what": "Chapter 3 survive 60 s with cog-ring rain"
+   },
+   {
+    "t": "4:30",
+    "what": "Chapter 4 defend the mainspring: shields and bombers"
+   },
+   {
+    "t": "6:15",
+    "what": "Chapter 5 hold the escapement: archers, beast, rain"
+   },
+   {
+    "t": "8:00",
+    "what": "Chapter 6 clear: shield, beast, swarm (up to 9)"
+   },
+   {
+    "t": "9:45",
+    "what": "Boss: the Midnight Regulator; results about 11:30, run ends by 12:00"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Clockmaker start",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Mainspring core",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Escapement zone",
+     "x": 0.72,
+     "y": 0.35,
+     "r": 0.1,
+     "kind": "goal"
+    },
+    {
+     "name": "Falling cog rings",
+     "x": 0.3,
+     "y": 0.4,
+     "r": 0.12,
+     "kind": "danger"
+    },
+    {
+     "name": "Midnight Regulator",
+     "x": 0.5,
+     "y": 0.18,
+     "r": 0.1,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Do experienced players finish all 6 chapters and the boss inside 12 minutes, or do deaths push it over?",
+   "Does every chapter feel different, or do the clear chapters blur together?",
+   "Is chapter 5 (archers, beast and rain together) hard but fair, or a spike?",
+   "Does the rewind key speed boost feel worth picking up?"
+  ],
+  "decisions": [
+   {
+    "what": "Platform and controls",
+    "choice": "PC, third person, sword 3-hit combo and dash",
+    "by": "engine"
+   },
+   {
+    "what": "Number of chapters",
+    "choice": "6 chapters then the boss, about 12 minutes",
+    "by": "option"
+   },
+   {
+    "what": "Every chapter plays differently",
+    "choice": "Goals change: clear, collect, survive, defend, hold, clear",
+    "by": "creator",
+    "quote": "every chapter plays differently"
+   },
+   {
+    "what": "Difficulty ramp",
+    "choice": "Grunts first, no beast early; up to 9 enemies in chapter 6",
+    "by": "card",
+    "card": "cs-pc-gamers"
+   },
+   {
+    "what": "Boss",
+    "choice": "Midnight Regulator: fixed boss fight, only name and intro are ours; foreshadowed in chapter 4's line",
+    "by": "card",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "what": "Wind-up soldier look",
+    "choice": "Enemies keep their standard models; 'wind-up soldiers' live in names and story lines",
+    "by": "engine"
+   },
+   {
+    "what": "Theme and scene",
+    "choice": "Dark theme, ruined keep at night dressed as clockwork",
+    "by": "option"
+   },
+   {
+    "what": "Palette",
+    "choice": "Midnight shadow, brass, moon steel, warning red",
+    "by": "default"
+   },
+   {
+    "what": "Timing",
+    "choice": "No time limit; the clock only counts up for score",
+    "by": "engine"
+   },
+   {
+    "what": "Extra rule",
+    "choice": "Rewind key power-up: short speed boost",
+    "by": "option"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "night",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The Regulator speeds up below half health and tests every skill learned."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "You are the clockmaker taking back your own machine, gear by gear."
+   }
+  ]
+ },
+ "build": {
+  "name": "Before the Twelfth Strike",
+  "description": "A solo PC sword battle: the clockmaker fights rebel wind-up soldiers through six chapters inside a giant clock, then faces the Midnight Regulator.",
+  "game": {
+   "title": "Before the Twelfth Strike",
+   "goal": "Win six chapters inside the clock and defeat the Midnight Regulator before it strikes twelve.",
+   "story": "At midnight your giant clock turned on its maker. Its wind-up soldiers march through the gears, and the Midnight Regulator is winding toward the twelfth strike. You are the clockmaker: you built this machine, and now you take it back, sword in hand.",
+   "rules": [
+    "WASD to move, mouse to aim, left click for a 3-hit combo (the third hit deals double damage), Space or right click to dash.",
+    "Red rings on the floor are attacks about to land: leave them before they flash.",
+    "Every chapter has a different goal: beat every soldier, collect gears, survive, defend the mainspring or hold the escapement.",
+    "Shield soldiers block from the front: hit them from the side.",
+    "From chapter 3 to chapter 6 a golden rewind key appears after a short while: grab it for a 6-second speed boost and bonus points.",
+    "There is no time limit: the clock counts up. Your final score adds bonuses for a fast run and for health left."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "night",
+   "hero": {
+    "look": "knight",
+    "body": "#B8862F",
+    "cape": "#3E6A8A"
+   },
+   "speed": 1.1,
+   "boss": {
+    "name": "The Midnight Regulator",
+    "intro": "The great hands lock at a minute to twelve. The Midnight Regulator wakes to finish the strike."
+   },
+   "chapters": [
+    {
+     "title": "The First Tick",
+     "line": "Wind-up soldiers march out of the gears. Teach them who built them.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Loose Gears",
+     "line": "Brass gears rolled loose and tiny cogs are biting. Gather them back.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 5
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 5,
+      "text": "Collect brass gears",
+      "color": "#B8862F",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Cog Storm",
+     "line": "Cogs are falling from the clockwork above. Keep moving.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 3
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 60,
+      "text": "Survive the falling cogs"
+     }
+    },
+    {
+     "title": "The Mainspring",
+     "line": "They want the mainspring. Something deep in the clock is waking for it.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "bomber",
+       "n": 3
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 60,
+      "text": "Defend the mainspring"
+     }
+    },
+    {
+     "title": "The Escapement",
+     "line": "Hold the escapement and the clock still beats for you.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 3
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "capture",
+      "seconds": 25,
+      "text": "Hold the escapement"
+     }
+    },
+    {
+     "title": "A Minute to Twelve",
+     "line": "The whole guard comes at once. Break them before the hands meet.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "beast",
+       "n": 2
+      },
+      {
+       "kind": "swarm",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.key = null;\ngame.vars.kc = -1;\nfunction clearKey() {\n  if (game.vars.key) { game.remove(game.vars.key); }\n  game.vars.key = null;\n}\ngame.on(\"chapter\", function (i) {\n  clearKey();\n  game.vars.kc = i;\n  if (i >= 2 && i < game.state.chapters - 1) {\n    game.timer(15, \"key\");\n  }\n});\ngame.on(\"timer\", function (tag) {\n  if (tag !== \"key\") { return; }\n  var c = game.state.chapter;\n  if (c !== game.vars.kc || c >= game.state.chapters - 1) { return; }\n  if (game.vars.key) { return; }\n  game.vars.key = game.item({ tag: \"rewind\", color: \"#E3C16F\", shape: \"key\" });\n  game.say(\"Rewind key\", \"A golden key glints in the gears. Grab it!\");\n});\ngame.on(\"pickup\", function (p) {\n  if (p.tag !== \"rewind\") { return; }\n  game.vars.key = null;\n  game.speed(1.5, 6);\n  game.score(50);\n  game.fx(p.x, p.z, \"#E3C16F\");\n  game.say(\"Rewound!\", \"Faster for 6 seconds.\");\n});\n"
+  },
+  "followed": [
+   {
+    "what": "Platform and controls",
+    "how": "PC third-person battle; rules list combo, double third hit and dash."
+   },
+   {
+    "what": "Number of chapters",
+    "how": "Exactly 6 chapters then the Midnight Regulator boss."
+   },
+   {
+    "what": "Every chapter plays differently",
+    "how": "Goals in order: clear, collect, survive, defend, capture, clear, each with its own enemy mix."
+   },
+   {
+    "what": "Difficulty ramp",
+    "how": "Chapter 1 has only 5 grunts; beasts appear from chapter 5; chapter 6 is at the cap of 9."
+   },
+   {
+    "what": "Boss",
+    "how": "Only the name and intro line are set; chapter 4's line hints something is waking."
+   },
+   {
+    "what": "Wind-up soldier look",
+    "how": "Standard enemy kinds; 'wind-up soldiers', cogs and gears live only in lines and labels."
+   },
+   {
+    "what": "Theme and scene",
+    "how": "theme dark, scene keep, light night."
+   },
+   {
+    "what": "Palette",
+    "how": "Brass hero body, moon-steel cape, gold rewind key; theme colours come from the dark preset."
+   },
+   {
+    "what": "Timing",
+    "how": "No time limit; the rules say the clock counts up and speed plus health raise the score."
+   },
+   {
+    "what": "Extra rule",
+    "how": "Script spawns a golden rewind key in chapters 3-6 that gives a 6 s speed boost."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "keep, night",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, survive, defend, capture, clear",
+    "by": "creator"
+   },
+   {
+    "field": "enemy ramp",
+    "value": "grunts first, cap 9 in ch6",
+    "by": "card",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "field": "no beast early",
+    "value": "beast from ch5",
+    "by": "card",
+    "card": "cs-pc-gamers"
+   },
+   {
+    "field": "script",
+    "value": "rewind key speed boost",
+    "by": "prototype"
+   },
+   {
+    "field": "rain",
+    "value": "ch3 and ch5",
+    "by": "card",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none, counts up",
+    "by": "engine"
+   },
+   {
+    "field": "hero colours and speed 1.1",
+    "value": "brass/steel, 1.1",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

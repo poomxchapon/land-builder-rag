@@ -1,0 +1,51 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "players": 6,
+   "fit": 8,
+   "brief": 8,
+   "coherence": 7,
+   "buildable": 8,
+   "fit_why": "She walks to the water jar and pauses beside the chickens. No hazards or time limit removes pressure, and the scenery varies, but repeated zigzag turns undermine the calm walk for someone unsteady.",
+   "strength": "Combines five garden memories into four supported checkpoints without adding interaction systems.",
+   "weakness": "The route described as a loop is a zigzag with repeated turns; the sofa rest also requires a physical detour that is not mapped."
+  },
+  "B": {
+   "overall": 3,
+   "players": 6,
+   "fit": 7,
+   "brief": 5,
+   "coherence": 4,
+   "buildable": 2,
+   "fit_why": "She walks to the jasmine and watches chicks emerge beside the hen. These offer calm variety, but mandatory animation waits and repeated reminder chimes impose pacing; the hidden 60-minute fallback contradicts unrestricted stopping.",
+   "strength": "The seated introduction and explicit checks for prolonged downward looking thoughtfully address a first headset experience.",
+   "weakness": "Requires five checkpoints, unsupported animated encounters, dwell triggers and boundary warnings, and a persistent scene after the portal ends the game. Its alternative tactics and battle concepts also contradict the supported board and boss."
+  },
+  "C": {
+   "overall": 8,
+   "players": 9,
+   "fit": 9,
+   "brief": 8,
+   "coherence": 8,
+   "buildable": 7,
+   "fit_why": "She walks straight to the water jar and pauses by jasmine and chickens before continuing to the swing. Three varied stops, no hazards and no time limit support her pace, with only one final quarter turn.",
+   "strength": "Minimizes turning while preserving all five memories and explicitly plans space for the accompanying person.",
+   "weakness": "The timed garden reveal and delayed first checkpoint require unsupported staging. Its ending also tells her to sit without establishing the sofa's exact seating position."
+  },
+  "build": "C",
+  "why": "Its straight three-checkpoint route best fits an unsteady first-time player. Remove the unsupported timed reveal and verify the final approach to the real sofa before use."
+ }
+}

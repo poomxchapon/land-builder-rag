@@ -1,0 +1,40 @@
+{
+ "id": "harvest-night",
+ "w": "claude",
+ "arm": {
+  "A": "old",
+  "B": "new",
+  "C": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 8,
+   "challenge_variety": 8,
+   "brief": 9,
+   "coherence": 8,
+   "strength": "Each of the five players has a defined job (2 Carriers, 2 Lantern Guards, 1 Cart Keeper), and the jobs rotate at each break so three different people keep the cart. The script really enforces the Keeper loading, and the ghosts are sleepy and yawning, so the brief's 'everyone has a job, not frightening' is met.",
+   "weakness": "Three jobs, two swaps, cart stealing and lamp oil is a heavy load for first-time headset users in 8 minutes. Phases 2 and 3 are also squeezed into one 215 s engine phase driven by the script, so a staff skip jumps over two stages at once."
+  },
+  "B": {
+   "overall": 6,
+   "players": 7,
+   "challenge_variety": 7,
+   "brief": 6,
+   "coherence": 5,
+   "strength": "Three stations with different crops (barn, drying rack, well) give clear, readable variety as the rounds go on. Families can easily cheer 'corn goes left' from the side.",
+   "weakness": "The text disagrees with itself: the idea says 6 phases, the config has 5, and phase timings differ between flow and GDD. Jobs are only chosen, never enforced, so one strong player can do everything. The daylight 'studio' farm and a warning-magenta palette also weaken the dusk fantasy."
+  },
+  "C": {
+   "overall": 4,
+   "players": 5,
+   "challenge_variety": 4,
+   "brief": 5,
+   "coherence": 3,
+   "strength": "A simple long-field layout, barn at one end and fields at the other, gives clear carry lanes and an easy loop for beginners.",
+   "weakness": "The lantern keeper only stands in a zone, since anyone can revive, so that job is thin. The idea promises 3 phases but the config has 2. The boss's 'lantern crops' mechanic is never implemented. Faster wisps (0.8) and a scarecrow boss lean scarier for 9-year-olds."
+  },
+  "build": "A",
+  "why": "A gives every player a real, interlocking and rotating job, keeps the ghosts gentle, and its story, timings, scoring and script agree far more closely than B or C."
+ }
+}

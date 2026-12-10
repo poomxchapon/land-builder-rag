@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Guard Lane",
+    "genre": "tactics",
+    "pitch": "A 6 x 8 chess board where the pupils move one piece at a time to slip past guards that step on every beat. Each board is a small sneaking puzzle with a clear exit square.",
+    "core_loop": "Look at the board, plan a short sequence of moves, place the piece, watch the guards beat, and adjust. Reaching the exit square clears the board and unlocks the next one.",
+    "why_it_fits": "Chess pieces and a small board match what the club already loves, and the beat-based guards reward thinking a few moves ahead like a logic problem. Pictures of pieces and simple arrows can carry the meaning with almost no words, and boards start very easy so nobody gets stuck on the first one."
+   },
+   {
+    "title": "Hazard Walk",
+    "genre": "runner",
+    "pitch": "A keyboard-controlled walk through ordered checkpoints while avoiding hazard circles that send the player back.",
+    "core_loop": "Move along the route, dodge hazards, reach each checkpoint, and reach the portal at the end.",
+    "why_it_fits": "Quick to play, but it rewards reflexes more than planning ahead, which is not the thinking-ahead puzzle the teacher wants."
+   },
+   {
+    "title": "Chapter Duel",
+    "genre": "battle",
+    "pitch": "A sword fight through chapters against one fixed boss.",
+    "core_loop": "Attack, defend, and time strikes against the boss across chapters.",
+    "why_it_fits": "Has a clear progression, but it is a fight rather than a sneaky logic puzzle and does not match the chess-based request."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Guard Lane is the only option built around chess pieces on a small board where the player plans several moves ahead to sneak past guards. Its tactics format fits the club's love of chess, the sneaky feel, and the request for a logic puzzle. Easy opening boards keep first-time players from giving up.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "Depends on reflexes and dodging hazards in real time, so it tests speed instead of planning several moves ahead, and it needs a keyboard-driven walk rather than a board puzzle."
+   },
+   {
+    "genre": "battle",
+    "why": "A sword fight with one fixed boss does not involve chess pieces or sneaking past guards, so it does not match the pitch."
+   }
+  ],
+  "said_to_creator": "I recommend Guard Lane, a tactics puzzle on a 6 x 8 chess board. Pupils move a piece to slip past guards that move on a beat, and each board ends at an exit square. Boards start very easy and use pictures with only a few words on screen, which suits the dyslexic pupils. When the 5 minutes end, the puzzle stops and shows the highest board each group reached, with no losing screen and no winner. Please confirm this direction before I build the first boards."
+ },
+ "r2": {
+  "prototype_md": "# Guard Lane: Prototype Decisions\n\n1. **Look**\n- Tactics board, 6 columns by 8 rows, light and dark squares like a real chessboard.\n- Pieces shown as clear chess icons (king, knight, rook) in bright colours, with a picture of a guard on each guard square.\n- Exit square marked by a big green door picture. Hazard squares marked by a red cone.\n- Arrows show where a piece can move. No long text on screen.\n\n2. **Story beats**\n- Opening card: a picture of a castle with a sneaking figure, and the words \"Slip past!\"\n- Each board is a new room in the castle. Board number is shown as a large numeral (1 to 6).\n- Clearing a board shows a tick and a short sound, then the next room.\n- No villain speech, no losing screen.\n\n3. **The flow, with times**\n- 0:00 to 0:10: Title card and a one-line picture demo (piece moves, guard steps, piece slips past).\n- 0:10 to 0:20: Board 1 loads. Very easy, one guard, two moves to the exit.\n- 0:20 to 4:30: Players place a piece, press Go, watch the guards beat, then adjust. Boards get harder roughly every two boards.\n- 4:30 to 5:00: Final warning chime at 4:30. At 5:00 the puzzle stops immediately and shows a summary card.\n- Summary card: the highest board reached, shown as a big numeral with a picture of the room. No score, no ranking.\n\n4. **The rules the player reads**\n- Card 1 (picture only): piece moves to a square.\n- Card 2 (picture only): guard steps on every beat.\n- Card 3 (picture only): reach the green door to clear the room.\n- Each rule is shown once before board 1. A small picture icon stays on screen to recall them.\n\n5. **Scoring**\n- No points and no winner. The only result is the highest board reached.\n- Clearing a board counts as reaching the next one.\n\n6. **What happens at the end**\n- At 5:00 the board freezes, the summary card appears, and the group reads off their board number to the class.\n- Pressing a key starts the next group's session. The timer resets.\n- Failed attempts send the piece back to its start square with a soft buzz. The player can always retry, so no one gets stuck.\n\n7. **Playtest questions**\n- Can a Year 6 pupil with dyslexia understand all three picture rules without help?\n- Does board 1 feel solvable within the first minute?\n- Do groups of four talk through moves together at the keyboard?\n- Is 5 minutes enough to reach board 3 or 4?\n- Do the watching tables stay engaged on the projector?\n- Is the summary card clear enough for the group to say which board they reached?\n\n**Plan numbers**\n- Units: 1 piece per board (movable), plus guards that move on the beat.\n- Hazards: 2 (red cones) across the set, rising to more on later boards.\n- Time limit: 300 seconds per session.\n- Turn limit: none.\n- Players at once: 1 at the keyboard.",
+  "plan": {
+   "units": 2,
+   "hazards": 2,
+   "time_limit_s": 300,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The prototype plan is ready. It uses a 6 x 8 tactics board with picture-only rules, a 5 minute session that stops cleanly at the end, and no winner, just each group's highest board. Board 1 is very easy so nobody gets stuck early."
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Board size: 6 columns x 8 rows, light and dark squares.\n2. Units: 2 total (1 movable player piece, plus 1 guard on board 1; guards move on each beat).\n3. Movable pieces per board: 1.\n4. Hazards (red cones): 2 across the full set, rising on later boards.\n5. Exit square: 1 per board, shown as a green door picture.\n6. Board count: 6 rooms, numbered 1 to 6 as large numerals.\n7. Board 1: 1 guard, exit reachable in 2 moves.\n8. Difficulty step: increase guards or hazards roughly every 2 boards.\n9. Beat cadence: guards step on every beat; enable Go button to start the beat sequence.\n10. Failed attempt: piece returns to start square, soft buzz, retry allowed.\n11. Clearing a board: tick icon plus short sound, then advance to next room.\n12. Timer: 300 seconds per session.\n13. Warning chime: at 270 seconds (4:30).\n14. Time-up behaviour: at 300 seconds freeze board immediately and show summary card (no losing screen).\n15. Summary card: highest board reached as a large numeral plus room picture. No score, no ranking.\n16. Turn limit: none.\n17. Players at once: 1 at keyboard (PC, keyboard only, no mouse required).\n18. Opening card: castle picture with sneaking figure and the words \"Slip past!\".\n19. Rule cards (picture only, shown once before board 1): (a) piece moves to a square, (b) guard steps on every beat, (c) reach the green door to clear the room.\n20. Persistent recall icon: small picture icon that reopens the rule cards.\n21. Arrows: show legal move squares for the selected piece.\n22. Text policy: no long text on screen; short words only.\n23. Reset: pressing a key starts the next group's session and resets the timer.\n24. Scoring: none; only highest board reached is recorded.",
+  "said_to_creator": "The build plan is ready. It covers a 6 x 8 tactics board with one movable piece, two red-cone hazards that rise on later boards, six numbered rooms, and a 300-second timer with a chime at 4:30 and a summary card at 5:00. Rules appear as picture cards, and there is no scoring or losing screen."
+ }
+}

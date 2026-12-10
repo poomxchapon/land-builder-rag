@@ -1,0 +1,39 @@
+{
+ "game": "word-checkpoint-run",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 7,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Automatic best-run selection and a custom timeout card reporting the last checkpoint are unsupported; these require teacher handling.",
+   "why": "Repeated walks with teacher restarts make the two-minute turns workable. Speech enforcement is explicitly replaced with classroom participation. The 15-minute session is left unplanned. A 40-second cutoff would not reliably constrain this 19-second course."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Word-and-picture targets in the tactics option and the custom checkpoint-specific timeout message are unsupported.",
+   "why": "The chosen course delivers gentle keyboard movement and vocabulary prompts, and explains the speech limitation. However, its portal ends the turn after roughly 30 seconds; the selected plan never adopts the repeat-run procedure needed for two minutes. It acknowledges the roughly seven-student capacity of a 15-minute session."
+  },
+  "build": "A",
+  "why": "A explicitly uses repeated walks and teacher restarts to support the requested two-minute turns while preserving the gentle vocabulary course."
+ }
+}

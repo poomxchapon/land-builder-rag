@@ -1,0 +1,237 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "$.config.chapters[4].foes: allows at most 3 items, has 4",
+   "the plan has 5 chapters but the approved prototype says 30: keep 30"
+  ],
+  [
+   "the plan has 5 chapters but the approved prototype says 30: keep 30"
+  ],
+  [
+   "the plan has 5 chapters but the approved prototype says 30: keep 30",
+   "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: chapters"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "The Gauntlet",
+  "description": "Five punishing chapters, then The Crowned Warden. Solo sword fight with no time limit, built for a stream to watch you fail.",
+  "game": {
+   "title": "The Gauntlet",
+   "goal": "Clear all five chapters, then break The Crowned Warden.",
+   "story": "The arena gate shuts behind you. Torches burn low, the red glow grows with every wave, and a crowned shadow watches from the top of the wall. Survive the Gauntlet, or break against the Warden.",
+   "rules": [
+    "W A S D to move, mouse to aim, left click to swing. Your sword is a 3-hit combo and the third hit does double damage.",
+    "Space or right click dashes and briefly dodges attacks. Leave a red ring before it lands.",
+    "Shields block hits from the front, so flank them. Health is 10, and each cleared chapter gives +2 health.",
+    "Chapter 4: survive until the timer ends. There is no game time limit.",
+    "Rage Streak: beat 3 enemies in a row without being hurt and your sword hits harder for 6 seconds. Any hit on you resets the streak.",
+    "Note: chat voting on the boss's moves is not possible in this game."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "night",
+   "hero": {
+    "look": "knight",
+    "body": "#9aa3b2",
+    "cape": "#b3182a"
+   },
+   "boss": {
+    "name": "The Crowned Warden",
+    "intro": "The Warden stands. Break his crown, or break against it."
+   },
+   "chapters": [
+    {
+     "title": "The Gate Shuts",
+     "line": "The gate slams behind you. Grunts come out of the dark.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Shields Up",
+     "line": "Iron shields close ranks. Get around the side.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Beast and the Bows",
+     "line": "A crowned shadow watches from above. Dash out of the red rings.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Powder and Plate",
+     "line": "Bombers run in behind a wall of shields. Hold out.",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 45,
+      "text": "Survive the blasts"
+     }
+    },
+    {
+     "title": "No Mercy",
+     "line": "The torches flare red. This is the worst the pit can throw.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "bomber",
+       "n": 4
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.s = 0;\ngame.on('start', function () { game.vars.s = 0; });\ngame.on('chapter', function (i) { game.vars.s = 0; game.hud(''); });\ngame.on('kill', function (e) {\n  game.vars.s = game.vars.s + 1;\n  if (game.vars.s >= 3) {\n    game.vars.s = 0;\n    game.power(1.5, 6);\n    game.say('Rage Streak', 'Three kills unhurt. Your sword bites harder.');\n    game.fx(game.state.player.x, game.state.player.z, '#ff3030');\n  }\n});\ngame.on('hurt', function (d) {\n  game.vars.s = 0;\n  game.fx(game.state.player.x, game.state.player.z, '#aa0000');\n});"
+  },
+  "art_change": "Chat voting on the boss's moves cannot be built: the boss's moves are fixed by the engine. No custom logos or palette inside the game; the dark theme with the keep scene at night is the closest look.",
+  "followed": [
+   {
+    "what": "Look: dark cracked-stone arena, torches, growing red glow",
+    "how": "Dark theme, keep scene, night light; rain in chapter 5 adds more red rings."
+   },
+   {
+    "what": "Plan: units 30 (30 chapter enemies in total: 4, 5, 6, 7, 8), 0 hazards, no time limit, 1 player",
+    "how": "Units stays 30: the chapters hold exactly 30 enemies (4, 5, 6, 7 and 8, chapter 5 being 1 beast, 3 shields, 4 bombers), then The Crowned Warden. The engine allows at most 6 chapters, so the 30 is carried as enemies in 5 chapters, not as 30 chapters. No game timer and no hazards."
+   },
+   {
+    "what": "Story beats: gate shuts, grunts, shields, beast with archers, bombers with shields, hardest mix",
+    "how": "Chapters 1 to 5 follow that order, and the chapter 3 line foreshadows the crowned shadow and teaches the dash."
+   },
+   {
+    "what": "Boss: The Crowned Warden and his intro line",
+    "how": "Boss name and intro line are copied exactly."
+   },
+   {
+    "what": "Chapter 4 survive 45 s",
+    "how": "Chapter 4 uses a survive goal of 45 seconds; the others are clear."
+   },
+   {
+    "what": "Rules the player reads: controls, combo, dash, shields, red rings, health",
+    "how": "The rules list states them in plain words."
+   },
+   {
+    "what": "Fixed breather and +2 health after each chapter",
+    "how": "This is the engine's rule, stated in the rules."
+   },
+   {
+    "what": "Death restarts the run, scoring, and the stream's end as the only stop",
+    "how": "The engine handles death, retries and scoring; the plan adds no timer and no extra scoring rule."
+   },
+   {
+    "what": "Creator's wish for viewers to vote on boss moves",
+    "how": "Not possible with this engine, so it is said plainly in the rules and no voting is promised."
+   }
+  ],
+  "sources": [
+   {
+    "field": "units",
+    "value": "30 enemies over 5 chapters plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "keep, night",
+    "by": "prototype"
+   },
+   {
+    "field": "goals",
+    "value": "clear and survive 45 s",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "Rage Streak",
+    "by": "default"
+   },
+   {
+    "field": "rain",
+    "value": "chapter 5",
+    "by": "default"
+   },
+   {
+    "field": "hero",
+    "value": "knight, red cape",
+    "by": "default"
+   },
+   {
+    "field": "chapter 5 mix",
+    "value": "beast, shield, bomber (3 kinds max)",
+    "by": "engine"
+   },
+   {
+    "field": "viewer voting",
+    "value": "not buildable",
+    "by": "engine"
+   },
+   {
+    "field": "chapter speeds",
+    "value": "set by the engine",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 30,
+ "config_units": 5
+}

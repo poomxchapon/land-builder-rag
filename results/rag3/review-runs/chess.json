@@ -1,0 +1,551 @@
+{
+ "id": "7",
+ "label": "design review",
+ "status": "done",
+ "log": [
+  "reading the pitch",
+  "→ review_facts · Kimi k3.1-pro",
+  "✓ structure ok · 8 s",
+  "retrieving evidence for each area",
+  "8 more rule(s) apply but did not fit: cs-pc-venue-questions, gn-tactics-guard-kinds-auto, gn-tactics-colour-language, th-flow-tactics-ramp, th-core-loop-per-genre, un-word-realistic, gn-tactics-king-final, un-default-lighting",
+  "reviewing",
+  "→ review · Kimi k3.1-pro",
+  "… thinking / writing (0.0k chars)",
+  "✓ structure ok · 32 s"
+ ],
+ "t0": 1796124735455,
+ "result": {
+  "facts": {
+   "facts": [
+    {
+     "field": "platform",
+     "value": "PC",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "A PC chess-piece puzzle"
+    },
+    {
+     "field": "genre",
+     "value": "Tactics game, chess-piece puzzle",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "chess-piece puzzle (a tactics game)"
+    },
+    {
+     "field": "players",
+     "value": "Club chess players who want real difficulty",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "for club chess players who want real difficulty"
+    },
+    {
+     "field": "match_length",
+     "value": "No time limit; no match length is given",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "No time limit."
+    },
+    {
+     "field": "other",
+     "value": "The game is called Royal Night",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "Royal Night."
+    },
+    {
+     "field": "other",
+     "value": "Four boards",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "Four boards"
+    },
+    {
+     "field": "other",
+     "value": "Guards move every 5 seconds",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "guards move every 5 seconds"
+    },
+    {
+     "field": "other",
+     "value": "Each board has one exact forced solution in three moves",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "each board has one exact forced solution in three moves"
+    },
+    {
+     "field": "theme",
+     "value": "Chess pieces and guards, with a royal night setting suggested by the title",
+     "status": "inferred",
+     "from": "pitch",
+     "quote": "Royal Night. A PC chess-piece puzzle"
+    },
+    {
+     "field": "controls",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "player_count",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "participation",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "physical_space",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "virtual_space",
+     "value": "Board dimensions are not given",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "local_setup",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "tutorial",
+     "status": "unknown",
+     "from": "none"
+    }
+   ],
+   "disagreements": [],
+   "brief": {
+    "platform": "pc",
+    "genre": "tactics",
+    "concept": "Royal Night: a chess-piece puzzle with four boards. Guards move every 5 seconds, and each board has one exact forced solution in three moves.",
+    "players": "Club chess players who want real difficulty",
+    "feelings": [
+     "challenge"
+    ],
+    "constraints": "Four boards. Guards move every 5 seconds. Each board has one exact forced solution in three moves. No time limit."
+   },
+   "match_seconds": null
+  },
+  "brief": {
+   "platform": "pc",
+   "concept": "Royal Night: a chess-piece puzzle with four boards. Guards move every 5 seconds, and each board has one exact forced solution in three moves.",
+   "players": "Club chess players who want real difficulty",
+   "feelings": [
+    "challenge"
+   ],
+   "constraints": "Four boards. Guards move every 5 seconds. Each board has one exact forced solution in three moves. No time limit."
+  },
+  "findings": [
+   {
+    "area": "engine",
+    "status": "conflict",
+    "evidence": "guards move every 5 seconds",
+    "source": {
+     "type": "engine",
+     "id": "tactics"
+    },
+    "reason": "The tactics engine moves guards every 1.5 to 3.5 s, so a 5 s beat cannot be built. 3.5 s is the closest value and keeps the most thinking time.",
+    "change": "Set the guard beat to 3.5 s on all four boards and carry the difficulty with piece, targets, guards, tables and cracks.",
+    "verify": "Ask club players after each board whether a failure came from a wrong plan or from not reading the board in time. Most should name the plan."
+   },
+   {
+    "area": "engine",
+    "status": "conflict",
+    "evidence": "each board has one exact forced solution in three moves",
+    "source": {
+     "type": "engine",
+     "id": "tactics"
+    },
+    "reason": "The engine places the pieces itself, so a plan cannot fix an exact position, a forced solution or a move limit. It proves that a board can be won, not that only one line wins.",
+    "change": "Replace the promise with 'each board is proven solvable, and targets must be captured in a fixed order'. Do not state a move count or a single solution.",
+    "verify": "Have five players solve the same board and record their lines. Confirm nobody was told that only one line or exactly three moves exists."
+   },
+   {
+    "area": "engine",
+    "status": "no_issue_found",
+    "evidence": "Four boards",
+    "source": {
+     "type": "engine",
+     "id": "tactics"
+    },
+    "reason": "Four boards sit inside the engine range of 3 to 6, so this request is kept as written.",
+    "verify": "Check that the built game has exactly four boards, each 6 x 8 squares."
+   },
+   {
+    "area": "engine",
+    "status": "no_issue_found",
+    "evidence": "No time limit.",
+    "source": {
+     "type": "card",
+     "id": "cs-time-limit-range"
+    },
+    "reason": "The time limit field accepts null, so the pitch's request can be built directly.",
+    "change": "Set game.timeLimit to null.",
+    "verify": "Leave a board open for several minutes and confirm that no limit ends the game."
+   },
+   {
+    "area": "platform",
+    "status": "conflict",
+    "evidence": "one exact forced solution",
+    "source": {
+     "type": "card",
+     "id": "cs-unsolvable-board"
+    },
+    "reason": "The card forbids designing an exact tactics board, because boards are built from counts. A composed chess problem cannot be authored on this platform.",
+    "change": "Specify each board by piece, targets, guards, tables, cracks and beat, and use the story line for the royal night mood.",
+    "verify": "Read every board description and confirm it names no squares, forced line or move count."
+   },
+   {
+    "area": "platform",
+    "status": "no_issue_found",
+    "evidence": "A PC chess-piece puzzle (a tactics game)",
+    "source": {
+     "type": "card",
+     "id": "gn-build-tactics-around-ordered-captures-and"
+    },
+    "reason": "A PC game where the player embodies a chess piece with real movement rules fits the tactics engine well.",
+    "verify": "Show club players one board and ask whether each piece moves as they expect."
+   },
+   {
+    "area": "controls",
+    "status": "suggestion",
+    "evidence": "A PC chess-piece puzzle",
+    "source": {
+     "type": "card",
+     "id": "gn-keep-a-pc-tactics-camera-inspectable"
+    },
+    "reason": "The pitch gives no controls. Clickable rings and an inspectable camera let experts spend their effort on calculation instead of on finding legal moves.",
+    "change": "Left-click a ring to move, right-drag to orbit and use the wheel to zoom.",
+    "verify": "Watch first-time players with no spoken help and count misclicks and camera problems on board 1."
+   },
+   {
+    "area": "players",
+    "status": "needs_info",
+    "evidence": "for club chess players who want real difficulty",
+    "source": {
+     "type": "input"
+    },
+    "reason": "The audience is clear, but the pitch does not say whether one person plays alone or a club shares a screen and takes turns.",
+    "change": "Assume one player per run until the creator answers. Ask whether club members will take turns and compare results.",
+    "verify": "Ask the creator, then watch two club members share one PC and see whether the waiting one can follow the current target."
+   },
+   {
+    "area": "space",
+    "status": "no_issue_found",
+    "evidence": "A PC chess-piece puzzle",
+    "source": {
+     "type": "input"
+    },
+    "reason": "The player sits at a PC, so room size, walking safety and floor obstacles do not apply. The virtual board is fixed by the engine at 6 x 8 squares.",
+    "verify": "Confirm that the whole 6 x 8 board can be read at the default zoom on a typical monitor."
+   },
+   {
+    "area": "challenge",
+    "status": "suggestion",
+    "evidence": "club chess players who want real difficulty",
+    "source": {
+     "type": "card",
+     "id": "gn-tactics-guard-ramp"
+    },
+    "reason": "Without a forced line, guards become the main source of difficulty, because their attacked squares change every beat. The card allows at most 2 guards on board 1 and up to 4 later.",
+    "change": "Start at the board 1 ceiling and ramp guards 2, 3, 3, 4, with no softer warm-up board.",
+    "verify": "Record attempts per board. Board 1 should make players stop and plan, and board 4 should take the most attempts."
+   },
+   {
+    "area": "challenge",
+    "status": "suggestion",
+    "evidence": "Four boards",
+    "source": {
+     "type": "card",
+     "id": "gn-tactics-queen-board"
+    },
+    "reason": "The pitch names no pieces. A different piece per board makes each one ask a new question, and the card places the queen last with 3 to 4 guards and 2 to 4 cracks.",
+    "change": "Use knight, bishop, rook, queen. Targets/guards/tables/cracks: knight 4/2/1/1, bishop 4/3/2/2, rook 5/3/4/2, queen 6/4/2/4.",
+    "verify": "After play, ask what each board demanded. Players should describe four different problems."
+   }
+  ],
+  "revised": {
+   "core_loop": "The player is one chess piece on a 6 x 8 board. Read the numbered targets and the guards' attacked squares, plan a route that captures the targets in order, then move by real chess rules and never finish on an attacked square. Guards move every 3.5 s, so the central decision is whether to move now or wait a beat, and which landing square will still be safe after it. There is no time limit. All four boards are proven solvable, with no promised move count or single solution.",
+   "controls": "Left-click a visible ring to move to that legal square. Right-drag to orbit the camera around the piece and use the mouse wheel to zoom.",
+   "tutorial": "One short rules card: click a ring to move, capture targets in number order, never finish on an attacked square, and watch the guards change squares every 3.5 s. It assumes players know how chess pieces move. Board 1 is already a real problem with the maximum 2 guards, and each later board's story line names its new danger.",
+   "match_flow": [
+    {
+     "name": "Rules card",
+     "seconds": 20,
+     "in_match": false,
+     "what": "Shows clicking rings, ordered captures, attacked squares and the 3.5 s guard beat."
+    },
+    {
+     "name": "Board 1: Knight",
+     "seconds": 100,
+     "in_match": true,
+     "what": "4 targets, 2 guards, 1 table, 1 crack, 3.5 s beat. Plan knight routes whose every landing square is safe. Duration is a planning estimate, not a limit."
+    },
+    {
+     "name": "Board 2: Bishop",
+     "seconds": 110,
+     "in_match": true,
+     "what": "4 targets, 3 guards, 2 tables, 2 cracks, 3.5 s beat. One square colour only, so there are fewer ways around a guard. Duration is an estimate."
+    },
+    {
+     "name": "Board 3: Rook",
+     "seconds": 120,
+     "in_match": true,
+     "what": "5 targets, 3 guards, 4 tables, 2 cracks, 3.5 s beat. Tables block lines, so the order of files and ranks matters. Duration is an estimate."
+    },
+    {
+     "name": "Board 4: Queen",
+     "seconds": 120,
+     "in_match": true,
+     "what": "6 targets, 4 guards, 2 tables, 4 cracks, 3.5 s beat. Many moves are legal and the problem is which square stays safe after the next beat. Duration is an estimate."
+    },
+    {
+     "name": "Result",
+     "seconds": 20,
+     "in_match": false,
+     "what": "Shows that the four boards are cleared. Nothing in the run was cut off by a time limit."
+    }
+   ]
+  },
+  "test_assumption": "Club chess players will feel real difficulty from ordered captures and moving guards at a 3.5 s beat, even though the boards have no single forced three-move solution.",
+  "evidence": {
+   "areas": {
+    "platform": [
+     "cs-unsolvable-board",
+     "cs-time-limit-range",
+     "gn-tactics-guard-ramp",
+     "gn-build-tactics-around-ordered-captures-and",
+     "cs-guard-beat-fast-mr",
+     "cs-key-art-ui-text",
+     "pt-flow-tactics-8min",
+     "gn-tactics-board-count",
+     "gn-tactics-ramp-templates",
+     "gn-tactics-queen-board"
+    ],
+    "controls": [
+     "cs-unsolvable-board",
+     "cs-time-limit-range",
+     "gn-tactics-guard-ramp",
+     "gn-build-tactics-around-ordered-captures-and",
+     "cs-guard-beat-fast-mr",
+     "cs-key-art-ui-text",
+     "pt-flow-tactics-8min",
+     "cs-pc-gamers",
+     "gn-tactics-queen-board",
+     "gn-keep-a-pc-tactics-camera-inspectable"
+    ],
+    "players": [
+     "cs-unsolvable-board",
+     "cs-time-limit-range",
+     "gn-tactics-guard-ramp",
+     "gn-build-tactics-around-ordered-captures-and",
+     "cs-guard-beat-fast-mr",
+     "cs-key-art-ui-text",
+     "pt-flow-tactics-8min",
+     "gn-turn-taking-tactics-time-trial",
+     "cs-pc-gamers",
+     "gn-tactics-board-count"
+    ],
+    "space": [
+     "cs-unsolvable-board",
+     "cs-time-limit-range",
+     "gn-tactics-guard-ramp",
+     "gn-build-tactics-around-ordered-captures-and",
+     "cs-guard-beat-fast-mr",
+     "cs-key-art-ui-text",
+     "pt-flow-tactics-8min",
+     "gn-tactics-ramp-templates",
+     "gn-tactics-board-count",
+     "gn-turn-taking-tactics-time-trial"
+    ],
+    "challenge": [
+     "cs-unsolvable-board",
+     "cs-time-limit-range",
+     "gn-tactics-guard-ramp",
+     "gn-build-tactics-around-ordered-captures-and",
+     "cs-guard-beat-fast-mr",
+     "cs-key-art-ui-text",
+     "pt-flow-tactics-8min",
+     "cs-pc-gamers",
+     "gn-tactics-queen-board",
+     "gn-turn-taking-tactics-time-trial"
+    ],
+    "engine": [
+     "cs-unsolvable-board",
+     "cs-time-limit-range",
+     "gn-tactics-guard-ramp",
+     "gn-build-tactics-around-ordered-captures-and",
+     "cs-guard-beat-fast-mr",
+     "cs-key-art-ui-text",
+     "gn-tactics-board-count",
+     "pt-flow-tactics-8min",
+     "gn-tactics-ramp-templates",
+     "gn-tactics-beat-by-audience"
+    ]
+   },
+   "unknown": [],
+   "left_out": [
+    "cs-pc-venue-questions",
+    "gn-tactics-guard-kinds-auto",
+    "gn-tactics-colour-language",
+    "th-flow-tactics-ramp",
+    "th-core-loop-per-genre",
+    "un-word-realistic",
+    "gn-tactics-king-final",
+    "un-default-lighting"
+   ],
+   "cards": [
+    {
+     "id": "cs-unsolvable-board",
+     "title": "Do not design an exact or impossible tactics board",
+     "text": "The tactics engine builds each board from counts (piece, targets, guards, cracks, tables, beat) and proves it can be solved. The AI cannot place squares by hand, and intents like 'a trick board no one can solve' or 'trap the player' are not possible. Express difficulty with counts and piece choice instead.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: said \"puzzle\""
+    },
+    {
+     "id": "cs-time-limit-range",
+     "title": "Time limits outside 30-3600 seconds or written in minutes",
+     "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. When the brief gives a session length, a walking course's limit must be within 10% of that length in seconds or be null, so do not set it from route length. For submission or relaxing games use null so no one is rushed.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-tactics-guard-ramp",
+     "title": "Guards ramp from at most 2 on board 1 to at most 4",
+     "text": "Each board has 0 to 4 guards, and the checker rejects more than 2 on the first board. Guards are the main difficulty knob because their attacked squares change every beat. A typical ramp is 1, 2, 2, 3, 4; for kids 0 or 1 guard on board 1 lets them learn how the piece moves before anything moves back.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-build-tactics-around-ordered-captures-and",
+     "title": "Build tactics around ordered captures and safe squares",
+     "text": "In a tactics board, the player embodies one chess piece and must follow its real movement rules, capture numbered targets in order, and never finish on a square attacked by a guard. Design up to 6 boards as a progression by changing the piece, target and guard counts, tables, cracked squares, and enemy beat; an example rook board uses 4 targets, 2 guards, 2 tables, 3 cracks, and a 2.4 second beat. Give each board a short story line that reinforces its movement lesson.",
+     "source": "Fortal Interactive 2026, Land Builder PC tactics engine (Vite + three.js template)",
+     "kind": "document",
+     "ref": {
+      "source": "Land Builder PC tactics engine (Vite + three.js template)",
+      "section": "README.md § FortalLand · Tactics (Checkmate Run)",
+      "own": true
+     },
+     "via": "rule: always"
+    },
+    {
+     "id": "cs-guard-beat-fast-mr",
+     "title": "Tactics guards moving too fast in MR",
+     "text": "In MR the player has to walk onto a real square, which takes much longer than a mouse click, so guards must move every 3 s or slower. A 1.5 s beat is fine on PC but impossible to read while walking. The first board should also have at most 2 guards.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "cs-key-art-ui-text",
+     "title": "Key art prompt with text, logos or UI",
+     "text": "The picture maker draws the key art from an English prompt, and asking for a title, score, health bar or logo produces garbled letters and a fake-looking image. Describe one moment of real play: camera, player view, what is on screen, setting, light. For MR say it is seen through a headset with the real room visible and only the floor changed. End with 'no text, logos or interface'.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "pt-flow-tactics-8min",
+     "title": "Tactics flow, 8 minutes, 6 boards with a new piece every 2 boards",
+     "text": "0:00 rules card. 0:20 boards 1-2 with the rook: 2 then 3 targets, 1-2 guards. 2:30 boards 3-4 with the knight, cracked squares appear. 5:00 boards 5-6 with the queen, guards on a 3 s beat and tables blocking lines. 7:30 final time, leaderboard. Good for puzzle fans on PC or a calm MR hall.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "gn-tactics-board-count",
+     "title": "Pick the tactics board count from the session length",
+     "text": "The engine takes 3 to 6 boards. As a planning estimate a board takes about 45 seconds to 2 minutes on PC and longer in MR, where every move is a walk and guards wait at least 3 seconds. So 3 boards fit 3-5 minutes, 4-5 boards fit 6-10 minutes, and 6 boards suit a long session for puzzle fans. Confirm in a playtest.",
+     "source": "design practice",
+     "kind": "advice",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "gn-tactics-ramp-templates",
+     "title": "Tactics ramp templates for 3, 4 and 6 boards",
+     "text": "Three boards (MR events): rook 3 targets 1 guard 1 table 0 cracks beat 3.5; knight 3 targets 2 guards 2 tables 1 crack beat 3.5; queen 4 targets 3 guards 1 table 2 cracks beat 3.0, king true. Four boards (PC casual): rook 3/1/2/0 beat 3.0; knight 3/2/2/1 beat 2.8; bishop 4/2/1/2 beat 2.6; queen 4/3/2/3 beat 2.4, king true. Six boards (PC puzzle fans): knight 3/1, bishop 4/2, rook 4/2, knight 5/3, queen 5/3, queen 5/4 with king, beats from 2.8 down to 1.8 and cracks rising 0 to 4. Numbers are targets/guards/tables/cracks.",
+     "source": "design practice",
+     "kind": "advice",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "gn-tactics-queen-board",
+     "title": "Queen boards: many green rings, so the danger is reading",
+     "text": "The queen combines rook and bishop moves, so the board shows many green rings at once. The challenge moves from \"can I get there?\" to \"which of these squares is safe after the next beat?\". Use the queen on the last one or two boards with 3 to 4 guards and 2 to 4 cracks; on PC the beat can drop to about 2 s here.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "cs-pc-gamers",
+     "title": "Gamers at a PC: battle, tactics and a speedrun runner",
+     "text": "Brief: 'For gamer friends on a computer, they like hard stuff.' Decisions: PC, no venue fields; feelings challenge and expression. Options: battle with the lava theme, chapter 1 grunts, later shields, beast and rain, up to 9 enemies per chapter, then a boss; tactics with a knight first board at 2 guards and later boards at 1.5-2 s beats; a WASD runner speedrun with tight timeLimit and hazards. Scores differ: battle highest fun, tactics highest expression. Spectators are friends watching the screen and the leaderboard.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "gn-keep-a-pc-tactics-camera-inspectable",
+     "title": "Keep a PC tactics camera inspectable and the moves explicit",
+     "text": "For a PC board-game view, orbit the camera around the player piece, with a slow menu spin to reveal the 3D layout; let players right-drag to orbit and use the wheel to zoom. Left-clicking visible move rings keeps legal movement unambiguous, while a brief hit shake can add impact. Disable orbit and shake in MR, where the player's head controls the view.",
+     "source": "Fortal Interactive 2026, Land Builder PC tactics engine (Vite + three.js template)",
+     "kind": "document",
+     "ref": {
+      "source": "Land Builder PC tactics engine (Vite + three.js template)",
+      "section": "src/core/camera.js",
+      "own": true
+     },
+     "via": "dense"
+    },
+    {
+     "id": "gn-turn-taking-tactics-time-trial",
+     "title": "Use clear times to make solo chess tactics social",
+     "text": "For a PC chess-piece adventure, use the 6 x 8 board, ordered captures, and guards sweeping attacked squares on a beat as a short solo time trial. A 5-minute clear works for 2-6 teens and adults taking turns, including players with mixed experience, while the fastest time gives friends a concrete score to chase. Make the current target and threatened squares readable on the shared screen so spectators can follow and cheer without needing to play.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "gn-tactics-beat-by-audience",
+     "title": "Set the guard beat by who plays",
+     "text": "The beat is the seconds between guard moves (1.5 to 3.5). Slower is easier: there is time to look at the red and orange squares and plan. For kids or first-time players use 3 to 3.5 s throughout; casual adults on PC 2.5 to 3 s; puzzle fans on PC can end at 1.8 to 2 s. Shorten the beat by about 0.2 to 0.3 s per board at most.",
+     "source": "Csikszentmihalyi 1990, Flow",
+     "kind": "named",
+     "ref": {
+      "source": "Csikszentmihalyi 1990, Flow"
+     },
+     "via": "dense"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "attempts": 2,
+  "problems": [],
+  "usage": {
+   "input": 9820,
+   "output": 4260
+  },
+  "fixes": []
+ },
+ "elapsed": 41.608
+}

@@ -1,0 +1,140 @@
+{
+ "options": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-shooting-wish",
+    "via": "rule: said \"arrow\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"key\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-turn-taking-tactics-time-trial",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-pc-classroom-lab",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-escape",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-tactics-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-board-count",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"key\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-unsolvable-board",
+    "via": "rule: said \"puzzle\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-stopped-from-outside",
+    "via": "rule: play can end before the finish (the creator said \"the room ends at 60 minutes no matter what\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: the option text says \"leap\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "gn-turn-taking-tactics-time-trial",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pt-flow-tactics-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-classroom-lab",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-story-wrap",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-inventory-wish",
+    "via": "rule: said \"key\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-unsolvable-board",
+    "via": "rule: said \"puzzle\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-stopped-from-outside",
+    "via": "rule: play can end before the finish (the creator said \"the room ends at 60 minutes no matter what\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-tactics-guard-ramp",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-classroom-lab",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-turn-taking-tactics-time-trial",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ }
+}

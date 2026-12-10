@@ -1,0 +1,39 @@
+{
+ "game": "clinic-rehab-steps",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "A separate 600 s session cut-off running across several goes, which the design contradicts itself on (timeLimit null vs 600 s); a clinician view per go with hazard hits and checkpoints reached; the seated-friendly claim for the tactics option.",
+   "why": "The route is legal: stops at x -1.20, -0.35, 0.50 and the portal at 1.35 give 0.85 m legs on z = 0. The hazard at (0.08, 0.50) is 0.31 m from CP2 and CP3, so it checks out. Patients get a calm straight walk with one zone, labels, and a mid-route rest by a real chair. The zone sits beside the line, though, so it gives little turning practice. The design does say turns were kept to a straight line. The 10-minute cut-off across repeated goes and the clinician view are promised without any engine support, and the time-limit statements contradict each other."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 3,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The portal 0.05 m past Stop 4 at x 1.4, since the portal leg must keep 0.81 to 1.11 m spacing and five points in a line do not fit; the PC keyboard option for a clinic floor exercise; the unfinished coordinate working in step 4; the empty prototype section.",
+   "why": "There are zero hazards, so the core wish to step around zones and the retry feeling are both dropped without telling the creator. The route has no turns. The portal placement is illegal, yet the creator is told it will work. The 600 s run cap does give a clean 10-minute cut-off with a calm sit-down card, and no score is shown to the player. What remains is a short straight walk with nothing to practise balance around."
+  },
+  "build": "A",
+  "why": "A delivers a legal walk with a real zone to step around and a mid-route rest. B removes the zones entirely and places the portal where it cannot go."
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "id": "4",
+ "label": "design review",
+ "status": "done",
+ "log": [
+  "reading the pitch",
+  "→ review_facts · Kimi k3.1-pro",
+  "✓ structure ok · 10 s",
+  "retrieving evidence for each area",
+  "22 more rule(s) apply but did not fit: gn-battle-pc-controls, gn-tactics-guard-ramp, gn-build-tactics-around-ordered-captures-and, pu-edu-quiz-wish, cs-guard-beat-fast-mr, cs-key-art-ui-text, cs-pc-venue-questions, gn-battle-scoring, gn-tactics-guard-kinds-auto, gn-tactics-colour-language, gn-runner-scoring, gn-runner-pc, gn-make-battle-defense-readable-on-the, pt-rev-impossible-ask, st-label-safe-verbs, st-feel-fellowship-words, st-pitfall-label-promises-mechanic, th-flow-battle-ramp, th-flow-tactics-ramp, th-core-loop-per-genre, gn-tactics-king-final, un-default-lighting",
+  "reviewing",
+  "→ review · Kimi k3.1-pro",
+  "… thinking / writing (0.0k chars)",
+  "✓ structure ok · 36 s"
+ ],
+ "t0": 1796124735438,
+ "result": {
+  "facts": {
+   "facts": [
+    {
+     "field": "platform",
+     "value": "PC",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "A PC game"
+    },
+    {
+     "field": "local_setup",
+     "value": "Two friends share one computer and one shared keyboard",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "share one computer and one shared keyboard"
+    },
+    {
+     "field": "controls",
+     "value": "WASD and mouse look",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "The player uses WASD and mouse look"
+    },
+    {
+     "field": "players",
+     "value": "Two friends",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "two friends"
+    },
+    {
+     "field": "player_count",
+     "value": "2",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "two friends"
+    },
+    {
+     "field": "participation",
+     "value": "Players take turns, one racing at a time",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "They take turns racing a little raccoon"
+    },
+    {
+     "field": "physical_space",
+     "value": "Not stated",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "virtual_space",
+     "value": "Kitchen course of 4 by 4 metres inside the game",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "The kitchen course inside the game is 4 by 4 metres"
+    },
+    {
+     "field": "match_length",
+     "value": "Exactly five minutes (300 seconds)",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "A match lasts exactly five minutes"
+    },
+    {
+     "field": "tutorial",
+     "value": "Short tutorial before the match",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "with a short tutorial beforehand"
+    },
+    {
+     "field": "theme",
+     "value": "A little raccoon in a dark kitchen",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "a little raccoon through a dark kitchen"
+    },
+    {
+     "field": "genre",
+     "value": "Turn-based time-trial race, closest to a runner",
+     "status": "inferred",
+     "from": "pitch",
+     "quote": "Fastest time wins"
+    },
+    {
+     "field": "other",
+     "value": "Five checkpoints run in order",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "runs through five checkpoints in order"
+    },
+    {
+     "field": "other",
+     "value": "Two spills to dodge",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "dodges two spills"
+    },
+    {
+     "field": "other",
+     "value": "Win condition: fastest time",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "Fastest time wins"
+    },
+    {
+     "field": "other",
+     "value": "Title: Midnight Snack Dash",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "Midnight Snack Dash"
+    }
+   ],
+   "disagreements": [],
+   "brief": {
+    "platform": "pc",
+    "concept": "Midnight Snack Dash: two friends take turns racing a little raccoon through a dark kitchen, running through five checkpoints in order and dodging two spills. Fastest time wins.",
+    "players": "Two friends who share one computer and one shared keyboard, taking turns",
+    "group_size": "2",
+    "environment": "A dark kitchen; the course inside the game is 4 by 4 metres",
+    "constraints": "One computer and one shared keyboard; players take turns; WASD and mouse look; five checkpoints in order; two spills; match lasts exactly five minutes with a short tutorial beforehand; fastest time wins",
+    "play_mode": "race"
+   },
+   "match_seconds": 300,
+   "tutorial_outside_match": true
+  },
+  "brief": {
+   "platform": "pc",
+   "concept": "Midnight Snack Dash: two friends take turns racing a little raccoon through a dark kitchen, running through five checkpoints in order and dodging two spills. Fastest time wins.",
+   "players": "Two friends who share one computer and one shared keyboard, taking turns",
+   "group_size": "2",
+   "environment": "A dark kitchen; the course inside the game is 4 by 4 metres",
+   "constraints": "One computer and one shared keyboard; players take turns; WASD and mouse look; five checkpoints in order; two spills; match lasts exactly five minutes with a short tutorial beforehand; fastest time wins",
+   "play_mode": "race"
+  },
+  "findings": [
+   {
+    "area": "platform",
+    "status": "no_issue_found",
+    "evidence": "A PC game for two friends who share one computer",
+    "source": {
+     "type": "input",
+     "id": "pitch"
+    },
+    "reason": "The platform is stated, and a runner race with ordered checkpoints and hazard circles is something the PC runner can build. Two friends taking turns at one computer fits too.",
+    "change": "None. Keep PC and the runner.",
+    "verify": "Run one full course on the target computer and confirm that all five checkpoints, both spills and the finish work."
+   },
+   {
+    "area": "platform",
+    "status": "suggestion",
+    "evidence": "a little raccoon through a dark kitchen",
+    "source": {
+     "type": "card",
+     "id": "cs-inventory-wish"
+    },
+    "reason": "The runner touches checkpoints in a fixed order and cannot carry items. The snack theme can live in the checkpoint labels without promising an inventory.",
+    "change": "Name the five checkpoints as snacks in route order, for example crumb, cheese, grape, cookie and jam. Show no bag and no carrying.",
+    "verify": "After one run, ask each player to name the snacks in order and whether they expected to carry them."
+   },
+   {
+    "area": "controls",
+    "status": "no_issue_found",
+    "evidence": "The player uses WASD and mouse look",
+    "source": {
+     "type": "card",
+     "id": "sp-pc-controls"
+    },
+    "reason": "WASD and mouse look are the standard PC controls. Only one friend plays at a time, so one keyboard is enough and no second key set is needed.",
+    "change": "None. Both friends use the same WASD and mouse look.",
+    "verify": "Watch each player steer to the first checkpoint without help."
+   },
+   {
+    "area": "controls",
+    "status": "suggestion",
+    "evidence": "Fastest time wins",
+    "source": {
+     "type": "card",
+     "id": "sp-pc-controls"
+    },
+    "reason": "PC players expect instant restarts. In a fastest-time contest, a slow restart would waste the turn and discourage another attempt.",
+    "change": "Start a new run immediately after a finish, for as long as the player's turn lasts.",
+    "verify": "Time the gap from finish to the next start, and ask players whether they ever felt they were waiting to play."
+   },
+   {
+    "area": "players",
+    "status": "needs_info",
+    "evidence": "A match lasts exactly five minutes",
+    "source": {
+     "type": "input",
+     "id": "pitch"
+    },
+    "reason": "The pitch does not say how the five minutes are divided between the two friends, or whether swaps and the result count inside them. Unequal turns would make the fastest-time contest unfair.",
+    "change": "Ask the creator. Until answered, assume two equal turns each, with swaps and the result inside the 300 seconds.",
+    "verify": "Play one full match with a stopwatch and confirm both friends get the same play time and the match ends at 300 seconds."
+   },
+   {
+    "area": "players",
+    "status": "suggestion",
+    "evidence": "They take turns racing a little raccoon",
+    "source": {
+     "type": "card",
+     "id": "sp-pc-friends-watching"
+    },
+    "reason": "One friend watches the same screen while the other plays. In a dark kitchen the watcher needs loud feedback to follow the race and care about the time.",
+    "change": "Give checkpoints, spill hits and the finish bright flashes and sounds, and keep the time to beat on screen.",
+    "verify": "Ask the waiting friend mid-run which checkpoint is next and what time must be beaten."
+   },
+   {
+    "area": "space",
+    "status": "no_issue_found",
+    "evidence": "The kitchen course inside the game is 4 by 4 metres",
+    "source": {
+     "type": "card",
+     "id": "sp-pc-no-room"
+    },
+    "reason": "The 4 by 4 metres is a virtual course. Nobody walks a real floor on PC, so no room size, venue or safety check is needed.",
+    "change": "None. Keep 4 by 4 metres as the virtual course size and set no real-room fields.",
+    "verify": "Check that the build's course measures 4 by 4 metres and that no setup screen asks for floor size."
+   },
+   {
+    "area": "challenge",
+    "status": "suggestion",
+    "evidence": "runs through five checkpoints in order and dodges two spills",
+    "source": {
+     "type": "card",
+     "id": "sp-pc-controls"
+    },
+    "reason": "A fixed route repeated for five minutes could become routine if every leg is the same straight dash. The card supports tight PC timing, and the spills can create a choice between a close, fast line and a wide, safe one.",
+    "change": "Place each spill beside a fast line between checkpoints, and vary the legs: straight, sharp turn, first spill, reverse turn, second spill. Keep five checkpoints and two spills.",
+    "verify": "Compare the lines taken in first and last runs. Players should cut closer over time, and the two friends' lines should sometimes differ."
+   },
+   {
+    "area": "challenge",
+    "status": "needs_info",
+    "evidence": "The kitchen course inside the game is 4 by 4 metres",
+    "source": {
+     "type": "input",
+     "id": "pitch"
+    },
+    "reason": "The raccoon's size and speed are not stated. In a 4 by 4 metre course they decide how long a run takes, how much room there is around each spill, and how many attempts fit in a turn.",
+    "change": "Ask for or prototype the raccoon's size and speed, and tune them while leaving the course size and object counts unchanged.",
+    "verify": "Record run times and spill hits for both friends. Several runs should fit in a turn, with a later run usually beating the first."
+   },
+   {
+    "area": "engine",
+    "status": "no_issue_found",
+    "evidence": "runs through five checkpoints in order and dodges two spills",
+    "source": {
+     "type": "engine",
+     "id": "runner"
+    },
+    "reason": "Ordered checkpoints and hazard circles are native to the runner. A spill should send the raccoon back, with no branching or carrying needed.",
+    "change": "None. Build the two spills as hazard circles that send the raccoon back.",
+    "verify": "Touch checkpoints out of order and step in each spill, confirming that order is enforced and the raccoon is sent back."
+   },
+   {
+    "area": "engine",
+    "status": "suggestion",
+    "evidence": "Fastest time wins",
+    "source": {
+     "type": "engine",
+     "id": "runner"
+    },
+    "reason": "A runner ends at a portal, and the pitch names no finish after the fifth checkpoint. A clear finish is needed to stop the run timer.",
+    "change": "Add one portal after checkpoint five, dressed as the raccoon's mouse-hole-style exit, and stop the run timer there.",
+    "verify": "Ask first-time players where the run ends, and confirm that the timer stops on portal contact."
+   },
+   {
+    "area": "engine",
+    "status": "needs_info",
+    "evidence": "A match lasts exactly five minutes",
+    "source": {
+     "type": "card",
+     "id": "cs-time-limit-range"
+    },
+    "reason": "Five minutes is 300 seconds, inside the 30 to 3600 range. The material does not say whether the runner can keep one clock across repeated runs and player swaps, since a portal ends a run.",
+    "change": "Write the time limit as 300, not 5, and confirm that a match clock can continue across runs and swaps. If it cannot, time the match and turns outside the runner.",
+    "verify": "Finish several runs across a swap and confirm the match clock never resets and stops at 300 seconds."
+   }
+  ],
+  "revised": {
+   "core_loop": "On your turn, race the little raccoon through the dark 4 by 4 metre virtual kitchen: touch five snack checkpoints in order, dodge two spills and reach the exit portal. Choose between cutting close to a spill for speed or going wide for safety, because touching one sends you back. Each finish records a time and restarts the course at once. Friends alternate equal turns, two each, and the fastest single completed run wins. A run unfinished when a turn ends does not count. An exact tie is broken by the next-best run, and if still equal the win is shared. If only one friend has a completed run, that friend wins; if neither does, there is no winner.",
+   "controls": "One computer, one shared keyboard and its mouse. The active player uses WASD to move and mouse look to steer the view; the other friend watches, then they swap seats. A new run starts automatically after each finish.",
+   "tutorial": "A short tutorial of about 40 seconds before the match, outside the 300 seconds. Each friend gets 20 seconds to move with WASD, look with the mouse, touch one practice checkpoint, see a spill send the raccoon back, and reach the portal. No times are recorded.",
+   "match_flow": [
+    {
+     "name": "Tutorial",
+     "seconds": 40,
+     "in_match": false,
+     "what": "Each friend practises moving, looking, a checkpoint, a spill and the portal for 20 seconds."
+    },
+    {
+     "name": "Player 1, first turn",
+     "seconds": 65,
+     "in_match": true,
+     "what": "Player 1 runs the course repeatedly, learns the route and sets a best time while Player 2 watches."
+    },
+    {
+     "name": "Swap 1",
+     "seconds": 10,
+     "in_match": true,
+     "what": "Friends swap seats while the time to beat is shown."
+    },
+    {
+     "name": "Player 2, first turn",
+     "seconds": 65,
+     "in_match": true,
+     "what": "Player 2 learns the same course and chases Player 1's best time."
+    },
+    {
+     "name": "Swap 2",
+     "seconds": 10,
+     "in_match": true,
+     "what": "Friends swap seats while both best times are shown."
+    },
+    {
+     "name": "Player 1, second turn",
+     "seconds": 65,
+     "in_match": true,
+     "what": "Player 1 knows the route and risks closer lines past the spills to improve."
+    },
+    {
+     "name": "Swap 3",
+     "seconds": 10,
+     "in_match": true,
+     "what": "Friends swap seats for the final turn with the time to beat on screen."
+    },
+    {
+     "name": "Player 2, second turn",
+     "seconds": 65,
+     "in_match": true,
+     "what": "Player 2 takes the last chance to beat the fastest time."
+    },
+    {
+     "name": "Result",
+     "seconds": 10,
+     "in_match": true,
+     "what": "The fastest completed run is shown and its player wins as the clock reaches 300 seconds."
+    }
+   ]
+  },
+  "test_assumption": "Two friends will still want to shave time off the same 4 by 4 metre, five-checkpoint, two-spill course in their second turns. Test by checking whether best times improve, whether lines past the spills change, and whether the waiting friend keeps watching.",
+  "evidence": {
+   "areas": {
+    "platform": [
+     "cs-inventory-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-pc-nine-cap",
+     "gn-battle-boss-fixed",
+     "pu-family-pc-home",
+     "cs-pc-gamers",
+     "un-pc-skip-space-questions",
+     "un-never-default-platform"
+    ],
+    "controls": [
+     "cs-inventory-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-pc-nine-cap",
+     "gn-battle-boss-fixed",
+     "cs-pc-gamers",
+     "pu-family-pc-home",
+     "pt-two-player-snake-input-proof",
+     "sp-pc-controls"
+    ],
+    "players": [
+     "cs-inventory-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-pc-nine-cap",
+     "gn-battle-boss-fixed",
+     "cs-pc-gamers",
+     "pu-family-pc-home",
+     "sp-pc-friends-watching",
+     "un-default-play-mode"
+    ],
+    "space": [
+     "cs-inventory-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-pc-nine-cap",
+     "gn-battle-boss-fixed",
+     "un-pc-skip-space-questions",
+     "cs-pc-gamers",
+     "sp-pc-controls",
+     "sp-pc-no-room"
+    ],
+    "challenge": [
+     "cs-inventory-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-pc-nine-cap",
+     "gn-battle-boss-fixed",
+     "cs-pc-gamers",
+     "pu-family-pc-home",
+     "un-pc-skip-space-questions",
+     "gn-turn-taking-tactics-time-trial"
+    ],
+    "engine": [
+     "cs-inventory-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-pc-nine-cap",
+     "gn-battle-boss-fixed",
+     "cs-pc-gamers",
+     "pu-family-pc-home",
+     "gn-turn-taking-tactics-time-trial",
+     "th-formal-players-objectives"
+    ]
+   },
+   "unknown": [],
+   "left_out": [
+    "gn-battle-pc-controls",
+    "gn-tactics-guard-ramp",
+    "gn-build-tactics-around-ordered-captures-and",
+    "pu-edu-quiz-wish",
+    "cs-guard-beat-fast-mr",
+    "cs-key-art-ui-text",
+    "cs-pc-venue-questions",
+    "gn-battle-scoring",
+    "gn-tactics-guard-kinds-auto",
+    "gn-tactics-colour-language",
+    "gn-runner-scoring",
+    "gn-runner-pc",
+    "gn-make-battle-defense-readable-on-the",
+    "pt-rev-impossible-ask",
+    "st-label-safe-verbs",
+    "st-feel-fellowship-words",
+    "st-pitfall-label-promises-mechanic",
+    "th-flow-battle-ramp",
+    "th-flow-tactics-ramp",
+    "th-core-loop-per-genre",
+    "gn-tactics-king-final",
+    "un-default-lighting"
+   ],
+   "cards": [
+    {
+     "id": "cs-inventory-wish",
+     "title": "Collecting items: a battle collect goal, or ordered checkpoints and targets as the 'collection'",
+     "text": "Wishes like 'pick up keys' or 'collect 10 gems' fit a battle chapter with a collect goal: 2 to 12 things, with shapes that include key and gem, picked up in any order with progress on screen. In a runner, each checkpoint label can be the thing collected ('Find the jade key'), touched in a fixed order, and the score already rewards each one with +100. In tactics, the targets captured in order play the same role.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: said \"key\""
+    },
+    {
+     "id": "cs-beast-chapter-1",
+     "title": "Beast enemy in the first chapter",
+     "text": "The beast is big and charges, and the check rejects it in chapter 1. Early chapters should teach one thing at a time: grunts to learn striking, then shields to learn hitting from the side, then a beast once players can step aside. In MR keep each chapter at 6 enemies or fewer; on PC up to 9.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "cs-time-limit-range",
+     "title": "Time limits outside 30-3600 seconds or written in minutes",
+     "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. When the brief gives a session length, a walking course's limit must be within 10% of that length in seconds or be null, so do not set it from route length. For submission or relaxing games use null so no one is rushed.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-battle-chapter1-grunts-only",
+     "title": "Chapter one is grunts only, and never a beast",
+     "text": "The checker rejects a beast in chapter 1, and for good reason: the first chapter is where the player learns that a swing hits and a red ring hurts. Use 2 to 3 grunts and no rain. On PC this is a short warm-up; in MR it gives a first-time headset player time to find the controller-sword before anything charges.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-battle-pc-nine-cap",
+     "title": "On PC a battle chapter holds at most 9 enemies, and 9 is a peak",
+     "text": "A PC chapter lists 1 to 3 foe entries, each with 1 to 6 of one of the six kinds, with a total of at most 9. Nine is a showpiece for the last chapter before the boss, when the player has learned the kinds this game uses. A good PC ramp is 3, 5, 3 (with the first beast), 5 with rain, then 7-9.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-battle-boss-fixed",
+     "title": "The boss is one fixed fight: you choose only its name and intro line",
+     "text": "Every battle ends with the same boss behaviour: a large crowned warrior that slams red rings at the player, calls 2 grunts every few seconds, and gets faster with extra rings once below half health. The design only sets boss.name and boss.intro. Make the name and intro pay off the story the chapters told (\"The Frost Warden wakes. Break the ice crown.\").",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "pu-family-pc-home",
+     "title": "Family game night at home on PC: take turns on a tactics board",
+     "text": "On PC, a family can share one computer: tactics boards become a puzzle the family solves together, one person on the keyboard while the others plan out loud. Use 3-4 boards of rising difficulty and let a different family member drive each one. Runner Lands with WASD suit a quick turn for each person, with the time board making a friendly family challenge.",
+     "source": "design practice",
+     "kind": "advice",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "cs-pc-gamers",
+     "title": "Gamers at a PC: battle, tactics and a speedrun runner",
+     "text": "Brief: 'For gamer friends on a computer, they like hard stuff.' Decisions: PC, no venue fields; feelings challenge and expression. Options: battle with the lava theme, chapter 1 grunts, later shields, beast and rain, up to 9 enemies per chapter, then a boss; tactics with a knight first board at 2 guards and later boards at 1.5-2 s beats; a WASD runner speedrun with tight timeLimit and hazards. Scores differ: battle highest fun, tactics highest expression. Spectators are friends watching the screen and the leaderboard.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "un-pc-skip-space-questions",
+     "title": "On PC, skip real-space questions and spend the budget on players and feelings",
+     "text": "When the platform is PC there is no real room: floor size, indoor, obstacles, venue and spectator side are not asked and not set. Use the saved questions to sharpen the genre: what kind of challenge, how long, solo or with friends watching the screen.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "un-never-default-platform",
+     "title": "Never default the platform",
+     "text": "MR and PC are different games: MR needs a real floor, walking and passthrough rules; PC has mouse and keyboard and no room. Guessing wrong wastes the whole design. If the creator has not said, ask in the first or second question with choices 'Quest headset walking a real floor', 'computer game', 'not sure'. If 'not sure', explain the difference in one line and ask again.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "pt-two-player-snake-input-proof",
+     "title": "Prove competitive body-controlled Snake with simple PC inputs",
+     "text": "A two-player Snake concept can be tested before building its LED-floor controls: mark P1 and P2 standing positions in the simulation, map P1 to WASD and P2 to the arrow keys, and show both snakes on a simulated projector screen. Eating food lengthens a snake, while hitting its own head-to-body path or another player's tail kills it, creating direct competition through shared space. This cheap setup tests whether steering, growth and collision rules are understandable and fun before investing in physical tracking.",
+     "source": "Fortal Interactive 2026, Fortal phygital game GDD, example 1 (course material)",
+     "kind": "document",
+     "ref": {
+      "source": "Fortal phygital game GDD, example 1 (course material)",
+      "section": "p.6",
+      "own": true
+     },
+     "via": "dense"
+    },
+    {
+     "id": "sp-pc-controls",
+     "title": "PC players expect WASD, mouse look and quick restarts",
+     "text": "On PC the runner is played with WASD and battle uses a third person sword with a 3-hit combo and a dash. Players expect standard controls, instant restarts and tighter challenge than in MR, because nobody walks a real floor. Routes can be longer and hazards denser than in MR.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "sp-pc-friends-watching",
+     "title": "On PC, friends watch the screen, not the body",
+     "text": "PC spectators see the same screen as the player, so they understand everything that happens. Loud visual feedback on hits, checkpoints and the finish makes watching fun, and hot-seat turns with a leaderboard work well for friends.",
+     "source": "design practice",
+     "kind": "advice",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "un-default-play-mode",
+     "title": "Default play mode follows group size and floor size",
+     "text": "If play mode is unknown, one player means solo. For 2-4 players in MR, choose together (shared floor) only when the usable floor (0.6 m removed at each edge) gives 6 m2 per player: about 4.7 x 4.7 m in full for 2 players, 6.1 x 6.1 m for 4. Choose race if challenge was picked with fellowship and each player gets a 2 x 2 m cell with 1 m between cells; any group that does not fit means solo turns, with a leaderboard unless the game is calm. On PC, solo unless friends were mentioned. State the choice so the creator can switch it.",
+     "source": "design practice",
+     "kind": "advice",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "sp-pc-no-room",
+     "title": "On PC skip every question about the real room",
+     "text": "A PC game has no real floor, so do not ask about size, surroundings, obstacles or venue, and do not set venue, width_m, depth_m or indoor. Spend those questions on players, feelings and session instead.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "gn-turn-taking-tactics-time-trial",
+     "title": "Use clear times to make solo chess tactics social",
+     "text": "For a PC chess-piece adventure, use the 6 x 8 board, ordered captures, and guards sweeping attacked squares on a beat as a short solo time trial. A 5-minute clear works for 2-6 teens and adults taking turns, including players with mixed experience, while the fastest time gives friends a concrete score to chase. Make the current target and threatened squares readable on the shared screen so spectators can follow and cheer without needing to play.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "th-formal-players-objectives",
+     "title": "Defaults for players and objectives",
+     "text": "Players: in MR with both sides under 4 m, 1 at once; 4-10 m, 1-4; over 10 m, up to 6, and never more than the measured floor holds. Interaction pattern follows play_mode: solo, race (multilateral competition on separate copies) or together (shared floor). Objective by genre: battle is defeat the boss after the chapters, tactics is capture the targets on each board, runner is reach the portal after all checkpoints. Battle chapters can also have their own goal: clear, collect (2 to 12 items), survive, defend or capture. Reframe the objective with story but keep the underlying form.",
+     "source": "Fullerton, Game Design Workshop",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "attempts": 2,
+  "problems": [],
+  "usage": {
+   "input": 10556,
+   "output": 4978
+  },
+  "fixes": []
+ },
+ "elapsed": 47.494
+}

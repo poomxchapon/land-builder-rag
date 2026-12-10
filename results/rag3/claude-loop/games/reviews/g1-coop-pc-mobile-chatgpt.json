@@ -1,0 +1,39 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "players": 7,
+   "fit": 5,
+   "brief": 4,
+   "coherence": 7,
+   "buildable": 7,
+   "fit_why": "Players hold pressure plates to open doors and pass objects between adjacent thieves. Rooms introduce coordination demands, but unlimited planning removes real-time pressure despite the explicit request. Challenge and fellowship have support; fantasy and story are thin.",
+   "strength": "Simple shared controls and a server that resolves paired moves make cross-device cooperation straightforward to implement.",
+   "weakness": "It explicitly replaces the requested real-time cooperation with turns without acknowledging that compromise to the brief."
+  },
+  "B": {
+   "overall": 7,
+   "players": 8,
+   "fit": 8,
+   "brief": 9,
+   "coherence": 4,
+   "buildable": 6,
+   "fit_why": "Players describe hidden glyphs and rotate walls to let their partner cross. New tools and rising enemy counts create varied real-time coordination, supporting all four requested feelings. Fair pressure needs correction: flooding a nine-row room every six seconds exhausts it in roughly 54 seconds, conflicting with room 6's 150-second limit even before flood acceleration.",
+   "strength": "Complementary information gives both friends concrete reasons to communicate and cooperate throughout a fantasy adventure.",
+   "weakness": "Flood timing conflicts with room limits, and wall transformations lack rules for moving or trapping occupants, leaving central gameplay decisions to the developer."
+  },
+  "build": "B",
+  "why": "B preserves the requested real-time online cooperation and gives fantasy, story and fellowship meaningful roles. Its timing and transformation rules need repair, but A would require changing its central turn structure to meet the brief. Buildability is judged for a custom engine, as requested."
+ }
+}

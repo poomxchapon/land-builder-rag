@@ -1,0 +1,39 @@
+{
+ "game": "bookshop-dragon-duel",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The dash on Space or right click, which the engine does not list, and the chapter lines that depend on it ('dash round them', 'dash aside'). The claim that the third swing reaches further.",
+   "why": "Uses real engine values throughout. Enemy kinds and counts are valid, there is no beast in chapter 1, and the boss timeline respects the T + 12 s floor with about 5 minutes planned. The three dragons are openly turned into one crowned-warrior boss plus story chapters. The creator is told that a game left after one chapter posts no score. Scoring and the bookmark use the real leaderboard. The one silent change: the game needs a mouse, but the creator, who said keyboard, is never told. Once the dash is struck out, the gentle three-chapter climb to a big boss still fits a ten-minute shop game well."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 3,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "The 600 s run limit, player health 100, hits-to-kill, damage, warning and opening timings, per-chapter retries with full health, the 'Carry on / Finish here' menus, initials after stopping, ranking by chapters cleared then retries then fighting time, the title screen with top 5 and Press Enter, idle timeouts, the silent entrance, and the light and sound effects. Chapters 1 and 2 have no real enemy plan.",
+   "why": "Most of the plan invents mechanics the engine lacks. What survives is a battle with 3 chapters and the fixed boss, but no enemy kinds, counts, goals or speeds are set, so chapters 1 and 2 are undefined. It promises things the engine rules out: a 600 s cap to keep play within ten minutes, recorded stops after a chapter, and a custom ranking. It does state the one-boss limit and flags the leaderboard and bookmark doubts. It never says a mouse is needed, and it does not know the boss is a crowned warrior."
+  },
+  "build": "A",
+  "why": "A is grounded in the engine's real values, keeps the sword fight and the big boss ending within ten minutes, and is honest about the dragons and about scores being posted only at game end. B is built largely on invented systems and leaves the early chapters undefined."
+ }
+}

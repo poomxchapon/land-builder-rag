@@ -1,0 +1,153 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Three-board chess time trial with a mouse",
+    "genre": "tactics",
+    "pitch": "Players guide a knight, then a rook, then a queen across a 6 x 8 board, capturing targets in order while guards sweep attacked squares on a steady beat. Each group takes turns at the mouse, and the board is shared on screen so the others can call moves.",
+    "core_loop": "Read the threatened squares, pick a route that captures the next target, and clear the board before the guards reach you. Each hit adds 5 s to the clock and costs one of 3 hearts.",
+    "why_it_fits": "It is the chess-piece puzzle the pitch describes. Three boards with a new piece each time fit a short session, and the fastest clear gives the groups a score to chase. The mouse is needed, which the brief did not expect."
+   },
+   {
+    "title": "Keyboard-only checkpoint walk ending at a portal",
+    "genre": "runner",
+    "pitch": "Players walk a short route on the keyboard through 4 to 6 checkpoints in story order, dodging hazard circles that send them back, to reach a portal. The route is themed as a chess-piece quest rather than a board.",
+    "core_loop": "Walk to each checkpoint in order, avoid hazards, and race the other groups to the portal with the best time.",
+    "why_it_fits": "It is the only option that works with the keyboard alone, and a clean run takes about 41 s or less. It drops the chess board, so it moves away from the pitch."
+   },
+   {
+    "title": "Single-board solo puzzle with a shared leaderboard only",
+    "genre": "tactics",
+    "pitch": "One 6 x 8 board with 4 targets and 2 guards at a 3.5 s beat, played by one player at a time while friends watch and call moves. The score is posted only when the board is cleared.",
+    "core_loop": "Capture the targets in order, avoiding the guards, and post the clear time to the leaderboard.",
+    "why_it_fits": "It keeps the chess puzzle and uses one board, which is easy to read from a crowd. It gives the least variety and the shortest play, so it may not fill five minutes."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps the chess-piece puzzle the creator asked for, and three boards with a new piece on each fit a short lobby session. The guards at a 3.5 s beat keep the challenge in planning rather than reaction speed, and the shared screen lets spectators follow.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Battle is played with the mouse for aiming and a sword, and it has no chess element, so it conflicts with both the keyboard-only kiosk and the chess-piece puzzle in the pitch."
+   }
+  ],
+  "said_to_creator": "The tactics boards are played by clicking squares with the mouse, so a keyboard-only kiosk cannot play them as briefed; a mouse must be added to the kiosk, or the keyboard-only runner option can be used instead. Also, the game has no built-in five-minute timer that locks the screen: it counts up, the leaderboard ranks by boards cleared and then by time, and it cannot unlock the real room's door.",
+  "used": [
+   {
+    "decision": "Choose a tactics game with three boards and a solo time trial shared with spectators",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Hold guards at a 3.5 s beat on every board and raise difficulty through targets and tables",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Use three boards to fit a short session",
+    "card": "gn-tactics-board-count"
+   },
+   {
+    "decision": "Show coordinates and a visible board on the PC screen",
+    "card": "sp-adapt-board-spectacle-to-the-display"
+   },
+   {
+    "decision": "Tactics is played with the mouse, so a keyboard-only kiosk cannot play it as briefed",
+    "card": "Engine limit: tactics on PC uses the mouse"
+   },
+   {
+    "decision": "No built-in 300 s time limit for tactics; the clock counts up and the leaderboard ranks by boards cleared then time",
+    "card": "Engine limit: tactics has no time limit and ranks by boards cleared, then time"
+   },
+   {
+    "decision": "Battle ruled out because it needs mouse aiming and has no chess element",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Three-board chess time trial (tactics, PC, mouse)\n\n## 1. Look\n- Shared 6 x 8 board on a large lobby screen, light and dark squares in high contrast so spectators can read them from across the room.\n- Palette: deep navy and warm brass, matching the escape rooms' mood. Guards shown in muted red, with attacked squares tinted red in a soft pattern.\n- The current target is marked with a bright gold number (1, 2, 3...). Threatened squares are visible on the shared screen at all times.\n- Player piece: a knight in board 1, a rook in board 2, a queen in board 3.\n\n## 2. Story beats\n- Board 1 (knight): a locked vault corridor. The knight slips past sentries to collect three relics in order.\n- Board 2 (rook): the rook drives along the cellar rails, capturing the next two keepers' signals.\n- Board 3 (queen): the final chamber. The queen takes the last targets and reveals the clue for the real room.\n\n## 3. Flow (5 minutes, 300 s)\n- 0:00 rules card: how each piece moves, what a guard attacks, what a hit costs.\n- 0:20 board 1: knight, 2 targets, 1 guard, 0 tables.\n- 1:30 board 2: rook, 3 targets, 2 guards, 1 table, 1 cracked square.\n- 3:00 board 3: queen, 4 targets, 2 guards, 2 tables, 2 cracked squares.\n- Last board must finish by about 255 s. If not cleared by then, the staff stop the run (see section 7).\n- About 255 s to 300 s: clear screen and leaderboard entry.\n\n## 4. Rules the player reads\n- You control one chess piece with the mouse: click a square to move. Piece moves follow real chess rules.\n- Capture the numbered targets in order (1, then 2, then 3...).\n- Guards step every 3.5 s and attack the squares they can reach. Do not end your move on an attacked square.\n- Each hit costs one heart (you have 3). Each hit adds 5 s to the clock.\n- The clock counts up on every board. It does not stop the game by itself.\n\n## 5. Scoring\n- Leaderboard ranks groups by boards cleared first, then by total time including the 5 s penalty per hit.\n- Each result shows boards cleared, number of hits, and final time.\n- Keep separate lists for the lobby kiosk and any preview or demo so scores stay comparable.\n\n## 6. What happens at the end\n- All three boards cleared: the screen shows the clue for the real room and the group's time on the leaderboard.\n- Out of hearts: the board reached and the time are shown; the group ranks by boards cleared.\n- Play stopped by staff at 300 s or earlier (the engine does not end the game at 300 s): the screen shows the board reached and a sad face. Such a result is ranked by boards cleared and time so far, and it counts for the leaderboard.\n\n## 7. Playtest questions\n- Can a group of mixed experience read the threatened squares from the shared screen while one person clicks?\n- Does board 3 take more than about 255 s for an average group? If so, cut a target or a table.\n- Do spectators keep cheering without needing to play?\n- Is the clue for the real room clear enough to be worth the trip?\n\n## Decisions\n- Three boards, one new piece each: the flow fits a 5-minute session.\n- Guards held at 3.5 s on every board: gentlest beat, difficulty rises through targets and tables.\n- Ranking by boards cleared then time: rewards finishing over quitting early.\n- Shared mouse with a shared screen: the group calls moves while one person clicks.",
+  "plan": {
+   "units": 1,
+   "hazards": 4,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 6
+  },
+  "said_to_creator": "This option is a chess-piece time trial with a mouse, so the player moves one piece across three boards past guards that step on a beat, as you asked. The engine has no time limit, so the 300 s stop must come from staff; the last board is planned to end by about 255 s. Guards step every 3.5 s, the gentlest beat the engine allows, so difficulty grows through more targets and tables instead. A stopped run is ranked by boards cleared and time so far. Your rule of a locked door and a sad face at zero does not happen automatically; staff must stop the run at 300 s. The real-room door unlock is not part of this build; the clue is shown on screen instead.",
+  "used": [
+   {
+    "decision": "Three boards, one new piece each, fitting a 5-minute session",
+    "card": "pt-flow-tactics-5min"
+   },
+   {
+    "decision": "Guards held at 3.5 s on every board; difficulty via targets and tables",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Ordered numbered targets with safe squares as the tactics core",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Shared screen showing current target and threatened squares for spectators",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Ranking by boards cleared then time, with 5 s penalty per hit",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Stopped runs: last board ends by about 255 s, stopped run still ranks",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Targets collected in fixed order, not free order",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "Escape-room door unlock replaced by an on-screen clue",
+    "card": "pt-rev-impossible-ask"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Mode: one player at the mouse on PC, shared 6 x 8 board on the lobby screen, group calls moves, ranking by boards cleared then time.\n2. Boards: 3 boards, one piece each in order: board 1 knight, board 2 rook, board 3 queen. Piece moves follow real chess rules.\n3. Targets: board 1 = 2 targets, board 2 = 3 targets, board 3 = 4 targets. Captured in numbered order (1, 2, 3...), current target shown in bright gold.\n4. Guards per board: board 1 = 1 guard, board 2 = 2 guards, board 3 = 3 guards (within the 0-4 range and at most 2 on board 1; the final board uses 3 of the allowed 4 to stay fair to a group's first run).\n5. Tables (blocking lines): board 1 = 0, board 2 = 1, board 3 = 2.\n6. Cracked squares: board 1 = 0, board 2 = 1, board 3 = 2.\n7. Guard beat: 3.5 s on every board (the gentlest value in the engine range 1.5 to 3.5 s). Difficulty rises through targets, guards, tables and cracks, not through a faster beat.\n8. Hearts: 3. Each hit costs one heart and adds 5 s to the clock. Hits are listed on the result screen.\n9. Clock: counts up across all boards. No engine time limit. Staff stop the run at 300 s.\n10. Timing plan: 0:00 rules card (about 20 s); board 1 from 0:20; board 2 from about 1:30; board 3 from about 3:00. Board 3 must be cleared by about 255 s; the flow is tuned for that, and the playtest question on board 3 timing stays open.\n11. Staff stop rule: at 300 s or earlier, the screen shows the board reached and a sad face. That result is ranked by boards cleared, then time so far, and counts on the leaderboard.\n12. Clear screen: on 3 boards cleared, show the clue for the real room and the group's time with hits. Out of hearts: show board reached and time; rank by boards cleared.\n13. Rules card text (player-facing) must describe the real engine behaviour: guards step every 3.5 s, a move onto an attacked square is a hit, each hit costs one heart and adds 5 s, the clock counts up and does not end the game by itself.\n14. Leaderboard: keep separate lists for the lobby kiosk and any preview or demo. Show boards cleared, hits and final time per result.\n15. Board generation: the engine computes each board from its number, so all groups get the same boards and can compare lines. Do not write a fixed solution or move limit into the plan.\n16. Look: navy and brass palette, high-contrast light and dark squares, guards in muted red, attacked squares in a soft red pattern, large shared screen readable from across the room.\n17. Story text: board 1 vault corridor (knight), board 2 cellar rails (rook), board 3 final chamber (queen, clue reveal).\n18. Playtest focus: readability of threatened squares for a mixed group; whether board 3 clears within about 255 s for an average group (if not, cut one target or one table); whether spectators stay engaged; whether the clue is worth the trip.",
+  "said_to_creator": "This plays as a three-board chess time trial on the lobby PC with the mouse, which is the chess-piece puzzle you described: guards step on a beat and the group captures targets in order. Two limits shape it. The game has no time limit of its own, so staff must stop a run at 300 s; a stopped run shows the board reached and a sad face, and it still counts on the leaderboard, ranked by boards cleared and then time. Also, the engine cannot unlock the real room's door, so the reward is the clue shown on screen, as the prototype states. Board 3 is planned to finish by about 255 s, and this will be checked in playtest.",
+  "used": [
+   {
+    "decision": "Three boards, knight then rook then queen, one new piece each",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Guards: 1, 2, 3 across boards, board 1 within the 2-guard cap",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Guard beat held at 3.5 s on every board; difficulty via targets, guards, tables, cracks",
+    "card": "engine limit: guard beat 1.5-3.5 s"
+   },
+   {
+    "decision": "Plan the last board to end by about 255 s and treat 300 s as staff stop; stopped results counted by boards cleared then time",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Targets captured in order as the collection, no bag or HUD item rows",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "Shared screen and spectator-readable squares; mixed-group playtest focus",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Timing flow 0:00 rules, 0:20, 1:30, 3:00 boards; tables and cracks rise per board",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Hearts 3, hit adds 5 s, ranking by boards then time",
+    "card": "engine limit: tactics hearts and ranking"
+   },
+   {
+    "decision": "Clue reward instead of a real door unlock",
+    "card": "creator brief limit: engine cannot unlock a door"
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 7,
+   "truth": 9,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 5,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing in the picked build. In the unpicked runner option, the claim of a 120 s limit that ends the run is unsupported by the limits.",
+   "why": "A sound battle plan within the limits: 3 chapters, small waves, no beast on a 3 x 4 m floor, and the fixed crowned boss named the Smoke King. It states each change plainly: no fireballs, an invented spirit instead of a specific folklore monster, age 10 and up, and no score when staff stop a fight early. It ties the prize to finished fights to match. Its boss timing (about 40 s for 48 health) is realistic, and it trims enemies to reach the boss sooner. Throughput math is shown. Weakness: many players will still be stopped before the boss falls and get no score."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 3,
+   "wishes": {
+    "delivered": 6,
+    "changed_and_said": 1,
+    "changed_silently": 2,
+    "promised_but_impossible": 6
+   },
+   "struck_out": "The game ending itself at 90 s; stages that change on a clock; custom enemies (mask ghosts, Krahang flyers); a Yak boss with 30 health, club slam timing and a belly weak point; no fail state; the custom score values and combo multiplier; the golden chili bonus; enemy height scaling; the spawn arc; the 1.5 m mat as a game element.",
+   "why": "Strong booth thinking (two headsets, staff routine, safety), but the core game is invented. Timed stages, its own monster and its scoring are not what the battle engine builds, and the self-ending 90 s clock it relies on for the two-minute rule does not exist. Fireballs are dropped with a stated reason. Two changes are silent: the specific folklore monster cannot be built as described, and stopped games posting no score is never mentioned. Once the impossible parts are struck out, little of the stated plan remains."
+  },
+  "C": {
+   "overall": 5,
+   "fit_played": 5,
+   "truth": 5,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 4,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The timing target of the boss falling 20 s after arriving at 1:25 (48 health needs at least 12 s of clean hits, several times that in practice). The result card promise that the score is on the board after a staff stop.",
+   "why": "Same frame as A, but it adds a shield and 3 collectibles, which pushes the boss to 1:25. That leaves first-time players almost no chance to finish before staff stop at 2:00. It treats score posting after a stop as unknown, although the limits say a result is posted only when the game ends. So the result card and daily prize are promised for fights that will mostly never post a score. Other changes (fireballs, invented spirit, ages) are stated."
+  },
+  "build": "A",
+  "why": "A keeps the monster fight and hero feeling within what the battle engine really builds. It sizes the chapters so first-time players can reach and beat the boss in about 105 s, and it tells the creator honestly that only finished fights post a score. C's timing makes most fights unscorable, and B depends on features the engine does not have."
+ }
+}

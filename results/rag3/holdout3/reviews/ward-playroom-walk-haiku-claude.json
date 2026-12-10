@@ -1,0 +1,39 @@
+{
+ "game": "ward-playroom-walk",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 8,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The real chair 'just outside the play area' beside a rest stop that sits near the floor centre, because the two cannot both be true. The start point 0.56 m before glow 1. The last leg is about 1.19 m, a hair under the 1.2 m minimum, and may need a nudge. Option 2's claim that a hazard never sends the child back.",
+   "why": "A child gets a straight, hazard-free, untimed diagonal walk past three glowing friends to a magic door near the far corner. The spacing is checked and holds to within a centimetre. It warns about the Quest age limit and offers a PC or watching role for under 10s. Removing hazards is stated plainly, which settles the 'never failing' wish. The chair placement contradicts itself, and headset cleaning is not mentioned, though the game does not affect it."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The portal at x = 1.9 only 0.7 m past the last friend, which is under the 1.2 m minimum, although the design claims it meets the rule. The chair 'outside the play area' on the z = 1.0 side, which is still inside the play area. Option 3's description of grunts as scenery models.",
+   "why": "B offers the same straight, hazard-free, untimed three-friend walk. Its row along z = 0 and the helper side are clearly laid out, and its age caveat is fair. However, its final leg breaks the spacing rule while claiming to comply, so the engine would have to move or reject the door. The chair position is also off. Its warm closing label and no-failure framing suit the brief well."
+  },
+  "build": "A",
+  "why": "Both deliver the same gentle straight walk with no hazards and no clock, and both state their age and hazard changes. A's coordinates actually fit the spacing limits. B's portal leg is too short and is wrongly described as compliant, so A is the safer build."
+ }
+}

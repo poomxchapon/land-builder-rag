@@ -1,0 +1,153 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Dig Trail",
+    "genre": "runner",
+    "pitch": "A calm archaeology walk round six dig sites, past a couple of roped-off collapsed trenches, to a gateway into Roman times. It settles 'a few facts' as one very short find per site, such as 'Hypocaust: heating under the floor!'",
+    "core_loop": "Spot the next site, plan a safe path round the trenches, walk there, read the find as it appears for about 2 seconds, move on. Classmates watch the big screen and call hints. The turn is capped at 180 s.",
+    "why_it_fits": "It matches your picture: real walking, sites in order, trenches and a gateway. It uses room-sized discovery with nothing chasing or frightening the player."
+   },
+   {
+    "title": "The Expedition Time Trial",
+    "genre": "runner",
+    "pitch": "A tighter zig-zag of five sites with three trenches, where children take turns and a leaderboard compares their runs. It settles 'class high score' as a ranking of individual runs.",
+    "core_loop": "Walk the zig-zag carefully, avoid being sent back, reach the gateway, then see the run on the leaderboard before the next child starts. The turn is capped at 180 s.",
+    "why_it_fits": "It gives teachers their high score and asks more of older pupils. The cost is that it ranks children and invites rushing in headsets, against your wish that nobody feels they lost."
+   },
+   {
+    "title": "The Surveyor's Squares",
+    "genre": "tactics",
+    "pitch": "This tests the idea that it must be a trail: three floor-sized puzzle boards where the child moves like a chess piece to uncover finds in order, while a slow-moving guard patrols. It settles 'like a real archaeologist' as careful planning more than exploring.",
+    "core_loop": "Study the board, ask classmates for advice, step to a square, collect the next find and avoid the guard. There is no time limit, so a teacher would have to end each turn.",
+    "why_it_fits": "Watchers can help solve it from the big screen. It drops the dig-site walk and gateway and cannot stop itself at 3 minutes."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The Dig Trail is the only option that keeps your walk, trenches and gateway while staying gentle and non-competitive. Six sites with different finds, longer turns of direction and two trenches placed on later legs give each stretch something new.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You asked for nothing frightening because younger children are nervous in headsets, and a sword fight with a boss does not suit that or an archaeology visit."
+   }
+  ],
+  "said_to_creator": "Age limit first: Meta sets a minimum age of 10 for Quest accounts (it can differ by country) and says under-10s cannot use Quest 3. I suggest ages 10 to 14 wear the headset with an adult supervising, while 8 and 9 year olds watch the big screen and call out hints, or play a keyboard version on PC. Please check this with the schools before booking. Also, 30 turns of 3 minutes is 90 minutes for one headset before any fitting or swapping, and not every child in a mixed group may be eligible. The walk itself may well take under a minute, so many turns could finish early. The game can stop at 3 minutes, but I cannot promise a gentle fade or a closing 'sites found' message; an adult or the class can count them aloud. For a high score without losers, I suggest a class total of sites discovered, tallied by a teacher, instead of showing a ranking.",
+  "used": [
+   {
+    "decision": "Raise the under-10 headset limit and offer watching or PC for younger pupils",
+    "card": "sp-quest-minimum-age-10"
+   },
+   {
+    "decision": "Three options differing in genre, route, social play and timing, with one testing the trail assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "One child walks at a time while classmates watch from outside the floor and call hints",
+    "card": "cs-four-headset-class-rotation"
+   },
+   {
+    "decision": "Six sites at most, hazards and walking only, facts carried by the 2 second checkpoint label",
+    "card": "Engine limits: runner"
+   },
+   {
+    "decision": "180 s cap on the walking options and none on tactics",
+    "card": "Facts of this brief"
+   },
+   {
+    "decision": "No battle option",
+    "card": "none"
+   },
+   {
+    "decision": "Suggest a teacher-kept class total in place of a ranking",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Dig Trail: prototype decisions\n\n## 1. Look\n- Mixed reality: the real walls, ceiling and classmates stay visible. Only the floor and low objects standing on it change.\n- Warm sandy earth and soft daylight, with terracotta and cream accents. Nothing dark, sudden or creepy.\n- Each dig site is a small, low excavation marker with a bright flag, so the next one is easy to spot.\n- The two collapsed trenches are shallow-looking earth patches with a rope edge. They have no deep drop, which could worry nervous children.\n- The gateway is a stone arch, lower than the room.\n- Key art prompt: \"Mixed reality view through a headset of a bright carpeted museum education room with real walls and ceiling visible, the floor changed to a sandy archaeological dig with small flagged excavation squares, a roped-off shallow collapsed trench and a low Roman stone arch, soft warm daylight, child's eye level, no text, logos or interface.\"\n\n## 2. Story beats and labels\nIntro card: \"You are the museum's new archaeologist. Find six dig sites, then step through to Roman times.\"\n\n| Stop | Position (x, z) in m | Label on arrival |\n|---|---|---|\n| 1 | -2.8, -1.6 | Mosaic: pictures made of tiny tiles. |\n| 2 | -0.6, -1.8 | Amphora: a big jar for oil or wine. |\n| 3 | 1.8, -1.6 | Stylus: for writing on wax! |\n| 4 | 2.6, 0.8 | Hypocaust: heating under the floor! |\n| 5 | 0.4, 1.6 | Strigil: a skin scraper for bath time! |\n| 6 | -1.8, 1.4 | Aqueduct: it carried water to towns. |\n| Gateway | -3.0, -0.2 | Welcome to Roman times! |\n\n- Legs from stop 1 to the gateway: 2.21, 2.41, 2.53, 2.34, 2.21 and 2.00 m, about 13.7 m in total.\n- Trench A: centre (2.2, -0.4), radius 0.45 m, on the straight line from stop 3 to stop 4.\n- Trench B: centre (-0.7, 1.5), radius 0.45 m, on the straight line from stop 5 to stop 6.\n- Each stage adds something: stops 1 to 3 teach finding the next flag, the leg to stop 4 introduces going round a trench, and the leg to stop 6 asks for it again from a new direction before the gateway.\n\n## 3. Flow (a guide, not a script)\n- Before the turn: an adult fits the headset and points out the first flag.\n- Start: intro card.\n- Walking: spot the flag, plan a path, walk, read the find (about 2 s). Classmates call hints such as \"Go round the rope!\"\n- Many children will probably reach the gateway in about a minute. This is an estimate to test.\n- 3:00: the turn stops for anyone still on the trail.\n\n## 4. Rules the player reads\n- Walk to the dig sites in order.\n- Keep out of the roped trenches. Step in one and you are sent back, and lose 25 points.\n- Walk, never run.\n- Reach the gateway to finish. You have up to 3 minutes.\n\n## 5. Scoring\n- 100 points per dig site, minus 25 per trench step, plus a bonus at the gateway.\n- No child is called a winner or loser. Teachers can note a class best if they wish, but we suggest praising the finds.\n\n## 6. The end\n- The run ends at the gateway, or at 180 s. Points already earned count.\n- The adult says: \"You found [number] dig sites, great digging!\" and helps remove the headset.\n- The best-known find, the hypocaust, is at stop 4, so slower explorers have a good chance of meeting it.\n\n## 7. Playtest questions\n1. Can an 8-year-old find the next flag without help?\n2. Can children read each label in 2 seconds? Which finds can they remember afterwards?\n3. Do the trenches feel like a puzzle or feel frightening?\n4. Is being sent back clear and fair?\n5. How long does a full swap and turn take?\n6. What does the screen and headset show at 180 s?\n7. Can the class watch and call hints from outside the walking area?",
+  "plan": {
+   "units": 6,
+   "hazards": 2,
+   "time_limit_s": 180,
+   "turn_limit_s": 180,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. The turn stops at 3 minutes, but I can't promise a gentle fade or a \"dig sites found\" message. Plan for the adult helper to tell each child how many they found. Many children will probably finish in about a minute.\n2. The game shows points (100 per site, minus 25 per trench step, plus a gateway bonus), so children can compare scores even though nobody is told they lost. Turn the class's attention to the finds.\n\nOne question: can the class and big screen sit outside the 8 x 6 m floor? The trail uses that whole space, so if they must be inside it, I need to shrink the course. Please also have a curator check the six facts against your gallery.",
+  "used": [
+   {
+    "decision": "Mixed reality look with real walls visible and low scenery on the floor",
+    "card": "pt-ka-mr-no-fake-walls"
+   },
+   {
+    "decision": "Key art prompt describes one moment of play with no text or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Labels are short facts that ask for no action",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Kind time-out ending, earned points count, and a key find at stop 4",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Six stops, two trenches, coordinates and spacing inside the floor limits",
+    "card": "runner on this floor"
+   },
+   {
+    "decision": "3 minute cap with one child at the controls",
+    "card": "none"
+   },
+   {
+    "decision": "Classmates watch from outside the walking area and call hints",
+    "card": "cs-four-headset-class-rotation"
+   },
+   {
+    "decision": "No reliance on voice, music or events at a stop beyond the label and tone",
+    "card": "runner"
+   },
+   {
+    "decision": "Soft praise for finds instead of announcing a winner",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Build plan: The Dig Trail\n\n1. **Game setup:** genre runner, Quest 3 mixed reality, solo, 1 child at the controls, class of about 30 taking turns. `game.timeLimit` = 180 (seconds). Turn limit 180 s.\n2. **Floor:** 8 m (x) by 6 m (z), origin at the centre. Stops stay within x -3.4 to 3.4 and z -2.4 to 2.4. Walking lane 1.2 m.\n3. **Checkpoints, in order (x, z in metres), with arrival labels:**\n   1. (-2.8, -1.6) \"Mosaic: pictures made of tiny tiles.\"\n   2. (-0.6, -1.8) \"Amphora: a big jar for oil or wine.\"\n   3. (1.8, -1.6) \"Stylus: for writing on wax!\"\n   4. (2.6, 0.8) \"Hypocaust: heating under the floor!\"\n   5. (0.4, 1.6) \"Strigil: a skin scraper for bath time!\"\n   6. (-1.8, 1.4) \"Aqueduct: it carried water to towns.\"\n4. **Portal:** (-3.0, -0.2), dressed as a low Roman stone arch. Label if the portal supports one: \"Welcome to Roman times!\"\n5. **Leg lengths:** 1 to 2 = 2.21 m, 2 to 3 = 2.41 m, 3 to 4 = 2.53 m, 4 to 5 = 2.34 m, 5 to 6 = 2.21 m, 6 to portal = 2.00 m. Total from stop 1 is 13.70 m.\n6. **Hazards (2), radius 0.45 m each:**\n   - Trench A: (2.2, -0.4), halfway between stops 3 and 4. Its edge is about 0.81 m from each stop.\n   - Trench B: (-0.7, 1.5), halfway between stops 5 and 6. Its edge is about 0.65 m from each stop.\n   - Both look like shallow earth patches with a rope edge, with no deep drop, sudden movement or dark hole.\n7. **Progression:** stops 1 to 3 teach finding the next flag. Leg 3 to 4 introduces going round a trench. Leg 5 to 6 asks for it again from a new direction. The arch is the finish.\n8. **Look:** real walls, ceiling and classmates stay visible. Warm sandy floor, soft daylight, terracotta and cream accents. Each site is a low excavation marker with a bright flag. The arch is lower than the room. No chasing creatures or frightening props. Do not rely on music or voice; only the built-in tones play.\n9. **Intro card:** \"You are the museum's new archaeologist. Find six dig sites, then step through to Roman times.\"\n10. **Rules the player reads:**\n    - Walk to the dig sites in order.\n    - Keep out of the roped trenches. Step in one and you are sent back, and lose 25 points.\n    - Walk, never run.\n    - Reach the gateway to finish. You have up to 3 minutes, and points you have earned still count.\n11. **Scoring:** 100 per dig site (600 for all six), minus 25 per trench step, plus the engine's bonus at the portal.\n12. **End of turn:** the run ends at the portal or at 180 s. If an end line can be edited, use \"Great digging, archaeologist!\" The adult says \"You found [number] dig sites, great digging!\" and helps remove the headset. The adult keeps count by watching the big screen.\n13. **Room setup:** clear the tables. Seat the class along one long wall (the +z side), as close to the wall as possible and within the 0.6 m edge strip. One adult stands between them and Trench B. A second adult fits headsets and points out the first flag.\n14. **Playtest before opening:**\n    - Can an 8-year-old find the next flag without help?\n    - Can children read each label in about 2 s?\n    - Do the trenches feel like a puzzle and not a fright?\n    - Is being sent back clear?\n    - What do the headset and big screen show at 180 s?\n    - Is there enough room between the seated class and the walker?\n    - How long does a swap plus a turn take?",
+  "said_to_creator": "- **The ending differs from your wish:** the turn stops at 3 minutes (or sooner at the gateway), but I can't promise a gentle fade or an on-screen count of dig sites. Plan for the adult to say \"You found [number] dig sites, great digging!\", and check in a playtest what the headset and big screen show.\n- **Points will show:** the game gives 100 per site, takes off 25 per trench step and adds a bonus at the gateway. Nobody is named a loser, but children may compare scores, so teachers can praise the finds and note a class best only if they wish.\n\nFor timetabling: 30 full turns would be 90 minutes before headset swaps. Many children will probably finish much sooner, so time a few real turns before booking schools.",
+  "used": [
+   {
+    "decision": "180 s time limit, written in seconds and equal to one turn",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Six checkpoints on a floor with 4.8 m usable short side",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Stop and hazard positions, leg spacing and trench clearances kept inside the floor limits",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Points earned count at time-out, with a kind adult line for unfinished turns",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Hypocaust at stop 4, so slower children are likely to reach it",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Class seated at the side of the walking area with an adult as spotter",
+    "card": "cs-kindergarten"
+   },
+   {
+    "decision": "No reliance on a fade, voice, music or special arrival effects",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Shallow-looking roped trenches and a warm, bright look",
+    "card": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,643 @@
+{
+ "id": "paint-rain",
+ "set": "lane",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 41.022,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15062,
+    "output": 3940,
+    "thinking": 0
+   },
+   "rag": [
+    "th-walk-in-casual-play-needs-instant",
+    "sp-players-families",
+    "pu-family-day-cross-gen",
+    "sp-spotter-for-groups",
+    "pt-sb-together-mode",
+    "cs-kindergarten",
+    "cs-gentle-family-ghost-market-walk",
+    "cs-couple-date",
+    "sp-kids-with-parents"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 48.032,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17211,
+    "output": 4656,
+    "thinking": 0
+   },
+   "rag": [
+    "th-walk-in-casual-play-needs-instant",
+    "pt-pal-songkran-water",
+    "pt-pal-farm",
+    "pt-pal-toy-room",
+    "th-use-a-fail-safe-casual-round",
+    "sp-players-families",
+    "st-voice-families",
+    "sp-size-movement-and-readability-to-the",
+    "sp-venue-garden"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 188.502,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: code"
+    ]
+   ],
+   "usage": {
+    "input": 47558,
+    "output": 24075,
+    "thinking": 0
+   },
+   "rag": [
+    "sp-players-families",
+    "sp-spec-cheering-hints",
+    "sp-venue-garden",
+    "th-walk-in-casual-play-needs-instant",
+    "st-voice-families",
+    "pt-pal-songkran-water"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Splash Garden",
+    "pitch": "Paint drops land all over a pale outline picture, and every stomp bursts into a splat that stays. In two minutes the whole family colours one big garden, and no two gardens look the same.",
+    "core_loop": "See a drop land, step on it, watch its colour splash into the picture, look for the next one.",
+    "mechanics": "One 120 s round, one team score, 1-4 players. The floor shows a simple garden in thick outlines: sun, flower, butterfly, tree. A shrinking shadow shows where each drop will land, then it sits as a bright circle (radius about 0.1 of the short side) for about 4 s. Stepping on it fills the part of the picture around it with the drop's colour, and the family's choice of drop decides whether the flower is pink or blue. A missed drop fades away with no penalty. Drops appear in different areas at once so players spread out. In the last 15 s drops come more often and appear over the parts still empty, so the picture can be finished. It ends with the whole picture glowing, a team score, then a ready screen; a touch starts a new round.",
+    "feelings": [
+     "expression",
+     "fellowship"
+    ],
+    "feelings_how": "The colours you choose to step on stay in the picture, and everyone fills the same one.",
+    "environment_fit": "The LED floor is both canvas and controller, so players look down at their feet. The wall shows only time, score and one big word at the end, so nobody must look up while moving. Thick outlines and strong colours on a pale base keep contrast high.",
+    "players_fit": "A 5 year old only needs to step on a bright drop. Older children and parents can choose which colour goes where.",
+    "theme": "Bright garden colouring book: thick dark outlines, pale base, red, yellow, blue, green and pink paint",
+    "lighting": "studio",
+    "route": "Free movement: drops appear around the whole floor, with each new drop away from other live drops so players do not converge",
+    "risks": [
+     "Two children may go for the same drop; spacing the drops and giving several at once reduces this but does not remove it.",
+     "There is little challenge for a 10 year old, so replay depends on choosing new colours."
+    ],
+    "axes": {
+     "aesthetic": "expression",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Shoppers see a family stepping on drops and, where the floor is in view, a pale picture filling with colour. The wall shows the time and score, and the next family can step in after the final glow.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Every step gives an instant, lasting splash, but the challenge stays low for the oldest children.",
+     "mr_fit": "Seeing and stepping happen in the same place, which is what the sensing floor does best.",
+     "players_fit": "Ages 5 to 10 need one rule, with no reading and no way to fail.",
+     "buildability": "It needs circles, a few fill areas and a timer, with a small state: one colour per picture part."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This is the creator's idea in its most direct form: drops fall, people step, one picture is finished. Walk-up play needs a goal that is clear at once and mistakes that cost little, so a missed drop simply fades. Choosing colours brings the expression, and one shared picture and score bring the togetherness.",
+    "sources": [
+     "th-walk-in-casual-play-needs-instant",
+     "sp-players-families"
+    ]
+   },
+   {
+    "title": "Rainbow Mixers",
+    "pitch": "Some drops come in pairs, one yellow and one blue. When both are stepped on together they mix into a burst of green that paints a big piece of the picture.",
+    "core_loop": "Stand on your drop, a partner stands on the linked one, the two colours mix, and a new colour fills the picture.",
+    "mechanics": "One 120 s round, one team score, 1-4 players. The floor has a wide strip on each side and a rainbow fish outline in the middle. Single red, yellow and blue drops each fill a small scale. Linked drops, one in each strip and joined by a dotted line, fill a large scale when both are touched within about 2 s: red and yellow make orange, yellow and blue make green, red and blue make purple. The first 20 s has only single drops, then pairs join in. A pair nobody completes turns into a single drop, and a lone player can touch one end then the other within a longer window, so the game works for one. It ends with the whole fish shimmering, then a ready screen that a touch restarts.",
+    "feelings": [
+     "fellowship",
+     "expression"
+    ],
+    "feelings_how": "The biggest splashes happen when two people step together, and the mixed colours become the family's picture.",
+    "environment_fit": "Two strips keep partners side by side and stop them running at each other. Everything needed is on the floor; the wall shows only time, score and a big word when a round ends.",
+    "players_fit": "A parent can take one strip and a 5 year old the other. Children aged 8 to 10 can watch for pairs and call their partner over.",
+    "theme": "Underwater paint box: a big rainbow fish on a pale base, primary drops and bright mixed colours",
+    "lighting": "studio",
+    "route": "Two side strips with the picture between them; partners stay on their own side",
+    "risks": [
+     "The pair rule is harder to grasp without reading, so it needs a clear dotted line and the single-drop start.",
+     "A 5 year old may step off too early; the 2 s window must be tested with real families."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "explore",
+     "social": "together",
+     "route": "lanes"
+    },
+    "spectator_view": "Shoppers see two people step at the same moment, and where the floor is in view, a large colour burst between them. They can cheer each mix and watch the team score on the wall.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Timing a mix together is satisfying and leaves something to discover in the colours.",
+     "mr_fit": "Two separate touches suit the floor, but the strips use the middle less.",
+     "players_fit": "Families work well as pairs, but the youngest may need a parent to show them.",
+     "buildability": "Pair timing, the lone-player window and bot taps add cases to test."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "The brief asks for a game played together, and here the best splashes come from acting together rather than merely sharing a floor. Single drops keep it easy for the youngest, while pairs give older children and parents something extra. Colour mixing also rewards trying things out.",
+    "sources": [
+     "sp-players-families",
+     "th-walk-in-casual-play-needs-instant",
+     "sp-kids-with-parents"
+    ]
+   },
+   {
+    "title": "Wake the Paint Dragon",
+    "pitch": "A pale dragon sleeps across the floor, curled from end to end. Follow the paint drops along its winding body, colour it from tail to head, and it wakes in full colour.",
+    "core_loop": "Step on the drops on the glowing part of the dragon, finish that part, move on together to the next.",
+    "mechanics": "One 120 s round, one team score, 1-4 players. The dragon's S-shaped body has 5 parts: tail, back legs, belly, front legs, head. Only one part glows at a time and drops fall only there, at least 4 spread across its width so everyone has a place to step. Each drop paints a scale with its own colour, so the family chooses the dragon's pattern. When the part is full, the glow slides slowly on to the next. If a part takes longer than about 20 s its remaining drops become bigger, so the group is never stuck. The last 20 s belong to the head: when it is full the eyes open and colour ripples down the body. If time ends early, the painted parts still shine and the dragon smiles in its sleep. Then comes a ready screen that a touch restarts.",
+    "feelings": [
+     "fellowship",
+     "expression"
+    ],
+    "feelings_how": "The group moves as one to wake a friend, and its coat carries the colours they stepped on.",
+    "environment_fit": "It uses the length of the lane: the tail starts at the far end and the head lies near the wall, so players always move forwards and finish facing the screen. The wall shows only time, score and a big word at the end.",
+    "players_fit": "The glow shows everyone where to go, so a 5 year old just follows it. The steady pace lets a parent stay close beside a child.",
+    "theme": "Friendly sleeping dragon in a bright storybook style, pale body with rainbow scales",
+    "lighting": "studio",
+    "route": "A gentle S from the far end of the lane to the wall, always moving forwards",
+    "risks": [
+     "Four people gather on one part at a time, so drops must be well spread to avoid bumping.",
+     "A family joining midway starts in the middle of the story, and replays follow the same order."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "story",
+     "social": "together",
+     "route": "zigzag"
+    },
+    "spectator_view": "Shoppers see the family advance step by step towards the wall and, where the floor is in view, a dragon gaining colour. The awakening at the end is a clear moment to cheer.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "A clear build-up and a big awakening give the two minutes a real ending.",
+     "mr_fit": "The forward path suits a lane with a wall at the end, though one area is busy at a time.",
+     "players_fit": "A friendly story and one glowing place to go suit ages 5 to 10, with some crowding for four.",
+     "buildability": "Five parts, their pacing and the waking animation must be drawn in code and tuned."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This option turns finishing a picture into a small story with a beginning and a payoff, told without any text. The whole group works on one glowing part, so they move and celebrate together. A one-way path keeps players from walking head-on into each other.",
+    "sources": [
+     "th-walk-in-casual-play-needs-instant",
+     "sp-players-families",
+     "sp-spotter-for-groups"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Splash Garden is the pick because it is the closest to the creator's idea, a child of 5 can start it with one step and no reading, and the colours each family chooses make the finished picture their own."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Splash Garden",
+  "logline": "You are a family of painters: step on the paint drops that land on the floor, and every stomp bursts into colour until one pale garden becomes a picture only your family could have made.",
+  "pillars": [
+   "One rule, no reading: see a drop, step on it, see colour",
+   "Your colour stays: what you step on is still there at the end",
+   "One garden, one family: everyone fills the same picture for one team score"
+  ],
+  "art": {
+   "style": "Flat 2D colouring book on the LED floor: thick dark outlines, a pale cream page and bold round paint splats",
+   "mood": "Sunny, messy, cheerful and proud",
+   "prompt_style": "Flat 2D colouring-book garden glowing on an LED floor, thick dark navy outlines, pale cream base, bold red, yellow, blue, green and pink paint splats, cheerful family mood",
+   "palette": [
+    "#fff6e5",
+    "#e5383b",
+    "#ffc93c",
+    "#2b6cff",
+    "#3ccf6e",
+    "#ff6fa8"
+   ],
+   "palette_names": [
+    "Page cream",
+    "Paint red",
+    "Paint yellow",
+    "Paint blue",
+    "Paint green",
+    "Paint pink"
+   ]
+  },
+  "key_art": {
+   "caption": "One stomp, one burst of pink, and the whole family is painting the same garden.",
+   "prompt": "High three-quarter view of a rectangular interactive LED floor in a bright indoor shopping area, a blank softly lit wall screen at the far end. The floor shows a flat 2D colouring-book garden with thick dark navy outlines on pale cream: a sun, a flower, a butterfly and a tree, about half filled with red, yellow, blue, green and pink paint. Two parents and two children without headsets are spread out, looking down at their feet. In front, a young child stamps on a bright pink round drop and flat pink paint bursts into the flower petal underfoot. Three other round drops with dark rings wait in separate areas, and one soft round shadow shows where the next will land. Shoppers watch from the side. Clean even light."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The first drop",
+    "caption": "The floor is a pale garden drawing with one big drop pulsing in the middle. Someone steps on it, it bursts with a splash sound, and the round begins.",
+    "player_does": "Steps on the pulsing drop and discovers the only rule of the game."
+   },
+   {
+    "beat": "middle",
+    "title": "Pink or blue?",
+    "caption": "Round shadows shrink and drops land in different corners. The first stomp fills a garden part with that drop's colour, and later stomps add dots of other colours on top. A drop nobody wants simply fades, and another colour comes later.",
+    "player_does": "Chooses which drops to step on and which to let fade, deciding the colours of the garden."
+   },
+   {
+    "beat": "climax",
+    "title": "Fill the last gaps",
+    "caption": "In the last 15 seconds drops come faster and go first to the parts that are still pale. Everyone can see what is missing, and parents can call out the colours.",
+    "player_does": "Spreads out with the family and steps on the nearest drops to finish the picture together."
+   },
+   {
+    "beat": "end",
+    "title": "Our garden glows",
+    "caption": "The time ends and the whole garden glows on the floor. The wall shows the team score and one big word. Then the ready screen returns for the next family.",
+    "player_does": "Stands still, finds the colours they chose, and can start a new garden with one touch."
+   }
+  ],
+  "hud": [
+   "Floor: shrinking shadow where the next drop will land",
+   "Floor: bright drop with a dark ring, about 4 s to step on it",
+   "Floor: pale parts show what is still missing",
+   "Wall: time left as a shrinking bar with a number",
+   "Wall: one team score",
+   "Wall: one big word at the end, not needed to play"
+  ],
+  "flow": [
+   {
+    "t": "Ready",
+    "what": "The pale garden shows one pulsing drop. A touch starts the 120 s round."
+   },
+   {
+    "t": "0:00",
+    "what": "Slow start: one or two drops at a time, so the youngest child learns by stepping."
+   },
+   {
+    "t": "0:10",
+    "what": "Normal pace: a new drop about every 1.2 s, up to 5 at once, kept apart. The 16 garden parts begin to fill."
+   },
+   {
+    "t": "0:50",
+    "what": "Parts already coloured take dots of other colours. Each of the 4 objects (sun, flower, butterfly, tree) gives a short sparkle when its 4 parts are filled."
+   },
+   {
+    "t": "1:45",
+    "what": "Last 15 s: a drop about every 0.8 s, up to 6 at once, on the parts that are still pale first."
+   },
+   {
+    "t": "2:00",
+    "what": "Round over: drops stop, the whole garden glows, and the wall shows the team score and one big word."
+   },
+   {
+    "t": "2:08",
+    "what": "Ready screen. The next touch starts a fresh pale garden."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Starting drop",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.08,
+     "kind": "start"
+    },
+    {
+     "name": "Sun (4 parts)",
+     "x": 0.25,
+     "y": 0.22,
+     "r": 0.16,
+     "kind": "story"
+    },
+    {
+     "name": "Butterfly (4 parts)",
+     "x": 0.75,
+     "y": 0.22,
+     "r": 0.16,
+     "kind": "story"
+    },
+    {
+     "name": "Flower (4 parts)",
+     "x": 0.25,
+     "y": 0.76,
+     "r": 0.16,
+     "kind": "story"
+    },
+    {
+     "name": "Tree (4 parts)",
+     "x": 0.75,
+     "y": 0.76,
+     "r": 0.16,
+     "kind": "story"
+    },
+    {
+     "name": "Wall screen: time and score",
+     "x": 0.5,
+     "y": 0.04,
+     "r": 0.04,
+     "kind": "goal"
+    },
+    {
+     "name": "Shoppers watching",
+     "x": 0.95,
+     "y": 0.5,
+     "r": 0.05,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Does a 5-year-old step on the first drop and understand the game within 10 seconds, with nobody explaining?",
+   "Do 4 players spread out, or do two of them go for the same drop?",
+   "Do players notice that they choose the colours, and can they point to a part they coloured at the end?",
+   "Does a typical family finish all 16 parts, and is a 10-year-old still busy in the second minute?"
+  ],
+  "decisions": [
+   {
+    "what": "What the players do",
+    "choice": "Step on paint drops to fill one shared garden picture",
+    "by": "creator",
+    "quote": "drops of paint fall on the floor and the players step on them to finish one picture"
+   },
+   {
+    "what": "How players learn the rule",
+    "choice": "A single pulsing drop starts the game. Words and numbers on the wall are never needed to play.",
+    "by": "creator",
+    "quote": "understood without reading"
+   },
+   {
+    "what": "The picture",
+    "choice": "A garden with sun, flower, butterfly and tree in thick dark outlines on a pale base",
+    "by": "option"
+   },
+   {
+    "what": "Missed drops",
+    "choice": "They fade with no penalty, and no mistake ends the round",
+    "by": "option"
+   },
+   {
+    "what": "Instant response to every step",
+    "choice": "Each stomp gives a colour burst and a short splash sound made in code",
+    "by": "card",
+    "card": "th-walk-in-casual-play-needs-instant"
+   },
+   {
+    "what": "Paint colours",
+    "choice": "Cream, yellow, blue and green from the toy room palette, plus red and pink for the option's five paints. Outlines are dark navy #1f2340. Red is safe here because the game has no hazards.",
+    "by": "card",
+    "card": "pt-pal-toy-room"
+   },
+   {
+    "what": "Number of parts and what a second drop does",
+    "choice": "4 objects with 4 parts each. The first drop sets a part's colour; later drops add up to 3 dots on top, and after that the newest dot replaces the oldest. Nobody's base colour is erased.",
+    "by": "default"
+   },
+   {
+    "what": "Pace and points",
+    "choice": "A drop about every 1.2 s, then every 0.8 s in the last 15 s. 10 points per splat and 100 for each finished object.",
+    "by": "default"
+   },
+   {
+    "what": "If some parts are still pale at the end",
+    "choice": "They stay pale and the garden still glows, so there is no losing. The last drops go to pale parts first to make finishing likely.",
+    "by": "default"
+   },
+   {
+    "what": "Where shoppers stand",
+    "choice": "Along one long side, off the floor. The real position depends on the site.",
+    "by": "default"
+   },
+   {
+    "what": "End of the round",
+    "choice": "The round always ends by itself, a ready screen follows, and a touch starts a new game",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": 120,
+   "lighting": "studio",
+   "players_at_once": 4
+  },
+  "feelings": [
+   {
+    "feeling": "expression",
+    "beat": "middle",
+    "how": "Players choose which colours to step on and which to let fade, and those choices stay in the garden."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "The whole family sees the same pale gaps and spreads out to fill them before the time ends."
+   },
+   {
+    "feeling": "expression",
+    "beat": "end",
+    "how": "The finished garden glows and everyone can find the colours they chose."
+   }
+  ]
+ },
+ "build": {
+  "name": "Splash Garden",
+  "description": "Step on paint drops and fill one big garden picture together in two minutes.",
+  "game": {
+   "title": "Splash Garden",
+   "goal": "Step on the paint drops and fill the garden together before the time ends.",
+   "story": "You are a family of painters, and a pale garden is waiting under your feet. Paint drops are falling on the sun, the butterfly, the flower and the tree. Step on a drop and its colour splashes into the picture and stays. Which garden will your family make?",
+   "rules": [
+    "Step on the pulsing drop in the middle to start.",
+    "A shrinking shadow shows where a drop will land. Step on the drop while it is bright, about 4 seconds.",
+    "The first drop sets the colour of a garden part. Later drops add up to 3 dots on top.",
+    "Do not want a colour? Let the drop fade. Nothing is lost.",
+    "Each splat is 10 team points. Each of the 4 finished objects is 100.",
+    "One round is 120 seconds. In the last 15 seconds, drops go to the pale parts first."
+   ]
+  },
+  "gdd": {
+   "pitch": "Paint drops land all over a pale garden drawing, and every stomp bursts into colour that stays. In two minutes the whole family colours one picture that only they could have made.",
+   "players": "Families with children aged 5 to 10, up to 4 on the floor at once. Walk-up play: one rule and no reading. Older children and parents choose which colour goes where.",
+   "space": "The LED floor shows a cream page with 4 outlined objects in 4 areas: sun and butterfly on the wall side, flower and tree on the other. Each has 4 parts, so there are 16 parts to fill. Shadows, drops and splats all appear on the floor. The wall shows a shrinking time bar with a number, the team score and one big word at the start and end. None of it is needed to play.",
+   "core_loop": "See a drop land, step on it, watch its colour splash into the picture, look for the next one.",
+   "session_flow": "Ready: one drop pulses in the middle of a pale garden, and stepping on it starts the round. 0:00 to 0:10: a drop about every 2 s, at most 2 at once. 0:10 to 1:45: a drop about every 1.2 s, at most 5 at once. Until 0:50 about half of the drops favour pale parts, then they land on any part and more dots appear. An object sparkles when its 4 parts are filled. Two pale parts are held back until the last 15 s. 1:45 to 2:00: a drop about every 0.8 s, at most 6 at once, pale parts first. 2:00: drops stop and the garden glows for 8 s, then the ready screen returns. A touch from 1 s into the glow starts a new round at once.",
+   "roles": "Everyone is a painter with the same rule. Nobody owns a colour. Parents can play or call out colours from the side.",
+   "scoring": "One team score: 10 points per splat and 100 for each finished object (sun, butterfly, flower, tree). Missed drops cost nothing. There is no ranking and no losing.",
+   "safety": "Nothing chases or pushes players, so nobody needs to run backwards. Everything needed to play is on the floor, so nobody looks up at the wall while moving. Drops are 0.1 of the short side in radius, with a hit area of 0.12, and their centres stay at least 0.24 of the short side apart. Two children may still go for the same drop, so staff remind players to walk. The end glow pulses slowly, without flashing.",
+   "staff": "One staff member keeps the floor to 4 players, reminds children to walk and keeps shoppers off the floor. The game starts, ends and resets by itself.",
+   "spectators": "Shoppers stand along one long side, off the floor, with the exact spot depending on the site. They see the picture fill with colour and can call out colours and pale parts, above all in the last 15 seconds.",
+   "test_plan": "1) Does a 5 year old start and step on a second drop within 30 s without help? 2) With 1, 2 and 4 players, how many of the 16 parts are filled at 1:45 and 2:00? 3) Do children choose colours or step on everything? 4) Count near-collisions and cases where two players go for one drop. 5) Do 10 year olds ask to play again? 6) Bot test: taps all over, a full 120 s round and a restart.",
+   "standard": [
+    {
+     "rule": "lane-surfaces",
+     "how": "The floor holds the picture, drops and all input. The wall only shows time, score and a big status word."
+    },
+    {
+     "rule": "lane-players",
+     "how": "Made for up to 4 players. Each touch is handled alone and takes the nearest landed drop within 0.12 of the short side."
+    },
+    {
+     "rule": "lane-round",
+     "how": "A round lasts 120 s and ends by itself. The end glow lasts 8 s before the ready screen, and a touch from 1 s into the glow starts a new round."
+    },
+    {
+     "rule": "lane-comfort",
+     "how": "Navy outlines and strong paint on a cream page give high contrast. Drops are spaced apart, nothing chases players and the wall is never needed."
+    },
+    {
+     "rule": "lane-state",
+     "how": "State is plain JSON: 16 small parts, at most 6 drops and at most 30 short effects. The wall copes with an empty state."
+    },
+    {
+     "rule": "lane-sandbox",
+     "how": "Canvas 2D only, with short splash sounds made by WebAudio in code."
+    },
+    {
+     "rule": "lane-team",
+     "how": "One picture and one team score, with no rivalry between players."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "state.phase is ready, play or end. Taps anywhere are safe, and the timer ends the round even if nobody plays."
+    }
+   ]
+  },
+  "config": {
+   "players": 4,
+   "round_s": 120,
+   "colors": [
+    "#fff6e5",
+    "#e5383b",
+    "#ffc93c",
+    "#2b6cff",
+    "#3ccf6e",
+    "#ff6fa8",
+    "#1f2340"
+   ],
+   "code": "// Splash Garden: step on paint drops to fill one shared garden picture.\n(function () {\n  var ROUND_S = 120, LAST_S = 15, SLOW_S = 10, MID_S = 50, GLOW_S = 8;\n  var FALL_S = 1, LIVE_S = 4;          // shadow time, then time to step\n  var DROP_R = 0.1, HIT_R = 0.12;      // in units of the short side\n  var RESERVE = 2;                     // pale parts kept for the last 15 s\n  var PAGE = '#fff6e5', INK = '#1f2340';\n  var PAINT = ['#e5383b', '#ffc93c', '#2b6cff', '#3ccf6e', '#ff6fa8'];\n  // objects: 0 sun, 1 butterfly, 2 flower, 3 tree; parts: 4 quadrants each\n  var OBJ = [[0.25, 0.24], [0.75, 0.24], [0.25, 0.76], [0.75, 0.76]];\n  var fw = 1, fh = 1;                  // floor shape, learned in render\n  var audio = null;\n\n  function qx(q) { return q % 2 ? 1 : -1; }\n  function qy(q) { return q > 1 ? 1 : -1; }\n  // half size of an object in pixels, limited so shapes are not stretched much\n  function half(W, H) {\n    return [Math.min(0.23 * W, 0.39 * H), Math.min(0.23 * H, 0.39 * W)];\n  }\n  function partPos(p) {\n    var o = OBJ[Math.floor(p / 4)], q = p % 4, h = half(fw, fh);\n    return { x: o[0] + qx(q) * 0.54 * h[0] / fw, y: o[1] + qy(q) * 0.54 * h[1] / fh };\n  }\n  // distance in units of the short side\n  function dist(x1, y1, x2, y2) {\n    var m = Math.min(fw, fh);\n    return Math.hypot((x1 - x2) * fw / m, (y1 - y2) * fh / m);\n  }\n\n  function fresh(phase) {\n    var parts = [];\n    for (var i = 0; i < 16; i++) parts.push({ c: -1, last: -1, n: 0, dots: [] });\n    return { phase: phase, t: 0, clock: 0, next: 0.3, score: 0, parts: parts,\n      drops: [], fx: [], done: [0, 0, 0, 0], spark: [0, 0, 0, 0] };\n  }\n  function reset(s, phase) {\n    var n = fresh(phase);\n    for (var k in n) s[k] = n[k];\n  }\n  function addFx(s, x, y, c) {\n    s.fx.push({ x: x, y: y, c: c, a: 0 });\n    if (s.fx.length > 30) s.fx.shift();\n  }\n\n  // a short falling tone, like a splash\n  function splash(f) {\n    try {\n      if (!audio) audio = new AudioContext();\n      if (audio.state === 'suspended') audio.resume();\n      var o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;\n      o.type = 'sine';\n      o.frequency.setValueAtTime(f, t);\n      o.frequency.exponentialRampToValueAtTime(f * 0.4, t + 0.18);\n      g.gain.setValueAtTime(0.2, t);\n      g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);\n      o.connect(g); g.connect(audio.destination);\n      o.start(t); o.stop(t + 0.24);\n    } catch (e) { /* the game also works without sound */ }\n  }\n\n  function spawn(s) {\n    var last = s.t >= ROUND_S - LAST_S, pale = [], full = [], p, i;\n    for (p = 0; p < 16; p++) {\n      var taken = false;\n      for (i = 0; i < s.drops.length; i++) if (s.drops[i].p === p) taken = true;\n      if (!taken) (s.parts[p].c < 0 ? pale : full).push(p);\n    }\n    // keep a few gaps for the climax\n    var usePale = last || pale.length > RESERVE;\n    var first;\n    if (!usePale) first = full;\n    else if (last) first = pale;\n    else if (s.t < MID_S && Math.random() < 0.5) first = pale;\n    else first = pale.concat(full);\n    var groups = [first, usePale ? pale.concat(full) : full];\n    var gaps = [0.3, 0.24];            // far apart first, then closer\n    for (var g = 0; g < groups.length; g++) {\n      for (var k = 0; k < gaps.length; k++) {\n        var ok = groups[g].filter(function (n) {\n          var a = partPos(n);\n          return s.drops.every(function (d) { return dist(a.x, a.y, d.x, d.y) >= gaps[k]; });\n        });\n        if (!ok.length) continue;\n        p = ok[Math.floor(Math.random() * ok.length)];\n        var pos = partPos(p);\n        // a colour not on the floor now and not the last one offered here\n        var cols = [0, 1, 2, 3, 4].filter(function (c) {\n          return c !== s.parts[p].last && s.drops.every(function (d) { return d.c !== c; });\n        });\n        if (!cols.length) cols = [0, 1, 2, 3, 4].filter(function (c) { return c !== s.parts[p].last; });\n        var col = cols[Math.floor(Math.random() * cols.length)];\n        s.parts[p].last = col;\n        s.drops.push({ p: p, x: pos.x, y: pos.y, c: col, a: 0 });\n        return;\n      }\n    }\n  }\n\n  // paint a part: base colour first, then up to 3 dots on top\n  function paint(s, d) {\n    var part = s.parts[d.p];\n    if (part.c < 0) part.c = d.c;\n    else { part.dots[part.n % 3] = d.c; part.n++; }\n    s.score += 10;\n    addFx(s, d.x, d.y, d.c);\n    splash(420 + d.c * 70);\n    var o = Math.floor(d.p / 4), all = true;\n    for (var q = 0; q < 4; q++) if (s.parts[o * 4 + q].c < 0) all = false;\n    if (all && !s.done[o]) {\n      s.done[o] = 1; s.spark[o] = 1.5; s.score += 100;\n      splash(980);\n    }\n  }\n\n  function onTouch(pt, s) {\n    if (s.phase === 'ready') {\n      if (dist(pt.x, pt.y, 0.5, 0.5) <= 0.2) {\n        reset(s, 'play');\n        addFx(s, 0.5, 0.5, 4);\n        splash(600);\n      }\n      return;\n    }\n    if (s.phase === 'end') {\n      // short pause so a last stomp does not wipe the picture\n      if (s.t > 1) { reset(s, 'play'); splash(600); }\n      return;\n    }\n    var best = -1, bd = HIT_R;\n    for (var i = 0; i < s.drops.length; i++) {\n      var d = s.drops[i];\n      if (d.a < FALL_S) continue;\n      var r = dist(pt.x, pt.y, d.x, d.y);\n      if (r <= bd) { bd = r; best = i; }\n    }\n    if (best >= 0) paint(s, s.drops.splice(best, 1)[0]);\n    else addFx(s, pt.x, pt.y, -1);     // a soft ring, no penalty\n  }\n\n  function update(dt, s) {\n    s.clock += dt;\n    s.fx.forEach(function (f) { f.a += dt; });\n    s.fx = s.fx.filter(function (f) { return f.a < 0.6; });\n    for (var o = 0; o < 4; o++) s.spark[o] = Math.max(0, s.spark[o] - dt);\n    if (s.phase === 'ready') return;\n    s.t += dt;\n    if (s.phase === 'end') {\n      if (s.t >= GLOW_S) reset(s, 'ready');\n      return;\n    }\n    if (s.t >= ROUND_S) {\n      s.phase = 'end'; s.t = 0; s.drops = [];\n      splash(760);\n      return;\n    }\n    s.drops.forEach(function (d) { d.a += dt; });\n    s.drops = s.drops.filter(function (d) { return d.a < FALL_S + LIVE_S; });\n    var last = s.t >= ROUND_S - LAST_S;\n    var gap = s.t < SLOW_S ? 2 : last ? 0.8 : 1.2;\n    var max = s.t < SLOW_S ? 2 : last ? 6 : 5;\n    s.next = Math.min(s.next, gap) - dt;\n    if (s.next <= 0) {\n      if (s.drops.length < max) spawn(s);\n      s.next = gap;\n    }\n  }\n\n  // outline of one part, in object units (-1 to 1)\n  function shape(ctx, o, q) {\n    var x = qx(q), y = qy(q), a;\n    ctx.beginPath();\n    if (o === 0) {                     // sun: a quarter disc\n      a = [Math.PI, -Math.PI / 2, Math.PI / 2, 0][q];\n      ctx.moveTo(0, 0);\n      ctx.arc(0, 0, 0.9, a, a + Math.PI / 2);\n      ctx.closePath();\n    } else if (o === 1) {              // butterfly: a wing\n      ctx.ellipse(x * 0.5, y * 0.46, 0.54, 0.38, x * y * 0.7, 0, Math.PI * 2);\n    } else if (o === 2) {              // flower: a petal\n      ctx.arc(x * 0.5, y * 0.5, 0.46, 0, Math.PI * 2);\n    } else if (y < 0) {                // tree: top leaves\n      ctx.ellipse(x * 0.4, -0.5, 0.4, 0.44, 0, 0, Math.PI * 2);\n    } else {                           // tree: bottom leaves\n      ctx.ellipse(x * 0.5, 0.36, 0.5, 0.42, 0, 0, Math.PI * 2);\n    }\n  }\n\n  function disc(ctx, x, y, r, fill, line, lw) {\n    ctx.beginPath();\n    ctx.arc(x, y, Math.max(0, r), 0, Math.PI * 2);\n    if (fill) { ctx.fillStyle = fill; ctx.fill(); }\n    if (line) { ctx.strokeStyle = line; ctx.lineWidth = lw; ctx.stroke(); }\n  }\n\n  function drawObject(ctx, s, o, W, H, lw) {\n    var h = half(W, H), m = Math.min(W, H), q, k;\n    var glow = s.phase === 'end' ? 0.6 + 0.4 * Math.sin(s.clock * 3) : 0;\n    ctx.save();\n    ctx.translate(OBJ[o][0] * W, OBJ[o][1] * H);\n    for (q = 0; q < 4; q++) {\n      var part = s.parts[o * 4 + q];\n      ctx.save();\n      ctx.save(); ctx.scale(h[0], h[1]); shape(ctx, o, q); ctx.restore();\n      ctx.fillStyle = part.c < 0 ? '#ffffff' : PAINT[part.c];\n      ctx.fill();\n      if (glow > 0) { ctx.strokeStyle = '#ffc93c'; ctx.lineWidth = lw * (2 + 2 * glow); ctx.stroke(); }\n      ctx.strokeStyle = INK; ctx.lineWidth = lw; ctx.stroke();\n      ctx.clip();                      // dots stay inside the part\n      for (k = 0; k < part.dots.length; k++) {\n        var a = k * 2.1 + q;\n        disc(ctx, qx(q) * 0.5 * h[0] + Math.cos(a) * m * 0.05,\n          qy(q) * 0.5 * h[1] + Math.sin(a) * m * 0.05, m * 0.027,\n          PAINT[part.dots[k]], PAGE, lw * 0.5);\n      }\n      ctx.restore();\n    }\n    // fixed line details so each object is easy to recognise\n    ctx.save();\n    ctx.scale(h[0], h[1]);\n    ctx.beginPath();\n    if (o === 0) {\n      for (k = 0; k < 12; k++) {\n        var r = k * Math.PI / 6;\n        ctx.moveTo(Math.cos(r) * 0.95, Math.sin(r) * 0.95);\n        ctx.lineTo(Math.cos(r) * 1.04, Math.sin(r) * 1.04);\n      }\n    } else if (o === 1) ctx.ellipse(0, 0, 0.08, 0.7, 0, 0, Math.PI * 2);\n    else if (o === 2) ctx.arc(0, 0, 0.2, 0, Math.PI * 2);\n    else ctx.rect(-0.11, 0.35, 0.22, 0.68);\n    ctx.restore();\n    ctx.fillStyle = o === 2 || o === 3 ? PAGE : INK;\n    if (o !== 0) ctx.fill();\n    ctx.strokeStyle = INK; ctx.lineWidth = lw; ctx.stroke();\n    // sparkle: a ring of dots when the object is finished\n    if (s.spark[o] > 0) {\n      var u = 1 - s.spark[o] / 1.5;\n      for (k = 0; k < 10; k++) {\n        var b = k * Math.PI / 5 + u;\n        disc(ctx, Math.cos(b) * h[0] * (0.4 + 0.6 * u), Math.sin(b) * h[1] * (0.4 + 0.6 * u),\n          m * 0.018, '#ffc93c', INK, lw * 0.4);\n      }\n    }\n    ctx.restore();\n  }\n\n  function drawFloor(ctx, s, W, H) {\n    var m = Math.min(W, H), lw = Math.max(2, m * 0.009), o;\n    fw = W || 1; fh = H || 1;\n    ctx.fillStyle = PAGE;\n    ctx.fillRect(0, 0, W, H);\n    if (!s.parts) s = fresh('ready');\n    for (o = 0; o < 4; o++) drawObject(ctx, s, o, W, H, lw);\n    s.drops.forEach(function (d) {\n      var x = d.x * W, y = d.y * H, R = DROP_R * m;\n      if (d.a < FALL_S) {              // shrinking shadow before landing\n        disc(ctx, x, y, R * (1.5 - 0.5 * d.a / FALL_S), 'rgba(31,35,64,0.3)');\n        return;\n      }\n      var left = FALL_S + LIVE_S - d.a;\n      ctx.globalAlpha = Math.min(1, Math.max(0, left / 0.8));\n      disc(ctx, x, y, R * 0.94, PAINT[d.c], INK, lw * 1.6);\n      disc(ctx, x, y, R * 0.8, null, '#ffffff', lw * 0.7);\n      disc(ctx, x - R * 0.3, y - R * 0.3, R * 0.16, '#ffffff');\n      ctx.globalAlpha = 1;\n    });\n    s.fx.forEach(function (f) {        // bursts, or a soft ring for an empty step\n      var u = f.a / 0.6;\n      ctx.globalAlpha = Math.max(0, 1 - u);\n      if (f.c < 0) disc(ctx, f.x * W, f.y * H, m * (0.03 + 0.04 * u), null, INK, lw * 0.6);\n      else for (var k = 0; k < 9; k++) {\n        var a = k * Math.PI * 2 / 9;\n        disc(ctx, f.x * W + Math.cos(a) * m * 0.15 * u, f.y * H + Math.sin(a) * m * 0.15 * u,\n          m * 0.03 * (1 - 0.5 * u), PAINT[f.c], INK, lw * 0.4);\n      }\n      ctx.globalAlpha = 1;\n    });\n    if (s.phase === 'ready') {         // the one drop that starts the game\n      var r = m * (0.13 + 0.02 * Math.sin(s.clock * 4));\n      disc(ctx, W / 2, H / 2, r, PAINT[4], INK, lw * 1.8);\n      disc(ctx, W / 2, H / 2, r * 0.84, null, '#ffffff', lw);\n      disc(ctx, W / 2 - r * 0.3, H / 2 - r * 0.3, r * 0.16, '#ffffff');\n    }\n  }\n\n  function text(ctx, str, x, y, size, col) {\n    ctx.font = 'bold ' + Math.round(size) + 'px sans-serif';\n    ctx.textAlign = 'center';\n    ctx.textBaseline = 'middle';\n    ctx.fillStyle = col;\n    ctx.fillText(str, x, y);\n  }\n\n  function drawWall(ctx, s, W, H) {\n    var m = Math.min(W, H), phase = s.phase || 'ready', score = s.score || 0;\n    ctx.fillStyle = PAGE;\n    ctx.fillRect(0, 0, W, H);\n    for (var i = 0; i < 5; i++) {      // a row of paint at the bottom\n      disc(ctx, W * (0.1 + 0.2 * i), H * 0.92, m * 0.05, PAINT[i], INK, m * 0.008);\n    }\n    if (phase === 'play') {\n      var left = Math.max(0, ROUND_S - (s.t || 0));\n      ctx.fillStyle = '#ffffff';\n      ctx.fillRect(W * 0.08, H * 0.08, W * 0.84, H * 0.12);\n      ctx.fillStyle = PAINT[2];\n      ctx.fillRect(W * 0.08, H * 0.08, W * 0.84 * left / ROUND_S, H * 0.12);\n      ctx.strokeStyle = INK; ctx.lineWidth = m * 0.012;\n      ctx.strokeRect(W * 0.08, H * 0.08, W * 0.84, H * 0.12);\n      text(ctx, String(Math.ceil(left)), W / 2, H * 0.33, m * 0.16, INK);\n      text(ctx, String(score), W / 2, H * 0.62, m * 0.3, INK);\n    } else if (phase === 'end') {\n      text(ctx, 'WOW!', W / 2, H * 0.3, m * 0.28, PAINT[0]);\n      text(ctx, String(score), W / 2, H * 0.64, m * 0.28, INK);\n    } else {\n      text(ctx, 'SPLASH!', W / 2, H * 0.46, m * 0.2, INK);\n    }\n  }\n\n  window.GAME = {\n    title: 'Splash Garden',\n    init: function () { return fresh('ready'); },\n    onTouch: onTouch,\n    update: update,\n    render: function (ctx, surface, state, W, H) {\n      var s = state || {};\n      if (surface === 'wall') drawWall(ctx, s, W, H);\n      else drawFloor(ctx, s, W, H);\n    }\n  };\n})();\n"
+  },
+  "followed": [
+   {
+    "what": "What the players do",
+    "how": "onTouch takes the nearest landed drop and paint() colours its part of the one shared garden."
+   },
+   {
+    "what": "How players learn the rule",
+    "how": "The ready floor shows one pulsing drop in the middle, and stepping on it starts the round. The wall is never needed."
+   },
+   {
+    "what": "The picture",
+    "how": "drawObject draws the sun, butterfly, flower and tree with navy outlines on a cream page, with unfilled parts in white."
+   },
+   {
+    "what": "Missed drops",
+    "how": "A drop fades at the end of its 4 s with no score change. Nothing ends the round except the timer."
+   },
+   {
+    "what": "Instant response to every step",
+    "how": "Each stomp on a drop gives a colour burst and a WebAudio splash. A step on empty floor during the round gives a soft ring."
+   },
+   {
+    "what": "Paint colours",
+    "how": "The five paints, the cream page and navy #1f2340 are in config.colors and in the code. Red is an ordinary paint because there are no hazards."
+   },
+   {
+    "what": "Number of parts and what a second drop does",
+    "how": "16 parts in 4 objects. The first drop sets the base colour, and up to 3 dots follow, the newest replacing the oldest."
+   },
+   {
+    "what": "Pace and points",
+    "how": "A drop every 1.2 s (max 5), then every 0.8 s in the last 15 s (max 6), after a slow first 10 s (max 2). 10 points per splat and 100 per object."
+   },
+   {
+    "what": "If some parts are still pale at the end",
+    "how": "They stay pale and the whole garden still glows. In the last 15 s drops choose pale parts first."
+   },
+   {
+    "what": "Where shoppers stand",
+    "how": "The GDD puts them along one long side, off the floor, with the exact spot depending on the site."
+   },
+   {
+    "what": "End of the round",
+    "how": "The 120 s timer ends the round, the garden glows for 8 s and the ready screen returns. A touch starts a new game."
+   }
+  ],
+  "sources": [
+   {
+    "field": "round_s",
+    "value": "120",
+    "by": "creator"
+   },
+   {
+    "field": "players",
+    "value": "4, together",
+    "by": "creator"
+   },
+   {
+    "field": "code",
+    "value": "main rule: step on drops to fill one picture",
+    "by": "creator"
+   },
+   {
+    "field": "soft failure and instant feedback",
+    "value": "fade, burst, sound",
+    "by": "card",
+    "card": "th-walk-in-casual-play-needs-instant"
+   },
+   {
+    "field": "colors",
+    "value": "5 paints, cream, navy",
+    "by": "prototype"
+   },
+   {
+    "field": "pace and points",
+    "value": "1.2 s, 0.8 s; 10 and 100",
+    "by": "prototype"
+   },
+   {
+    "field": "slow start gap",
+    "value": "2 s for the first 10 s",
+    "by": "default"
+   },
+   {
+    "field": "pale parts kept for the last 15 s",
+    "value": "2",
+    "by": "default"
+   },
+   {
+    "field": "drop spacing and hit radius",
+    "value": "0.24 apart, hit 0.12",
+    "by": "default"
+   },
+   {
+    "field": "end screen",
+    "value": "8 s glow, touch after 1 s",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

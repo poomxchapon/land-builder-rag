@@ -1,0 +1,200 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Heart of the Hollow Wood",
+  "description": "A sword hero crosses a spooky pine forest in 4 chapters and faces the Hollow King, played patrol by patrol on the hall projector.",
+  "game": {
+   "title": "Heart of the Hollow Wood",
+   "goal": "Cross the Hollow Wood, finish every chapter and break the crown of the Hollow King.",
+   "story": "Deep in the Hollow Wood the lanterns are going out, and something old stirs beneath the oak. One Scout holds the sword while the patrol shouts advice. Walk the path, light the glade, face the beast and wake the Hollow King, then break his crown.",
+   "rules": [
+    "W A S D to move, mouse to aim, left click to swing, Space or right click to dash.",
+    "Finish each chapter's goal to move on. Clear the boss to win.",
+    "Three kills in a row, quickly and without being hurt, make your sword hit twice as hard for a few seconds.",
+    "Shields block hits from the front: hit them from the side. Red rings show where danger lands, so dash out.",
+    "The game has no time limit of its own. The leader calls time at 10 minutes and writes down the chapter reached and the score.",
+    "Every patrol plays the same four chapters and boss. Ranking is by final score, then by chapters cleared for runs that were stopped."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "night",
+   "hero": {
+    "look": "knight"
+   },
+   "speed": 0.9,
+   "boss": {
+    "name": "The Hollow King",
+    "intro": "The Hollow King wakes beneath the old oak. Break his crown!"
+   },
+   "chapters": [
+    {
+     "title": "Whispering Path",
+     "line": "Swing with left click. Three hits in a row make the last one hit hard.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Lantern Glade",
+     "line": "Shields guard their front. Hit them from the side.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Gather the lanterns",
+      "color": "#ffcc55",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "Beast Hollow",
+     "line": "Watch the red ring, dash out with Space, strike its back. Something bigger waits ahead.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 45,
+      "text": "Survive the beast"
+     }
+    },
+    {
+     "title": "The Crowned Path",
+     "line": "The pack hunts together. Keep moving and pick your targets.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.last = -100;\ngame.vars.warned = false;\ngame.on('kill', function (e) {\n  var t = game.state.time;\n  if (t - game.vars.last < 8) {\n    game.vars.streak = game.vars.streak + 1;\n  } else {\n    game.vars.streak = 1;\n  }\n  game.vars.last = t;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(2, 6);\n    game.fx(e.x, e.z, '#ffcc55');\n    game.say('Lantern surge', 'Three quick kills! Your sword burns bright.');\n  }\n});\ngame.on('hurt', function (d) {\n  game.vars.streak = 0;\n});\ngame.on('tick', function (dt) {\n  if (!game.vars.warned && game.state.time >= 540) {\n    game.vars.warned = true;\n    game.say('One minute left', 'The leader calls time at 10 minutes.');\n  }\n});"
+  },
+  "art_change": "Dark pine forest at night with warm lantern glow and light mist, low-poly, never gory.",
+  "followed": [
+   {
+    "what": "Four chapters then the fixed boss",
+    "how": "Whispering Path, Lantern Glade, Beast Hollow and The Crowned Path, then The Hollow King."
+   },
+   {
+    "what": "Chapter goals and foes",
+    "how": "Clear 4 grunts; collect 4 lanterns with 2 shields and 2 grunts; survive 45 s against 1 beast and 2 grunts; clear 3 grunts, 2 shields and 1 archer. No beast in chapter 1."
+   },
+   {
+    "what": "Boss name and intro line",
+    "how": "The Hollow King with the exact intro line from the prototype."
+   },
+   {
+    "what": "Look: dark pine forest, lantern glow, spooky but not gory",
+    "how": "Forest theme, orchard scene (trees and grass) at night, lantern collect items in warm gold."
+   },
+   {
+    "what": "Controls and rules the player reads",
+    "how": "WASD, mouse, left click, Space or right click are listed in the rules, with no time limit in the game."
+   },
+   {
+    "what": "No game time limit and a 600 s cut-off by the leader",
+    "how": "No time limit in the config. The rules say the leader calls time and notes chapter and score. The script shows a one-minute warning at 540 s."
+   },
+   {
+    "what": "Fair ranking across harder chapters",
+    "how": "Every patrol plays the same content. Rank by final score, then by chapters cleared for stopped runs."
+   },
+   {
+    "what": "Per-chapter hero speed (0.8, 0.9, 1.0, 1.0)",
+    "how": "The engine has one speed for the whole game, so it is set to 0.9. The chapters differ by foes instead."
+   },
+   {
+    "what": "Heal 2 after each chapter",
+    "how": "Left to the engine's chapter break heal. The script adds no extra healing."
+   },
+   {
+    "what": "Three hits in a row make the last one hit hard",
+    "how": "The 3-hit sword combo is the engine's. The script adds a separate surge for three quick kills."
+   }
+  ],
+  "sources": [
+   {
+    "field": "chapters",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "orchard at night",
+    "by": "default"
+   },
+   {
+    "field": "speed",
+    "value": "0.9",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "The Hollow King",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "quick-kill surge and 540 s warning",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none, leader stops at 600 s",
+    "by": "creator"
+   },
+   {
+    "field": "play mode",
+    "value": "race, 18 playing",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

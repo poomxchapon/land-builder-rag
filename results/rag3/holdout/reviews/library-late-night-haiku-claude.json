@@ -1,0 +1,39 @@
+{
+ "game": "library-late-night",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The 7:55 pm warning tone and the engine-driven 8 pm stop, since the runner only plays tones on checkpoint arrival. The claim that the score reached at 8 pm counts, which contradicts its own note that results post only when a run ends. The spawn-to-hazard distance of 2.5 m, which is really about 1.9 m (harmless).",
+   "why": "The route is concrete and checks out. It has 4 stops 1.2 m apart in a line inside the 2.04 m limit, a 1.6 m portal leg with one 90 degree turn, and hazards about 1.12 m from the stops. All coordinates are inside the usable range. Spooky labels give the haunted-library feel. Players get exactly the requested walk, dodge and portal escape. The leaderboard change to ranking by score is stated. However, the Pick says fastest escape, which is inconsistent. 'Jump moments' were misread as physical jumps and the scare wish is left silently thin. The 7:55 warning is promised without engine support."
+  },
+  "B": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 3,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Jump-scare sound and light flicker at hazards, since only a short tone plays on checkpoint arrival. Real shelves treated as collision bounds. Drifting pages and mist reacting to play. The 90 to 150 s run times, because a route here takes well under a minute. The 7:55 lobby warning and the engine hard stop. The use of the full 6 x 5 m with no coordinates and no 0.6 m edge margin, so the 6-checkpoint layout is unverified.",
+   "why": "The genre and core loop are right, and the theme is handled well with no gore. It is a vague plan with no positions, and it never checks that 6 stops fit this floor. It stretches the timeline over a walk that takes under a minute. It silently adds a 180 s turn cap although the creator said turns can be as long as players like. It promises scare effects and shelf collision that the engine cannot do. It says nothing about these limits."
+  },
+  "build": "A",
+  "why": "A gives a buildable, verified route that delivers the walk, dodge and portal escape on this floor, and it states most of its limits. B promises impossible scare effects, silently caps turns, and gives no layout that can be checked."
+ }
+}

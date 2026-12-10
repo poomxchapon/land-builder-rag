@@ -1,0 +1,676 @@
+{
+ "id": "coral-guard",
+ "set": "battle",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 32.896,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14624,
+    "output": 3290,
+    "thinking": 0
+   },
+   "rag": [
+    "cu-underwater",
+    "th-target-feelings-guide-design-options",
+    "gn-battle-kids-ramp",
+    "cs-pc-fantasy-story",
+    "gn-turn-taking-tactics-time-trial",
+    "gn-cross-example-one-world",
+    "cu-pirates",
+    "pu-edu-age-bands",
+    "st-voice-educators"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 35.607,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16376,
+    "output": 3927,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-battle-kids-ramp",
+    "pt-pal-underwater",
+    "cu-pirates",
+    "cs-pc-fantasy-story",
+    "st-battle-foe-meaning",
+    "pt-flow-battle-3min-pc",
+    "pt-sb-battle-beats",
+    "pu-edu-immune-battle",
+    "gn-battle-boss-fixed"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 63.06,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+    ]
+   ],
+   "usage": {
+    "input": 42873,
+    "output": 7409,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-battle-kids-ramp",
+    "cu-pirates",
+    "cs-pc-gamers",
+    "cu-ice-frost",
+    "st-battle-foe-meaning",
+    "pt-pal-underwater"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Reef Guard: Defend the Coral Nursery",
+    "pitch": "You are the youngest guard of the reef, and hungry crabs are marching on the baby corals. Protect the nursery chapter by chapter, then send Grumble the moray eel back to his cave.",
+    "core_loop": "Spot who is heading for the nursery, dash in, bonk them away, then carry a coral piece to its bed before the next group arrives.",
+    "mechanics": "Battle on PC, third person, with a 3-hit combo and a dash. There are 4 short chapters of 3 to 5 enemies, then the boss. Chapter 1: clear the basic crabs (grunts). Chapter 2: defend the nursery core from shield crabs and grunts. Chapter 3: collect loose coral pieces and carry them to a planting zone while one big crab (beast) and a grunt get in the way. Chapter 4: survive an easy final mix with one light rain of warning rings. Then the boss, Grumble the Moray. The player has 10 health and heals 2 after each chapter. No time limit: the clock only counts up, and the chapters are sized for about 6 minutes. The chapter story lines teach one true fact: a coral is an animal, made of tiny creatures called polyps.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy comes from being the guard the nursery depends on; challenge comes from a gentle ramp that ends in a boss.",
+    "environment_fit": "Made for a computer screen, so no real floor is needed. It uses the ice theme in the crystal cave scene, the closest look to a cool blue sea cave; the engine has no underwater battle scene.",
+    "players_fit": "Children aged 8 to 11 get few enemies, healing between chapters and only two actions, strike and dash. Enemies are sent away in the story, with no gore.",
+    "theme": "Ice theme in a crystal cave, told as a blue sea cave with a coral nursery",
+    "lighting": "default",
+    "route": "Hub: the nursery sits in the middle of the arena, enemies come in from the edges and the player keeps returning to the centre.",
+    "risks": [
+     "Enemies keep the engine's own look, so the crabs and the moray are told by the story and names, not by new models.",
+     "Defending while watching warning rings may be busy for some 8-year-olds, so enemy counts must stay low."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Anyone passing the screen can see the nursery, the enemies approaching and the boss fight.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "It plays out the brief's own story directly: protect, defend, then face the moray.",
+     "mr_fit": "Judged as fit to PC: keyboard and mouse suit the action, but the scene is a cave, not a reef.",
+     "players_fit": "The kids' ramp with 3 to 5 enemies suits ages 8 to 11, though action is the hardest to control of the three.",
+     "buildability": "Defend, collect and clear goals and carrying to a zone are all in the battle kit; the sea look is only suggested."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The brief asks to protect a nursery from attackers, and a defend goal is exactly that. The gentle ramp keeps the challenge fair for ages 8 to 11, and the boss gives the moray a big friendly finish.",
+    "sources": [
+     "gn-battle-kids-ramp",
+     "st-voice-educators",
+     "cu-underwater"
+    ]
+   },
+   {
+    "title": "Coral Keeper's Chessboard",
+    "pitch": "The seabed is a board and you are the sea guard who moves like a chess piece. Reach each threatened coral in the right order without crossing a crab's watch.",
+    "core_loop": "Look at the board, see which squares the crabs watch, plan a path, and move on the beat to the next coral.",
+    "mechanics": "Tactics on PC with 4 boards of 6 x 8 squares, each proved solvable by code. Board 1: rook, targets only. Board 2: rook with one slow guard, told as a crab. Board 3: bishop with one slow guard. Board 4: bishop with one slow guard and cracked squares, with the guard told as the moray eel. Targets are coral beds to reach in a set order. No time limit: the clock counts up for the leaderboard, and the boards are sized for about 6 minutes. The board story lines teach one true fact: coral bleaches, turning pale, when the water stays too warm.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from planning a safe path past a moving watch; fantasy comes from being the clever guard who outsmarts crabs.",
+    "environment_fit": "The whole 6 x 8 board fits on a computer screen, so the next coral and the watched squares can be seen together with no camera work.",
+    "players_fit": "Rook and bishop have simple straight and diagonal moves, and one slow guard matches what ages 8 to 10 can plan around. Older children can chase a faster time.",
+    "theme": "A seabed board told through story lines, with coral beds as targets",
+    "lighting": "default",
+    "route": "Zig-zag across the board from coral to coral in the set order.",
+    "risks": [
+     "Children who have never played chess need the first board to teach the rook's move.",
+     "The sea world lives mostly in the story lines, so it feels less like being underwater."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Someone beside the screen could follow the current target and the watched squares.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Outsmarting guards is satisfying, but it is quieter than protecting the nursery from attackers.",
+     "mr_fit": "Judged as fit to PC: the full board is readable on one screen with very simple input.",
+     "players_fit": "Rook, bishop and one slow guard suit the age band, but chess newcomers may need help.",
+     "buildability": "Everything is standard for the tactics engine, and code checks that each board can be solved."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "It answers the wish for challenge with thinking instead of fast fingers, which keeps controls very simple. The crabs and moray become watchers to outsmart, so it stays friendly.",
+    "sources": [
+     "pu-edu-age-bands",
+     "gn-turn-taking-tactics-time-trial",
+     "st-voice-educators"
+    ]
+   },
+   {
+    "title": "The Night Patrol of the Coral Nursery",
+    "pitch": "Put on the sea guard's badge and swim your patrol through a glowing reef. Tend every baby coral, slip past the crabs, and reach the safe portal beyond the moray's cave.",
+    "core_loop": "Follow the reef path to the next coral, tend it, and steer around the crab patches on the way.",
+    "mechanics": "Runner on PC, played with WASD. There are 7 checkpoints touched in order, with short labels such as 'Check the baby corals', 'Meet the tiny polyps' and 'Pass the moray's cave'. There are 3 hazards: two crab patches and the moray's doorway. Touching one sends the player back to the last checkpoint and costs 25 points. The time limit is 360 s, and the portal is the finish with a time bonus. The labels and intro card teach one true fact: coral polyps are tiny animals that build the reef.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy comes from patrolling a glowing reef as its guard; light challenge comes from three hazards and the clock.",
+    "environment_fit": "On a computer screen the night lighting keeps glowing kelp and jellyfish clear, and the reef models give a true underwater look with no real space needed.",
+    "players_fit": "Walking with WASD is the simplest control of the three, short labels suit ages 8 to 11, and a mistake only sends you back to the last checkpoint.",
+    "theme": "Underwater reef with coral arches, glowing kelp, jellyfish and giant clams",
+    "lighting": "night",
+    "route": "A loop around the reef that starts at the nursery and returns to a portal beside it.",
+    "risks": [
+     "Crabs and the moray are hazards on the path, so the player avoids them and does not fight them off.",
+     "Confident 11-year-olds may find it easy; the score and time bonus are the main reasons to replay."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "tour",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No spectators are planned. Anyone beside the screen would see a glowing reef tour and the moray's doorway near the end.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Beautiful and calm, but it has less challenge and less protecting than the brief suggests.",
+     "mr_fit": "Judged as fit to PC: a simple WASD course with a reef look that reads well on screen.",
+     "players_fit": "Simple controls and friendly setbacks match the constraints for ages 8 to 11.",
+     "buildability": "Reef models, ordered checkpoints, hazards and the portal are all standard for the runner engine."
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "It gives the strongest underwater fantasy and the simplest controls in the brief. The labels can carry the coral fact naturally, at the cost of a softer challenge.",
+    "sources": [
+     "cu-underwater",
+     "pu-edu-age-bands",
+     "st-voice-educators"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Reef Guard: Defend the Coral Nursery is my pick because it is the only option where the child actively protects the nursery and faces the moray, serving both fantasy and challenge with a gentle ramp."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Reef Guard: Defend the Coral Nursery",
+  "logline": "You are the youngest guard of the reef: bonk hungry crabs away from the baby corals, replant the loose pieces, then send Grumble the moray eel back to his cave.",
+  "pillars": [
+   "The nursery needs me: every chapter is about keeping the baby corals safe",
+   "Fair and friendly: few enemies, clear warnings, two main actions, nobody is hurt in the story",
+   "One true fact: a coral is an animal, made of tiny creatures called polyps"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: an icy blue crystal cave told as a sea cave",
+   "mood": "Cool, brave and friendly",
+   "prompt_style": "stylized low-poly 3D, flat shaded, icy blue crystal cave, cool clear light, friendly heroic mood for children",
+   "palette": [
+    "#0a4f8f",
+    "#5fb8e8",
+    "#e6fbff",
+    "#2a9d8f",
+    "#e53935"
+   ],
+   "palette_names": [
+    "Ocean blue",
+    "Ice blue",
+    "Bubble white",
+    "Kelp green",
+    "Warning red (rings only)"
+   ]
+  },
+  "key_art": {
+   "caption": "Grumble the Moray slams a warning ring, and the young reef guard dashes clear to protect the nursery.",
+   "prompt": "Third-person PC game view from behind and slightly above a small low-poly hero with a sword, dashing out of a glowing red warning ring on the floor. Ahead stands a large crowned low-poly warrior boss with two small simple enemies beside him. Around them is an arena in a crystal cave with tall pale blue crystals, and a glowing marked circle on the floor at the centre. Cool clear ice-blue light, flat shaded, friendly adventure mood, no gore, no text."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The first crabs",
+    "caption": "Chapter 1. \"Small crabs are creeping toward the nursery. Guard, you are on duty!\" Four basic enemies walk in from the edges of the cave.",
+    "player_does": "Moves around, learns the 3-hit combo and bonks all four crabs away."
+   },
+   {
+    "beat": "middle",
+    "title": "Hold the nursery, plant the corals",
+    "caption": "In chapter 2, hard-shelled crabs block hits from the front while you defend the nursery core. In chapter 3, one big crab and two small ones get in the way as you replant three coral pieces. Its line: \"A coral is an animal, made of tiny creatures called polyps. Plant the pieces so they can grow!\"",
+    "player_does": "Dashes around the shields to strike from behind, then picks up three coral pieces one by one and carries them to the planting bed."
+   },
+   {
+    "beat": "climax",
+    "title": "Grumble the Moray",
+    "caption": "Chapter 4 is a short survival with one light rain of warning rings, shaken loose by Grumble. Then he comes: \"Grumble wants the nursery for lunch. Send him home, Reef Guard!\" He slams red rings, calls small crabs and speeds up below half health.",
+    "player_does": "Survives the falling rings, then dashes out of Grumble's red rings and lands the 3-hit combo until he gives up."
+   },
+   {
+    "beat": "end",
+    "title": "The nursery is safe",
+    "caption": "The story says Grumble has gone back to his cave. The cave is calm, the nursery is safe, and the score and time appear.",
+    "player_does": "Reads the score and time, and decides whether to try for a faster run."
+   }
+  ],
+  "hud": [
+   "Player health (10)",
+   "Chapter number and goal",
+   "Nursery core health (chapter 2)",
+   "Coral pieces planted, out of 3 (chapter 3)",
+   "Score and time counting up",
+   "Boss health (final fight)"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Story card and controls: move, strike, dash"
+   },
+   {
+    "t": "0:20",
+    "what": "Chapter 1, clear: 4 small crabs; learn the 3-hit combo"
+   },
+   {
+    "t": "1:10",
+    "what": "Chapter 2, defend: 2 shield crabs and 2 small crabs head for the nursery core; learn to dash around shields"
+   },
+   {
+    "t": "2:10",
+    "what": "Chapter 3, collect: carry 3 coral pieces to the planting bed while 1 big crab and 2 small crabs get in the way; read the coral fact"
+   },
+   {
+    "t": "3:30",
+    "what": "Chapter 4, survive: 40 seconds against 3 small crabs and 1 shield crab, with one light rain of warning rings"
+   },
+   {
+    "t": "4:20",
+    "what": "Boss: Grumble the Moray, with red rings and small crabs he calls in"
+   },
+   {
+    "t": "5:40",
+    "what": "The nursery is safe: score and time, ending at about 6:00"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Guard start",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Nursery core (chapter 2)",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.1,
+     "kind": "story"
+    },
+    {
+     "name": "Planting bed (chapter 3)",
+     "x": 0.5,
+     "y": 0.65,
+     "r": 0.05,
+     "kind": "goal"
+    },
+    {
+     "name": "Coral piece, left",
+     "x": 0.2,
+     "y": 0.6,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Coral piece, right",
+     "x": 0.8,
+     "y": 0.6,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Coral piece, far side",
+     "x": 0.3,
+     "y": 0.28,
+     "r": 0.04,
+     "kind": "story"
+    },
+    {
+     "name": "Grumble the Moray",
+     "x": 0.5,
+     "y": 0.15,
+     "r": 0.1,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can an 8-year-old see a warning ring and dash out in time, both in the rain and against the boss?",
+   "Do players work out, without help, that shield crabs must be hit from the side or behind?",
+   "After playing, can a child say in their own words that a coral is an animal made of polyps?",
+   "Does a first run take about 6 minutes, and do most children reach Grumble?"
+  ],
+  "decisions": [
+   {
+    "what": "Story and role",
+    "choice": "The player is the young sea guard who protects the nursery from crabs and the moray",
+    "by": "creator",
+    "quote": "a young sea guard protects a coral nursery from hungry crabs and a moray eel"
+   },
+   {
+    "what": "Tone, lesson and controls",
+    "choice": "Enemies are bonked away in the story, one coral fact is taught, and the actions are move, strike and dash (pick-ups and carrying add no extra attack)",
+    "by": "creator",
+    "quote": "friendly, teach one true fact about coral, simple controls",
+    "conflict": "A sword fight is busier than a walking course for some 8-year-olds. Low enemy counts help; a walking course would be simpler. Keep the battle?"
+   },
+   {
+    "what": "Chapter goals",
+    "choice": "Four chapters: clear, defend, collect and carry, survive, then the boss",
+    "by": "option"
+   },
+   {
+    "what": "Difficulty ramp",
+    "choice": "3 to 5 enemies per chapter, one big crab only, in chapter 3 with two small crabs so the total is 3, and rain only once",
+    "by": "card",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "what": "How the enemies look",
+    "choice": "Crabs are told by names and story lines; the enemies keep the engine's own look, with no crab models",
+    "by": "engine"
+   },
+   {
+    "what": "How Grumble looks and fights",
+    "choice": "The boss is the engine's large crowned warrior, not an eel model. Only his name and intro line are ours; he slams red rings, calls 2 small enemies every few seconds and gets faster below half health",
+    "by": "engine"
+   },
+   {
+    "what": "The sea look",
+    "choice": "Ice theme in the crystal cave scene. The palette here is a mood guide: the engine uses the theme's own colours and has no underwater scene or coral models. Coral pieces are simple item shapes and the nursery is a marked core",
+    "by": "engine"
+   },
+   {
+    "what": "Health",
+    "choice": "10 health, with 2 healed after each chapter",
+    "by": "engine"
+   },
+   {
+    "what": "Climax",
+    "choice": "Grumble is hinted at in chapter 4's line, so his arrival pays off the story",
+    "by": "card",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "what": "Where the fact appears",
+    "choice": "Chapter 3's story line, beside the replanting task",
+    "by": "default"
+   },
+   {
+    "what": "Small numbers",
+    "choice": "3 coral pieces to plant, and 40 seconds to survive in chapter 4",
+    "by": "default"
+   },
+   {
+    "what": "Losing",
+    "choice": "The run ends if the guard's health or the nursery core's health reaches zero, and the player can try again",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "default",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "The first line puts the player on duty as the guard the baby corals depend on."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Grumble's rings and helpers test the dash and combo learned in the earlier chapters."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "end",
+    "how": "Grumble goes home and the nursery is safe because the young guard protected it."
+   }
+  ]
+ },
+ "build": {
+  "name": "Reef Guard: Defend the Coral Nursery",
+  "description": "A friendly solo PC battle: bonk hungry crabs away, replant three coral pieces and send Grumble the moray eel home.",
+  "game": {
+   "title": "Reef Guard: Defend the Coral Nursery",
+   "goal": "Keep the coral nursery safe through 4 chapters, then send Grumble the moray eel home.",
+   "story": "You are the youngest guard of the reef, and hungry crabs are creeping toward the baby corals. Bonk them away, replant the loose coral pieces and get ready for Grumble the moray eel. Nobody gets hurt: everyone you bonk just goes home.",
+   "rules": [
+    "Move, strike and dash. Three strikes in a row make a combo.",
+    "Hard-shelled crabs block hits from the front. Dash around and bonk them from behind.",
+    "Chapter 2: keep the nursery core safe until the crabs give up. Chapter 4: hold out until the cave stops shaking. Step out of the red warning rings!",
+    "Chapter 3: touch a coral piece to pick it up, then carry it into the planting bed. Plant 3, one at a time.",
+    "You have 10 health and get 2 back after each chapter. If your health or the nursery core reaches zero, you can try again.",
+    "The clock only counts up, so you can try for a faster run."
+   ]
+  },
+  "config": {
+   "theme": "ice",
+   "scene": "crystal",
+   "hero": {
+    "look": "ranger",
+    "body": "#2a9d8f",
+    "cape": "#0a4f8f"
+   },
+   "boss": {
+    "name": "Grumble the Moray",
+    "intro": "Grumble wants the nursery for lunch. Send him home, Reef Guard!"
+   },
+   "chapters": [
+    {
+     "title": "The first crabs",
+     "line": "Small crabs are creeping toward the nursery. Guard, you are on duty!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Hold the nursery",
+     "line": "Hard-shelled crabs are coming for the baby corals. Dash around their shells!",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 45,
+      "text": "Protect the coral nursery"
+     }
+    },
+    {
+     "title": "Plant the corals",
+     "line": "A big crab is in the way! A coral is an animal, made of tiny creatures called polyps. Plant the pieces so they can grow!",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear",
+      "text": "Plant 3 coral pieces"
+     }
+    },
+    {
+     "title": "The cave shakes",
+     "line": "Grumble is stirring and shaking the cave! Watch for falling rings and hold off the crabs.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 40,
+      "text": "Hold out until the shaking stops"
+     }
+    }
+   ],
+   "script": "var v = game.vars;\nfunction reset() {\n  v.active = false;\n  v.carry = false;\n  v.planted = 0;\n  v.piece = null;\n  v.bed = null;\n}\nfunction spot(i) {\n  var a = game.state.arena;\n  var list = [\n    { x: -0.6 * a.w, z: 0.2 * a.d },\n    { x: 0.6 * a.w, z: 0.2 * a.d },\n    { x: -0.4 * a.w, z: -0.44 * a.d }\n  ];\n  return list[i];\n}\nfunction showPiece() {\n  var p = spot(v.planted);\n  v.piece = game.item({ x: p.x, z: p.z, tag: 'coral', color: '#2a9d8f', shape: 'star' });\n  game.hud('Find the coral piece. Planted: ' + v.planted + ' of 3');\n}\nfunction plant() {\n  var p = game.state.player;\n  v.carry = false;\n  v.planted = v.planted + 1;\n  game.fx(p.x, p.z, '#e6fbff');\n  if (v.planted >= 3) {\n    v.active = false;\n    if (v.bed) { game.remove(v.bed); v.bed = null; }\n    game.hud('');\n    game.say('All planted!', 'The coral pieces can grow again.');\n    game.next();\n  } else {\n    showPiece();\n  }\n}\nreset();\ngame.on('start', function () { reset(); });\ngame.on('chapter', function (i) {\n  if (v.piece) { game.remove(v.piece); }\n  if (v.bed) { game.remove(v.bed); }\n  reset();\n  game.hud('');\n  if (i === 2) {\n    game.hold();\n    v.active = true;\n    v.bed = game.zone({ x: 0, z: 0.3 * game.state.arena.d, r: 1.6, tag: 'bed', color: '#0a4f8f' });\n    showPiece();\n  }\n});\ngame.on('pickup', function (e) {\n  if (!v.active || e.tag !== 'coral') { return; }\n  v.piece = null;\n  v.carry = true;\n  game.fx(e.x, e.z, '#5fb8e8');\n  game.hud('Carry it to the planting bed. Planted: ' + v.planted + ' of 3');\n});\ngame.on('tick', function (dt) {\n  if (!v.active || !v.carry) { return; }\n  var zones = game.state.zones;\n  for (var i = 0; i < zones.length; i++) {\n    if (zones[i].tag === 'bed' && zones[i].inside) {\n      plant();\n      return;\n    }\n  }\n});\ngame.on('win', function () {\n  game.say('The nursery is safe', 'Grumble has gone back to his cave. Well done, Reef Guard!');\n});"
+  },
+  "followed": [
+   {
+    "what": "Story and role",
+    "how": "The story card and every chapter line make the player the young guard who protects the nursery from crabs and the moray."
+   },
+   {
+    "what": "Tone, lesson and controls",
+    "how": "Crabs are bonked away and go home, one coral fact is taught, and the rules use only move, strike and dash. Pick-up and planting happen by touch and by walking in."
+   },
+   {
+    "what": "Chapter goals",
+    "how": "Clear, defend, collect and carry, survive, then the boss. Chapter 3 is stored as a clear goal held open by the script, so the engine adds no second set of items: it ends when 3 pieces are planted."
+   },
+   {
+    "what": "Difficulty ramp",
+    "how": "Chapter foes are 4, 4, 3 and 4. The one big crab comes in chapter 3 with two small crabs, and only chapter 4 has rain."
+   },
+   {
+    "what": "How the enemies look",
+    "how": "Crabs appear only in names and story lines. The foes are the engine's grunt, shield and beast with their own look."
+   },
+   {
+    "what": "How Grumble looks and fights",
+    "how": "Only his name and intro line are set. His rings, helpers and faster second half are left to the engine."
+   },
+   {
+    "what": "The sea look",
+    "how": "Ice theme and crystal scene with the scene's own light. Coral pieces are star items, the planting bed is a floor circle and the nursery is the defend core."
+   },
+   {
+    "what": "Health",
+    "how": "The engine's 10 health and 2 healed after each chapter are kept and told in the rules. The script never heals or hurts."
+   },
+   {
+    "what": "Climax",
+    "how": "Chapter 4's line says Grumble is shaking the cave, then he arrives as the boss."
+   },
+   {
+    "what": "Where the fact appears",
+    "how": "Chapter 3's line says a coral is an animal, made of tiny creatures called polyps, beside the replanting task."
+   },
+   {
+    "what": "Small numbers",
+    "how": "The script needs 3 planted pieces, and chapter 4's survive goal is set to 40 seconds. The rules describe it in words, without the number."
+   },
+   {
+    "what": "Losing",
+    "how": "The rules say the player can try again if their health or the nursery core reaches zero. The script adds no other way to lose."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "ice",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "crystal, its own light",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4, then the boss",
+    "by": "prototype"
+   },
+   {
+    "field": "enemy counts",
+    "value": "4, 4, 3, 4; one beast; rain once",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "carry 3 coral pieces to the bed",
+    "by": "prototype"
+   },
+   {
+    "field": "one piece at a time",
+    "value": "next appears after planting",
+    "by": "default"
+   },
+   {
+    "field": "defend seconds",
+    "value": "45",
+    "by": "default"
+   },
+   {
+    "field": "survive seconds",
+    "value": "40",
+    "by": "prototype"
+   },
+   {
+    "field": "hero look",
+    "value": "ranger, kelp green and ocean blue",
+    "by": "default"
+   },
+   {
+    "field": "boss moves and health",
+    "value": "rings, helpers, 10 health, heal 2",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

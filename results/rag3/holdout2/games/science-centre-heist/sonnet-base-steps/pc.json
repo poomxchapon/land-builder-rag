@@ -1,0 +1,148 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Cipher Vault",
+  "description": "A solo MR chess-piece puzzle for a science centre foyer: five floor boards, guards on a beat, one cipher to crack.",
+  "game": {
+   "title": "The Cipher Vault",
+   "goal": "Take the code fragments in number order on all 5 boards to crack the cipher.",
+   "story": "You are a spy inside the Cipher Vault. Each board hides fragments of the code, and the night watch ticks around you. Move like a chess piece, slip past the guards and take the fragments in order to crack the cipher.",
+   "rules": [
+    "You are the chess piece. The card for each board shows how it moves.",
+    "To move, stand on a legal square for a moment.",
+    "Take the code fragments in number order.",
+    "Guards move every 3.5 seconds. Do not finish a move on a square a guard can attack.",
+    "You have 3 hearts. Each hit adds 5 seconds to your time.",
+    "Clear all 5 boards to crack the cipher. At 8 minutes staff sound the alarm and an unfinished game is not ranked."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The Service Door: straight lines only. Learn the watch's beat.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The Slanted Hall: now you slip along diagonals.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The Records Room: desks block your lines, so find another way round.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 3,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The Broken Gallery: you can go far, but mind the cracked floor and a bigger watch.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 0,
+     "cracks": 3,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "The Vault: jump, plan ahead, take the last fragments and crack the cipher.",
+     "targets": 5,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Real foyer stays visible; the floor becomes dark slate and deep teal squares of 0.75 m, with amber numbered fragments, red guard marks, pale cracked squares and filing-desk tables.",
+  "followed": [
+   {
+    "what": "Look: real foyer visible, only the floor becomes the vault",
+    "how": "art_change describes slate and teal squares, amber fragments, red guards, pale cracks and desk tables on the 4.5 x 6 m board."
+   },
+   {
+    "what": "Story beats and board table",
+    "how": "Five boards use the prototype's pieces (rook, bishop, rook, queen, knight), targets, guards, tables, cracks and 3.5 s beat exactly."
+   },
+   {
+    "what": "Flow with times, last board finished by 410 s",
+    "how": "Targets and guards ramp up so board 5 ends around 6:50; the rules card and result screen fill the spare time. Staff stop play at 480 s."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The six rules repeat stand-to-move, ordered fragments, 3.5 s guards, 3 hearts with 5 s per hit, and the 8 minute alarm."
+   },
+   {
+    "what": "Scoring: boards cleared first, then time with 5 s per hit",
+    "how": "This is the engine's ranking; the clock counts up across all five boards and every visitor gets the same boards."
+   },
+   {
+    "what": "End: cipher cracked or stopped at 8 minutes",
+    "how": "A finished run posts time and hits and earns the badge. A stopped run, ended by staff, shows no finish screen, is not ranked and gets no badge."
+   },
+   {
+    "what": "Plan: 5 boards, one player at a time",
+    "how": "config has 5 boards and the game is solo."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "0 to 3 per board",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "1, 2, 2, 3, 4",
+    "by": "prototype"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn",
+    "by": "default"
+   },
+   {
+    "field": "hearts and ranking",
+    "value": "3 hearts, boards then time",
+    "by": "engine"
+   },
+   {
+    "field": "8 minute stop",
+    "value": "staff-run alarm",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

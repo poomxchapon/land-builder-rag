@@ -1,0 +1,145 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Rook, Bishop, Knight Ladder",
+  "description": "Five calm chess boards where Theo learns one piece at a time, with no clock and no rush.",
+  "game": {
+   "title": "Rook, Bishop, Knight Ladder",
+   "goal": "Capture the numbered pieces in order on each board to open the next one.",
+   "story": "The old castle has five quiet halls. In each one you play a different piece, and the slow night watch walks the halls. Take your time, look carefully, and climb the ladder one hall at a time.",
+   "rules": [
+    "Click a green-ringed square to move your piece.",
+    "Capture the orange pieces in number order, 1 then 2 then 3.",
+    "Red squares are attacked now. Light orange squares will be attacked after the guard's next step.",
+    "If you end your move on an attacked square you lose a heart and play goes on, so look first.",
+    "Clear all the numbers to open the next board."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "As the castle golem, charge down the straight halls and bump the 1 and the 2.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The night watch is walking the hall very slowly. Charge past it.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "As the monk, slip along the diagonal halls.",
+     "targets": 3,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "One watcher keeps the monk company.",
+     "targets": 4,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "As the rider, hop over the hall to reach every number.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "",
+  "followed": [
+   {
+    "what": "Five boards, one piece at a time: rook, bishop, then knight",
+    "how": "Boards use rook, rook, bishop, bishop, knight in that order, so the knight is met last."
+   },
+   {
+    "what": "Guards: 0, 1, 0, 1, 2 (4 in total)",
+    "how": "Guard counts per board match exactly, giving the 4 hazards in the plan."
+   },
+   {
+    "what": "Guard beat of 3.5 s, the gentlest the engine allows",
+    "how": "Every board uses beat 3.5, including the unguarded ones."
+   },
+   {
+    "what": "No time limit, nothing rushes Theo",
+    "how": "No time limit is set. Rules and goal mention no clock, score or ranking."
+   },
+   {
+    "what": "No cracked squares, no tables",
+    "how": "Cracks and tables are 0 on every board to keep the boards simple and calm."
+   },
+   {
+    "what": "Calm game: no points or ranking shown",
+    "how": "The goal and rules talk only about captures, hearts and clearing boards. The engine counts silently."
+   },
+   {
+    "what": "Pawns as targets, since Theo forgets how pawns move",
+    "how": "Targets are pawns that stay still, so he practises capturing without needing pawn moves."
+   },
+   {
+    "what": "Start easy so he wins the first boards, then slowly harder",
+    "how": "Board 1 has no guards and 2 targets, and difficulty grows by one idea per board up to the knight with 2 guards and 4 targets."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "0, 1, 0, 1, 2",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "0",
+    "by": "prototype"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

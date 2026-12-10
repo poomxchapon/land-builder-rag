@@ -1,0 +1,51 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "players": 7,
+   "fit": 6,
+   "brief": 7,
+   "coherence": 5,
+   "buildable": 8,
+   "fit_why": "Players reach neon signs in order and cross the void gap at sign 6 while dodging denser hazards in act 3. Pacing check: the design hopes the 10-sign course outlasts 90 s, so the horn always decides. It admits this is unverified, and at engine scale a clean run likely finishes well before the horn.",
+   "strength": "Honest about engine limits: it says plainly that scoring becomes the engine's points rather than distance, and that five turns each runs about 18 minutes, not 15.",
+   "weakness": "The central premise, a course too long to finish in 90 s, is never checked against the 10-sign cap. The fallback of adding hazards may not keep the horn deciding the run."
+  },
+  "B": {
+   "overall": 4,
+   "players": 8,
+   "fit": 7,
+   "brief": 5,
+   "coherence": 4,
+   "buildable": 2,
+   "fit_why": "Players jump widening gaps across 1.5 m ledges and get cut off mid-jump at the horn, with a ghost marker showing the distance to beat. Pacing check: tuned so a near-perfect run is needed to reach the portal, so the horn decides almost every run, as pitched.",
+   "strength": "Closest to the pitch's feel: metre-distance scoring, a mid-jump freeze at the horn, and rich feedback and HUD for two daily gamers and a watcher.",
+   "weakness": "Invents features the tool lacks: jump, sprint, falling, 32 checkpoints over 640 m, moving hazards, ghost markers and three courses. It also has broken text (' of 5', 'runs first in') and changes best of five to first to three without telling the creator."
+  },
+  "C": {
+   "overall": 7,
+   "players": 7,
+   "fit": 6,
+   "brief": 9,
+   "coherence": 7,
+   "buildable": 9,
+   "fit_why": "Players reach signs in order and cross the void gap at sign 6 with hazard pairs before it. Pacing check: it works out a clean run at about 41 s and a good one at 50 to 60 s, so it admits that with 90 s the horn rarely decides, and it offers 40 s turns to restore horn pressure.",
+   "strength": "Does the real math against the engine's 10-sign cap and puts a clear choice to the creator: keep 90 s as a stopwatch race, or cut to 40 s so the horn decides. It also adds a tie-break.",
+   "weakness": "The build follows 90 s, which drops the pitch's 'furthest at the horn' fantasy. Its 17-minute estimate uses the full 90 s per turn even though its own finish times are 50 to 60 s."
+  },
+  "build": "C",
+  "why": "C is the only design that checks the engine's course length against the 90 s horn, tells the creator plainly what that means, and gives a buildable fix (40 s turns). A leaves the same problem unverified, and B depends on features the tool does not have."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "warehouse-party-dash",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Hazard H1 at (-2.8, -1.0): its centre is only 1.02 m from S6 (-3, 0), so it breaks the 0.7 m edge gap the plan claims to pass. The shift totals and the 11pm lock 'shown on the live board' are not engine features. The custom ranking (time-outs below finishers, ordered by score; hit-count tie-breaks) is not an engine feature.",
+   "why": "The other legs check out: 1.8 to 6 m each, about 33 m in total, a clean run of about 44 s, and 5 hazards that give some rush. However, one hazard breaks the stop clearance while the plan asserts that it passes. The messaging contradicts itself. The pick says shift totals are computed outside the game, but the plan puts them on the board. It also drops side-by-side racing for collision reasons, which do not apply to separate taped areas. It then tells the creator that no changes were needed. Both the 11pm lock and the shift totals are promised although the engine cannot provide them."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 6,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The shift best-10 totals and the 11pm lock on the board (plan item 15) are not engine features. The cut-off tie-break by time at the last checkpoint is not an engine feature.",
+   "why": "Every coordinate checks: legs of 2.1 to 3.2 m, a 15.3 m route, and each hazard at least 1.49 m from the nearest stop. The two copies stay side by side as the creator asked. The design states honestly that the engine ranks by score rather than time, and asks whether that is acceptable. Weaknesses: only 3 hazards and a 15 to 31 s run feel calm rather than hectic, and that change is not mentioned. Item 15 contradicts the pick's admission that shift totals must be worked out outside the game. The straight-line note to the creator is muddled."
+  },
+  "build": "B",
+  "why": "B's route and hazards are valid on this floor. It keeps two simultaneous racers on separate copies and is candid about how the board ranks runs. A has a hazard that breaks the clearance rule and contradictory claims to the creator."
+ }
+}

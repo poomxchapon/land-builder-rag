@@ -1,0 +1,150 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Tournament Clock Gauntlet",
+  "description": "Six chess boards where a rook and then a knight slip past guards that move on a beat. Capture the targets in order.",
+  "game": {
+   "title": "Tournament Clock Gauntlet",
+   "goal": "Clear all six boards by capturing every target in number order without ending a move on a guarded square.",
+   "story": "It is late at the club tournament and the hall is quiet. Guards patrol the boards on a steady beat. Think ahead, time your moves, and take every target before the final round ends.",
+   "rules": [
+    "Click a square to move your piece. It moves like the real chess piece.",
+    "Capture the targets in number order.",
+    "Do not finish a move on a square a guard attacks.",
+    "Guards move on a beat. Look, plan, then move.",
+    "You have 3 hearts. Each hit adds 5 seconds to your time. Lose all your hearts and your go ends.",
+    "The clock counts up. When the adult calls Hands off, stop and raise your hand."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The Opening Bell: your rook enters the hall. Wait for the guard, then strike.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "Table Cover: use the tables that cut off the guards' lines.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.2
+    },
+    {
+     "piece": "rook",
+     "story": "Broken Floor: the rook's straight road now has cracks in it.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "The Knight Steps In: forget straight lines and think in jumps.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "Three Watchers: plan two jumps ahead.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 1,
+     "cracks": 2,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "The Final Round: six targets, four guards and four cracks.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 2,
+     "cracks": 4,
+     "beat": 3
+    }
+   ]
+  },
+  "art_change": "Club tournament hall at night: warm wooden board, deep green surround, brass accents. Ivory player piece, dark guards with red trim, pale bold cracks.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Art change describes the night hall with a wooden board, green surround, brass accents, ivory player and dark red-trimmed guards. The current target contrast and threat readability are left for the playtest."
+   },
+   {
+    "what": "Story beats",
+    "how": "Each of the six boards carries its prototype story line in order."
+   },
+   {
+    "what": "Boards",
+    "how": "Pieces, targets, guards, tables, cracks and beats match the prototype table exactly, with 6 boards."
+   },
+   {
+    "what": "Flow of one round",
+    "how": "Six boards fit inside the 510 s plan; the adult calls Hands off at 10 minutes because the engine has no time limit."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The six rules state what the engine does. The first-go-counts rule and the all-six-boards line are kept on the adult's sheet, not in the game."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine ranks by boards cleared, then time with 5 s per hit. It does not break ties by fewer moves, so the adult's paper sheet handles that."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "The game does not freeze at 600 s and shows no end screen. The adult notes board and targets at the call, and that result counts in the club ranking."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Beginner pace on board 1, board 6 difficulty for the 1600 player, threat readability, the knight switch and cracks are the points to test."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 to 3.0 s",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook x3, knight x3",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none, adult stops play at 600 s",
+    "by": "engine"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time, 5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "tie-break by fewer moves",
+    "value": "adult's paper sheet",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

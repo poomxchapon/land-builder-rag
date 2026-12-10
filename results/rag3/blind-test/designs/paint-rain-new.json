@@ -1,0 +1,615 @@
+{
+ "id": "paint-rain",
+ "set": "lane",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 38.444,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15058,
+    "output": 3207,
+    "thinking": 0
+   },
+   "rag": [
+    "un-impossible-player-builds",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "th-walk-in-casual-play-needs-instant",
+    "sp-players-families",
+    "pu-family-day-cross-gen",
+    "pt-sb-together-mode",
+    "cs-kindergarten",
+    "sp-spotter-for-groups"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 37.996,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.sketch.shape: a lane game is drawn as \"arena\""
+    ]
+   ],
+   "usage": {
+    "input": 36494,
+    "output": 4393,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-key-art-ui-text",
+    "pt-ka-mr-no-fake-walls",
+    "st-feel-fellowship-words",
+    "th-walk-in-casual-play-needs-instant",
+    "th-use-a-fail-safe-casual-round",
+    "sp-size-movement-and-readability-to-the",
+    "sp-players-families",
+    "pt-pal-songkran-water",
+    "st-voice-families"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 143.388,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: code"
+    ]
+   ],
+   "usage": {
+    "input": 43674,
+    "output": 18317,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-time-limit-range",
+    "st-feel-fellowship-words",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "sp-spec-cheering-hints",
+    "sp-players-families"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Paint Rain Picture",
+    "pitch": "Coloured paint drops fall onto the floor, and every drop you stomp splashes its colour into one big shared picture on the wall. In two minutes the family paints a whole scene together, such as a jungle, a sea or a rocket, and gets to see it finished.",
+    "core_loop": "See a glowing drop land, stomp it, watch its colour splash into the shared picture, then look for the next drop.",
+    "mechanics": "Lane genre, one 120 s round. Drops of 4-6 bright colours fall across the whole floor, each target at least 0.1 of the short side. A stomp fills one patch of the picture outline with that colour, and the patch shows on the floor and on the wall. There is one team score: the percent of the picture filled. Missed drops just fade away with no penalty. Drops come faster in the last 30 s for a big finish. At the end, the wall shows the finished picture plus the team's 'painted %' and a cheer sound. Each player's splash keeps a small personal sparkle, so every child sees their own mark in the picture.",
+    "feelings": [
+     "expression",
+     "fellowship"
+    ],
+    "feelings_how": "Every stomp visibly adds to a picture the family makes together. Each child can point at the patches they painted, and the whole team shares one result.",
+    "environment_fit": "Drops spread over the full floor, so 4 players fan out instead of crowding. The wall only shows the growing picture, so no one needs to look up while moving. The high-contrast colours stay readable under mall lights.",
+    "players_fit": "A 5-year-old understands 'stomp the paint' without reading in seconds. Parents can steer kids toward empty corners of the picture. Nothing can be lost.",
+    "theme": "Bright paint splashes on a rotating picture: jungle, under the sea, space rocket",
+    "lighting": "default",
+    "route": "Hub: drops land anywhere and players roam freely across the floor",
+    "risks": [
+     "Several players may chase the same drop and bump each other; spread drops apart and give each drop a short lifetime",
+     "The picture must stay simple and bold, or small patches become hard to see on the floor"
+    ],
+    "axes": {
+     "aesthetic": "expression",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Shoppers see a family stomping colourful splashes while a picture fills up on the wall. The finished painting at the end is a clear moment to stop and watch.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Constant stomping and a visible shared result, though the play varies little over 2 min",
+     "mr_fit": "Uses the floor for play and the wall for showing only, as the lane standard asks",
+     "players_fit": "Readable without words for ages 5-10, with no failure",
+     "buildability": "Needs a picture-outline fill system in Canvas 2D, which is moderate work"
+    },
+    "confidence": "high",
+    "genre": "lane",
+    "why": "This is the creator's own concept, made concrete: falling drops, stomping, one finished picture. Soft failure and a single team score fit walk-up families. Personal sparkles keep the expression wish alive inside the co-op goal.",
+    "sources": [
+     "th-walk-in-casual-play-needs-instant",
+     "sp-players-families",
+     "un-impossible-player-builds"
+    ]
+   },
+   {
+    "title": "Rainbow Trail",
+    "pitch": "A glowing path of paint footprints winds across the floor, and the team follows it together to paint a rainbow ribbon from one end of the lane to the other.",
+    "core_loop": "Step on the next lit footprint of your colour, and the trail paints forward and reveals the next one.",
+    "mechanics": "Lane genre, one 120 s round. Up to 4 coloured trails zig-zag gently forward and back across the floor, never toward each other head-on. Each player picks a colour by stepping on a start pad. Each step paints a stripe of the ribbon. When all trails meet at a 'join' spot, the team earns a bonus burst. One team score counts the ribbon length. A wrong step is ignored, never punished. The ribbon resets with a new pattern when it is done.",
+    "feelings": [
+     "fellowship",
+     "expression"
+    ],
+    "feelings_how": "Players walk side by side in their own colour and wait for each other at the join spots. Each player's colour stripe shows their part of the shared rainbow.",
+    "environment_fit": "The trails run along the lane's long direction, in parallel and one way at a time, so players never collide. The wall shows the rainbow growing.",
+    "players_fit": "Following lit footprints is natural for small kids, and a parent can walk beside a child on the next trail.",
+    "theme": "Rainbow paint footprints on a white canvas floor",
+    "lighting": "default",
+    "route": "Zig-zag: parallel colour trails across the lane",
+    "risks": [
+     "Less freedom, so it can feel guided rather than creative",
+     "With 1 player, the join moments are lost"
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "tour",
+     "social": "together",
+     "route": "zigzag"
+    },
+    "spectator_view": "Passers-by see a family walking in step along coloured trails and meeting in the middle, while a rainbow grows on the wall.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Calm and pretty, but there is little surprise",
+     "mr_fit": "One-direction trails respect the lane-comfort rule",
+     "players_fit": "Very easy for the 5-year-olds and gentle for adults",
+     "buildability": "Simple paths and stripes in Canvas 2D"
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This option puts togetherness first: the players literally walk side by side. It keeps the paint theme while trading free stomping for calm cooperation.",
+    "sources": [
+     "sp-spotter-for-groups",
+     "sp-players-families",
+     "th-walk-in-casual-play-needs-instant"
+    ]
+   },
+   {
+    "title": "Colour Mixer Splash",
+    "pitch": "Two players stomp two paint blobs at the same moment to mix a new colour, such as red and yellow for orange, and use it to paint the missing parts of the picture.",
+    "core_loop": "Spot a matching pair of blobs, call a partner, stomp together, and the mixed colour splashes into the picture.",
+    "mechanics": "Lane genre, one 120 s round. Blobs of primary colours appear in pairs in the left and right halves of the floor. Stomping both within 1 s makes a mixed colour that fills a patch of the picture. A single stomp gives a small splash only. One team score counts the mixes made. Pairs are always split across halves so partners never collide, and there is no penalty.",
+    "feelings": [
+     "fellowship",
+     "expression"
+    ],
+    "feelings_how": "A mix only happens when two people act together, and the colours players choose to mix decide how the picture looks.",
+    "environment_fit": "Each partner stays in their own half of the floor, so movement is sideways and safe. The wall shows the mixed colour big and clear.",
+    "players_fit": "Kids learn colour mixing by doing it, and parents naturally team up with a child. It needs a partner, so it is best for 2-4 players.",
+    "theme": "Paint pots and colour wheels in a bright art studio",
+    "lighting": "default",
+    "route": "Lanes: left half and right half of the floor",
+    "risks": [
+     "Timing two stomps can frustrate 5-year-olds, so the timing window must stay generous",
+     "A solo player only gets single splashes"
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "collect",
+     "social": "together",
+     "route": "lanes"
+    },
+    "spectator_view": "Shoppers see pairs shout 'now!' and stomp at the same time, followed by a big colour burst on the wall.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The shared stomp moment is a strong social hook",
+     "mr_fit": "The split halves avoid collisions on the lane",
+     "players_fit": "Synced timing is hard for the youngest players and needs a partner",
+     "buildability": "Pair detection inside a time window is simple to code"
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "This option turns fellowship into the mechanic itself: nothing happens without a partner. It adds a light learning layer on top of the paint idea.",
+    "sources": [
+     "th-walk-in-casual-play-needs-instant",
+     "sp-players-families"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Paint Rain Picture is the creator's own idea, made concrete: anyone can play it on sight, nobody can fail, and it ends with a picture the whole family made together."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Paint Rain Picture",
+  "logline": "You and your family are the paintbrushes: stomp the glowing paint drops that rain onto the floor and fill one big shared picture before the two minutes run out.",
+  "pillars": [
+   "Stomp a drop, see your colour splash instantly",
+   "One picture, painted together by the whole family",
+   "No reading, no losing: understood in seconds by a 5-year-old"
+  ],
+  "art": {
+   "style": "Stylized flat-shaded low-poly paint splashes and bold picture outlines",
+   "mood": "Joyful, bright and playful",
+   "prompt_style": "stylized flat-shaded low-poly, bold saturated paint colours, glossy splashes, cheerful family mall setting, high contrast",
+   "palette": [
+    "#19b5e6",
+    "#ffd23f",
+    "#ff6fa8",
+    "#5cd65c",
+    "#9b5de5",
+    "#1b1b2f"
+   ],
+   "palette_names": [
+    "Splash cyan",
+    "Sunny yellow",
+    "Flower pink",
+    "Leaf green",
+    "Grape purple",
+    "Night canvas"
+   ]
+  },
+  "key_art": {
+   "caption": "A family stomps glowing paint drops while their jungle picture fills up on the wall.",
+   "prompt": "Wide three-quarter view of an indoor shopping mall play lane: a dark LED floor glowing with bright round paint drops in cyan, yellow, pink, green and purple, a child mid-stomp creating a big splash of colour, a parent and two other kids spread across the floor reaching for other drops, at the far end a large wall screen showing a bold simple jungle scene half filled with the same paint colours, warm mall lights, shoppers softly blurred in the background, stylized flat-shaded low-poly, high contrast, joyful mood, no text, logos or interface"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The empty picture",
+    "caption": "A blank jungle outline glows on the floor and wall; the first slow paint drops land with a soft plop.",
+    "player_does": "Steps onto the first glowing drop and sees it splash colour into the picture."
+   },
+   {
+    "beat": "middle",
+    "title": "Everyone paints",
+    "caption": "Drops fall all over the floor; the family spreads out and each child sees their own sparkle on the patches they painted.",
+    "player_does": "Roams freely, stomping drops, while parents point kids toward empty corners."
+   },
+   {
+    "beat": "climax",
+    "title": "Paint storm",
+    "caption": "In the last 30 seconds the drops rain faster and the picture fills up quickly with cheering sounds.",
+    "player_does": "Stomps as many drops as possible together to fill the last empty patches."
+   },
+   {
+    "beat": "end",
+    "title": "Our painting",
+    "caption": "The wall shows the finished picture with the team's painted percent and a big cheer; shoppers stop to look.",
+    "player_does": "Looks at the wall, finds their own sparkly patches, and taps to play a new picture."
+   }
+  ],
+  "hud": [
+   "Wall: the growing shared picture",
+   "Wall: team painted %",
+   "Wall: time left bar (no reading needed)",
+   "Floor: glowing paint drops and splashes",
+   "Floor: personal sparkle on each painted patch"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Ready screen; a tap on the floor starts the round and shows the blank picture."
+   },
+   {
+    "t": "0:05",
+    "what": "Slow, big drops land one by one so everyone learns 'stomp the paint'."
+   },
+   {
+    "t": "0:30",
+    "what": "Drops fall across the whole floor in 4-6 colours; picture fills patch by patch."
+   },
+   {
+    "t": "1:30",
+    "what": "Paint storm: drops come faster for the big finish."
+   },
+   {
+    "t": "2:00",
+    "what": "Round ends by itself: finished picture, painted %, cheer sound."
+   },
+   {
+    "t": "2:15",
+    "what": "Ready screen with the next picture (sea or rocket); a tap starts again."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Wall screen (picture)",
+     "x": 0.5,
+     "y": 0.05,
+     "r": 0.08,
+     "kind": "goal"
+    },
+    {
+     "name": "Entry side",
+     "x": 0.5,
+     "y": 0.92,
+     "r": 0.08,
+     "kind": "start"
+    },
+    {
+     "name": "Drop field left",
+     "x": 0.28,
+     "y": 0.45,
+     "r": 0.18,
+     "kind": "story"
+    },
+    {
+     "name": "Drop field right",
+     "x": 0.72,
+     "y": 0.55,
+     "r": 0.18,
+     "kind": "story"
+    },
+    {
+     "name": "Shoppers",
+     "x": 0.95,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Does a 5-year-old understand 'stomp the paint' within 30 seconds without any words?",
+   "Do 4 players spread out, or do they bump into each other chasing the same drop?",
+   "Can each child find their own sparkly patches in the finished picture?",
+   "Is the paint storm exciting without making kids run or crash?"
+  ],
+  "decisions": [
+   {
+    "what": "Core idea",
+    "choice": "Paint drops fall and players stomp them to finish one picture",
+    "by": "creator",
+    "quote": "drops of paint fall on the floor and the players step on them to finish one picture"
+   },
+   {
+    "what": "Round length",
+    "choice": "One 120 s round, ends by itself",
+    "by": "creator",
+    "quote": "2"
+   },
+   {
+    "what": "How people play",
+    "choice": "Together, up to 4 at once, one team score",
+    "by": "creator",
+    "quote": "together"
+   },
+   {
+    "what": "No reading",
+    "choice": "All feedback is colour, splash and sound; timer is a bar",
+    "by": "creator",
+    "quote": "understood without reading"
+   },
+   {
+    "what": "Failure",
+    "choice": "Missed drops just fade, no penalty",
+    "by": "card",
+    "card": "th-walk-in-casual-play-needs-instant"
+   },
+   {
+    "what": "Climax",
+    "choice": "Faster paint storm in the last 30 s",
+    "by": "option"
+   },
+   {
+    "what": "Own mark",
+    "choice": "Personal sparkle on each player's painted patches",
+    "by": "option"
+   },
+   {
+    "what": "Palette",
+    "choice": "Bright cyan, yellow, pink, green, purple on a dark floor; no red",
+    "by": "card",
+    "card": "pt-pal-songkran-water"
+   },
+   {
+    "what": "Pictures",
+    "choice": "Rotating simple scenes: jungle, sea, rocket",
+    "by": "option"
+   },
+   {
+    "what": "Target size",
+    "choice": "Drops at least 0.1 of the floor's short side, spread apart with short lifetime",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 1,
+   "hazards": 0,
+   "time_limit_s": 120,
+   "lighting": "default",
+   "players_at_once": 4
+  },
+  "feelings": [
+   {
+    "feeling": "expression",
+    "beat": "middle",
+    "how": "Each child leaves a sparkly mark on the patches they painted and picks where to paint."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "The whole family stomps together in the paint storm to finish one shared picture."
+   }
+  ]
+ },
+ "build": {
+  "name": "Paint Rain Picture",
+  "description": "Families stomp glowing paint drops on the LED floor and paint one big shared picture together in two minutes.",
+  "game": {
+   "title": "Paint Rain Picture",
+   "goal": "Stomp the paint drops together and fill the whole picture before the time bar runs out.",
+   "story": "Paint is raining from the sky, and the picture on the floor is still empty! You and your family are the paintbrushes. Stomp each glowing drop to splash its colour into the picture. Paint it all together and watch it come alive on the big screen.",
+   "rules": [
+    "Step on the big circle to start.",
+    "Stomp a glowing paint drop to splash its colour into the picture.",
+    "Missed drops just fade away. Nothing is lost.",
+    "Your patches get your own sparkle, so you can find what you painted.",
+    "In the last 30 seconds the paint storm comes: drops fall faster!",
+    "Finish a picture and a new one appears: jungle, sea, rocket.",
+    "After 120 seconds the round ends by itself. Step anywhere to play again."
+   ]
+  },
+  "gdd": {
+   "pitch": "Coloured paint drops rain onto the LED floor. Every drop a player stomps splashes into one shared pixel picture: a jungle, a sea or a rocket. In 120 seconds the family paints it together and sees it finished on the wall.",
+   "players": "Families with children aged 5 to 10, walk-up shoppers. Up to 4 on the floor at once (the code handles 1-6 touches), all on one team.",
+   "space": "Floor: a big pixel picture outline (8 x 5 patches) spread over the whole lane, with glowing paint drops landing on it. Each drop shows a shrinking ring for its lifetime, and each painted patch carries the painter's sparkle. Wall: the same picture drawn large, a time bar, the team painted % and stars for finished pictures. The wall only shows; nobody needs it to play.",
+   "core_loop": "See a glowing drop land, stomp it, watch its colour splash into the nearest empty patch of that colour, then look for the next drop.",
+   "session_flow": "Ready: a big pulsing circle with footprints in the middle of the floor; stepping on it starts the round. 0-25 s: slow, big drops, at most 2 at a time, one every 1.8 s, so everyone learns 'stomp the paint'. 25-90 s: up to 4 drops at a time, one every 1.1 s, spread across the floor. 90-120 s: paint storm, up to 6 drops, one every 0.55 s, with shorter lifetimes. When a picture is full it flashes, earns a star and the next picture (jungle, sea, rocket) starts. At 120 s the round ends by itself: the end screen shows the picture, the painted % and the stars, with a cheer sound. After 1.5 s, a step anywhere starts a new round.",
+   "roles": "No fixed roles. Everyone is a paintbrush. Parents can steer children toward empty corners or call out colours.",
+   "scoring": "One team score, no individual ranking. Painted % of the current picture plus one star per completed picture. A missed drop has no penalty; it just fades.",
+   "safety": "Drops only spawn at least 0.12 from the edges and at least 0.25 apart, so players fan out instead of crowding one spot. Nothing chases players or makes them back up. The wall is never needed while moving: all play feedback is on the floor under the feet. Drop targets have a radius of 0.1 of the floor (above the 0.08 minimum). The palette uses high-contrast colours on a dark floor, with no red, and there are no scares.",
+   "staff": "A host invites families in, shows one stomp on the start circle, watches that up to 4 play at once and keeps toddlers' hands off the floor. No reset is needed: the round ends and restarts by itself.",
+   "spectators": "Shoppers watch from the lane side and see a family stomping colourful splashes while the picture grows on the wall. The paint storm and the finished picture with a cheer are the moments that make them stop. Parents can cheer and call out 'pink, over there!'",
+   "test_plan": "Bot test: tap all over the floor, play a full 120 s round to the end and restart; check there are no throws, the phase goes ready->play->end->play and the wall draws an empty state. Playtest with five 5-year-olds: can they start and stomp without words within 10 s? With 4 players, count bumps during the storm. Check that the sparkles are visible on the patches under mall light.",
+   "standard": [
+    {
+     "rule": "lane-surfaces",
+     "how": "Play happens only on the floor (drops, picture, sparkles); the wall only shows the picture, the time bar, the % and the stars."
+    },
+    {
+     "rule": "lane-players",
+     "how": "Each touch is handled on its own and hit-tested by distance (radius 0.1). A touch id gets a sparkle colour for up to 4 players."
+    },
+    {
+     "rule": "lane-round",
+     "how": "ROUND_S = 120. The round ends by itself, then shows the end screen; a touch after it starts a new round. The ready screen has a big start circle."
+    },
+    {
+     "rule": "lane-comfort",
+     "how": "Dark floor with bright colours. Drops are spaced apart and away from the edges, nothing makes players run backwards, and the wall is never needed while moving."
+    },
+    {
+     "rule": "lane-state",
+     "how": "State is plain JSON (arrays and objects of numbers and strings), a few KB. The wall draws a title screen when the state is empty."
+    },
+    {
+     "rule": "lane-sandbox",
+     "how": "Canvas 2D only; the only sound is a WebAudio beep made in code, wrapped in try/catch. No DOM, network or storage."
+    },
+    {
+     "rule": "lane-team",
+     "how": "One team score: painted % and shared stars. There is no player ranking."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "Random taps are safe in every phase, the round always ends at 120 s, and the restart is tested."
+    }
+   ]
+  },
+  "config": {
+   "players": 4,
+   "round_s": 120,
+   "colors": [
+    "#19b5e6",
+    "#ffd23f",
+    "#ff6fa8",
+    "#5cd65c",
+    "#9b5de5",
+    "#1b1b2f"
+   ],
+   "code": "// Paint Rain Picture - Fortal Lane\nvar ROUND_S = 120;\nvar COLS = ['#19b5e6', '#ffd23f', '#ff6fa8', '#5cd65c', '#9b5de5'];\nvar SPARK = ['#ffffff', '#ffd23f', '#19b5e6', '#ff6fa8'];\nvar BG = '#1b1b2f';\nvar R = 0.1; // drop hit radius (0..1 floor units)\n// 8x5 pixel pictures: digit = colour index, '.' = background\nvar PICS = [\n  ['1..333..', '..33333.', '..33333.', '....4...', '33334333'], // jungle\n  ['00000011', '00222000', '02222200', '00222000', '11111111'], // sea\n  ['...2...1', '..444...', '..404...', '..444...', '.22..22.']  // rocket\n];\n\nfunction makeCells(k) {\n  var p = PICS[k % PICS.length], c = [];\n  for (var j = 0; j < 5; j++) for (var i = 0; i < 8; i++) {\n    var ch = p[j][i];\n    if (ch !== '.') c.push({ i: i, j: j, c: +ch, f: 0, p: -1 });\n  }\n  return c;\n}\nfunction cx(cell) { return (cell.i + 0.5) / 8; }\nfunction cy(cell) { return 0.1 + (cell.j + 0.5) / 5 * 0.8; }\n\nvar snd = null;\nfunction beep(f, d) {\n  try {\n    if (!snd && typeof AudioContext !== 'undefined') snd = new AudioContext();\n    if (!snd) return;\n    var o = snd.createOscillator(), g = snd.createGain(), t = snd.currentTime;\n    o.frequency.value = f; g.gain.value = 0.08;\n    o.connect(g); g.connect(snd.destination);\n    g.gain.exponentialRampToValueAtTime(0.001, t + d);\n    o.start(t); o.stop(t + d);\n  } catch (e) {}\n}\n\nfunction start(s) {\n  s.phase = 'play'; s.t = 0; s.pic = s.next || 0; s.cells = makeCells(s.pic);\n  s.drops = []; s.splash = []; s.spawn = 0; s.done = 0; s.pl = {}; s.flash = 0; s.endT = 0;\n  beep(660, 0.2);\n}\n\nfunction pct(s) {\n  if (!s.cells || !s.cells.length) return 0;\n  var n = 0; for (var k = 0; k < s.cells.length; k++) if (s.cells[k].f) n++;\n  return Math.round(n * 100 / s.cells.length);\n}\n\nfunction paint(s, d, id) {\n  var key = String(id);\n  if (!(key in s.pl)) s.pl[key] = Object.keys(s.pl).length % 4;\n  var best = null, bd = 99;\n  for (var pass = 0; pass < 2 && !best; pass++) {\n    for (var k = 0; k < s.cells.length; k++) {\n      var c = s.cells[k];\n      if (c.f || (pass === 0 && c.c !== d.c)) continue;\n      var dd = Math.hypot(cx(c) - d.x, cy(c) - d.y);\n      if (dd < bd) { bd = dd; best = c; }\n    }\n  }\n  s.splash.push({ x: d.x, y: d.y, c: d.c, a: 0 });\n  if (!best) return;\n  best.f = 1; best.p = s.pl[key];\n  beep(400 + d.c * 90, 0.15);\n  if (pct(s) >= 100) { // picture done: star, next picture\n    s.done++; s.pic++; s.cells = makeCells(s.pic); s.flash = 1.5; s.drops = [];\n    beep(880, 0.4);\n  }\n}\n\nfunction spawnDrop(s, life) {\n  var open = [];\n  for (var k = 0; k < s.cells.length; k++) if (!s.cells[k].f) open.push(s.cells[k].c);\n  if (!open.length) return;\n  for (var tries = 0; tries < 12; tries++) {\n    var x = 0.12 + Math.random() * 0.76, y = 0.12 + Math.random() * 0.76, ok = true;\n    for (var m = 0; m < s.drops.length; m++)\n      if (Math.hypot(s.drops[m].x - x, s.drops[m].y - y) < 0.25) ok = false;\n    if (ok) { s.drops.push({ x: x, y: y, c: open[Math.floor(Math.random() * open.length)], age: 0, life: life }); return; }\n  }\n}\n\nfunction drawPic(ctx, cells, x0, y0, w, h, solid) {\n  var cw = w / 8, ch = h / 5;\n  for (var k = 0; k < cells.length; k++) {\n    var c = cells[k], x = x0 + c.i * cw, y = y0 + c.j * ch;\n    ctx.strokeStyle = COLS[c.c]; ctx.lineWidth = Math.max(2, cw * 0.05);\n    if (c.f || solid) {\n      ctx.fillStyle = COLS[c.c]; ctx.fillRect(x + 2, y + 2, cw - 4, ch - 4);\n      if (c.f && c.p >= 0) { // personal sparkle\n        ctx.fillStyle = SPARK[c.p]; ctx.strokeStyle = BG;\n        ctx.beginPath(); ctx.arc(x + cw * 0.78, y + ch * 0.22, Math.min(cw, ch) * 0.1, 0, 7);\n        ctx.fill(); ctx.stroke();\n      }\n    } else {\n      ctx.globalAlpha = 0.5; ctx.strokeRect(x + 4, y + 4, cw - 8, ch - 8); ctx.globalAlpha = 1;\n    }\n  }\n}\n\nfunction stars(ctx, n, x, y, sz) {\n  ctx.fillStyle = '#ffd23f';\n  for (var k = 0; k < Math.min(n, 10); k++) {\n    ctx.beginPath();\n    for (var p = 0; p < 10; p++) {\n      var a = p * Math.PI / 5 - Math.PI / 2, r = p % 2 ? sz * 0.4 : sz;\n      ctx.lineTo(x + k * sz * 2.4 + Math.cos(a) * r, y + Math.sin(a) * r);\n    }\n    ctx.fill();\n  }\n}\n\nwindow.GAME = {\n  title: 'Paint Rain Picture',\n  init: function (arena) {\n    return { phase: 'ready', t: 0, pic: 0, next: 0, cells: makeCells(0), drops: [], splash: [], spawn: 0, done: 0, pl: {}, flash: 0, endT: 0, clock: 0 };\n  },\n  onTouch: function (pt, s, arena) {\n    if (!pt) return;\n    if (s.phase === 'ready') {\n      if (Math.hypot(pt.x - 0.5, pt.y - 0.5) < 0.22) start(s);\n      return;\n    }\n    if (s.phase === 'end') { if (s.endT > 1.5) start(s); return; }\n    for (var k = s.drops.length - 1; k >= 0; k--) {\n      var d = s.drops[k];\n      if (Math.hypot(pt.x - d.x, pt.y - d.y) < R) { s.drops.splice(k, 1); paint(s, d, pt.id); return; }\n    }\n  },\n  update: function (dt, s, arena) {\n    s.clock = (s.clock || 0) + dt;\n    if (s.flash > 0) s.flash -= dt;\n    for (var q = s.splash.length - 1; q >= 0; q--) { s.splash[q].a += dt; if (s.splash[q].a > 0.6) s.splash.splice(q, 1); }\n    if (s.phase === 'end') { s.endT += dt; return; }\n    if (s.phase !== 'play') return;\n    s.t += dt;\n    var storm = s.t > ROUND_S - 30, intro = s.t < 25;\n    var every = storm ? 0.55 : intro ? 1.8 : 1.1;\n    var maxD = storm ? 6 : intro ? 2 : 4;\n    var life = storm ? 3.5 : 5;\n    s.spawn -= dt;\n    if (s.spawn <= 0 && s.drops.length < maxD) { spawnDrop(s, life); s.spawn = every; }\n    for (var k = s.drops.length - 1; k >= 0; k--) {\n      s.drops[k].age += dt;\n      if (s.drops[k].age > s.drops[k].life) s.drops.splice(k, 1); // missed: just fades\n    }\n    if (s.t >= ROUND_S) {\n      s.phase = 'end'; s.endT = 0; s.drops = []; s.next = s.pic + 1;\n      beep(523, 0.2); beep(784, 0.5);\n    }\n  },\n  render: function (ctx, surface, s, W, H) {\n    ctx.fillStyle = BG; ctx.fillRect(0, 0, W, H);\n    var M = Math.min(W, H), clk = (s && s.clock) || 0;\n    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';\n    if (!s || !s.cells || !s.phase) {\n      ctx.fillStyle = '#ffd23f'; ctx.font = 'bold ' + Math.round(M * 0.12) + 'px sans-serif';\n      ctx.fillText('Paint Rain', W / 2, H / 2); return;\n    }\n    if (surface === 'wall') {\n      var pw = W * 0.6, ph = pw * 5 / 8;\n      if (ph > H * 0.65) { ph = H * 0.65; pw = ph * 8 / 5; }\n      drawPic(ctx, s.cells, (W - pw) / 2, H * 0.2, pw, ph, s.phase === 'end');\n      if (s.phase === 'play') { // time bar\n        var left = Math.max(0, 1 - s.t / ROUND_S);\n        ctx.fillStyle = '#333355'; ctx.fillRect(W * 0.1, H * 0.05, W * 0.8, H * 0.05);\n        ctx.fillStyle = s.t > ROUND_S - 30 ? '#ff6fa8' : '#5cd65c';\n        ctx.fillRect(W * 0.1, H * 0.05, W * 0.8 * left, H * 0.05);\n      }\n      ctx.fillStyle = '#ffffff'; ctx.font = 'bold ' + Math.round(M * 0.09) + 'px sans-serif';\n      var msg = s.phase === 'ready' ? 'Step on the circle!' : pct(s) + '%';\n      ctx.fillText(msg, W / 2, H * 0.92);\n      stars(ctx, s.done || 0, W * 0.08, H * 0.14, M * 0.03);\n      return;\n    }\n    // FLOOR\n    drawPic(ctx, s.cells, 0, H * 0.1, W, H * 0.8, false);\n    if (s.flash > 0) { ctx.globalAlpha = Math.min(1, s.flash) * 0.4; ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }\n    for (var k = 0; k < s.drops.length; k++) {\n      var d = s.drops[k], r = R * M * (0.85 + 0.1 * Math.sin(clk * 6 + k));\n      var px = d.x * W, py = d.y * H;\n      ctx.fillStyle = COLS[d.c]; ctx.beginPath(); ctx.arc(px, py, r, 0, 7); ctx.fill();\n      ctx.strokeStyle = '#ffffff'; ctx.lineWidth = M * 0.012; ctx.beginPath();\n      ctx.arc(px, py, r * 1.15, -Math.PI / 2, -Math.PI / 2 + 6.283 * (1 - d.age / d.life)); ctx.stroke();\n    }\n    for (var q = 0; q < s.splash.length; q++) {\n      var sp = s.splash[q];\n      ctx.globalAlpha = 1 - sp.a / 0.6; ctx.strokeStyle = COLS[sp.c]; ctx.lineWidth = M * 0.02;\n      ctx.beginPath(); ctx.arc(sp.x * W, sp.y * H, R * M * (1 + sp.a * 3), 0, 7); ctx.stroke();\n      ctx.globalAlpha = 1;\n    }\n    if (s.phase === 'ready') {\n      var rr = 0.2 * M * (1 + 0.06 * Math.sin(clk * 4));\n      ctx.fillStyle = '#19b5e6'; ctx.beginPath(); ctx.arc(W / 2, H / 2, rr, 0, 7); ctx.fill();\n      ctx.fillStyle = '#ffffff';\n      ctx.beginPath(); ctx.ellipse(W / 2 - rr * 0.3, H / 2, rr * 0.18, rr * 0.35, 0, 0, 7); ctx.fill();\n      ctx.beginPath(); ctx.ellipse(W / 2 + rr * 0.3, H / 2 - rr * 0.1, rr * 0.18, rr * 0.35, 0, 0, 7); ctx.fill();\n    }\n    if (s.phase === 'end') {\n      ctx.globalAlpha = 0.6; ctx.fillStyle = BG; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;\n      ctx.fillStyle = '#ffd23f'; ctx.font = 'bold ' + Math.round(M * 0.2) + 'px sans-serif';\n      ctx.fillText(pct(s) + '%', W / 2, H / 2);\n      stars(ctx, s.done || 0, W / 2 - M * 0.2, H * 0.75, M * 0.05);\n    }\n  }\n};\n"
+  },
+  "followed": [
+   {
+    "what": "Core idea",
+    "how": "Drops spawn across the floor; a stomp fills a patch of the shared pixel picture (paint() in the code)."
+   },
+   {
+    "what": "Round length",
+    "how": "ROUND_S = 120 and round_s 120; the round ends by itself in update()."
+   },
+   {
+    "what": "How people play",
+    "how": "Together, 4 players; one team painted % and shared stars, no ranking."
+   },
+   {
+    "what": "No reading",
+    "how": "Feedback is colour, splash rings and beeps; time is a bar on the wall; the start is a footprint circle."
+   },
+   {
+    "what": "Failure",
+    "how": "Missed drops fade after their lifetime with no penalty; rules say 'Nothing is lost'."
+   },
+   {
+    "what": "Climax",
+    "how": "In the last 30 s: drops every 0.55 s, up to 6 at a time, pink time bar."
+   },
+   {
+    "what": "Own mark",
+    "how": "Each touch id gets a sparkle colour drawn on every patch it painted."
+   },
+   {
+    "what": "Palette",
+    "how": "Cyan, yellow, pink, green, purple on the #1b1b2f night canvas; no red."
+   },
+   {
+    "what": "Pictures",
+    "how": "PICS holds jungle, sea and rocket; a finished picture gives a star and the next one starts, and each new round starts on the next picture."
+   },
+   {
+    "what": "Target size",
+    "how": "Hit radius 0.1 (above 0.08); spawns are 0.25 apart, 0.12 from the edges, with a 3.5-5 s lifetime."
+   }
+  ],
+  "sources": [
+   {
+    "field": "round_s",
+    "value": "120",
+    "by": "creator"
+   },
+   {
+    "field": "code",
+    "value": "approved prototype as one Canvas 2D file",
+    "by": "prototype"
+   },
+   {
+    "field": "main rule",
+    "value": "stomp drops to fill one picture",
+    "by": "creator"
+   },
+   {
+    "field": "players",
+    "value": "4",
+    "by": "creator"
+   },
+   {
+    "field": "no penalty",
+    "value": "missed drops fade",
+    "by": "prototype"
+   },
+   {
+    "field": "storm",
+    "value": "last 30 s faster",
+    "by": "prototype"
+   },
+   {
+    "field": "palette",
+    "value": "5 bright colours on dark",
+    "by": "prototype"
+   },
+   {
+    "field": "target radius",
+    "value": "0.1",
+    "by": "engine"
+   },
+   {
+    "field": "ramp timings",
+    "value": "1.8/1.1/0.55 s",
+    "by": "default"
+   },
+   {
+    "field": "picture grid",
+    "value": "8 x 5 pixel art",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

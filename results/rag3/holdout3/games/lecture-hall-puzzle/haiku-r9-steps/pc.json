@@ -1,0 +1,144 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guard Rhythm Board Run",
+  "description": "A five-board chess-piece puzzle for a live lecture: capture the numbered targets in order while guards step on a steady beat.",
+  "game": {
+   "title": "Guard Rhythm Board Run",
+   "goal": "Capture the gold numbered targets in order on all 5 boards, with as few hits and as little time as you can.",
+   "story": "The Guard Rhythm Board is a small kingdom where every guard marches to the same drum. Cross five boards as a knight, a bishop, a rook and a queen. Read the rhythm, find the safe square, and take the targets one by one.",
+   "rules": [
+    "Your piece moves exactly as its chess piece does.",
+    "Capture the gold numbers in order, from 1 to the last.",
+    "Guards step on the beat. Red squares are where a guard attacks on its next step, so do not stop on one when the guard steps.",
+    "Tables block lines. Cracked squares cannot be entered.",
+    "Each guard hit costs 1 heart and adds 5 s to the clock. Lose all 3 hearts and the run ends."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "The Knight Gate: the knight hops over the gate guards, because a guard's line is not a knight's line.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3
+    },
+    {
+     "piece": "bishop",
+     "story": "The Canal Bishop: the bishop slips along the diagonal canals, and the first table blocks a sweep.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 2.8
+    },
+    {
+     "piece": "rook",
+     "story": "The Straight Corridor: the rook storms the hallways, and two tables cut the guards' lines as well as its own.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 2.6
+    },
+    {
+     "piece": "rook",
+     "story": "The Cracked Bridge: the rook crosses a bridge of cracked tiles, so the route must bend around them.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.3
+    },
+    {
+     "piece": "queen",
+     "story": "The Throne Room: the queen sees every line, so the only safe gap is hidden in the guard beat.",
+     "targets": 4,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 2
+    }
+   ]
+  },
+  "art_change": "",
+  "followed": [
+   {
+    "what": "Five boards in the order knight, bishop, rook, rook with cracks, queen, one new idea per board",
+    "how": "The config has 5 boards in exactly that order, each with its own story line and lesson."
+   },
+   {
+    "what": "Guard beat falls from 3.0 to 2.0 s in steps of 0.2 to 0.3 s",
+    "how": "Beats are 3.0, 2.8, 2.6, 2.3 and 2.0 s."
+   },
+   {
+    "what": "Board 1 has one guard, within the engine limit",
+    "how": "Board 1 has 1 guard; guards then rise 2, 2, 3, 4 (12 in total)."
+   },
+   {
+    "what": "Each board has a short story line with its movement lesson",
+    "how": "Every board story names its lesson (knight jump, diagonals, tables block lines, cracks, queen rhythm gap)."
+   },
+   {
+    "what": "The engine proves each board solvable and rejects any with an attacked start square",
+    "how": "Only counts are chosen here; code places pieces and checks each board is solvable."
+   },
+   {
+    "what": "Tables and cracks block entry on the shared screen",
+    "how": "Tables per board are 0, 1, 2, 2, 3 and cracks 0, 0, 0, 2, 3, and the rules say they block."
+   },
+   {
+    "what": "Scoring is boards cleared, then time with 5 s per hit",
+    "how": "The rules state 5 s per hit. The creator asked for ranking by fewest moves, but the engine ranks boards cleared then time, so the leaderboard will show that."
+   },
+   {
+    "what": "Exact positions and move counts are not promised",
+    "how": "No positions or move counts are written; code places everything."
+   },
+   {
+    "what": "Playtest: solo, one player at the controls, mouse on PC",
+    "how": "The game is solo, one player with the mouse, and has no time limit."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.0 to 2.0 s",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks, targets",
+    "value": "per board counts",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time with 5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "king",
+    "value": "not used",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

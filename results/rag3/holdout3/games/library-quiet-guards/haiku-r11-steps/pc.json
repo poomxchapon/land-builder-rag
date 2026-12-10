@@ -1,0 +1,137 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guard Ladder",
+  "description": "A quiet chess-piece puzzle in a library-style castle: slip past guards, capture numbered targets in order, and climb four boards.",
+  "game": {
+   "title": "Guard Ladder",
+   "goal": "Clear all 4 boards by capturing the numbered targets in order, without being caught, as fast as you can.",
+   "story": "The castle library holds four rare volumes that must be rescued before the lights go out. Slip past the night guards one hall at a time, using the moves of a knight, a bishop, a rook and a queen. No sound, no fighting, just careful thinking.",
+   "rules": [
+    "Click a square to move your piece by its real chess rules.",
+    "Capture the numbered targets in order: 1, then 2, and so on.",
+    "Never end your move on a square a guard can attack. Guards move on a beat, and attacked squares glow pale red.",
+    "You have 3 hearts. Being caught costs one heart and returns you to the last safe square.",
+    "Each hit adds 5 seconds to your clock.",
+    "Ranking: boards cleared first, then total time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "Slip past the reading room guard and collect the first rare books.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "The diagonal corridor is open, but the guards watch the long halls.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2.5
+    },
+    {
+     "piece": "rook",
+     "story": "Tables block the aisles; cut straight through the stacks.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 3,
+     "cracks": 0,
+     "beat": 2
+    },
+    {
+     "piece": "queen",
+     "story": "The librarian's rounds are fast. Take the final four volumes before the lights go out.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 1.5
+    }
+   ]
+  },
+  "art_change": "Warm wood-brown and cream library look. The closest built-in theme is used, with no custom logo or mascot inside the game.",
+  "followed": [
+   {
+    "what": "Plan: 4 boards, no hazards, no time limit, 1 player at once",
+    "how": "Four boards in order: knight, bishop, rook, queen. The clock only counts up."
+   },
+   {
+    "what": "Board 1 knight, 1 guard, 2 targets, beat 3.5 s",
+    "how": "Set exactly: knight, 1 guard, 2 targets, beat 3.5."
+   },
+   {
+    "what": "Board 2 bishop, 2 guards, 3 targets, cracked squares, beat 2.5 s",
+    "how": "Bishop, 2 guards, 3 targets, 2 cracks, beat 2.5."
+   },
+   {
+    "what": "Board 3 rook, 2 guards, 3 targets, tables, beat 2.0 s",
+    "how": "Rook, 2 guards, 3 targets, 3 tables, beat 2."
+   },
+   {
+    "what": "Board 4 queen, 3 guards, 4 targets, cracks and tables, beat 1.5 s",
+    "how": "Queen, 3 guards, 4 targets, 2 tables, 2 cracks, beat 1.5."
+   },
+   {
+    "what": "Quiet play, no sound needed",
+    "how": "All rules and threats are shown on screen; attacked squares glow pale red."
+   },
+   {
+    "what": "Hearts, 5 s per hit, ranking by boards cleared then time",
+    "how": "Written in the rules as the engine ranks them."
+   },
+   {
+    "what": "Result posted to a weekly corner board with first names only",
+    "how": "The engine shows boards cleared, time and hits at the end. The weekly most-puzzles board in the corner is not built into the engine; staff would need to copy results onto it."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "beats",
+    "value": "3.5, 2.5, 2, 1.5",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, bishop, rook, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time, 5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "table and crack counts",
+    "value": "0,0 / 0,2 / 3,0 / 2,2",
+    "by": "default"
+   },
+   {
+    "field": "guards",
+    "value": "1, 2, 2, 3",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

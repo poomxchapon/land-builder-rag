@@ -1,0 +1,137 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Morning Bake",
+  "description": "Five bakery chess puzzles on a checked tablecloth: eat the pastries in order and dodge the grumpy guards.",
+  "game": {
+   "title": "The Morning Bake",
+   "goal": "Eat every pastry in number order across five boards without losing all 3 hearts, and get the best score of the week.",
+   "story": "The ovens are warm and the morning crowd is in. You are a little croissant on a checked tablecloth, hopping from tray to tray to gather the pastries before the grumpy kitchen staff notice. Clear all five boards to save the bakery.",
+   "rules": [
+    "Click a square to move. Your croissant moves like the chess piece shown on it.",
+    "Eat the pastries in number order.",
+    "Red squares are watched by guards. Never finish a move on one.",
+    "Guards move on a beat. Watch, wait, then go.",
+    "You have 3 hearts. Each hit also adds 5 seconds to your time.",
+    "There is no countdown. Most boards cleared wins, and a tie goes to the shorter time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The ovens are warm. Gather the rolls in order, in straight lines.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.2
+    },
+    {
+     "piece": "bishop",
+     "story": "The morning crowd is in. Slip between them on the slant.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.1
+    },
+    {
+     "piece": "knight",
+     "story": "Hop over the mess before anyone notices.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "The floor has seen better days. Plan two hops ahead.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 2.8
+    },
+    {
+     "piece": "queen",
+     "story": "Everyone is in the kitchen. The queen takes charge.",
+     "targets": 5,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 2.6
+    }
+   ]
+  },
+  "art_change": "Bakery look: the closest built-in style is used, with a warm cream and crust brown checked board. Custom croissant and pastry models, staff characters and logos cannot be added, so pieces keep the standard chess look.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Warm cream and brown board, large symbols, glowing next target and patterned red threatened squares, within what the kit can show."
+   },
+   {
+    "what": "Story beats",
+    "how": "Five boards with the prototype's story lines and pieces: rook, bishop, knight, knight, queen."
+   },
+   {
+    "what": "Flow and numbers",
+    "how": "Targets, guards, tables, cracks and beats match the prototype table exactly, about 6.5 minutes of content."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Rules cover moving, order, red squares, beat, hearts with 5 s per hit, and no countdown."
+   },
+   {
+    "what": "Scoring",
+    "how": "Engine ranking is boards cleared first, then time with 5 s added per hit, same five boards for everyone."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "Engine shows the result and leaderboard after a full clear or after all hearts are lost."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Board 3 can be eased to 1 guard after playtests; other numbers stay as approved."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beats",
+    "value": "3.2 to 2.6 s",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards then time, +5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "hearts",
+    "value": "3",
+    "by": "engine"
+   },
+   {
+    "field": "pieces order",
+    "value": "rook, bishop, knight, knight, queen",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

@@ -1,0 +1,134 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Steady Beat",
+  "description": "A calm chess crossing on the floor: step as a chess piece through five quiet halls, past guards that move on one steady beat.",
+  "game": {
+   "title": "The Steady Beat",
+   "goal": "Cross each hall by taking the numbered targets in order, without ending a move on a square a guard can reach.",
+   "story": "The halls are quiet and the keepers walk the same rounds every time. Step as a chess piece, take your time, and cross all five halls at your own pace.",
+   "rules": [
+    "You are the chess piece. Move the way that piece moves.",
+    "To move, walk to a square your piece can reach and stand on it for a moment.",
+    "Take the targets in number order.",
+    "Guards move every 3.5 seconds, the same beat on every board. Do not finish a move on a square a guard can attack.",
+    "You have 3 hearts. A hit costs one heart. Standing and thinking is always fine.",
+    "The same board number gives the same board every time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The hall is quiet. Walk straight lines and find your feet.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "One keeper walks a steady round. Cross on the slant.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "queen",
+     "story": "Two keepers, many paths. Choose the one you like.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Leap in an L. Plan two leaps ahead.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Three keepers and quiet tables. Take your time, then go.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.5,
+     "king": false
+    }
+   ]
+  },
+  "art_change": "Matte slate blue and warm cream board, amber ring for the player, pale green numbered targets, muted plum guards. No flashing or shaking. Closest engine look is used; no custom palette is guaranteed.",
+  "followed": [
+   {
+    "what": "Look: Quest mixed reality, quiet room visible, only the floor changes",
+    "how": "The board lies on the real floor of the 4 x 4 m room, with squares of 0.5 m and a soft, matte look."
+   },
+   {
+    "what": "Story beats: five halls with a piece each (rook, bishop, queen, knight, knight)",
+    "how": "The five boards use those pieces and those story lines in the same order."
+   },
+   {
+    "what": "Flow: easy start, 0 to 3 guards, tables only on board 5",
+    "how": "Guards are 0, 1, 2, 2, 3 and tables are 0, 0, 0, 0, 2, with targets rising from 2 to 5."
+   },
+   {
+    "what": "Rules the player reads: 3 hearts, beat of 3.5 s, no time limit",
+    "how": "The rules card repeats these. Every board uses the slowest beat of 3.5 s, the same on every board."
+   },
+   {
+    "what": "Scoring: nothing in the goal, rules or story talks about scoring or comparing players",
+    "how": "The goal, rules and story have no score, points or ranking. The engine counts silently; staff should not show or read it out."
+   },
+   {
+    "what": "The end: no one stops a turn from outside; losing 3 hearts ends that go",
+    "how": "The game has no time limit and no cutoff. Staff should tell players about the 3 hearts before they start. The engine's end screen shows hits, which should be checked in playtest."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "creator"
+   },
+   {
+    "field": "pieces and story lines",
+    "value": "rook, bishop, queen, knight, knight",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, targets",
+    "value": "0-3 guards, 2 tables, 2-5 targets",
+    "by": "prototype"
+   },
+   {
+    "field": "cracks",
+    "value": "0 on every board",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

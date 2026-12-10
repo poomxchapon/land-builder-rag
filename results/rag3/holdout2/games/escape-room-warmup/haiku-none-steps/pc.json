@@ -1,0 +1,120 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guard Beat Chess Escape",
+  "description": "A lobby puzzle for groups: move chess pieces past guards that step on a beat, and win a clue for the real room.",
+  "game": {
+   "title": "Guard Beat Chess Escape",
+   "goal": "Capture every target in order on all 3 boards before the guards catch you, and finish fast to earn the clue code.",
+   "story": "The gallery is locked. Move the pieces to the exit before the guards close in. Watch the rhythm: they only move on the beat. Clear every board and the clue for the real room is yours.",
+   "rules": [
+    "Pieces move by normal chess rules for their type.",
+    "Guards move one square on every beat. Watch the tick bar to read the rhythm.",
+    "Stepping into a guard's attacked square is a hit: it adds 5 seconds to your time.",
+    "Only one player uses the keys. Everyone else may shout advice.",
+    "The ranking is boards cleared first, then time. Only finished runs reach the leaderboard.",
+    "The engine has no time limit: staff or the kiosk stop a go at 5 minutes, and a stopped go does not reach the leaderboard."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "The first room is quiet. One guard walks the hall, so learn the beat.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "The long gallery has two guards. Slide between their steps and do not rush.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "bishop",
+     "story": "The vault door is near. Four guards watch the diagonals, so time every move.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.5,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Look: dark slate and brass board, white player pieces, black pawn guards",
+    "how": "Three boards use a knight, a rook and a bishop as the player's pieces, with guards as the engine's guard figures. The slate and brass colour palette cannot be set by the engine, so the closest standard board look is used."
+   },
+   {
+    "what": "Story beats",
+    "how": "The opening, mid-run hint and gallery story lines are in the game story and each board's story line. The sad face and sealed gallery card are not engine features."
+   },
+   {
+    "what": "The flow, with times",
+    "how": "Three boards of rising difficulty with slower beats first. The 300 s countdown and lock at zero cannot be done by the engine, so the kiosk must stop the go. The boards are sized to finish by about 255 s."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Chess movement is kept. The engine's rule is a 5 s penalty per hit with no reset to the start square, so the rules say that."
+   },
+   {
+    "what": "Scoring",
+    "how": "The creator wants a time-ranked leaderboard. The engine ranks boards cleared first, then time with 5 s per hit, and this is stated in the rules."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "The clue code and retry or auto reset after 30 s are kiosk features outside this game, so they are not promised in the rules."
+   },
+   {
+    "what": "Numbers in the plan",
+    "how": "3 boards, 1 player at the keys, no engine time limit. The plan said 4 hazards, but the 3 boards use 1, 2 and 3 guards, which is 6 in total, because each board needs its own guards. Cracks and tables add the other dangers."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5, 3, 2.5 seconds",
+    "by": "default"
+   },
+   {
+    "field": "guards",
+    "value": "1, 2, 3",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none in engine; stopped at 300 s from outside",
+    "by": "creator"
+   },
+   {
+    "field": "scoring",
+    "value": "boards cleared, then time, +5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, rook, bishop",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

@@ -1,0 +1,153 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Garden Stroll to the Glowing Door",
+    "genre": "runner",
+    "pitch": "A slow walk through a lantern-lit garden on the lounge TV. Residents press the arrow keys, with a carer beside them, past roses, a fountain and a bench, to a glowing doorway. There is no clock, so a tea break just waits.",
+    "core_loop": "Walk to each scenery checkpoint in order, read its gentle label, and keep going. One or two slow hazard rings sit well away from the line; stepping in just nudges you back to the last stop. At the portal everyone can clap.",
+    "why_it_fits": "Settles 'gentle path' as a runner with 4 to 5 widely spaced checkpoints, no time limit, soft morning light and almost no hazards. Seated PC play with big keys suits shaky hands, and the carer can call out the next sight."
+   },
+   {
+    "title": "Garden Walk with a Cheering Watcher",
+    "genre": "runner",
+    "pitch": "The same kind of garden route, but shaped as a loop that returns near the start, so the doorway glows right in front of the lounge audience. Players take turns, and watchers call out the next flower to find.",
+    "core_loop": "One resident walks at a time while the room names the next sight. Zero hazards, so nothing ever sends anyone back. When the portal is reached the room claps, then the next person takes the keys.",
+    "why_it_fits": "Settles 'watching on the big screen' as the main way of playing: turns and a cheering room, with no leaderboard or race. It differs from option 1 by having no hazards at all and a loop route built for the audience."
+   },
+   {
+    "title": "Garden Gate Puzzle",
+    "genre": "tactics",
+    "pitch": "A quiet chess-piece puzzle on a garden board: capture 2 or 3 flowers in order with a gentle piece, no guards, and the last board ends at the garden gate.",
+    "core_loop": "Click a square to move the piece, take the targets in order, and finish the board. Guards are set to 0, so nothing moves on a beat.",
+    "why_it_fits": "Breaks the assumption that the game must be a walk. It tests whether thinking suits some residents better than steering. It is not the pick: the engine plays boards with the mouse, not the arrow keys, it adds a clock and 5 s hits, and it has 3 hearts, which clash with 'no losing'."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It matches the pitch (arrow keys, a path to a glowing doorway) and the interview (no timer, very few slow hazards, gentle return, a happy ending). Option 2 is a close variant that can be used for turn-taking by simply passing the keyboard.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Fighting and a boss feel like losing and conflict, and the creator wants a peaceful garden walk that never distresses residents."
+   }
+  ],
+  "said_to_creator": "Two things to know. First, the engine's hazards always send the player back to the last checkpoint and take 25 points off the score, so being sent back cannot be made fully painless; I will keep hazards to one or two, slow and far from the main line, and leave the score off the screen focus. Second, the game plays solo with no timer, and friends can take turns or watch, which fits the lounge. The only sound is short built-in tones, no music.",
+  "used": [
+   {
+    "decision": "Three shapes differing on genre, hazards, and way of playing; one breaks the walking assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Runner with no time limit, 0 to 2 far hazards, soft light, loop route",
+    "card": "th-mda-submission"
+   },
+   {
+    "decision": "Labels that point at garden scenery, 0 to 1 hazards, no race",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Seated PC play suits residents",
+    "card": "sp-seated-alternative"
+   },
+   {
+    "decision": "Watchers have a role calling the next sight, no leaderboard",
+    "card": "th-mda-fellowship"
+   },
+   {
+    "decision": "Tactics option uses 0 guards and 2 to 3 targets, beat kept at 3.5 s if any",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Time limit null; solo play; hazard penalty and return behaviour; tactics mouse-only and clock",
+    "card": "none"
+   },
+   {
+    "decision": "Mistakes cost little, clear goal in 30 seconds",
+    "card": "th-walk-in-casual-play-needs-instant"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Garden Stroll to the Glowing Door: prototype\n\n## 1. Look\n- Storybook low-poly: soft pastel colours, gentle painterly gradients on flat facets, warm morning sun, calm cozy mood.\n- Big, clear shapes readable on a lounge TV from across the room. Few props, wide open lawn so the next stop is always in view.\n- Slow animated scenery where the models allow it (a turning windmill, a trickling fountain). Floating lanterns and falling petals as calm decoration.\n- The portal is a warm glowing doorway in a garden wall.\n\n## 2. Story beats\n1. Start: the gate of the garden, morning light.\n2. Roses: \"The roses are out this morning.\"\n3. Fountain: \"Listen to the fountain.\"\n4. Bench: \"Rest by the old bench.\"\n5. Lantern tree: \"See the lanterns glow.\"\n6. Portal: the glowing doorway. Everyone can clap.\n\nLabels are lines of story or arrival verbs (see, listen is avoided if it implies a task, so keep as a soft invitation), never hand actions.\n\n## 3. Flow with times (no clock)\n- 5 checkpoints plus the portal, 3 m apart, so the route is 18 m: about 8 s of pure walking at 2.4 m/s. With pauses to look and chat, expect 3 to 6 minutes. Nothing counts down, so a tea break simply waits.\n- Start, walk to the roses (3 m), fountain (3 m), bench (3 m), lanterns (3 m), then portal (3 m).\n- Each label shows for about 2 s on arrival with a short tone. The carer can read the next sight aloud.\n- One slow hazard: a ring of sleeping frogs near the fountain, about 0.8 m radius, well off the straight line.\n\n## 4. Rules the player reads\n- Press the arrow keys to stroll through the garden.\n- Visit each glowing stop in order.\n- Step around the sleeping frogs. If you wander in, you are gently sent back to the last stop.\n- The doorway waits at the end. There is no clock, take all the time you like.\n\n## 5. Scoring\n- The engine gives +100 per checkpoint (500), -25 if the frog ring is touched, and +300 plus a time bonus at the portal. The score is not shown as a goal and is never framed as winning or losing. The carer need not mention it.\n\n## 6. End\n- The portal glows and ends the run. Carers and friends clap. The run cannot fail; being sent back only returns the walker to the last stop.\n\n## 7. Playtest questions\n- Do residents walk slower in the second half than the first, and stop to look around?\n- Is the frog ring ever hit, and does the nudge back cause distress or a smile?\n- Can the carer and resident read the labels from the TV easily?\n- On 1 to 5, how calm do you feel now compared to before?\n- Did anyone hurry to the doorway? If so, what pushed them?\n\nPlan: 5 checkpoints, 1 hazard, no time limit, no turn limit, 1 player at once.",
+  "plan": {
+   "units": 5,
+   "hazards": 1,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This fits as a runner: walk with the arrow keys through 5 stops to the glowing door, with no timer. Two things to know: the engine always shows a score (100 per stop, plus a portal bonus), so we keep it quiet and not framed as winning; and the one hazard can send a walker back to the last stop, which we make a gentle sleeping-frog ring set well off the path. Do you want that ring kept, or removed so nothing can send anyone back at all?",
+  "used": [
+   {
+    "decision": "No time limit, null limits",
+    "card": "st-feel-submission-words"
+   },
+   {
+    "decision": "5 checkpoints 3 m apart, open sightlines, straight easy route",
+    "card": "pu-calm-tour-route"
+   },
+   {
+    "decision": "Only 1 hazard, shown as sleeping frogs",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Labels as gentle story lines with no hand verbs",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Storybook pastel morning look",
+    "card": "pt-style-storybook"
+   },
+   {
+    "decision": "Playtest asks about slowing down and a 1 to 5 calm rating",
+    "card": "pu-measure-calm"
+   },
+   {
+    "decision": "Spacing 2.5 to 9 m, 4 to 10 checkpoints, score rules",
+    "card": "engine limits"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Game: runner on PC, solo, 1 player at once, no time limit (null), no turn limit. Shown on the lounge TV with a carer beside the walker.\n2. Route: 5 checkpoints plus the portal, 4 m apart on every leg (start to first, between stops, last to portal). Route length 24 m, about 10 s of pure walking at 2.4 m/s. Expect 3 to 6 minutes with pauses.\n3. Checkpoint order and labels (story lines, no actions): 1 Roses: \"The roses are out this morning.\" 2 Fountain: \"The fountain is sparkling in the sun.\" 3 Bench: \"The old bench waits in the shade.\" 4 Lantern tree: \"See the lanterns glow.\" 5 Garden wall arch: \"Almost at the doorway.\" Then the portal: a warm glowing doorway in the garden wall.\n4. Hazard: 1 ring of sleeping frogs, radius 0.8 m, placed about 2 m to the side of the straight line near the fountain, so it is only touched if the walker wanders. Touching it sends the walker back to the last stop (engine: -25 per hazard step).\n5. Look: storybook low-poly, pastel, warm morning sun, wide open lawn, few big props readable from across the room. Animated scenery (fountain, windmill) loops all the time. Floating lanterns and falling petals as decoration. No void floor, no dark or spooky lighting.\n6. Score: engine fixed (+100 per checkpoint, -25 per frog touch, +300 plus time bonus at the portal). Not framed as winning or losing and not described as a goal on screen.\n7. Rules shown to the player (4 short lines): Stroll through the garden with the walking keys. Visit each glowing stop in order. Sleeping frogs gently send you back to the last stop. The doorway waits at the end, so take all the time you like.\n8. Intro card wording: \"Take a slow walk through the lantern garden.\" Invitation tone, no words like hurry, danger, fail or lose.\n9. End: the portal glows and ends the run. Carers and friends clap. The run cannot fail.\n10. Playtest: do residents slow down and look around, is the frog ring hit and does the nudge cause a smile or distress, can the labels be read from the TV, did anyone hurry and what pushed them.",
+  "said_to_creator": "1. The engine walks with the W, A, S, D keys on PC, so I cannot promise the arrow keys you pictured. Suggest sticking large coloured labels on those four keys, or letting the carer point to them. 2. I changed three things from the prototype: the labels \"Listen to the fountain\" and \"Rest by the old bench\" became story lines, because the game cannot play real sound or let the walker sit, and I widened the stops to 4 m apart for a calmer walk. The engine also adds a small speed bonus at the doorway, which cannot be turned off, so the game will not show the score.",
+  "used": [
+   {
+    "decision": "No time limit, no turn limit, solo play",
+    "card": "[gn-runner-calm-tour]"
+   },
+   {
+    "decision": "One hazard only, sleeping frogs placed well off the line, 0.8 m radius",
+    "card": "[st-feel-submission-words]"
+   },
+   {
+    "decision": "Checkpoints 4 m apart, 5 checkpoints, inside the 2.5 to 9 m and 4 to 10 limits",
+    "card": "[gn-runner-calm-tour]"
+   },
+   {
+    "decision": "Labels rewritten as story lines that name no action (fountain and bench changed)",
+    "card": "[st-label-safe-verbs]"
+   },
+   {
+    "decision": "Told the creator the engine uses WASD, not arrow keys",
+    "card": "[gn-runner-pc]"
+   },
+   {
+    "decision": "Rules kept to 4 short lines matching the real score, no invented collectibles or stars",
+    "card": "[gn-runner-scoring]"
+   },
+   {
+    "decision": "Each checkpoint is scenery, and the engine's +100 per checkpoint is the only count, with no HUD rows",
+    "card": "[cs-inventory-wish]"
+   },
+   {
+    "decision": "Intro card as an invitation, no clock or alarm words",
+    "card": "[st-feel-submission-words]"
+   },
+   {
+    "decision": "Animated scenery loops all the time and no audio is designed around, only short tones on arrival",
+    "card": "none"
+   }
+  ]
+ }
+}

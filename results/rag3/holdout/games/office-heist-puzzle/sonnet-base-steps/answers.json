@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Vault Run",
+    "genre": "tactics",
+    "pitch": "A six-vault heist. Everyone cracks the same six boards on their own laptop, slipping a chess piece past guards who move on a beat.",
+    "core_loop": "Read the guards' rhythm, plan a line, click to move, take the targets in order, clear the vault and open the next. Hits add 5 s to your clock. Difficulty climbs from rook, 2 targets and 1 guard to knight, 6 targets, 4 guards, tables and cracked squares. Guards stay at the gentle 3.5 s beat throughout.",
+    "why_it_fits": "Settles 'brainy' as planning ahead, not quick fingers. First-time players get a readable opening vault, and the later vaults separate the strong solvers. Everyone gets identical boards, so Audit and Tax can compare fairly."
+   },
+   {
+    "title": "Safecracker and Lookout",
+    "genre": "tactics",
+    "pitch": "Colleagues pair up on one laptop: one clicks, the other watches the guards and calls the moment to move. Four vaults, then swap seats and compare.",
+    "core_loop": "The lookout reads the guard beat, the safecracker plans and clicks, and the pair swaps roles after each vault. Each vault introduces a different piece: rook, bishop, queen, then knight.",
+    "why_it_fits": "Settles 'team challenge' as working side by side, and tests the assumption that everyone must play alone. It helps people who have not played since Tetris. You chose solo racing, so this is here for comparison."
+   },
+   {
+    "title": "Night Shift Break-In",
+    "genre": "runner",
+    "pitch": "A keyboard-only dash through an office after hours: reach the checkpoints in order, steer round hazard circles and escape through the portal.",
+    "core_loop": "Walk to each checkpoint, avoid the circles that send you back, finish, then retry for a better score and time.",
+    "why_it_fits": "Tests the assumption that the heist needs a grid. It meets your keyboard-only need, but it is a steering challenge rather than a puzzle, and a clean run takes about 41 s at most."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the only option that delivers all of the core wish: a grid puzzle, guards on a rhythm, and each person racing on their own copy. Its one clash with your brief is mouse control instead of keyboard.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "You want a brainy grid puzzle about avoiding guards. A sword battle with a boss is neither."
+   }
+  ],
+  "said_to_creator": "I recommend The Vault Run, but these puzzle boards are played by clicking with a mouse or trackpad, not the keyboard. Is that OK on your work laptops? If it must be keyboard only, the nearest choice is Night Shift Break-In, which is not a grid puzzle.\n\nScoring differs from your wish: the leaderboard ranks by boards cleared, then by time (each hit adds 5 s), not by fewest moves. The puzzle game also has no time limit, so it will not lock at 20 minutes. Call time yourself and screenshot the leaderboard right then, before showing it in the kitchen.\n\nI have no department column to offer, so keep a staff list by department and compare Audit and Tax from the names. The race is set for 30 players at once, so with 40 staff, plan for how the other 10 take part, such as watching or a turn on a shared laptop.\n\nMy assumption is that one full run of six boards takes about 8 to 12 minutes. This is untested and will vary a lot between players, so try it with a colleague before Friday.",
+  "used": [
+   {
+    "decision": "Tactics as the picked genre, with battle ruled out",
+    "card": "none"
+   },
+   {
+    "decision": "Three options that differ in genre, board structure and way of playing, with two testing assumptions",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Solo race on separate copies, and a watcher calling hints as the alternative way to play together",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Guards held at 3.5 s, with difficulty raised through targets, tables, guards and cracked squares",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Each vault adds a new demand and the last one reaches the top of the ranges",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "decision": "Six boards, mouse control, ranking by boards then time, and no time limit",
+    "card": "none"
+   },
+   {
+    "decision": "Runner attempt length of about 41 s at most",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Vault Run: prototype decisions\n\n## 1. Look\n- A night-time bank vault seen from above: a 6 x 8 floor of dark steel tiles, brass trim and warm lamp light.\n- The player is a pale gold chess piece. Guards are red-lit. Targets are numbered safe dials, with the next one glowing brightest.\n- Tables are heavy oak desks. Cracked squares are split floor tiles.\n- Threatened squares need to read clearly on an ordinary laptop screen, using both colour and a pattern.\n\n## 2. Story beats and boards\nGuards step every 3.5 s on all six boards. Every player gets the same boards.\n\n| Board | Story line | Piece | Targets | Guards | Tables | Cracks | New demand |\n|---|---|---|---|---|---|---|---|\n| 1 | The Lobby: one sleepy guard. Move straight, take the dials in order. | Rook | 2 | 1 | 0 | 0 | Learn to move and read the beat |\n| 2 | The Records Room: slip in on the slant. | Bishop | 3 | 1 | 1 | 0 | Diagonal planning |\n| 3 | The Corridor: a second guard clocks on. | Rook | 3 | 2 | 1 | 0 | Timing two rhythms |\n| 4 | The Back Office: desks and bad floorboards. | Bishop | 4 | 2 | 3 | 2 | Route planning |\n| 5 | The Inner Gate: now you jump. | Knight | 4 | 3 | 3 | 2 | Knight moves under watch |\n| 6 | The Vault: crack all six dials. | Knight | 6 | 4 | 4 | 4 | Everything at once |\n\n## 3. Flow (organiser's 20-minute clock)\nThe board times are estimates to check in a playtest.\n- 0:00 Organiser says go. Players read the rules card.\n- 0:30 Boards 1 and 2.\n- 3:00 Boards 3 and 4.\n- 8:00 Board 5.\n- 11:00 Board 6.\n- Target: a typical solver who gets through finishes by about 16:00.\n- 18:00 Organiser calls \"two minutes\".\n- 20:00 Organiser calls \"hands off\". Then drinks and results.\n\n## 4. Rules the player reads\n- You are the chess piece. Click a square to move, following that piece's chess moves.\n- Take the numbered targets in order.\n- Guards move on a beat. Do not finish a move on a square a guard can attack.\n- Each hit adds 5 s to your time. You have 3 hearts.\n- Clear all six vaults. Ranking is by vaults cleared, then time.\n- The game has no countdown. Stop when the organiser calls time.\n\n## 5. Scoring\n- Vaults cleared first, then lower time, with 5 s added per hit. Hits are shown at the end.\n- Moves are not part of the ranking.\n- Department contest (organiser's sheet): add the vaults cleared by each department's top five players. This keeps unequal department sizes from deciding it, provided each has at least five players.\n\n## 6. What happens at the end\n- A finished game posts its result. A player who runs out of hearts sees the board they reached.\n- A player still playing at 20:00 takes their hands off with the board on screen. The game does not lock and posts no result.\n- The organiser writes down that player's cleared vaults (board number minus one). They count for ranking and department totals, placed below posted results with the same number of vaults. Stopped players with equal vaults share a place.\n- If someone manages more than one run, their best result posted before 20:00 counts.\n- The kitchen screen shows the final standings with department names, taken from the organiser's sheet.\n\n## 7. Playtest questions\n1. Can someone who last played Tetris clear board 1 within two minutes without help?\n2. Do most testers finish or reach board 6 within 16 minutes?\n3. Are threatened squares obvious on the office laptops?\n4. Is clicking comfortable on a trackpad, or should staff bring mice?\n5. Does board 6 feel like cracking a safe, or just stuck?\n6. Does the leaderboard collect results from all the separate laptops in a form you can put on the big screen?",
+  "plan": {
+   "units": 6,
+   "hazards": 13,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 30
+  },
+  "said_to_creator": "1. Controls and time: the boards are played by clicking with a mouse or trackpad, not the keyboard. The game also cannot lock at 20 minutes or record an unfinished run, so you call time and note the vaults cleared by anyone still playing.\n\n2. Leaderboard: it ranks by vaults cleared, then time (plus 5 s per hit), not fewest moves. Plan to keep department names and the Audit versus Tax totals on your own sheet. Before Friday, test that results from separate laptops can be shown together on the kitchen screen.\n\nThe plan allows for 30 playing at once. If all 40 staff want to play together, test that or run a second heat.",
+  "used": [
+   {
+    "decision": "Vault look with readable targets and threatened squares",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Six boards set by counts and piece choice, with no hand-placed squares",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Guards held at 3.5 s on every board",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Boards take turns raising timing and planning demands, peaking on board 6",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "decision": "Short story line for each board that supports its movement lesson",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Finish targeted before 20 minutes, with a rule for stopped players",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Ranking by boards cleared, then time with hit penalty",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Department totals from each department's top five, kept by the organiser",
+    "card": "none"
+   },
+   {
+    "decision": "Best posted run counts",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# The Vault Run: build plan\n\n1. **Game setup:** genre tactics, PC, race mode, 30 players at once, each on their own copy. 6 boards of 6 x 8 squares. 3 hearts. Mouse or trackpad click to move. No time limit and no turn limit: the clock counts up.\n\n2. **Look:** a night-time bank vault seen from above, with dark steel tiles, brass trim and warm lamp light. The player is a pale gold piece and guards are red-lit. Targets are numbered safe dials, with the next one glowing brightest. Tables are oak desks and cracks are split floor tiles. Threatened squares use both colour and a pattern, readable on an ordinary laptop screen.\n\n3. **Boards** (guard beat 3.5 s on every board; the engine places everything, and every player gets the same boards):\n\n| Board | Piece | Targets | Guards | Tables | Cracks |\n|---|---|---|---|---|---|\n| 1 The Lobby | Rook | 2 | 1 | 0 | 0 |\n| 2 The Records Room | Bishop | 3 | 1 | 1 | 0 |\n| 3 The Corridor | Rook | 3 | 2 | 1 | 0 |\n| 4 The Back Office | Bishop | 4 | 2 | 3 | 2 |\n| 5 The Inner Gate | Knight | 4 | 3 | 3 | 2 |\n| 6 The Vault | Knight | 6 | 4 | 4 | 4 |\n\n4. **Board story lines:**\n    1. \"One sleepy guard. Move straight and take the dials in order.\"\n    2. \"Slip into the records on the slant.\"\n    3. \"A second guard clocks on. Watch both rhythms.\"\n    4. \"Desks and bad floorboards. Plan your route.\"\n    5. \"The inner gate. Now you jump.\"\n    6. \"The vault. Six dials, four guards. Crack it.\"\n\n5. **Rules card shown to the player:**\n    - You are the chess piece. Click a square to move, using that piece's chess moves.\n    - Take the numbered dials in order.\n    - Guards move on a beat. Do not finish a move on a square a guard can attack.\n    - Each hit adds 5 s to your time. You have 3 hearts.\n    - Ranking is vaults cleared, then time. Moves do not count.\n    - The game has no countdown. Hands off when the organiser calls time.\n\n6. **End screen:** show vaults cleared, time including the 5 s penalties, and hits. A player who runs out of hearts sees the board they reached.\n\n7. **Event run sheet** (1200 s, run by the organiser; board times are estimates to playtest):\n    - 0:00 Go, read the rules card.\n    - 0:30 Boards 1 and 2.\n    - 3:00 Boards 3 and 4.\n    - 8:00 Board 5.\n    - 11:00 Board 6, aiming for a typical finisher to be done by about 16:00.\n    - 18:00 Call \"two minutes\".\n    - 20:00 Call \"hands off\".\n\n8. **Players without a posted result** (stopped at 20:00, or out of hearts with nothing on the leaderboard): the organiser records vaults cleared (board number reached minus one). They rank below posted results with the same number of vaults, and equal unposted players share a place. For anyone with several runs, the best result before 20:00 counts.\n\n9. **Departments** (organiser's own sheet): note each player's department. Each department's score is the total vaults cleared by its top five players, so each needs at least five. Show this sheet on the kitchen screen.\n\n10. **Playtest before Friday:**\n    - Can a non-gamer clear board 1 within 2 minutes unaided?\n    - Do most testers finish or reach board 6 within 16 minutes?\n    - Are threatened squares obvious on the office laptops?\n    - Is a trackpad comfortable, or are mice needed?\n    - Does board 6 feel like safe-cracking rather than being stuck?\n    - Do results from separate laptops all reach one leaderboard you can show on the big screen?",
+  "said_to_creator": "Two things differ from what you described, so please plan for them:\n\n1. **Controls and ranking:** the game is played by clicking with a mouse or trackpad, not the keyboard. The leaderboard ranks by vaults cleared, then by time (plus 5 s per hit), not by fewest moves.\n2. **Your 20 minutes and departments:** the game cannot lock itself or record an unfinished run, and the plan does not rely on it to show departments. Call \"hands off\" at 20:00, write down the vaults cleared by anyone without a posted result, and keep an Audit versus Tax sheet for the kitchen screen.",
+  "used": [
+   {
+    "decision": "Six boards on 6 x 8 with piece, target, guard, table and crack counts inside the ranges",
+    "card": "none"
+   },
+   {
+    "decision": "Guards ramp from 1 on board 1 to 4 on board 6",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Guard beat held at 3.5 s, with difficulty from targets, tables, cracks and piece choice",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Ordered targets, safe-square rule and a short story line for each board",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "No exact positions or move limits; the engine places each board",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Threatened squares and the current target made clearly readable",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "No time limit; aim to finish by about 16:00 and set a rule for stopped players",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Click controls, and ranking by vaults cleared then time",
+    "card": "none"
+   },
+   {
+    "decision": "Department totals from each department's top five on the organiser's sheet",
+    "card": "none"
+   }
+  ]
+ }
+}

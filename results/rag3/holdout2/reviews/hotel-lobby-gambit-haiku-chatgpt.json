@@ -1,0 +1,39 @@
+{
+ "game": "hotel-lobby-gambit",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 10,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The 0.67 m square size makes six squares 4.02 m wide, exceeding the stated floor width. Remove the guard-beat acceleration as a difficulty mechanism; use the increased board complexity instead.",
+   "why": "The playable core closely matches the requested chess puzzles, rhythmic guards, solo Quest play and voucher reward. The leaderboard substitution and concierge-managed ten-minute close are explicitly explained. Ten-minute pacing remains unverified, and the close depends on staff rather than an automatic ending."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 5
+   },
+   "struck_out": "Functional chess-piece movement across boards; patrolling guards, sweep cones, safe-beat movement restrictions and rising tempo; tile-step rules and move-count scoring; the automatic 600-second cutoff and fade; concierge voice and triggered story events beyond checkpoint labels; the claimed ten-minute walking timeline.",
+   "why": "What remains is a short solo checkpoint walk with hazard resets and a portal. The central chess, patrol and scoring promises cannot be built as a runner. Tactics supports this MR floor despite the stated rejection. Voucher eligibility silently narrows from everyone who solves it to top solvers, and no coordinates establish that the route fits."
+  },
+  "build": "A",
+  "why": "A preserves the requested gameplay using the supported genre and explains its major compromises. B depends on unsupported mechanics for its central promises."
+ }
+}

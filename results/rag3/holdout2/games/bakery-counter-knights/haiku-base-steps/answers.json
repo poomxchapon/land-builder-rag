@@ -1,0 +1,162 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Croissant Chess Walk",
+    "genre": "tactics",
+    "pitch": "Solo puzzle on 6 x 8 boards: your croissant piece must capture targets in order while guards sweep attacked squares on a slow beat. Every player gets the same boards, so scores are comparable.",
+    "core_loop": "Read the threatened squares, plan a route through the targets, click to move, clear the board, then face a harder board with more targets and tables.",
+    "why_it_fits": "Settles 'chess pieces around a board' and 'brainy but cosy': tactics is the only genre that is a chess-style puzzle. The same boards per number let regulars compare results on the weekly leaderboard, which the creator needs. Guards held at 3.5 s keep it calm for the 30-70 crowd while the board grows harder by planning, not speed. Clear-the-board time gives a leaderboard ranking by boards cleared, then time."
+   },
+   {
+    "title": "Bakery Route Runner",
+    "genre": "runner",
+    "pitch": "Walk a short course of checkpoints labelled with pastry facts, avoiding hazard circles, to reach the portal.",
+    "core_loop": "Walk to each checkpoint in order, avoid hazards that send you back, collect points, reach the portal.",
+    "why_it_fits": "Settles 'dodge guards' by making hazards simple. It is cosy and easy to pick up, but it is not chess and has little planning, so it misses the 'clever' feeling the creator wants."
+   },
+   {
+    "title": "Pastry Sword Trial",
+    "genre": "battle",
+    "pitch": "Chapters of pastry-themed fights ending in a crowned boss, scored on kills and speed.",
+    "core_loga": "",
+    "core_loop": "Clear enemies with the sword in chapters, then fight the boss.",
+    "why_it_fits": "Settles 'fun' but it is not chess or puzzle-like and fights are not calm for a coffee break, so it is a weaker fit."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Tactics is the only shape that matches the chess pieces, the clever-and-cosy feeling and a fair weekly score. Mouse play on PC suits the counter setup. Guards stay at 3.5 s on every board, and difficulty rises through more targets and tables, so the board stays a real puzzle.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Not a chess-piece puzzle and a sword fight is less cosy for a coffee break; the creator's wish for clever chess play is not met by it."
+   }
+  ],
+  "said_to_creator": "I'm picking the chess-piece puzzle (tactics) because it matches your chess idea and the clever, cosy feel. Each player's copy uses the same boards, so the leaderboard can rank boards cleared, then time. The game has no countdown, but the leaderboard ranks by boards cleared and then by clock time, not by a single finish time. Guards move on a gentle beat so the puzzle stays calm. Croissants as the piece are possible in the theme; the board and guards are fixed by the engine.",
+  "used": [
+   {
+    "decision": "Pick tactics as the genre matching chess pieces and a puzzle feel",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Solo chess tactics with a clock as a social score",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Keep guards at 3.5 s and raise difficulty via targets and tables",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Calm guard beat for adults and older players",
+    "card": "gn-tactics-beat-by-audience"
+   },
+   {
+    "decision": "Tactics uses mouse on PC and boards are fixed per number",
+    "card": "tactics engine limits"
+   },
+   {
+    "decision": "Leaderboard ranks by boards cleared then time, no countdown",
+    "card": "tactics engine limits"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Croissant Chess Walk: Prototype Plan\n\n## 1. Look\n- Warm bakery palette: cream board squares, toasted-brown alternates, a soft butter-yellow highlight for the current target, and a muted red wash on threatened squares.\n- The player piece is a croissant. Guards are drawn as simple chess pieces in dark wood tones so they read clearly against the board.\n- Targets are small pastries (a pain au chocolat, a bun, a roll). Tables are drawn as small round café tables with seated cartoon regulars who cheer on capture.\n- Readable from across a counter: large squares, high contrast, no tiny text.\n\n## 2. Story beats\n- Board 1, \"Morning Rush\": a quiet first tray of the day. Learn how the croissant moves and in what order to collect the pastries. No guards.\n- Board 2, \"The Night Watch\": the bakery's night watch walks the aisles. Avoid their lines while you collect.\n- Board 3, \"Cracked Tiles\": the old floor has loose tiles. Some squares are cracked and need care.\n- Board 4, \"Café Corner\": regulars sit at tables that block the sightlines. Use them as cover.\n- Board 5, \"Busy Saturday\": more targets, more watchers, the hardest run of the day.\n- Board 6, \"Last Tray\": the final board, the most targets and the most guards the engine allows.\n\n## 3. Flow (about 6.5 minutes per full run)\n- 0:00 Rules card: how the croissant moves, how guards threaten squares, the hit penalty.\n- 0:20 Board 1: 2 targets, 0 guards, 0 cracked squares, 0 tables. Movement and capture order only.\n- 1:20 Board 2: 3 targets, 1 guard.\n- 2:30 Board 3: new piece, 1 to 2 cracked squares, 2 guards.\n- 3:40 Board 4: 4 targets, 2 guards, 2 tables.\n- 4:50 Board 5: 5 targets, 3 guards, 3 cracked squares.\n- 5:50 Board 6: 6 targets, 4 guards, 4 tables, 4 cracked squares, guards on the slowest beat the top of the range allows.\n- About 6.5 min: final time and leaderboard.\n\n## 4. Rules the player reads\n- The croissant moves like the chosen chess piece. Click a square to move.\n- Targets must be captured in the numbered order shown.\n- Never end a move on a square a guard can attack.\n- Guards step on a beat (1.5 to 3.5 seconds). Threatened squares are shaded so you can plan.\n- You have 3 hearts. A hit costs a heart and adds 5 seconds to your time.\n- There is no time limit and nothing counts down. Take your coffee break.\n\n## 5. Scoring\n- Ranking is boards cleared first, then total time. Each hit adds 5 seconds.\n- The end screen shows boards cleared, final time, and hit count.\n- Everyone plays the same boards, so results are comparable.\n\n## 6. What happens at the end\n- After board 6 (or when hearts run out) the run ends and the score goes to the local leaderboard.\n- The screen shows the result and an option to try again. A fresh run starts at board 1.\n- The leaderboard is shown on screen so the owner can read it each Saturday.\n\n## 7. Playtest questions\n- Does board 1 teach movement and capture order without feeling like a test?\n- Do guards on boards 2 and 3 feel readable, or do players get lost in threatened squares?\n- Is the step from board 3 to board 4 a fair jump, given that tables appear there?\n- Does a full run fit inside one coffee?\n- Do regulars understand that the cracked squares and tables are the new rules, not surprises?\n- Do spectators follow the current target and threatened squares from across the room?",
+  "plan": {
+   "units": 6,
+   "hazards": 4,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The game is a mouse-played solo puzzle: the croissant piece moves on 6 x 8 boards, collecting pastries in order while avoiding guards that step on a beat. Each board is the same for every player, so the weekly leaderboard compares fairly. There is no countdown; the leaderboard ranks boards cleared first, then total time, with 5 seconds added per hit. The engine plays on a mouse click rather than keyboard keys, and guards move between 1.5 and 3.5 seconds per step.",
+  "used": [
+   {
+    "decision": "Tactics tie to the creator's brief: a croissant piece moves by a chess piece's rules, collects targets in order, and avoids guards",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Board 1 has no guards, no cracks and only 2 targets, so the first board is a movement rehearsal",
+    "card": "gn-tactics-opening-board-no-guards"
+   },
+   {
+    "decision": "Guards are described by story role (night watch), with the engine choosing their pieces",
+    "card": "gn-tactics-guard-kinds-auto"
+   },
+   {
+    "decision": "Tables are blocked squares used as cover in the café and cracked-tile story beats",
+    "card": "gn-tactics-tables-scene"
+   },
+   {
+    "decision": "Ranking is boards cleared, then time, with a 5 s penalty per hit, shown per board set",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Flow introduces one new element every one or two boards, with the difficulty climbing through counts",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Difficulty rises through guards, targets, tables and cracks rather than a faster beat, and no board is impossible",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Look and palette described in English only, with no title or text in the art",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Mouse-click control and no time limit follow from the engine and the creator's no-countdown request",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Use the Croissant Chess Walk prototype as the approved spec.\n2. Boards: 6 boards, each 6 x 8 squares, computed from number so every player gets identical boards.\n3. Piece: the croissant moves like a chosen chess piece. Board 1 uses a rook (easiest to read). Boards 2-3 use a bishop, boards 4-5 a knight (trickier), board 6 a queen (most open, but max guards) or keep knight for the hardest feel; choose one consistent progression and state it in the rules card.\n4. Targets per board: B1 2, B2 3, B3 3, B4 4, B5 5, B6 6. Captured strictly in numbered order shown on screen.\n5. Guards per board: B1 0 (no guards, teaches movement only), B2 1, B3 2, B4 2, B5 3, B6 4. Never more than 2 on board 1.\n6. Tables (block lines): B1 0, B2 0, B3 0, B4 2, B5 3, B6 4. Tables appear first on board 4 as the new rule.\n7. Cracked squares: B1 0, B2 0, B3 1-2, B4 2, B5 3, B6 4. Cracks appear first on board 3 as the new rule.\n8. Guard beat (step interval): B1 n/a, B2 3.5 s, B3 3.5 s, B4 3.0 s, B5 2.5 s, B6 1.5 s (fastest allowed, the hardest setting). Every value within 1.5 to 3.5 s.\n9. Difficulty comes from counts, piece choice and beat, not from exact square placement; do not script positions or promise forced solutions.\n10. Hits: 3 hearts; each hit costs one heart and adds 5 s to the clock.\n11. Time: no time limit, nothing counts down. Clock runs for the leaderboard only. Attempt length target about 390 s.\n12. Scoring and ranking: boards cleared first, then total time including 5 s per hit. End screen shows boards cleared, final time, hit count.\n13. End condition: run ends after board 6 or when hearts reach 0; score goes to the local leaderboard; offer try again starting at board 1.\n14. Leaderboard: one list for this game, sorted per rule 12, shown on screen for the Saturday read-out.\n15. Input: mouse click on a square to move (PC with keyboard present, but boards are played by click).\n16. Threat display: threatened squares shaded muted red; current target highlighted butter-yellow; numbers large and high contrast for spectators.\n17. Art: cream and toasted-brown squares, croissant player piece, guards as dark wood chess pieces, pastries as targets, round cafe tables with seated regulars who cheer on capture.\n18. Rules card shown at start (about 20 s): how the piece moves, guard threat, hit penalty, no time limit.\n19. Play mode: solo, 1 player at once. Friends take turns on the same PC; no simultaneous play.\n20. Run flow target: roughly 6.5 minutes total for all six boards including rules card.",
+  "said_to_creator": "This is a tactics build (chess-piece puzzle on 6 x 8 boards with guards that step on a beat), matching your pitch: the croissant moves like a chess piece, collects pastries in order, and dodges guards. Your clear-the-board time and hit count rank the weekly leaderboard, which you can read each Saturday. Engine limits: guard beats must stay between 1.5 and 3.5 seconds, so the hardest board uses the fastest beat allowed, and the first board has no guards. Nothing counts down, so people can pause for coffee.",
+  "used": [
+   {
+    "decision": "Tactics genre, six boards of 6 x 8 squares",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Board 1 has 0 guards; guards ramp 0,1,2,2,3,4",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Guard count per board kept at or under 4 and at most 2 on board 1",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Difficulty set by counts, piece choice and beat, no exact square placement",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Ranking by boards cleared then time with 5 s per hit, separate list for this game",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Solo play with friends taking turns on one PC, clear time as the social score, threatened squares and current target readable for spectators",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Board 1 teaches movement with no guards or hazards, new rules introduced one at a time",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Guard beat 1.5 to 3.5 s range; hardest board uses 1.5 s",
+    "card": "none"
+   },
+   {
+    "decision": "Three hearts, hit adds 5 s, no time limit",
+    "card": "none"
+   },
+   {
+    "decision": "Mouse click input on PC",
+    "card": "none"
+   },
+   {
+    "decision": "Piece progression rook, bishop, knight, queen across boards",
+    "card": "none"
+   }
+  ]
+ }
+}

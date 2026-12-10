@@ -1,0 +1,150 @@
+{
+ "options": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-race-small-room",
+    "via": "rule: said \"group\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-platform-not-a-target",
+    "via": "rule: the creator asked for it: \"The rest of the class watches the headset view on a big screen.\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-light-preset-by-venue",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-quest-minimum-age-10",
+    "via": "rule: players from age 8",
+    "rests_on": "document"
+   },
+   {
+    "id": "cs-four-headset-class-rotation",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-use-short-solo-turns-for-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-kindergarten",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-school-hall-8x8",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "pt-ka-mr-no-fake-walls",
+    "via": "rule: said \"space\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"When the 3 minutes end it should fade out gently and tell them how many dig sites they found.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"When the 3 minutes end it should fade out gently and tell them how many dig sites they found.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-kindergarten",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-school-hall-8x8",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-four-headset-class-rotation",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-edu-class-rotation",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-2min",
+    "via": "flow template nearest to 3 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-too-many-checkpoints-small",
+    "via": "rule: space 6 m <= 6.2",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"When the 3 minutes end it should fade out gently and tell them how many dig sites they found.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"When the 3 minutes end it should fade out gently and tell them how many dig sites they found.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-kindergarten",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ }
+}

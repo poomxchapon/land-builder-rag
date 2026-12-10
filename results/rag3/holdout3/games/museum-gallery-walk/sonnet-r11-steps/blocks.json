@@ -1,0 +1,145 @@
+{
+ "options": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-dark-theme-daylight",
+    "via": "rule: daylight, said \"glow\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "un-hidden-assumption-spectators-see",
+    "via": "rule: said \"parents\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-use-short-solo-turns-for-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-museum-dinosaurs",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "un-audience-feelings-set-family-pace",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"When time runs out it should end gently and thank them, not show 'game over'.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"When time runs out it should end gently and thank them, not show 'game over'.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-museum-dinosaurs",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-make-each-checkpoint-a-bedtime-story",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-floor-art-keeps-feet-visible",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "pt-flow-runner-5min",
+    "via": "flow template nearest to 5 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-too-many-checkpoints-small",
+    "via": "rule: space 6 m <= 6.2",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"When time runs out it should end gently and thank them, not show 'game over'.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"When time runs out it should end gently and thank them, not show 'game over'.\")",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Tooth Trail (story walk)",
+    "genre": "runner",
+    "pitch": "A toothbrush hero walks from tooth to tooth in order, sugar puddles push them back a little, and a sparkling portal ends the run in under a minute.",
+    "core_loop": "Walk to the next numbered tooth checkpoint, steer around sugar-puddle hazards, collect the points, reach the portal. Solo, no clock pressure, no score shown to others.",
+    "why_it_fits": "Ordered checkpoints and hazard circles match the pitch exactly; a short 6 to 8 checkpoint course finishes well inside the 120 s match. Settles 'over before I call them in' by keeping the course short."
+   },
+   {
+    "title": "Brush Buddy Battle",
+    "genre": "battle",
+    "pitch": "A toothbrush hero clears sugar-germ grunts in one short chapter before a friendly crowned boss appears.",
+    "core_loop": "Sword-fight a few grunts to clear a chapter, then face the fixed boss.",
+    "why_it_fits": "Offers a fight, but the boss needs at least 12 s of clean hits and the grunts add pressure; it drifts from 'reassured' toward challenge and does not match the pitch's walk through teeth in order."
+   },
+   {
+    "title": "Tooth Puzzle Walk",
+    "genre": "tactics",
+    "pitch": "A toothbrush knight moves across a 6 x 8 board to capture teeth in order while sugar guards move slowly.",
+    "core_loop": "Click squares to move the brush piece and capture targets in order, avoiding guards on a beat.",
+    "why_it_fits": "Shows a logic challenge in a calm way, but mouse play and guards conflict with the child-sized keyboard and the 'no scary' feeling; it breaks the pitch's walking and portal."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Only the runner matches the pitch's walk, ordered teeth, hazards that push back, and portal ending, and it keeps the 2-minute limit easy to meet with a short course. Its solo, no-score play suits waiting-room children.",
+  "ruled_out": [],
+  "said_to_creator": "A full run of the longest course takes only about 41 s on PC, so a 120 s turn will almost always finish and the time will not decide anything; I suggest a turn of about 40 s, or deciding by the score. The winner is not decided by score in this design; each child simply finishes with a well-done message, as you asked. Your 120 s match length is kept in the plan unless you change it.",
+  "used": [
+   {
+    "decision": "Use an untimed, soft-failure runner as the core, with 'well done' ending regardless of result",
+    "card": "th-walk-in-casual-play-needs-instant"
+   },
+   {
+    "decision": "Keep the first course short and gentle so the run is over quickly",
+    "card": "th-sixty-second-party-round"
+   },
+   {
+    "decision": "Keep hazards playful and avoid any scary sound or jump scare for young children",
+    "card": "un-conflict-scary-for-young-kids"
+   },
+   {
+    "decision": "Choose the runner shape from the child's wish to walk and follow ordered teeth",
+    "card": "th-ask-for-feelings-as-playable-verbs"
+   },
+   {
+    "decision": "Offer three options that differ in genre, goal, and pace",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Runner course of 6 to 8 checkpoints, about 41 s clean run, within engine limits",
+    "card": "runner on PC: no real floor"
+   },
+   {
+    "decision": "Match length kept at 120 s and turn length flagged to creator",
+    "card": "Facts of this brief"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Tooth Trail (story walk): prototype plan\n\n## 1. Look\n- Storybook low-poly, soft pastel colours, gentle painterly gradients on flat facets, warm afternoon sun, calm cozy mood. Toothbrush hero in a bright mint-blue, teeth as cream-white rounded blocks, sugar puddles as pale pink flat discs, the portal as a soft sparkling arch.\n- No text, logos or UI in any key art.\n- Sound: built-in short tones only, no music or voice.\n\n## 2. Story beats (labels, one want per character)\n- No named characters are required. Checkpoint labels carry the story through arrival lines, for example \"Reach the first tooth, it is wobbly\" is avoided; use story lines such as \"The gums are calm today.\"\n- Labels use arrival verbs only (reach, enter, cross, visit, see, pass).\n\n## 3. Flow (one run, 120 s match with one turn)\n- 0:00 story card: a line about the toothbrush hero setting off.\n- 0:05 start, first view of the course.\n- 0:10 checkpoint 1, an easy straight, about 20 s walk between checkpoints.\n- 0:30 first hazard pair (sugar puddles).\n- 0:50 checkpoint 3 with the best view.\n- 1:10 tight zig-zag of hazard circles.\n- 1:30 last checkpoint.\n- 1:40 portal, score shown with a kind line.\n- The course has 7 checkpoints, 2.5 to 9 m apart, with hazards about 0.8 m in radius, placed so the first hazard appears by the second checkpoint and the key view is before the last third.\n\n## 4. Rules the player reads\n- Walk to the numbered teeth in order.\n- Sugar puddles push you back a little; steer around them.\n- Reach the sparkling portal to finish.\n- No time pressure shown on screen; no score is compared between players.\n\n## 5. Scoring (engine rule)\n- +100 per checkpoint, -25 per hazard step, +300 and a time bonus at the portal.\n- The score is shown to the player at the end only. No leaderboard is shown; the watching family sees the finish, not a ranking.\n\n## 6. What happens at the end\n- The final card says well done, whatever happened, with the portal arriving or the time running out.\n- A player who does not reach the portal in time still hears well done; the run is not judged.\n\n## 7. Playtest questions\n- Do children under 7 stay calm through the first hazard pair?\n- Does the story line on arrival make them want to keep walking?\n- Does a full run finish comfortably inside the match with the waiting-room pace?\n- Do parents understand the controls without help?\n- Does the ending feel kind when a child is pushed back many times?",
+  "plan": {
+   "units": 7,
+   "hazards": 4,
+   "time_limit_s": null,
+   "turn_limit_s": 120,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I built the story walk as you asked: the toothbrush hero walks to each tooth in order, sugar puddles push them back, and a sparkling portal ends the run. The player only walks and steers; no jumping or fighting. The engine's rule is the score: +100 per tooth, -25 per puddle hit, a bonus at the portal. The score is shown only to the player at the end, with no ranking, so your waiting-room families see no comparison. The whole match is kept at 120 s. A full course takes about 41 s or less on PC, so the time limit will rarely decide anything; if you want a shorter go, a turn of about 40 s is possible, but that is your choice to make. The run ends with a well done line whatever happened.",
+  "used": [
+   {
+    "decision": "Storybook low-poly palette for the look",
+    "card": "pt-style-storybook"
+   },
+   {
+    "decision": "Arrival-verb labels only (reach, enter, cross, visit, see, pass)",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Story lines in labels instead of speech, no named characters needed",
+    "card": "st-npc-want-in-label"
+   },
+   {
+    "decision": "Key-view checkpoint placed before the last third of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Kind well done ending for every run regardless of outcome",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Seven checkpoints with about 20 s between them, under the 2 min pace",
+    "card": "pt-flow-runner-2min"
+   },
+   {
+    "decision": "Key art described as one frame with no text, logos or UI",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Walk-only controls, no jump or fight, engine limit on runner",
+    "card": "none"
+   },
+   {
+    "decision": "Score shown to player only, no leaderboard, per creator's no-scores request",
+    "card": "none"
+   },
+   {
+    "decision": "Turn kept at 120 s and cutoff flagged as rarely deciding",
+    "card": "none"
+   },
+   {
+    "decision": "Playtest questions on pace and kindness for young children",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, PC keyboard only, solo, one player at a time. No Quest/mixed reality.\n2. Course: 7 checkpoints (within 4 to 10), spaced 2.5 to 9 m apart, plus the start-to-first and last-to-portal legs so the route stays under 99 m. Target a clean run of about 25 to 35 s so it fits well inside one turn.\n3. Checkpoint labels use arrival verbs only (reach, enter, cross, visit, see, pass), e.g. 'Reach the first tooth', 'The gums are calm today'. No named characters, no NPC dialogue, no audio beyond built-in short tones.\n4. Story card at start: one line about the toothbrush hero setting off. No text, logos or UI in key art.\n5. Hazards: sugar puddles, pink flat discs of about 0.8 m radius. First hazard pair appears between checkpoint 1 and 2 (before the second checkpoint). Place a tight zig-zag of hazard circles in the middle-late section, and place the best view at checkpoint 3 or 4, before the last third of the route.\n6. Hazard hit: player is pushed back a little and -25 points. No jump, climb, sprint, fight or shoot.\n7. Score: +100 per checkpoint, -25 per hazard step, +300 and a time bonus at the portal. Show total only at the end.\n8. Ending: portal (sparkling arch) ends the run with a score line in kind words. A run that does not reach the portal in the turn still ends on a final card that says well done. The run is not judged and no ranking is shown.\n9. Turn limit: keep 120 s as the creator set it (match length, all turns and handovers). Per-run time limit: game.timeLimit set to null because this is a kids' game and no one should be rushed; the 120 s turn is the only cutoff.\n10. Leaderboard: none shown to players or family. Watchers see the finish only.\n11. Game rules shown to the player (3 to 5 short lines): 'Walk to the numbered teeth in order.' 'Sugar puddles push you back a little; steer around them.' 'Reach the sparkling portal to finish.' 'No timer on screen; nobody is ranked.'\n12. Playtest focus: check under-7s through the first hazard pair, check arrival lines keep them walking, check full run fits the waiting-room pace, check parents understand controls, check the ending feels kind after many push-backs.",
+  "said_to_creator": "This is a walking course on PC with the keyboard, so the 120 s turn is kept as you set it, but a full run finishes in well under a minute, so the cutoff will not decide anything; each run ends at the portal. If you want the turn shorter, a value of about 40 s or less is possible, but that is your call. The engine's winner rule is the score (100 per checkpoint, minus 25 per hazard hit, plus a finish bonus), and the creator's 'there's no need for scores' is handled by showing the score only to the finishing player and never ranking anyone. Every run ends on a well done card, whether or not the portal was reached.",
+  "used": [
+   {
+    "decision": "Runner genre on PC keyboard, solo, one player at a time",
+    "card": "none"
+   },
+   {
+    "decision": "7 checkpoints, 2.5 to 9 m spacing, route under 99 m",
+    "card": "[cs-time-limit-range] and engine limits"
+   },
+   {
+    "decision": "Clean run about 25 to 35 s so it fits inside one turn",
+    "card": "engine limits (2.4 m/s)"
+   },
+   {
+    "decision": "Arrival verb labels, no NPCs, no voice or music",
+    "card": "engine limits (runner labels, audio)"
+   },
+   {
+    "decision": "Best view at checkpoint 3 or 4, before the last third",
+    "card": "[rv-race-not-finished]"
+   },
+   {
+    "decision": "Score rules and no invented collectibles",
+    "card": "[gn-runner-scoring]"
+   },
+   {
+    "decision": "Turn kept at 120 s; explained that cutoff will not decide and offered 40 s or score-based decision",
+    "card": "engine limits (runner turn length)"
+   },
+   {
+    "decision": "timeLimit set to null for a kids' game; 120 s turn is the only cutoff",
+    "card": "[cs-time-limit-range]"
+   },
+   {
+    "decision": "Tie-break and winner rule: score shown only at finish, no ranking",
+    "card": "[rv-furthest-at-cutoff]"
+   },
+   {
+    "decision": "Kind well done ending for runs that do not reach the portal",
+    "card": "[rv-race-not-finished]"
+   }
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Sir Alfie Rides Out",
+  "description": "A gentle knight adventure through a sunny forest, four short chapters and a grumpy dragon king, with Biscuit the dog helping.",
+  "game": {
+   "title": "Sir Alfie Rides Out",
+   "goal": "Win through four forest chapters, then beat Grumbletooth the Grumpy Dragon King.",
+   "story": "Sir Alfie is a brave young knight, and his dog Biscuit trots along beside him. The forest guards are sleepy and grumbly, and Biscuit has buried his bones. Far off, something big is grumbling. Can Sir Alfie ride out and sort it all out?",
+   "rules": [
+    "Move with W A S D and aim with the mouse. Left click swings the sword.",
+    "Three swings in a row make a combo, and the third hit is the strongest.",
+    "Press Space or right click to dash away from red rings.",
+    "In chapter 2, find Biscuit's 4 lost bones.",
+    "Biscuit's bark: every 3 foes you beat, your sword is stronger for a few seconds.",
+    "You heal 2 health after each chapter, and Biscuit leaves a heart for you before the boss. If your health runs out, the game ends."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#7fa8d8",
+    "cape": "#d94f4f"
+   },
+   "speed": 0.8,
+   "boss": {
+    "name": "Grumbletooth the Grumpy Dragon King",
+    "intro": "Grumbletooth wakes up cranky! Swing true, Sir Alfie, and show him what a brave knight can do!"
+   },
+   "chapters": [
+    {
+     "title": "Sir Alfie Rides Out",
+     "line": "Two sleepy forest guards block the path. Swing with left click, and press Space to dash away from red rings.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Biscuit Finds the Way",
+     "line": "Biscuit buried his bones, so find them all while the guards grumble.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Find Biscuit's bones",
+      "color": "#f5ecd0",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "Sir Alfie and the Stone Gate",
+     "line": "A stone guard holds up a shield. Land the big third hit to crack it. Far off, something grumbles.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Biscuit Guards the Camp",
+     "line": "Hold the camp circle while one grunt tries to shoo you off.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 20,
+      "text": "Hold the camp circle"
+     }
+    }
+   ],
+   "script": "game.vars.k = 0;\ngame.on('start', function () {\n  game.vars.k = 0;\n});\ngame.on('kill', function (e) {\n  game.vars.k = game.vars.k + 1;\n  if (game.vars.k % 3 === 0) {\n    game.power(1.5, 8);\n    game.fx(e.x, e.z, '#ffd54a');\n    game.say('Biscuit barks!', 'Your sword is stronger for a little while.');\n  }\n});\ngame.on('chapter', function (i) {\n  if (i === game.state.chapters - 1) {\n    game.item({ x: 0, z: 2, tag: 'gift', color: '#e57373', shape: 'heart' });\n    game.say('Biscuit leaves a gift', 'Grab the heart before Grumbletooth wakes.');\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'gift') {\n    game.heal(3);\n    game.fx(e.x, e.z, '#ff8a80');\n    game.say('Good dog, Biscuit!', 'Your health is back.');\n  }\n});"
+  },
+  "art_change": "Friendly sunny forest look. The engine's boss is a large crowned warrior, so Grumbletooth is named and introduced as a grumpy dragon king but will not look like a dragon. No logo or custom characters; Biscuit appears in the story text and as the bone items only.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Forest theme, orchard scene and day light give soft greens and gold with nothing dark. Biscuit shows in chapter names, lines and the bone items. The boss looks like the engine's crowned warrior, not a dragon."
+   },
+   {
+    "what": "Story beats",
+    "how": "Four chapters keep the prototype's titles, lines and goals in order (clear, collect, clear with a shield, capture), then Grumbletooth with the given intro."
+   },
+   {
+    "what": "Flow with times",
+    "how": "Enemy speed is 0.8 throughout, with no beast and no rain. The chapters are short and gentle, with the shield foe as the only new kind before the boss. No time limit is set."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list covers movement, aiming, sword combo, dash, the bones, healing between chapters and losing when health runs out. Biscuit's bark and the heart gift are added as the game's own script rules."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine scores foes beaten and chapters cleared, and posts the score only when the game ends. Rosa can take a turn at the same keyboard and compare scores. The exact point values and the speed bonus are the engine's, so they may differ from the prototype's figures."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "There is no clock. If health runs out, the game ends and a new run starts from chapter 1 (assumed). A win shows the final score."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "The gentle pace, the dash hint in chapter 1, the bone chase in chapter 2 and the funny boss name are all kept so the test can answer these."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, orchard, day",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "speed",
+    "value": "0.8",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "Biscuit's bark power-up and heart gift",
+    "by": "default"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, blue and red",
+    "by": "default"
+   },
+   {
+    "field": "capture seconds",
+    "value": "20",
+    "by": "default"
+   },
+   {
+    "field": "boss",
+    "value": "Grumbletooth",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

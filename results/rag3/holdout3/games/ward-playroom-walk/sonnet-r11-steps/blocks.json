@@ -1,0 +1,190 @@
+{
+ "options": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-space-min",
+    "via": "rule: if the game is a battle: space 4 m <= 4",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-dark-theme-daylight",
+    "via": "rule: daylight, said \"glow\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"nurse\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "sp-quest-minimum-age-10",
+    "via": "rule: players from age 5",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-kindergarten",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "sp-use-short-solo-turns-for-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-turn-one-headset-into-a-party",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-single-headset-birthday-race",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"nurse\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-kindergarten",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-make-each-checkpoint-a-bedtime-story",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pu-single-headset-birthday-race",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-gentle-family-ghost-market-walk",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-example-full-vague-brief",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "th-first-vr-short-round-simplicity",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-too-many-checkpoints-small",
+    "via": "rule: space 4 m <= 6.2",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-route-crowded-corner",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-unsteady-fewer-turns",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "sp-helper-is-a-spotter-outside-the-route",
+    "via": "rule: said \"nurse\"",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-seniors-rest-prompt",
+    "via": "rule: older or unsteady players",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-kindergarten",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-gentle-family-ghost-market-walk",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": []
+ }
+}

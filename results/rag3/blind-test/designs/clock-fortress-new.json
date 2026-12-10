@@ -1,0 +1,705 @@
+{
+ "id": "clock-fortress",
+ "set": "battle",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 37.894,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15559,
+    "output": 3926,
+    "thinking": 0
+   },
+   "rag": [
+    "un-default-lighting",
+    "cs-pc-gamers",
+    "cs-pc-fantasy-story",
+    "gn-battle-chapters-by-session",
+    "gn-battle-gamers-ramp",
+    "pt-grade-challenge-axes-apart",
+    "th-formal-players-objectives",
+    "gn-battle-enemy-roles",
+    "th-stage-growth-visible-not-treadmill"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 45.569,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16678,
+    "output": 4669,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-battle-boss-fixed",
+    "gn-battle-pc-controls",
+    "cs-key-art-ui-text",
+    "pt-proto-genre-honesty",
+    "pt-flow-battle-8min",
+    "pt-flow-battle-3min-pc",
+    "gn-battle-enemy-roles",
+    "cs-pc-fantasy-story",
+    "cs-pc-gamers"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 50.727,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 20219,
+    "output": 5414,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-beast-chapter-1",
+    "cs-time-limit-range",
+    "gn-battle-chapter1-grunts-only",
+    "gn-battle-pc-nine-cap",
+    "cs-pc-gamers",
+    "gn-battle-gamers-ramp"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Eleven Fifty-Nine",
+    "pitch": "You are the clockmaker, sword in hand, and your own wind-up soldiers have turned on you. Survive six chapters with six different problems, then break the Midnight Warden before the great clock strikes twelve.",
+    "core_loop": "Read the warnings, dash clear, strike the opening, then feed loose cogs to the winding station to earn a short burst of speed.",
+    "mechanics": "Battle with 6 chapters, then the boss. Each chapter asks one new thing. 1 Clear: 5 basic soldiers and a tiny fast swarm teach timing. 2 Collect: gather 8 cogs while archers pin you down, so your path matters. 3 Capture: hold the escapement zone against shield soldiers under falling warning rings. 4 Defend: protect the mainspring from bombers. 5 Survive 60 s: the 5 basic soldiers return at the same speed and count, now with archers behind them, so you feel how much you improved. 6 Clear at the 9-enemy cap: shields, a big charger and falling rings together. Game rule (a script): fallen soldiers drop cogs; carry 3 to the winding station for a short speed boost, but you must leave the fight to do it. There is no overall time limit: midnight is told in the chapter lines, and a fast, clean finish raises the score.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from warned attacks and a new demand each chapter; fantasy comes from fighting your own creations with your own machine.",
+    "environment_fit": "Made for a computer with mouse and keyboard: third-person camera, 3-hit combo and dash. It uses the lab scene at night in the dark theme, the closest the kit has to a machine room.",
+    "players_fit": "Experienced action players get combined threats, a real risk-or-reward choice and a score to improve, all solo.",
+    "theme": "Dark theme in the lab scene at night, told as the inside of a giant clock. No custom clock models; soldiers keep the kit's enemy looks.",
+    "lighting": "night",
+    "route": "An open arena with a winding station you keep leaving and returning to",
+    "risks": [
+     "The clock setting lives mostly in the story and rules, because the kit has no giant clock scene or wind-up soldier models.",
+     "The cog carry must be tuned: too strong and it is compulsory, too weak and skilled players ignore it."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned; anyone who glances at the screen sees a clear fight and the score.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Fights, dashes and the cog gamble match the brief's wish for hard, varied chapters.",
+     "mr_fit": "Scored as platform fit: sword and dash suit a PC, but the scene only suggests a clock.",
+     "players_fit": "Experienced action players aged 18 to 40 get six separate demands and a boss.",
+     "buildability": "Uses kit goals and enemies; only the cog carry script needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The brief says the clockmaker fights, and this is the only genre with real combat. Six chapters suit keen players in a 12-minute play: roughly 80 s each plus a boss of about 3 minutes and short pauses. Changing the goal and the enemy question each time makes every chapter play differently.",
+    "sources": [
+     "gn-battle-chapters-by-session",
+     "gn-battle-gamers-ramp",
+     "gn-battle-enemy-roles",
+     "pt-grade-challenge-axes-apart",
+     "th-stage-growth-visible-not-treadmill"
+    ]
+   },
+   {
+    "title": "The Clockmaker's Gambit",
+    "pitch": "The soldiers move on the tick, and you move between ticks. Become a living piece on six clockwork boards and take the soldiers' winding keys in order.",
+    "core_loop": "Read the guards' attacked squares, plan the line to the next target, and move inside the beat.",
+    "mechanics": "Tactics with 6 boards and no time limit; the clock counts up for the leaderboard. Each board raises one demand. 1 Knight: 2 targets, 1 guard at 3 s. 2 Bishop: 3 targets and tables that block lines. 3 Rook: cracked squares, same guard count. 4 Knight: 3 guards for pressure. 5 Queen: 5 targets in order, 2 guards at 2 s. 6 Knight: 6 targets, 4 guards at 1.5 s, with tables and cracked squares. Code builds each board and proves it can be solved. Fighting becomes capturing: there is no sword and no boss.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge is planning under a ticking beat; fantasy is being the one free piece inside the machine.",
+    "environment_fit": "Made for a computer: the whole 6 x 8 board is readable on one screen, and a precise mouse suits quick moves.",
+    "players_fit": "Suits action players who enjoy planning under pressure, though those wanting combos may miss the sword.",
+    "theme": "A dark clockwork chessboard, told through one story line per board",
+    "lighting": "studio",
+    "route": "Zigzag lines across each board from target to target",
+    "risks": [
+     "It turns the fight into chess captures, so players expecting sword action may be disappointed.",
+     "Boards solved quickly by strong planners may finish well under 12 minutes."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned; the full board on screen would let a friend follow the plan.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Beat and planning make tense boards, but without the fight the concept asks for.",
+     "mr_fit": "Scored as platform fit: board and mouse work cleanly on a PC.",
+     "players_fit": "The players are action fans and this asks for planning first.",
+     "buildability": "Pieces, guards, beats and solvable boards are all native to the engine."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "A clock's tick and the guards' beat are the same idea, so the theme becomes the rule. Changing the piece and the pressure from board to board keeps each one different. It is hard but fair because attacked squares can be read and every board is proven solvable.",
+    "sources": [
+     "pt-grade-challenge-axes-apart",
+     "cs-pc-gamers",
+     "th-formal-players-objectives"
+    ]
+   },
+   {
+    "title": "Up the Midnight Spire",
+    "pitch": "Twelve minutes until the bell. Thread a winding course through a giant clock, past soldiers you cannot fight, and reach the striking hammer in time.",
+    "core_loop": "Find a clean line between red circles, reach the next mechanism, and beat the clock.",
+    "mechanics": "Runner with 10 checkpoints in order, each a labelled part of the clock (Mainspring, Great Wheel, Escapement, up to the Hammer), then the portal. 12 hazard circles stand for soldiers' patrol posts and grinding gears; touching one sends you back to the last checkpoint. Each stretch has its own layout: narrow gap, staggered row, tight turn, long sweep. Time limit 720 s, so this is the one option where midnight is a real deadline. There is no combat.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy comes from crossing the inside of the clock; challenge comes from tight lines and a true deadline.",
+    "environment_fit": "Made for a computer with WASD. Virtual scenery can surround the course with gears and toy soldiers where the model library has them.",
+    "players_fit": "Skilled players can replay for a cleaner, faster run, but the moment-to-moment action is light.",
+    "theme": "Dark toy-and-gear clock interior built from library scenery",
+    "lighting": "night",
+    "route": "A spiral from the outer rim inward to the striking hammer",
+    "risks": [
+     "There is no fighting, which drops the central action of the concept.",
+     "Skilled players will probably finish far sooner than 12 minutes, so the deadline may feel loose."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "escape",
+     "social": "solo",
+     "route": "spiral"
+    },
+    "spectator_view": "No spectators are planned; the countdown and the final stretch read easily on screen.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The deadline adds tension, but avoiding circles is thin for 12 minutes.",
+     "mr_fit": "Scored as platform fit: WASD works, but walking uses little of what a PC can do.",
+     "players_fit": "Experienced action players asked for a fight and this has none.",
+     "buildability": "Checkpoints, hazards, timer and portal are native; fitting gear scenery takes care."
+    },
+    "confidence": "low",
+    "genre": "runner",
+    "why": "This is the only genre that makes striking twelve a real time limit of 720 s. It can also show the most clock scenery, which serves fantasy. The price is losing the fight, so it is the contrast option.",
+    "sources": [
+     "th-formal-players-objectives",
+     "cs-pc-gamers",
+     "un-default-lighting"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Eleven Fifty-Nine is my pick because it is the only option with the sword fight the brief describes, and its six chapters each play differently for experienced action players."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Eleven Fifty-Nine",
+  "logline": "You are the clockmaker, sword in hand inside your own great clock, outfighting the wind-up soldiers you built through six different problems and gambling on loose cogs for speed, until you break the Midnight Warden before twelve strikes.",
+  "pillars": [
+   "Hard but fair: every attack warns you, and every hit you take was readable",
+   "A new demand each chapter: no two chapters ask for the same skill",
+   "Your machine, your gamble: leave the fight to wind the clock and come back faster"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, the dark theme in the lab scene at night, told as the machine room of a giant clock",
+   "mood": "Tense, cold and precise, with the hush of one minute to midnight",
+   "prompt_style": "Stylized low-poly 3D, flat shaded, dark night-time laboratory hall, deep blue-violet shadows, warm brass accents, crimson warning rings, tense and precise mood",
+   "palette": [
+    "#14162b",
+    "#2e2a4f",
+    "#6b5fa8",
+    "#c9963f",
+    "#e0344a",
+    "#e8e4d8"
+   ],
+   "palette_names": [
+    "Midnight blue",
+    "Shadow violet",
+    "Cold lamp violet",
+    "Cog brass",
+    "Warning red",
+    "Clock-face ivory"
+   ]
+  },
+  "key_art": {
+   "caption": "The last fight: one dash out of the red ring, one third hit into the Midnight Warden.",
+   "prompt": "Third-person PC action game frame, low camera behind a lone sword fighter in the middle of a fast dash out of a glowing crimson ring on the floor. Ahead stands a huge crowned warrior slamming the ground, with two basic foot soldiers closing in from the sides. Several small brass-coloured pickups lie on the floor and a softly glowing round zone waits at the far left. Dark laboratory hall at night, deep blue-violet shadows with warm brass accents, stylized low-poly 3D, flat shaded. No text, no logos, no interface."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The first tick",
+    "caption": "Chapter 1, clear: \"I wound you. I can stop you.\" Five basic soldiers walk in with three tiny fast ones. The fallen drop cogs, and the winding station glows at the side of the hall.",
+    "player_does": "Learns the swing timing and the 3-hit combo, then carries 3 cogs to the station for a first burst of speed."
+   },
+   {
+    "beat": "middle",
+    "title": "Every gear turns against you",
+    "caption": "Chapters 2 to 5: gather 8 great cogs under archer fire, hold the escapement zone against shields and falling rings, protect the mainspring from bombers, then survive 60 seconds. The five soldiers of chapter 1 are back at the same speed, now with archers behind them. A chapter line warns: the Warden hears every tick.",
+    "player_does": "Changes tactics each chapter: plans a path, gets round shields, intercepts bombers, outlasts the crowd, and decides each time whether leaving to wind the station is worth it."
+   },
+   {
+    "beat": "climax",
+    "title": "The Midnight Warden",
+    "caption": "After chapter 6 throws shields, a charger and falling rings at you together, the crowned Warden wakes: \"You set my hour, clockmaker. Break me before it strikes.\" It slams red rings, calls two soldiers at a time, and speeds up below half health.",
+    "player_does": "Dashes out of the rings, cuts down the called soldiers for cogs, risks a run to the station, and returns fast to land the double-damage third hit."
+   },
+   {
+    "beat": "end",
+    "title": "Eleven fifty-nine, forever",
+    "caption": "The Warden falls and the hands stop one minute short of midnight. The score and the time show how clean the run was.",
+    "player_does": "Reads the score and time, then decides whether to run it again faster and cleaner."
+   }
+  ],
+  "hud": [
+   "Health",
+   "Chapter number and goal",
+   "Goal progress or chapter timer (cogs, zone, mainspring, 60 s)",
+   "Cogs carried, 0 to 3, and speed boost time left",
+   "Score and elapsed time",
+   "Boss health in the last fight"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro and controls: move, aim, 3-hit combo, dash. At 0:20 chapter 1, clear: 5 basic and 3 tiny soldiers. Can you swing in time?"
+   },
+   {
+    "t": "1:40",
+    "what": "Chapter 2, collect: 8 great cogs while 4 archers shoot warning rings. Can you choose a path and close in?"
+   },
+   {
+    "t": "3:10",
+    "what": "Chapter 3, capture: hold the escapement zone against 4 shields under falling rings. Can you get round them without losing the ground?"
+   },
+   {
+    "t": "4:50",
+    "what": "Chapter 4, defend: protect the mainspring from 6 bombers. Can you reach the right one in time?"
+   },
+   {
+    "t": "6:20",
+    "what": "Chapter 5, survive 60 s: the same 5 basic soldiers at the same speed, plus 3 archers. Can you see how much you improved?"
+   },
+   {
+    "t": "7:30",
+    "what": "Chapter 6, clear: 3 shields, 1 charging beast and 5 tiny soldiers with falling rings, 9 in all. Dash the charge, then strike with the third hit."
+   },
+   {
+    "t": "9:10",
+    "what": "Boss: the Midnight Warden slams rings, calls 2 soldiers every few seconds and gets faster below half health."
+   },
+   {
+    "t": "11:40",
+    "what": "Final line, score and time. A full play ends at about 12:00."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Clockmaker starts",
+     "x": 0.5,
+     "y": 0.86,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Winding station",
+     "x": 0.14,
+     "y": 0.62,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Escapement zone (chapter 3)",
+     "x": 0.72,
+     "y": 0.6,
+     "r": 0.11,
+     "kind": "story"
+    },
+    {
+     "name": "Mainspring (chapter 4)",
+     "x": 0.46,
+     "y": 0.5,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Midnight Warden",
+     "x": 0.5,
+     "y": 0.2,
+     "r": 0.14,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "After a hit, can players say which warning they missed, even in chapter 6 and the boss fight?",
+   "Do skilled players sometimes run for the winding station and sometimes refuse, or is one choice always right?",
+   "Can players name what was different about each of the six chapters?",
+   "Does a first full run land near 12 minutes, and does chapter 5 feel easier than its start suggested?"
+  ],
+  "decisions": [
+   {
+    "what": "Difficulty and variety",
+    "choice": "Six chapters with a different demand each, and every attack warned before it lands",
+    "by": "creator",
+    "quote": "hard but fair, every chapter plays differently"
+   },
+   {
+    "what": "Chapter goals",
+    "choice": "Clear, collect, capture, defend, survive 60 s, clear, then the boss",
+    "by": "option"
+   },
+   {
+    "what": "The question each enemy asks",
+    "choice": "Each chapter is built on one enemy question (timing, closing in, getting round, intercepting), and the last chapter combines them",
+    "by": "card",
+    "card": "gn-battle-enemy-roles"
+   },
+   {
+    "what": "Chapter 6 size",
+    "choice": "9 enemies: 3 shields, 1 beast and 5 tiny soldiers, with falling rings",
+    "by": "option",
+    "conflict": "The boss-fight card advises staying below the cap just before the boss, because the boss calls more soldiers. A safer version drops to 7 by removing 2 tiny soldiers. Keep 9?"
+   },
+   {
+    "what": "The cog gamble",
+    "choice": "Fallen soldiers drop cogs; carry 3 to the winding station for a short speed boost",
+    "by": "option"
+   },
+   {
+    "what": "Cog tuning",
+    "choice": "The boost lasts 8 s, works in the boss fight too, and chapter 2's great cogs count only for that chapter's goal",
+    "by": "default"
+   },
+   {
+    "what": "Enemy numbers and pace",
+    "choice": "The numbers in the flow for chapters 2 to 5, and normal speed 1.0 for the soldiers in both chapters 1 and 5",
+    "by": "default"
+   },
+   {
+    "what": "Striking twelve",
+    "choice": "No overall countdown can be built in a sword game: chapter lines tell midnight's approach, and the clock only counts up",
+    "by": "engine",
+    "conflict": "You asked for a fight before the clock strikes twelve. Here midnight is story only; the 60 s survival chapter is the one real countdown."
+   },
+   {
+    "what": "The look of the clock and soldiers",
+    "choice": "Dark theme and lab scene at night; soldiers keep the kit's looks, with no custom gears or clock models, and the palette above only guides the picture",
+    "by": "engine"
+   },
+   {
+    "what": "The boss",
+    "choice": "The Midnight Warden has the fixed boss fight: ring slams, 2 called soldiers, faster below half health. Only the name and intro line are ours",
+    "by": "card",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "what": "The hero's moves",
+    "choice": "A 3-hit combo and a dash throughout, with the double-damage third hit as the big moment",
+    "by": "card",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "what": "Session pacing",
+    "choice": "About 80 to 100 s per chapter, 70 s for survive, and 2.5 minutes for the boss, to reach your 12 minutes",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 6,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "night",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The Warden tests everything learned: read rings, dash, handle called soldiers and land the third hit as it speeds up."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "Your first swing is at soldiers you wound yourself, and their cogs power your own station, so you act as the clockmaker at once."
+   }
+  ]
+ },
+ "build": {
+  "name": "Eleven Fifty-Nine",
+  "description": "A clockmaker fights wind-up soldiers through six different problems, gambling on loose cogs for speed, then breaks the Midnight Warden.",
+  "game": {
+   "title": "Eleven Fifty-Nine",
+   "goal": "Beat six chapters, then break the Midnight Warden.",
+   "story": "You built the great clock, and you built the soldiers that guard it. Tonight they have turned on you, and the Midnight Warden means to strike twelve. Sword in hand, you step inside your own machine with one minute left to midnight. Cut down what you made, and wind the clock to outrun it.",
+   "rules": [
+    "Move, aim and strike: a 3-hit combo whose third hit does double damage. Dash out of red rings before they land.",
+    "Each fallen soldier drops a brass cog. You carry up to 3, and any extra cog you touch is lost.",
+    "Carry 3 cogs into the winding station on the left side of the hall: you move faster for 8 seconds. It works against the Warden too.",
+    "The ivory great cogs of chapter 2 count only for that chapter's goal, not for winding.",
+    "Shields block hits from the front: get round them. Bombers blow up: reach them first. Chargers rush: dash aside, then strike.",
+    "No overall countdown: the clock counts up. A fast finish with health left raises your score."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "lab",
+   "light": "night",
+   "hero": {
+    "look": "ranger",
+    "body": "#c9963f",
+    "cape": "#6b5fa8"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Midnight Warden",
+    "intro": "You set my hour, clockmaker. Break me before it strikes."
+   },
+   "chapters": [
+    {
+     "title": "The First Tick",
+     "line": "I wound you. I can stop you.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      },
+      {
+       "kind": "swarm",
+       "n": 3
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Scattered Teeth",
+     "line": "Five to midnight. They tore out the great cogs, and archers guard them.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 4
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "collect",
+      "n": 8,
+      "text": "Gather the great cogs",
+      "color": "#e8e4d8",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Escapement",
+     "line": "Four to midnight. Hold the escapement, and get behind their shields.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 4
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "capture",
+      "seconds": 60,
+      "text": "Hold the escapement"
+     }
+    },
+    {
+     "title": "The Mainspring",
+     "line": "Three to midnight. The Warden hears every tick. Save the mainspring!",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 6
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "defend",
+      "seconds": 75,
+      "text": "Protect the mainspring"
+     }
+    },
+    {
+     "title": "The Same Five",
+     "line": "Two to midnight. The first five are back, no faster. Are you?",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      },
+      {
+       "kind": "archer",
+       "n": 3
+      }
+     ],
+     "rain": false,
+     "goal": {
+      "type": "survive",
+      "seconds": 60,
+      "text": "Outlast the old guard"
+     }
+    },
+    {
+     "title": "Every Gear at Once",
+     "line": "One minute to midnight. Dash the charge, then strike.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "swarm",
+       "n": 5
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "var v = game.vars;\nv.cogs = 0;\nv.boost = 0;\nv.flash = 0;\nv.station = null;\nv.last = null;\nv.ch = 0;\nv.taught = false;\n\nfunction ensureStation() {\n  var zs = game.state.zones;\n  for (var i = 0; i < zs.length; i++) {\n    if (zs[i].tag === 'station') { v.station = zs[i].id; return; }\n  }\n  var a = game.state.arena;\n  v.station = game.zone({ x: -a.w * 0.72, z: a.d * 0.24, r: 1.5, tag: 'station', color: '#c9963f' });\n}\n\nfunction clamp(n, m) { return Math.max(-m, Math.min(m, n)); }\n\nfunction show() {\n  var s = game.state;\n  var line = '';\n  var c = 'Cogs ' + v.cogs + '/3' + (v.cogs >= 3 ? ': wind at the station' : '');\n  if (v.boost > 0) { c = c + ' | Speed ' + Math.ceil(v.boost) + ' s'; }\n  if (v.ch === 0 || v.ch === 5) {\n    line = 'Soldiers left: ' + s.enemies.length + ' | ' + c;\n  } else if (v.ch === 6) {\n    line = 'Break the Warden | ' + c;\n  } else if (v.flash > 0 || v.boost > 0) {\n    line = c;\n  }\n  if (line !== v.last) { v.last = line; game.hud(line); }\n}\n\nfunction tryWind() {\n  if (v.cogs < 3) { return; }\n  var zs = game.state.zones;\n  for (var i = 0; i < zs.length; i++) {\n    if (zs[i].tag === 'station' && zs[i].inside) {\n      v.cogs = 0;\n      v.boost = 8;\n      v.flash = 2.5;\n      game.speed(1.5, 8);\n      game.fx(zs[i].x, zs[i].z, '#c9963f');\n      return;\n    }\n  }\n}\n\ngame.on('chapter', function (i) {\n  v.ch = i;\n  v.last = null;\n  v.flash = 0;\n  ensureStation();\n});\n\ngame.on('kill', function (e) {\n  if (!e || e.kind === 'boss') { return; }\n  var a = game.state.arena;\n  game.item({ x: clamp(e.x, a.w - 1), z: clamp(e.z, a.d - 1), tag: 'cog', color: '#c9963f', shape: 'star' });\n});\n\ngame.on('pickup', function (p) {\n  if (p.tag !== 'cog') { return; }\n  if (v.cogs < 3) { v.cogs = v.cogs + 1; }\n  v.flash = 2.5;\n  if (v.cogs === 3 && !v.taught) {\n    v.taught = true;\n    game.say('Three cogs', 'Wind the station for speed');\n  }\n});\n\ngame.on('tick', function (dt) {\n  if (v.boost > 0) { v.boost = Math.max(0, v.boost - dt); }\n  if (v.flash > 0) { v.flash = Math.max(0, v.flash - dt); }\n  tryWind();\n  show();\n});\n\ngame.on('win', function () {\n  game.say('Eleven fifty-nine, forever', 'The hands stop one minute short of midnight.');\n});"
+  },
+  "followed": [
+   {
+    "what": "Difficulty and variety",
+    "how": "Six chapters use a different demand each; rules tell the player to read the red rings and dash before they land."
+   },
+   {
+    "what": "Chapter goals",
+    "how": "Clear, collect 8, capture 60 s, defend 75 s, survive 60 s, clear, then the boss."
+   },
+   {
+    "what": "The question each enemy asks",
+    "how": "Timing (basic and tiny), closing in (archers), getting round (shields), intercepting (bombers); chapter 6 combines shields, a charger and tiny soldiers."
+   },
+   {
+    "what": "Chapter 6 size",
+    "how": "9 enemies kept: 3 shields, 1 beast and 5 tiny soldiers, with falling rings."
+   },
+   {
+    "what": "The cog gamble",
+    "how": "The script drops a brass cog from each fallen soldier; 3 carried into the station give a speed boost. Cogs and boost time always show in the clear and boss chapters; in other chapters they show on change and during a boost, so the goal progress stays readable the rest of the time."
+   },
+   {
+    "what": "Cog tuning",
+    "how": "The boost lasts 8 s and works in the boss fight. Great cogs are the chapter 2 goal items and never add to the cogs carried."
+   },
+   {
+    "what": "Enemy numbers and pace",
+    "how": "4 archers, 4 shields, 6 bombers, then 5 basic and 3 archers; speed 1.0 throughout, so the five in chapter 5 match chapter 1."
+   },
+   {
+    "what": "Striking twelve",
+    "how": "Chapter lines count down to one minute to midnight; no overall time limit, and the rules say the clock counts up."
+   },
+   {
+    "what": "The look of the clock and soldiers",
+    "how": "Dark theme, lab scene, night. Kit enemy looks, simple item shapes, and no promised clock models."
+   },
+   {
+    "what": "The boss",
+    "how": "The Midnight Warden has only its name and intro line set; the script adds no attacks or enemies to the fight."
+   },
+   {
+    "what": "The hero's moves",
+    "how": "The rules state the 3-hit combo, the double-damage third hit and the dash; nothing is added to them."
+   },
+   {
+    "what": "Session pacing",
+    "how": "Goal times of 60, 75 and 60 s plus the fights are meant to fit the 12-minute flow; the real length needs a playtest."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme, scene and light",
+    "value": "dark, lab, night",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "6, then the boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "3 cogs to station, 8 s speed",
+    "by": "prototype"
+   },
+   {
+    "field": "boost strength",
+    "value": "1.5 times speed",
+    "by": "default"
+   },
+   {
+    "field": "extra cogs",
+    "value": "lost above 3 carried",
+    "by": "default"
+   },
+   {
+    "field": "capture and defend seconds",
+    "value": "60 and 75",
+    "by": "default"
+   },
+   {
+    "field": "hero look",
+    "value": "ranger, brass and violet",
+    "by": "default"
+   },
+   {
+    "field": "rain chapters",
+    "value": "3 and 6",
+    "by": "prototype"
+   },
+   {
+    "field": "score rule text",
+    "value": "speed and health raise score",
+    "by": "card",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

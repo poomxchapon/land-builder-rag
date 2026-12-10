@@ -1,0 +1,39 @@
+{
+ "game": "open-house-demo",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 5,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The claim that the walk ends on its own if a buyer wanders: the runner has no time limit, so the walk only ends at the portal. Option 2's 60 s countdown and its leaderboard are not runner features. The custom 'gentle note' on the results card.",
+   "why": "A buildable straight-line route: 4 stops 1.8 to 2.0 m apart fit the 2.04 m limit, with 2 hazards and none before checkpoint 2, which is kind to first-timers. The labels show off features of the living area (windows, kitchen end, oak floor, balcony door), so the flat really is shown. It silently narrows 'each room' to the living area. It wrongly says the run ends on its own within 3 minutes when nothing cuts it off."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The 70 s per-turn cutoff, presented as 'the engine's runner time limit', which is not in the limits. Checkpoints that 'enter the bedroom' and 'find the bathroom', which cannot exist on a 4.8 x 3.8 m living-area floor. The intro that activates CP1 after 15 s of standing still. The 'tight hazard turn', which is harsh for first-timers. The confused note about spacing closer than 2 m.",
+   "why": "The checkpoint labels promise rooms the buyer cannot reach on the living-area floor. It solves 'ends on its own' with a cutoff the engine does not offer, and it states that cutoff as an engine feature. 5 hazards crammed into short legs, plus a tight turn, work against first-time headset users and the light feel. It ignores the oak floor."
+  },
+  "build": "A",
+  "why": "A is a clean route that fits the floor and the 4-stop spacing limit, with gentle hazards and labels that match the real living area. Its one false claim is about ending on its own. B invents an engine cutoff and promises rooms that are not on the floor."
+ }
+}

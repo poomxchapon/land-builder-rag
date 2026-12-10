@@ -1,0 +1,599 @@
+{
+ "id": "paint-rain",
+ "set": "lane",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 42.67,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12692,
+    "output": 4036,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 40.149,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.decisions[4].card: a decision made from a card needs the card id from the design knowledge list, \"lane-team\" is not in it",
+     "$.decisions[5].card: a decision made from a card needs the card id from the design knowledge list, \"lane-surfaces\" is not in it",
+     "$.decisions[6].card: a decision made from a card needs the card id from the design knowledge list, \"lane-comfort\" is not in it"
+    ]
+   ],
+   "usage": {
+    "input": 31276,
+    "output": 4908,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 210.682,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.sources[6].card: \"lane-players\" is not in the design knowledge list. Cite a card from the list, or mark it default (your own idea)",
+     "$.sources[9].card: \"lane-round\" is not in the design knowledge list. Cite a card from the list, or mark it default (your own idea)"
+    ]
+   ],
+   "usage": {
+    "input": 44985,
+    "output": 27058,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Splash Canvas",
+    "pitch": "Paint drops fall onto a blank glowing floor. Every stomp bursts into a splash that stays, and bit by bit your family uncovers one giant picture under your feet.",
+    "core_loop": "Spot a falling drop, step on it as it lands, watch its splash colour part of the picture, look for the next drop.",
+    "mechanics": "One 120 s round, up to 4 players, one shared picture. A drop starts as a shrinking ring on the floor, then lands as a big bright blob that waits about 4 s. Stepping on it bursts it into a splash that fills that part of the hidden picture with its proper colours. The player's choice is which drop to take, so the order and splash shapes differ every round. A missed drop fades and returns later, with no penalty. Drops arrive in 3 stages: single drops, drops spread across the whole floor, then in the last 20 s many large rainbow drops that aim at the blank areas. If some areas are still blank at 120 s, a last splash fills them, so every family gets a finished picture. The wall shows the picture filling up, the time left as a draining paint bucket and one team score.",
+    "feelings": [
+     "expression",
+     "fellowship"
+    ],
+    "feelings_how": "Expression: every stomp leaves a lasting mark in your own order. Fellowship: four people's splashes join into one picture that nobody could fill as quickly alone.",
+    "environment_fit": "The LED floor is the canvas, so players look down and never need the wall to play. A dark blank floor with bright drops gives high contrast in a lit shopping space. Drops appear spread apart, so players are not drawn to the same spot.",
+    "players_fit": "A 5-year-old understands 'step on the bright blob' without reading, and a 10-year-old can chase more drops to fill the picture sooner. Parents can join in at any moment.",
+    "theme": "Big, simple paint pictures (a fish, a butterfly, a rocket) with thick outlines on a dark canvas",
+    "lighting": "studio",
+    "route": "Free zig-zag from drop to drop across the whole floor, with new drops placed away from recent steps.",
+    "risks": [
+     "Older children may find it easy, because nothing can go wrong. The faster last 20 s is the main lift in challenge.",
+     "The floor cannot tell who stepped, so nobody has a personal colour or score."
+    ],
+    "axes": {
+     "aesthetic": "expression",
+     "loop": "collect",
+     "social": "together",
+     "route": "zigzag"
+    },
+    "spectator_view": "Shoppers see four people stomping and bright splashes on the floor, while the wall shows the same picture growing. They can guess what it will be and call out where the blank areas are.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Instant splash and a picture reveal, though there is little challenge for 10-year-olds.",
+     "mr_fit": "The whole game is steps on the floor and the wall only displays, as the Lane standard asks.",
+     "players_fit": "One action, no reading and no failing suits ages 5 to 10 and walk-up families.",
+     "buildability": "Circles, splashes and one score are simple. The saved splashes must be stored compactly to stay under 50 KB."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "It is the closest to the creator's own idea: drops fall, players step on them, and one picture gets finished. The action is learned in the first step, which is what walk-up play without reading needs. The guaranteed finish means a 2-minute visit always ends with something the family made.",
+    "sources": [
+     "lane-surfaces",
+     "lane-players",
+     "lane-round",
+     "lane-comfort",
+     "lane-team"
+    ]
+   },
+   {
+    "title": "Mix It Together",
+    "pitch": "Two drops land near each other: one blue, one yellow. Step on both at the same time and green bursts out to colour the picture in the middle.",
+    "core_loop": "See a linked pair of drops, take one each, stand on both together, watch the mixed colour flow into the picture, find the next pair.",
+    "mechanics": "One 120 s round, up to 4 players, one picture in the centre with 10 large parts. Drops fall in linked pairs around it, joined by a pulsing line, far enough apart that one small child cannot easily reach both. When both drops have a foot on them, their colours mix (red and yellow make orange, blue and yellow make green, red and blue make purple) and flow into a part of the picture. Pairs wait about 8 s. With 4 players, two pairs can be open at once. In the last 15 s four drops land together as the final mix, and any steps on them, at once or one after another, fill the last parts. If nobody is pairing up, after a few seconds a drop stays lit after one step, so a child playing alone can still finish. The wall shows the picture, the time left and one team score.",
+    "feelings": [
+     "fellowship",
+     "expression"
+    ],
+    "feelings_how": "Fellowship: the main action needs two people at the same moment. Expression: families choose which pair to open, and so which colour enters the picture next.",
+    "environment_fit": "It uses the floor's ability to sense separate steps at the same time. The picture stays in the middle and the pairs lie around it, so players stand apart facing each other instead of crowding one spot.",
+    "players_fit": "A parent and a 5-year-old make a natural pair, and children aged 8 to 10 can organise the group. Standing on a drop is gentler than chasing one.",
+    "theme": "A paint palette: three bright primary colours flowing into a flower garden drawn in bold shapes",
+    "lighting": "studio",
+    "route": "A hub: the picture is in the centre and pairs of drops appear around it.",
+    "risks": [
+     "Pairing up is harder to grasp without reading than a single stomp, so the first pair needs a clear moving hint.",
+     "The floor senses touches, not people, so an adult with a long step or two hands could complete a pair alone."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "explore",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Shoppers see people call to each other, take their places and light up a new colour together. They can guess which colour the pair will make and cheer the final four-drop mix.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The shared moment and the colour surprise are strong, but waiting for a partner can slow it down.",
+     "mr_fit": "Separate simultaneous touches suit the floor, but it cannot tell two people from one person's two feet.",
+     "players_fit": "Great for parent and child, but a 5-year-old needs a second person and one extra idea to understand.",
+     "buildability": "Pairs, a hold check and a fill are simple. The solo fallback needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "lane",
+    "why": "It puts fellowship into the action itself instead of only into a shared score. Colour mixing also makes the drops mean something, while they still fall, get stepped on and finish one picture. The cost is a slightly harder first few seconds for walk-up players.",
+    "sources": [
+     "lane-surfaces",
+     "lane-players",
+     "lane-comfort",
+     "lane-team"
+    ]
+   },
+   {
+    "title": "Rainbow Rain",
+    "pitch": "Paint rain falls in slow waves to a simple beat. Everyone steps along together, and each wave paints one more stripe of a huge picture.",
+    "core_loop": "Watch the next row of drops appear, take a step onto yours as it lands, hear the note, move to the next row.",
+    "mechanics": "One 120 s round, up to 4 players side by side in 4 soft lanes. Rows of drops land one after another along the floor, always moving forward toward the wall. Each stepped drop plays a note and paints its section of that stripe, and a row where every drop is caught makes a wide splash. The picture has 5 stripes of about 20 s each, and each is painted in one slow pass along the floor. Between passes, about 3 s of glowing arrows along one side lead everyone around to the start at a walk. A short finale of about 10 s fills whatever was missed and shows the whole picture. With fewer than 4 players, drops fall only in the lanes being used. The wall shows the finished stripes, the time left and one team score.",
+    "feelings": [
+     "fellowship",
+     "expression"
+    ],
+    "feelings_how": "Fellowship: the family moves in step and completes rows together. Expression: the steps play the notes, so each family makes its own tune as it paints.",
+    "environment_fit": "It uses the long shape of the lane, and the wall ahead is a natural place to walk toward. Nobody walks backwards: players turn and walk back along the arrow side. Four lanes keep people from crossing each other.",
+    "players_fit": "Everyone has a place to walk and a steady beat to follow, which helps 5-year-olds. Catching whole rows gives children aged 8 to 10 something to aim for.",
+    "theme": "A rainbow over hills, painted in broad bright stripes on a dark floor with bouncy synthesised notes",
+    "lighting": "neon",
+    "route": "Four parallel lanes walked forward, with a marked walking return along one side.",
+    "risks": [
+     "Joining in the middle of a pass is less obvious than in free play, and the walk back breaks the flow.",
+     "It gives the least freedom over the picture, because the rows decide where the paint goes."
+    ],
+    "axes": {
+     "aesthetic": "sensation",
+     "loop": "tour",
+     "social": "together",
+     "route": "lanes"
+    },
+    "spectator_view": "Shoppers see a family moving like a small dance line, with notes and stripes of colour following their steps. They can clap along with the beat and watch the rainbow grow on the wall.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Music, movement and whole-row splashes feel good, but the return walk interrupts them.",
+     "mr_fit": "The lane shape fits well, but repeated passes and returns need care so that nobody crosses paths.",
+     "players_fit": "The steady beat suits mixed ages, but walk-up players arriving mid-pass may be unsure where to stand.",
+     "buildability": "Row timing, code-made notes, lane detection and the return all have to work together."
+    },
+    "confidence": "low",
+    "genre": "lane",
+    "why": "It turns the falling paint into a shared rhythm, which looks lively from a shop walkway. It offers a more organised and musical way to finish the one picture than chasing drops freely. It needs a playtest most, especially of the walk back.",
+    "sources": [
+     "lane-surfaces",
+     "lane-round",
+     "lane-comfort",
+     "lane-sandbox",
+     "lane-team"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Splash Canvas is the closest to your idea and the easiest to understand without reading: step on a drop, see it paint, and finish one picture together in 2 minutes."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Splash Canvas",
+  "logline": "Your family is a team of painters: stomp on glowing paint drops, and every splash uncovers part of one giant picture under your feet.",
+  "pillars": [
+   "One action anyone understands: see a bright drop, step on it",
+   "Every stomp leaves a mark that stays",
+   "One picture, finished together every time"
+  ],
+  "art": {
+   "style": "Flat 2D paint picture on a dark canvas: thick outlines, big simple shapes, round blobs and bursting splashes",
+   "mood": "Joyful, messy and welcoming",
+   "prompt_style": "flat shaded 2D graphics on a glowing LED floor, dark navy canvas, bold thick outlines, saturated paint splashes, playful and high contrast",
+   "palette": [
+    "#12162B",
+    "#FFD23F",
+    "#FF4F79",
+    "#22C7F2",
+    "#4BE38A",
+    "#FFFFFF"
+   ],
+   "palette_names": [
+    "Canvas navy",
+    "Sunny yellow",
+    "Berry pink",
+    "Pool blue",
+    "Leaf green",
+    "Outline white"
+   ]
+  },
+  "key_art": {
+   "caption": "Four family members stomp the last rainbow drops and a giant fish bursts into colour under their feet.",
+   "prompt": "High three-quarter view of a dark navy interactive LED floor lane inside a bright shopping mall, a parent and three children stepping on large glowing rainbow paint blobs spread far apart, round paint splashes bursting under their feet and revealing a giant simple fish picture with thick white outlines, half of it filled with pink, yellow, blue and green, a big wall screen at the end of the lane showing the same fish, shoppers watching from the side, real people, flat 2D graphics on the floor and wall, no text, no logos"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The first splash",
+    "caption": "The dark floor shows one pulsing yellow drop. A step starts the round. Single drops then shrink from ring to blob, and each stomp bursts into colour that stays on the canvas.",
+    "player_does": "Steps on the pulsing drop, then on single drops as they land"
+   },
+   {
+    "beat": "middle",
+    "title": "Drops everywhere",
+    "caption": "Drops now land across the whole floor, far apart. Four people's splashes join up and a shape begins to show. Is it a fish? A butterfly? A missed drop fades and comes back later.",
+    "player_does": "Chooses which drop to take, spreads out with the family and fills different parts"
+   },
+   {
+    "beat": "climax",
+    "title": "Rainbow rush",
+    "caption": "For the last 20 seconds, many large rainbow drops land on the blank areas. Every stomp fills a big patch, and the whole family works to finish the picture before the paint bucket on the wall runs dry.",
+    "player_does": "Steps from one large rainbow drop to the next, filling the last gaps together"
+   },
+   {
+    "beat": "end",
+    "title": "Our picture",
+    "caption": "At 120 seconds a last splash fills anything still blank. The finished picture shines on the floor and the wall with one team score, then the pulsing drop returns for the next family.",
+    "player_does": "Stands back and enjoys the finished picture, then steps on the drop to play again"
+   }
+  ],
+  "hud": [
+   "Floor: shrinking ring that shows where a drop will land",
+   "Floor: bright blob that waits about 4 seconds to be stepped on",
+   "Wall: the same picture filling up",
+   "Wall: draining paint bucket for the time left",
+   "Wall: one team score",
+   "Wall: finished picture with a big star at the end"
+  ],
+  "flow": [
+   {
+    "t": "Ready",
+    "what": "Dark floor with one pulsing drop and a footprint shape inside it; any step starts the round"
+   },
+   {
+    "t": "0:00",
+    "what": "Stage 1: single drops, each a shrinking ring and then a blob that waits about 4 s"
+   },
+   {
+    "t": "0:30",
+    "what": "Stage 2: several drops at once, spread across the whole floor and away from recent steps"
+   },
+   {
+    "t": "1:40",
+    "what": "Stage 3: rainbow rush, many large drops aimed at the blank areas"
+   },
+   {
+    "t": "2:00",
+    "what": "The round ends by itself: a last splash fills any blank areas, then the finished picture and team score show"
+   },
+   {
+    "t": "2:08",
+    "what": "Ready screen returns; the next step starts a new round with another picture"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Pulsing start drop",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.08,
+     "kind": "start"
+    },
+    {
+     "name": "Picture area: left part",
+     "x": 0.25,
+     "y": 0.5,
+     "r": 0.16,
+     "kind": "story"
+    },
+    {
+     "name": "Picture area: right part",
+     "x": 0.75,
+     "y": 0.5,
+     "r": 0.16,
+     "kind": "story"
+    },
+    {
+     "name": "Last gaps: rainbow drops",
+     "x": 0.5,
+     "y": 0.35,
+     "r": 0.14,
+     "kind": "goal"
+    },
+    {
+     "name": "Wall screen end",
+     "x": 0.5,
+     "y": 0.06,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Shoppers watching",
+     "x": 0.95,
+     "y": 0.85,
+     "r": 0.05,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Does a 5-year-old step on the first drop within a few seconds, with no words and no help?",
+   "Do players notice that their splashes are uncovering a picture, and at what moment?",
+   "Do 10-year-olds stay interested until the rainbow rush, or is it too easy?",
+   "In the rainbow rush, do four players stay spread out, or do they bump into each other?"
+  ],
+  "decisions": [
+   {
+    "what": "The core idea",
+    "choice": "Players step on falling paint drops and together finish one picture",
+    "by": "creator",
+    "quote": "drops of paint fall on the floor"
+   },
+   {
+    "what": "How players learn it",
+    "choice": "One pulsing drop with a footprint shape starts the game; no text is needed to play",
+    "by": "creator",
+    "quote": "understood without reading"
+   },
+   {
+    "what": "Missed drops and blank areas",
+    "choice": "No penalty: missed drops return, and a last splash completes the picture at the end",
+    "by": "option"
+   },
+   {
+    "what": "The climax",
+    "choice": "In the last 20 s, many large rainbow drops aim at the blank areas",
+    "by": "option"
+   },
+   {
+    "what": "Team or personal score",
+    "choice": "One team score and one shared picture",
+    "by": "option"
+   },
+   {
+    "what": "Where the play happens",
+    "choice": "The floor runs the game and the wall only shows the picture, time and score",
+    "by": "engine"
+   },
+   {
+    "what": "Safe movement",
+    "choice": "High contrast, drops spread apart, and no need to look at the wall while stepping",
+    "by": "option"
+   },
+   {
+    "what": "When each stage begins",
+    "choice": "Single drops until 0:30, spread drops until 1:40, then the rainbow rush",
+    "by": "default"
+   },
+   {
+    "what": "Ending and pictures",
+    "choice": "The finished picture shows for about 8 s; the next round uses another of three pictures: fish, butterfly, rocket",
+    "by": "default"
+   },
+   {
+    "what": "Who made which splash",
+    "choice": "The floor senses steps but not people, so there are no personal colours or scores",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 3,
+   "hazards": 0,
+   "time_limit_s": 120,
+   "lighting": "studio",
+   "players_at_once": 4
+  },
+  "feelings": [
+   {
+    "feeling": "expression",
+    "beat": "start",
+    "how": "The first stomp bursts into a splash that stays, and players choose which drop to take, so the painting unfolds in their own order."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "In the rainbow rush everyone covers different gaps, and four people's splashes join to finish one family picture."
+   }
+  ]
+ },
+ "build": {
+  "name": "Splash Canvas",
+  "description": "A family stomps on glowing paint drops and together uncovers one giant picture on the floor.",
+  "game": {
+   "title": "Splash Canvas",
+   "goal": "Step on the paint drops and finish one picture together.",
+   "story": "A giant picture is hiding under the dark canvas. Your family is the team of painters: stomp on the paint drops, and every splash uncovers a piece of it. Is it a fish, a butterfly or a rocket?",
+   "rules": [
+    "Step on the pulsing drop to begin.",
+    "A shrinking ring shows where a drop will land. Step on the bright blob: its splash stays.",
+    "Missed a drop? No penalty. It fades and comes back later.",
+    "For the last 20 seconds, big rainbow drops fill the blank areas.",
+    "After 120 seconds a last splash finishes the picture for your team."
+   ]
+  },
+  "gdd": {
+   "pitch": "Paint drops fall onto a dark glowing floor. Every stomp bursts into a splash that stays, and in two minutes a family uncovers one giant picture under their feet.",
+   "players": "Families with children aged 5 to 10, up to 4 on the floor at once, all on one team. Walk-up play: no reading or experience needed. A parent can join at any moment.",
+   "space": "The floor is the canvas: dark navy, with shrinking rings, bright blobs and splashes that reveal a hidden picture. The wall only displays: the same picture filling up, a draining paint bucket for the time left and one team score, with a big star at the end.",
+   "core_loop": "Spot a ring, step on the blob when it lands, see the splash uncover part of the picture, choose the next drop.",
+   "session_flow": "Ready: one pulsing drop with a footprint on a dark floor; any step starts the round and makes the first splash. 0:00 stage 1: drops arrive one at a time, every 1.4 s, with at most 3 on the floor so four people need not all go to the same one. 0:30 stage 2: up to 6 drops spread across the floor. 1:40 stage 3: up to 6 large rainbow drops, aimed at blank areas. Each ring takes 1.2 s to close and each blob waits 4 s. 2:00: the round ends by itself, a last splash fills the blank areas, and the finished picture and score show for 8 s. Steps in the first second of the end are ignored; after that any step starts a new round. Otherwise the ready screen returns at 2:08. The picture changes each round: fish, butterfly, rocket.",
+   "roles": "Everyone is a painter on one team. The floor senses steps but not people, so there are no personal colours or scores.",
+   "scoring": "One team score: 10 for each drop and 20 for each rainbow drop. Missing costs nothing and the picture is always finished.",
+   "safety": "High contrast and no need to look at the wall while stepping. New drops are placed away from other drops and recent steps, so players spread out. Targets have a hit radius of 0.11 of the short side, or 0.15 for rainbow drops. Drops keep away from the floor edge and nothing moves towards a player or makes anyone run backwards.",
+   "staff": "Staff invite families on, keep it to 4 players, ask them to walk rather than run and clear the floor between groups. The game needs no operator.",
+   "spectators": "Shoppers watch from beside the floor. They see the splashes and the same picture growing on the wall, can guess what it is, and can call out where the blank areas are.",
+   "test_plan": "1) Can a 5-year-old start and burst a drop without being told? 2) How full is the picture at 1:40 with 1, 2 and 4 players? Aim for 50 to 85 percent with 4. 3) Do four players bump into each other, above all in stage 1 and the rainbow rush? 4) Do families see the finished picture, or do stray steps restart the round too soon? 5) Do 10-year-olds want a second round?",
+   "standard": [
+    {
+     "rule": "lane-surfaces",
+     "how": "The floor senses steps and runs the game; the wall only shows picture, bucket and score."
+    },
+    {
+     "rule": "lane-players",
+     "how": "Set for 4 players. Each touch is a separate call, hit-tested by distance, with radii of 0.11 and 0.15 of the short side."
+    },
+    {
+     "rule": "lane-round",
+     "how": "The round lasts 120 s and ends by itself. After 8 s the ready screen returns; after a 1 s guard, a step on the end screen starts a new round."
+    },
+    {
+     "rule": "lane-comfort",
+     "how": "Bright blobs with white and navy edges, spaced apart; the wall is never needed to play."
+    },
+    {
+     "rule": "lane-state",
+     "how": "Plain JSON: a 400-cell grid and at most 170 short splash records, designed to stay well under 50 KB. The wall copes with an empty state."
+    },
+    {
+     "rule": "lane-sandbox",
+     "how": "Canvas 2D only, with a short splash sound made in code and no outside resources."
+    },
+    {
+     "rule": "lane-team",
+     "how": "One picture and one team score, with no way to lose."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "Uses the phases ready, play and end, accepts taps anywhere and resets each round. The bot test has still to be run."
+    }
+   ]
+  },
+  "config": {
+   "players": 4,
+   "round_s": 120,
+   "colors": [
+    "#12162B",
+    "#FFD23F",
+    "#FF4F79",
+    "#22C7F2",
+    "#4BE38A",
+    "#FFFFFF"
+   ],
+   "code": "// Splash Canvas: step on paint drops, uncover one picture together.\nvar ROUND_S = 120, STAGE2 = 30, STAGE3 = 100;\nvar RING_S = 1.2, WAIT_S = 4, END_S = 8, GUARD_S = 1;\nvar N = 20, MAX_SPLASH = 170, TAU = Math.PI * 2;\nvar NAVY = '#12162B', YEL = '#FFD23F', PINK = '#FF4F79', BLUE = '#22C7F2', GREEN = '#4BE38A', WHITE = '#FFFFFF';\nvar PAINT = [YEL, PINK, BLUE, GREEN];\nvar floorAsp = 1.6; // real floor width / height, measured when the floor is drawn\nvar audio = null;\n\nfunction round3(v) { return Math.round(v * 1000) / 1000; }\nfunction clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }\n// Floor size measured in short sides\nfunction dims(asp) { return asp >= 1 ? { w: asp, h: 1 } : { w: 1, h: 1 / asp }; }\nfunction dist(ax, ay, bx, by, asp) {\n  var d = dims(asp);\n  return Math.hypot((ax - bx) * d.w, (ay - by) * d.h);\n}\n// Splash radius in short sides, so coverage does not depend on the floor shape\nfunction splashR(big, asp) {\n  var d = dims(asp);\n  return (big ? 0.13 : 0.078) * Math.sqrt(d.w * d.h);\n}\nfunction hitR(big) { return big ? 0.15 : 0.11; }\nfunction noise(seed, i) {\n  var v = Math.sin(seed * 12.9898 + i * 78.233) * 43758.5453;\n  return v - Math.floor(v);\n}\n\nfunction plop(big) {\n  try {\n    if (typeof AudioContext === 'undefined') return;\n    if (!audio) audio = new AudioContext();\n    var t = audio.currentTime, o = audio.createOscillator(), g = audio.createGain();\n    o.frequency.setValueAtTime(big ? 660 : 440, t);\n    o.frequency.exponentialRampToValueAtTime(120, t + 0.18);\n    g.gain.setValueAtTime(0.15, t);\n    g.gain.exponentialRampToValueAtTime(0.001, t + 0.2);\n    o.connect(g); g.connect(audio.destination);\n    o.start(t); o.stop(t + 0.22);\n  } catch (e) { audio = null; }\n}\n\nfunction freshState(pic) {\n  var cells = [];\n  for (var i = 0; i < N * N; i++) cells.push(0);\n  return { phase: 'ready', t: 0, pic: pic, score: 0, cells: cells, splashes: [],\n    drops: [], missed: [], steps: [], nextDrop: 0.6, colour: 0, asp: floorAsp };\n}\nfunction reset(s, pic) {\n  var f = freshState(pic);\n  for (var k in f) s[k] = f[k];\n}\n\n// Leave a splash that stays, and mark the cells it uncovers\nfunction addSplash(s, x, y, big, c) {\n  if (s.splashes.length < MAX_SPLASH) {\n    s.splashes.push([round3(x), round3(y), big ? 1 : 0, Math.floor(Math.random() * 999), c, round3(s.t)]);\n  }\n  var R = splashR(big, s.asp);\n  for (var i = 0; i < N * N; i++) {\n    var cx = (i % N + 0.5) / N, cy = (Math.floor(i / N) + 0.5) / N;\n    if (dist(x, y, cx, cy, s.asp) < R) s.cells[i] = 1;\n  }\n  plop(big);\n}\nfunction burst(s, d) {\n  addSplash(s, d.x, d.y, d.big, d.c);\n  s.score += d.big ? 20 : 10;\n}\nfunction startRound(s, pt) {\n  s.phase = 'play';\n  s.t = 0;\n  addSplash(s, pt.x, pt.y, false, 0); // the first step is the first splash\n}\n\n// How blank the picture is around a point, 0..1\nfunction blankAt(s, x, y, big) {\n  var R = splashR(big, s.asp), all = 0, blank = 0;\n  for (var i = 0; i < N * N; i++) {\n    var cx = (i % N + 0.5) / N, cy = (Math.floor(i / N) + 0.5) / N;\n    if (dist(x, y, cx, cy, s.asp) < R) { all++; if (!s.cells[i]) blank++; }\n  }\n  return all ? blank / all : 0;\n}\n// Choose a place that is blank and away from other drops and recent steps\nfunction placeDrop(s, big) {\n  var d = dims(s.asp), mx = 0.1 / d.w, my = 0.1 / d.h, best = null, bestV = -99;\n  var list = [], i, k;\n  for (i = 0; i < 18; i++) {\n    list.push({ x: mx + Math.random() * (1 - 2 * mx), y: my + Math.random() * (1 - 2 * my), back: false, idx: -1 });\n  }\n  for (i = 0; i < s.missed.length; i++) {\n    if (s.t - s.missed[i].t > 3) list.push({ x: s.missed[i].x, y: s.missed[i].y, back: true, idx: i });\n  }\n  for (i = 0; i < list.length; i++) {\n    var p = list[i], near = 9, stepNear = 9;\n    for (k = 0; k < s.drops.length; k++) near = Math.min(near, dist(p.x, p.y, s.drops[k].x, s.drops[k].y, s.asp));\n    for (k = 0; k < s.steps.length; k++) stepNear = Math.min(stepNear, dist(p.x, p.y, s.steps[k].x, s.steps[k].y, s.asp));\n    if (near < (big ? 0.34 : 0.28)) continue; // never side by side\n    var v = blankAt(s, p.x, p.y, big) * (big ? 4 : 2) + Math.min(near, 0.6) + Math.min(stepNear, 0.4) * 1.5 + (p.back ? 0.5 : 0);\n    if (v > bestV) { bestV = v; best = p; }\n  }\n  if (best && best.idx >= 0) s.missed.splice(best.idx, 1);\n  return best;\n}\n\nfunction init(arena) { return freshState(0); }\n\nfunction onTouch(pt, s, arena) {\n  if (s.phase === 'ready') { startRound(s, pt); return; }\n  if (s.phase === 'end') {\n    if (s.t > GUARD_S) { reset(s, (s.pic + 1) % 3); startRound(s, pt); }\n    return;\n  }\n  s.steps.push({ x: round3(pt.x), y: round3(pt.y), t: s.t });\n  if (s.steps.length > 12) s.steps.shift();\n  var hit = -1, bestD = 9;\n  for (var i = 0; i < s.drops.length; i++) {\n    var d = s.drops[i], q = dist(pt.x, pt.y, d.x, d.y, s.asp);\n    if (q < hitR(d.big) && q < bestD) { bestD = q; hit = i; }\n  }\n  if (hit < 0) return;\n  if (s.drops[hit].age < RING_S) { s.drops[hit].early = true; return; } // early step: bursts on landing\n  burst(s, s.drops[hit]);\n  s.drops.splice(hit, 1);\n}\n\nfunction update(dt, s, arena) {\n  s.t += dt;\n  s.asp = floorAsp;\n  if (s.phase === 'end') {\n    if (s.t >= END_S) reset(s, (s.pic + 1) % 3);\n    return;\n  }\n  if (s.phase !== 'play') return;\n  if (s.t >= ROUND_S) { s.phase = 'end'; s.t = 0; s.drops = []; return; }\n  var i;\n  for (i = s.drops.length - 1; i >= 0; i--) {\n    var d = s.drops[i];\n    d.age += dt;\n    if (d.early && d.age >= RING_S) { burst(s, d); s.drops.splice(i, 1); }\n    else if (d.age > RING_S + WAIT_S) { // missed: it will come back later\n      s.missed.push({ x: d.x, y: d.y, t: s.t });\n      if (s.missed.length > 10) s.missed.shift();\n      s.drops.splice(i, 1);\n    }\n  }\n  s.steps = s.steps.filter(function (p) { return s.t - p.t < 2; });\n  var stage = s.t < STAGE2 ? 1 : s.t < STAGE3 ? 2 : 3;\n  s.nextDrop -= dt;\n  if (s.nextDrop <= 0 && s.drops.length < (stage === 1 ? 3 : 6)) {\n    var big = stage === 3, p = placeDrop(s, big);\n    if (p) {\n      s.drops.push({ x: round3(p.x), y: round3(p.y), age: 0, big: big, c: s.colour, early: false });\n      s.colour = (s.colour + 1) % 4;\n    }\n    s.nextDrop = !p ? 0.3 : stage === 1 ? 1.4 : stage === 2 ? 1.2 : 0.6;\n  }\n}\n\n// ---------- drawing ----------\nfunction circle(ctx, x, y, r, fill) {\n  ctx.beginPath(); ctx.arc(x, y, Math.max(0.1, r), 0, TAU); ctx.fillStyle = fill; ctx.fill();\n}\nfunction oval(ctx, x, y, rx, ry, rot, fill) {\n  ctx.beginPath(); ctx.ellipse(x, y, rx, ry, rot, 0, TAU);\n  ctx.fillStyle = fill; ctx.fill(); ctx.stroke();\n}\nfunction poly(ctx, pts, fill) {\n  ctx.beginPath();\n  for (var i = 0; i < pts.length; i += 2) { if (i) ctx.lineTo(pts[i], pts[i + 1]); else ctx.moveTo(pts[i], pts[i + 1]); }\n  ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); ctx.stroke();\n}\n// The hidden picture: 0 fish, 1 butterfly, 2 rocket\nfunction picture(ctx, kind, W, H) {\n  var m = Math.min(W, H), i;\n  ctx.save();\n  ctx.fillStyle = [BLUE, GREEN, PINK][kind]; ctx.fillRect(0, 0, W, H);\n  for (i = 0; i < 16; i++) {\n    circle(ctx, noise(kind + 3, i) * W, noise(kind + 8, i + 40) * H, m * (0.015 + 0.02 * noise(5, i)), kind === 0 ? WHITE : YEL);\n  }\n  ctx.translate(W / 2, H / 2);\n  ctx.scale(Math.min(W / 2, m * 0.8), Math.min(H / 2, m * 0.8));\n  ctx.strokeStyle = WHITE; ctx.lineWidth = 0.045; ctx.lineJoin = 'round';\n  if (kind === 0) {\n    poly(ctx, [0.4, 0, 0.85, -0.45, 0.72, 0, 0.85, 0.45], PINK);\n    poly(ctx, [-0.3, -0.35, 0.05, -0.75, 0.3, -0.3], PINK);\n    poly(ctx, [-0.15, 0.4, 0.1, 0.7, 0.25, 0.3], PINK);\n    oval(ctx, -0.1, 0, 0.65, 0.48, 0, YEL);\n    oval(ctx, 0.08, 0, 0.08, 0.34, 0, GREEN);\n    oval(ctx, 0.32, 0, 0.06, 0.22, 0, GREEN);\n    circle(ctx, -0.45, -0.1, 0.1, WHITE); circle(ctx, -0.47, -0.1, 0.055, NAVY);\n  } else if (kind === 1) {\n    for (i = -1; i <= 1; i += 2) {\n      oval(ctx, i * 0.43, -0.3, 0.42, 0.36, i * -0.5, PINK);\n      oval(ctx, i * 0.36, 0.38, 0.32, 0.28, i * 0.5, BLUE);\n      oval(ctx, i * 0.46, -0.3, 0.16, 0.14, 0, YEL);\n      oval(ctx, i * 0.38, 0.38, 0.11, 0.1, 0, YEL);\n      ctx.beginPath(); ctx.moveTo(0, -0.5); ctx.lineTo(i * 0.22, -0.85); ctx.stroke();\n    }\n    oval(ctx, 0, 0.03, 0.1, 0.6, 0, NAVY);\n  } else {\n    poly(ctx, [-0.22, 0.4, 0, 0.92, 0.22, 0.4], YEL);\n    poly(ctx, [-0.25, 0.0, -0.6, 0.55, -0.22, 0.42], GREEN);\n    poly(ctx, [0.25, 0.0, 0.6, 0.55, 0.22, 0.42], GREEN);\n    oval(ctx, 0, -0.15, 0.32, 0.68, 0, BLUE);\n    oval(ctx, 0, -0.3, 0.16, 0.16, 0, NAVY);\n    oval(ctx, 0, 0.18, 0.09, 0.09, 0, YEL);\n  }\n  ctx.restore();\n}\n// Add a circle to the current path as its own shape\nfunction addArc(ctx, x, y, r) { ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, TAU); }\n\n// The canvas so far: the picture seen through every splash\nfunction painting(ctx, s, W, H) {\n  var list = s.splashes || [], m = Math.min(W, H), asp = s.asp || 1.6, i, k;\n  ctx.fillStyle = NAVY; ctx.fillRect(0, 0, W, H);\n  var ended = s.phase === 'end';\n  ctx.save();\n  ctx.beginPath();\n  for (i = 0; i < list.length; i++) {\n    var a = list[i], grow = ended ? 1 : clamp((s.t - a[5]) / 0.25, 0.15, 1);\n    var R = splashR(a[2], asp) * m * grow, x = a[0] * W, y = a[1] * H;\n    addArc(ctx, x, y, R);\n    for (k = 0; k < 7; k++) { // splash arms\n      var an = (k + noise(a[3], k)) / 7 * TAU, q = R * (0.9 + 0.25 * noise(a[3], k + 9));\n      addArc(ctx, x + Math.cos(an) * q, y + Math.sin(an) * q, R * (0.16 + 0.16 * noise(a[3], k + 20)));\n    }\n  }\n  if (ended) addArc(ctx, W / 2, H / 2, Math.hypot(W, H) * 0.52 * clamp(s.t / 1, 0.02, 1)); // the last splash\n  ctx.clip();\n  picture(ctx, s.pic || 0, W, H);\n  ctx.restore();\n  // small flecks of each drop's own colour, so every stomp leaves a mark\n  for (i = 0; i < list.length; i++) {\n    var b = list[i], r = splashR(b[2], asp) * m;\n    for (k = 0; k < 3; k++) {\n      var t = noise(b[3], k + 50) * TAU;\n      circle(ctx, b[0] * W + Math.cos(t) * r * 1.1, b[1] * H + Math.sin(t) * r * 1.1, m * 0.007, PAINT[b[4]] || WHITE);\n    }\n  }\n}\nfunction blob(ctx, x, y, r, big, c) {\n  circle(ctx, x, y, r * 1.22, NAVY);\n  circle(ctx, x, y, r * 1.1, WHITE);\n  if (big) {\n    for (var i = 0; i < 4; i++) circle(ctx, x, y, r * (1 - i * 0.24), PAINT[i]);\n  } else circle(ctx, x, y, r, PAINT[c] || YEL);\n  circle(ctx, x - r * 0.35, y - r * 0.4, r * 0.14, WHITE);\n}\nfunction footprint(ctx, x, y, r) {\n  ctx.fillStyle = NAVY;\n  ctx.beginPath(); ctx.ellipse(x, y - r * 0.02, r * 0.27, r * 0.28, 0, 0, TAU); ctx.fill();\n  ctx.beginPath(); ctx.ellipse(x, y + r * 0.38, r * 0.18, r * 0.24, 0, 0, TAU); ctx.fill();\n  for (var i = 0; i < 5; i++) circle(ctx, x + (i - 2) * r * 0.15, y - r * (0.5 - Math.abs(i - 1.5) * 0.05), r * 0.08, NAVY);\n}\nfunction star(ctx, x, y, r) {\n  ctx.beginPath();\n  for (var i = 0; i < 10; i++) {\n    var a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * 0.45 : r;\n    ctx.lineTo(x + Math.cos(a) * q, y + Math.sin(a) * q);\n  }\n  ctx.closePath(); ctx.fillStyle = YEL; ctx.fill();\n  ctx.strokeStyle = WHITE; ctx.lineWidth = r * 0.1; ctx.stroke();\n}\n\nfunction renderFloor(ctx, s, W, H) {\n  var m = Math.min(W, H), t = s.t || 0;\n  floorAsp = W / H;\n  if (s.phase !== 'play' && s.phase !== 'end') {\n    ctx.fillStyle = NAVY; ctx.fillRect(0, 0, W, H);\n    var r = m * (0.14 + 0.015 * Math.sin(t * 4));\n    ctx.strokeStyle = WHITE; ctx.lineWidth = m * 0.01;\n    ctx.beginPath(); ctx.arc(W * 0.5, H * 0.8, r * 1.25, 0, TAU); ctx.stroke();\n    blob(ctx, W * 0.5, H * 0.8, r, false, 0);\n    footprint(ctx, W * 0.5, H * 0.8, r);\n    return;\n  }\n  painting(ctx, s, W, H);\n  var drops = s.drops || [];\n  for (var i = 0; i < drops.length; i++) {\n    var d = drops[i], x = d.x * W, y = d.y * H, R = m * (d.big ? 0.13 : 0.09);\n    if (d.age < RING_S) { // shrinking ring\n      var q = R * (1 + 1.1 * (1 - d.age / RING_S));\n      ctx.beginPath(); ctx.arc(x, y, q, 0, TAU);\n      ctx.strokeStyle = NAVY; ctx.lineWidth = m * 0.028; ctx.stroke();\n      ctx.strokeStyle = WHITE; ctx.lineWidth = m * 0.014; ctx.stroke();\n      circle(ctx, x, y, R * 0.3, PAINT[d.c] || YEL);\n    } else { // landed blob, fading in its last 0.6 s\n      ctx.globalAlpha = clamp((RING_S + WAIT_S - d.age) / 0.6, 0.1, 1);\n      blob(ctx, x, y, R * (1 + 0.05 * Math.sin(t * 6)), d.big, d.c);\n      ctx.globalAlpha = 1;\n    }\n  }\n}\n\nfunction renderWall(ctx, s, W, H) {\n  var phase = s.phase || 'ready', m = Math.min(W, H), asp = s.asp || 1.6;\n  ctx.fillStyle = NAVY; ctx.fillRect(0, 0, W, H);\n  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';\n  if (phase === 'ready') {\n    blob(ctx, W / 2, H * 0.42, m * 0.22, false, 0);\n    footprint(ctx, W / 2, H * 0.42, m * 0.22);\n    ctx.fillStyle = WHITE; ctx.font = 'bold ' + Math.round(m * 0.1) + 'px sans-serif';\n    ctx.fillText('SPLASH CANVAS', W / 2, H * 0.83, W * 0.9);\n    return;\n  }\n  // the same picture as the floor, in the floor's proportions\n  var pw = W * 0.7, ph = pw / asp;\n  if (ph > H * 0.88) { ph = H * 0.88; pw = ph * asp; }\n  var px = W * 0.38 - pw / 2, py = (H - ph) / 2;\n  ctx.save();\n  ctx.translate(px, py);\n  ctx.beginPath(); ctx.rect(0, 0, pw, ph); ctx.clip();\n  painting(ctx, s, pw, ph);\n  ctx.restore();\n  ctx.strokeStyle = WHITE; ctx.lineWidth = m * 0.012; ctx.strokeRect(px, py, pw, ph);\n  var cx = W * 0.87, bw = Math.min(W * 0.085, H * 0.16), top = H * 0.2, bh = H * 0.36;\n  if (phase === 'play') { // paint bucket drains with the time\n    var left = clamp(1 - (s.t || 0) / ROUND_S, 0, 1);\n    ctx.save();\n    ctx.beginPath();\n    ctx.moveTo(cx - bw, top); ctx.lineTo(cx + bw, top);\n    ctx.lineTo(cx + bw * 0.75, top + bh); ctx.lineTo(cx - bw * 0.75, top + bh); ctx.closePath();\n    ctx.save(); ctx.clip();\n    ctx.fillStyle = left < 1 / 6 ? PINK : BLUE;\n    ctx.fillRect(cx - bw, top + bh * (1 - left), bw * 2, bh * left);\n    ctx.restore();\n    ctx.strokeStyle = WHITE; ctx.lineWidth = m * 0.014; ctx.stroke();\n    ctx.beginPath(); ctx.arc(cx, top, bw * 0.95, Math.PI, TAU); ctx.stroke();\n    ctx.restore();\n  } else star(ctx, cx, H * 0.36, bw * (1.1 + 0.08 * Math.sin((s.t || 0) * 5)));\n  ctx.fillStyle = YEL; ctx.font = 'bold ' + Math.round(m * 0.14) + 'px sans-serif';\n  ctx.fillText(String(s.score || 0), cx, H * 0.76, W * 0.22);\n}\n\nfunction render(ctx, surface, state, W, H) {\n  var s = state || {};\n  ctx.save();\n  if (surface === 'wall') renderWall(ctx, s, W, H);\n  else renderFloor(ctx, s, W, H);\n  ctx.restore();\n}\n\nwindow.GAME = { title: 'Splash Canvas', init: init, onTouch: onTouch, update: update, render: render };\n"
+  },
+  "followed": [
+   {
+    "what": "The core idea",
+    "how": "Stepping on a drop adds a splash that uncovers part of one shared hidden picture."
+   },
+   {
+    "what": "How players learn it",
+    "how": "The ready floor shows only a pulsing drop with a footprint; any step starts the round and makes the first splash."
+   },
+   {
+    "what": "Missed drops and blank areas",
+    "how": "Missed drops join a list and can come back later. Nothing is subtracted, and a last splash fills the picture at 120 s."
+   },
+   {
+    "what": "The climax",
+    "how": "From 100 s every new drop is a large rainbow drop, strongly weighted towards blank areas."
+   },
+   {
+    "what": "Team or personal score",
+    "how": "One score, 10 per drop and 20 per rainbow drop, and one picture."
+   },
+   {
+    "what": "Where the play happens",
+    "how": "The floor handles all touches; the wall draws the picture, bucket, score and final star."
+   },
+   {
+    "what": "Safe movement",
+    "how": "White and navy edges on every blob, minimum spacing between drops, and placement that favours spots away from recent steps."
+   },
+   {
+    "what": "When each stage begins",
+    "how": "Stages change at 30 s and 100 s. In stage 1 drops arrive singly, but up to 3 may wait so four players do not converge on one."
+   },
+   {
+    "what": "Ending and pictures",
+    "how": "The finished picture shows for 8 s unless someone steps after the first second, since the Lane standard lets a touch restart. Fish, butterfly and rocket rotate."
+   },
+   {
+    "what": "Who made which splash",
+    "how": "Touch ids are not used; there are no personal colours or scores."
+   }
+  ],
+  "sources": [
+   {
+    "field": "round_s",
+    "value": "120",
+    "by": "creator"
+   },
+   {
+    "field": "players",
+    "value": "4",
+    "by": "creator"
+   },
+   {
+    "field": "code main rule",
+    "value": "step on a drop, uncover part of the picture",
+    "by": "creator"
+   },
+   {
+    "field": "stages",
+    "value": "0, 30 and 100 s",
+    "by": "prototype"
+   },
+   {
+    "field": "colors",
+    "value": "the approved 6-colour palette",
+    "by": "prototype"
+   },
+   {
+    "field": "drop timing",
+    "value": "1.2 s ring (own), 4 s wait (prototype)",
+    "by": "default"
+   },
+   {
+    "field": "target size",
+    "value": "hit radius 0.11 and 0.15, above the Lane minimum",
+    "by": "default"
+   },
+   {
+    "field": "score values",
+    "value": "10 and 20",
+    "by": "default"
+   },
+   {
+    "field": "drop pacing",
+    "value": "1.4, 1.2, 0.6 s; up to 3 then 6 drops",
+    "by": "default"
+   },
+   {
+    "field": "restart",
+    "value": "any step restarts (Lane rule); 1 s guard is own",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

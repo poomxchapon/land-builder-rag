@@ -1,0 +1,51 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "players": 8,
+   "fit": 8,
+   "brief": 5,
+   "coherence": 4,
+   "buildable": 2,
+   "fit_why": "Players swing at ghosts and strike the Yak's glowing belly. The progression from harmless targets to crowds to timed openings supports a novice hero experience, but shortens fighting to 90 seconds and replaces fireballs.",
+   "strength": "Simple onboarding and attacks directed toward the closed side suit first-time players in a crowded booth.",
+   "weakness": "Requires a custom Yak despite the fixed boss, plus unsupported timed chapters, invulnerability and bonus rounds. Lower enemy counts cannot guarantee timed progression."
+  },
+  "B": {
+   "overall": 6,
+   "players": 5,
+   "fit": 6,
+   "brief": 6,
+   "coherence": 5,
+   "buildable": 5,
+   "fit_why": "Players swing at spirits and step out of red rings. Chapters add collection and a shield enemy, but reaching the boss by 85 seconds is only a target; slower beginners could lose both the climax and their score.",
+   "strength": "Explicitly identifies interrupted-score posting as an unresolved dependency for the daily prize.",
+   "weakness": "Its staff routine assumes that unresolved score will appear. Crowd-facing combat and dodging also lack adequate boundary protection."
+  },
+  "C": {
+   "overall": 5,
+   "players": 6,
+   "fit": 5,
+   "brief": 4,
+   "coherence": 4,
+   "buildable": 4,
+   "fit_why": "Players swing at spirits and collect two chilies while avoiding rings. Removing the shield reduces novice pressure, but the two-minute cutoff denies unfinished players a score, undermining a central requested reward.",
+   "strength": "Reduces collection requirements and enemy complexity to give beginners more time for the boss.",
+   "weakness": "Presents unsupported engine and headset-policy claims as facts, and its staff routine still says to read a score after stopping a fight despite stating that stopped fights post none."
+  },
+  "build": "B",
+  "why": "B is the strongest starting point: it respects the fixed-boss constraint and honestly flags the crucial scoring uncertainty. None is buildable unchanged: the supplied tool description does not establish the detailed enemy types, scoring rules, timing restrictions or configuration options asserted by B and C. Verify those capabilities and resolve crowd safety before building."
+ }
+}

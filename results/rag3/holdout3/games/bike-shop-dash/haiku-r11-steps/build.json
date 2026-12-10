@@ -1,0 +1,91 @@
+{
+ "phase": "build",
+ "brief": {
+  "platform": "pc",
+  "concept": "A little course on the shop laptop where you dodge things like potholes and opening car doors to get to the finish, with a top scores list; best time of the month gets 10 percent off a service.",
+  "players": "Customers of all ages, mostly adults waiting 10 to 20 minutes, sometimes their kids. One person at a time.",
+  "player_groups": [
+   "adults",
+   "kids"
+  ],
+  "skill": "mixed",
+  "play_mode": "solo",
+  "feelings": [
+   "sensation",
+   "challenge"
+  ],
+  "obstacles": "potholes and car doors opening",
+  "environment": "weaving through traffic",
+  "session_minutes": 2,
+  "session_is": "attempt",
+  "session_about": false,
+  "session_by": "creator",
+  "constraints": "The shop laptop on the counter, keyboard only, no mouse needed. If someone leaves halfway it should just reset for the next person. Must be able to wipe the leaderboard on the 1st of each month.",
+  "ranking": "Fastest time on the leaderboard at the end of each month."
+ },
+ "option": {
+  "genre": "runner",
+  "title": "Potholes Run",
+  "pitch": "A short walk along a street course of 8 checkpoints. Hazard circles read as potholes and opening car doors, and touching one sends you back to the last checkpoint.",
+  "theme": "A short walk along a street course of 8 checkpoints. Hazard circles read as potholes and opening car doors, and touching one sends you back to the last checkpoint."
+ },
+ "prototype": {
+  "plan": {
+   "units": 8,
+   "hazards": 6,
+   "time_limit_s": 120,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  }
+ },
+ "history": [
+  {
+   "who": "creator",
+   "text": "I run a small bike shop and I want something fun on the laptop by the counter while customers wait for repairs. A little course where you dodge things and get to the finish, with a top scores list. Best time of the month gets 10 percent off a service."
+  },
+  {
+   "who": "ai",
+   "text": "Which device will it run on?"
+  },
+  {
+   "who": "creator",
+   "text": "The shop laptop on the counter, keyboard only, no mouse needed."
+  },
+  {
+   "who": "ai",
+   "text": "Who will play it?"
+  },
+  {
+   "who": "creator",
+   "text": "Customers of all ages, mostly adults waiting 10 to 20 minutes, sometimes their kids. One person at a time."
+  },
+  {
+   "who": "ai",
+   "text": "How long should a run be?"
+  },
+  {
+   "who": "creator",
+   "text": "Under 2 minutes so people can try a few times. If someone leaves halfway it should just reset for the next person."
+  },
+  {
+   "who": "ai",
+   "text": "What feelings should it give?"
+  },
+  {
+   "who": "creator",
+   "text": "Speedy and a bit cheeky, like weaving through traffic. It would be great if the obstacles looked like potholes and car doors opening."
+  },
+  {
+   "who": "ai",
+   "text": "How is a winner decided?"
+  },
+  {
+   "who": "creator",
+   "text": "Fastest time on the leaderboard at the end of each month. I need to be able to wipe the list on the 1st."
+  },
+  {
+   "who": "creator",
+   "text": "Go with Potholes Run."
+  }
+ ]
+}

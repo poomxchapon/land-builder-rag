@@ -1,0 +1,631 @@
+{
+ "id": "desert-post",
+ "set": "battle",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 32.595,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12272,
+    "output": 3045,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 27.624,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13769,
+    "output": 2850,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 67.717,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+    ]
+   ],
+   "usage": {
+    "input": 38251,
+    "output": 7929,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Last Satchel",
+    "pitch": "You are the desert's last messenger, sword at your side and a satchel of letters to keep safe. Fight across five chapters of dunes, bandits and storm, then face the bandit chief who wants the one letter that can end his rule.",
+    "core_loop": "Read the bandits' attack, dash clear, strike back, recover or protect the letters, and move on to the next stretch of desert.",
+    "mechanics": "Third-person sword action on PC with a 3-hit combo and a dash. Five chapters of about 80 s each, then a boss of about 2 min, roughly 9 min in all with no time limit. 1) Clear: grunts ambush the road. 2) Collect: pick up scattered letters and carry them to the satchel zone while swarms attack. 3) Survive: the sandstorm, played as falling warning rings (rain), with a few archers. 4) Defend: protect the mail post core from shield bandits and bombers. 5) Capture: hold the gate zone against a mixed group with one beast. Boss: the bandit chief. Game script: each letter delivered to the satchel zone gives a short strength boost.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "One story line per chapter moves a single delivery forward, while each chapter asks for a different combat skill.",
+    "environment_fit": "Played on a computer, so there is no real room to fit. The dunes scene with the desert theme carries the setting, starting in daylight so that warning rings stay readable during the storm.",
+    "players_fit": "Adults who sometimes play action games already understand attack, dash and dodge. Enemy kinds are added one or two at a time to keep the difficulty medium.",
+    "theme": "Desert theme, dunes scene, warm sand and dusty daylight",
+    "lighting": "noon",
+    "route": "Five arena chapters in story order, circling back to the satchel zone between fights, then the boss",
+    "risks": [
+     "The sandstorm is shown as falling warning rings, not as real wind or blowing sand.",
+     "Bandits keep the engine's own enemy looks, so the story lines must make them feel like bandits."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Anyone glancing at the screen sees readable sword fights, storm rings and a clear boss finale.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Five different chapter goals and a boss keep 9 minutes varied, but the combo is simple.",
+     "mr_fit": "The brief is PC, so this rates fit to mouse, keyboard and screen: the action works well, but the real surroundings play no part.",
+     "players_fit": "The brief says adults who play action games sometimes, and this is that kind of game.",
+     "buildability": "It uses existing goals, enemies and the dunes scene. The letter-carrying script needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The concept names both bandits and sandstorms as threats, and this genre can turn each into something you actively answer. Keeping the letters safe becomes collecting and defending, and the boss gives the one clear story a strong ending.",
+    "sources": []
+   },
+   {
+    "title": "The Courier's Gambit",
+    "pitch": "Every bandit camp is a puzzle of watching eyes. Plan each step, slip through the gaps between patrols and win back the stolen letters in the order they were written, so the story inside them unfolds.",
+    "core_loop": "Study the guards' beat, plan a safe path, move like your chess piece, and take the next letter in order.",
+    "mechanics": "You are the chess piece on a 6 x 8 board, played on PC. Five boards of about 100 s each, about 9 min with the story lines, and no time limit: the clock only counts up. Pieces: knight, bishop, rook, knight, then queen. Targets stand for the letters and are captured in a set order. Guards are bandit patrols that move on a beat, and you avoid the squares they attack. Cracked squares stand for storm-weakened sand and tables for blocked paths. Code proves that each board can be solved.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "Each board opens with one line of the story, and the challenge comes from planning and timing instead of fast reflexes.",
+    "environment_fit": "Played on a computer, where the whole 6 x 8 board can be read at a glance and moved on with simple controls. No real room is needed.",
+    "players_fit": "Adults can enjoy the planning without fast hands. Starting with one or two patrols and adding more keeps it at medium difficulty.",
+    "theme": "Desert bandit camps told through story lines on the engine's chess board",
+    "lighting": "evening",
+    "route": "Five boards in order, each crossed in a zigzag between patrols",
+    "risks": [
+     "The board cannot show custom letters, bandits or a moving sandstorm, so the desert lives mostly in the story lines.",
+     "Players who do not know how chess pieces move need a gentle first board."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Someone beside the player could read the whole board on screen and think along.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "The puzzles are satisfying, but there is less action than a bandit story suggests.",
+     "mr_fit": "The brief is PC, so this rates fit to the screen: a full board is easy to read and control there.",
+     "players_fit": "The brief's players like action games, so a planning puzzle is a partial match.",
+     "buildability": "Boards are built by code and proved solvable, so little can go wrong."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "A messenger can survive by outthinking bandits as well as by fighting them. The fixed capture order doubles as the story order, so solving the boards and following the plot are the same act.",
+    "sources": []
+   },
+   {
+    "title": "Nine Minutes to Sunset",
+    "pitch": "The city gates close at sunset and the letters must be inside. Cross one long desert road from post to post, stepping around bandit traps and storm patches, and reach the gate before the light goes.",
+    "core_loop": "Walk to the next waypost, learn the next piece of the story, pick a safe line past the hazards, and keep ahead of the clock.",
+    "mechanics": "A walking course played with WASD on PC. Eight checkpoints in order tell the delivery: Collect the letters, Leave the village, Cross the dry well, Pass the bandit camp, Shelter at the rocks, Cross the storm flats, See the city lights, Reach the gate road. Then the portal is the city gate. Six hazards: three bandit traps and three storm patches. Touching one costs 25 points and returns you to the last checkpoint. Time limit 540 s, with bonus points for time left.",
+    "feelings": [
+     "narrative",
+     "challenge"
+    ],
+    "feelings_how": "The checkpoint labels tell one continuous journey, and the hazards and sunset limit give it steady pressure.",
+    "environment_fit": "Played on a computer, so the course can be a long virtual desert instead of fitting a real floor. Evening light supports the sunset story and keeps the red hazard circles visible.",
+    "players_fit": "The controls are simple for occasional players, and a setback only returns them to the last checkpoint, which suits medium difficulty.",
+    "theme": "Low-poly desert road with dunes, rocks, tents and a walled city at the end",
+    "lighting": "evening",
+    "route": "One long out-and-back road: out past the dry well and bandit camp, then a bend back through the storm flats to the city gate near the start, seen but shut off at first",
+    "risks": [
+     "Bandits and storms are fixed hazard circles, so nothing chases or attacks the player.",
+     "Action players may find the walking calm, and a fast player may finish well before 9 minutes."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "story",
+     "social": "solo",
+     "route": "out-and-back"
+    },
+    "spectator_view": "No spectators are planned. Anyone looking at the screen sees a scenic desert journey and the gate coming closer.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The journey and clock create interest, but the player only walks and avoids.",
+     "mr_fit": "The brief is PC, so this rates fit to the screen: WASD walking works but uses little of what a computer allows.",
+     "players_fit": "It is easy to learn, but the brief's action players may want more to do.",
+     "buildability": "Checkpoints, hazards and a portal are standard, but a 9-minute course needs a lot of scenery."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "The concept is a crossing, and a single road shows that journey most directly. Story comes through the place and the checkpoint labels, while the 540 s limit turns the brief's 9 minutes into the sunset deadline.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Last Satchel fits best because bandits, sandstorm and protecting letters all become things you do, at a medium action challenge these players already know how to read."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Last Satchel",
+  "logline": "You are the desert's last messenger, fighting through bandits and a sandstorm with sword and dash to deliver the one letter that can end a bandit chief's rule.",
+  "pillars": [
+   "One delivery, one story: every chapter moves the same satchel closer to its destination",
+   "Read, dash, strike: every hit can be seen coming and answered",
+   "The letters matter: recovering and protecting them changes the fight"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, open dunes in the desert theme",
+   "mood": "Sunlit, dusty, lonely and determined",
+   "prompt_style": "Stylized low-poly 3D, flat shaded, warm desert dunes in dusty daylight, clear silhouettes, lonely and determined mood",
+   "palette": [
+    "#e3b873",
+    "#c9824a",
+    "#8a4b2f",
+    "#f6e7c8",
+    "#d8402f",
+    "#4f8fa3"
+   ],
+   "palette_names": [
+    "Dune sand",
+    "Burnt clay",
+    "Dark leather",
+    "Letter paper",
+    "Warning red",
+    "Pale sky blue"
+   ]
+  },
+  "key_art": {
+   "caption": "The storm breaks over the dunes, and the messenger dashes between the falling strikes.",
+   "prompt": "Third-person game view from behind and slightly above a lone low-poly sword fighter dashing across an open arena of sand dunes. Glowing red warning rings cover parts of the sand around the fighter, while two simple low-poly archers take aim from the far dunes. Warm dusty noon light, pale sky, flat shaded, clear silhouettes, no text, no logos, no interface."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Ambush on the road",
+    "caption": "The last messenger sets out with a satchel of letters. A few basic bandits block the road, and the story line says why this delivery matters.",
+    "player_does": "Learns the 3-hit combo and the dash by beating every grunt in chapter 1."
+   },
+   {
+    "beat": "middle",
+    "title": "Letters in the sand, then the storm",
+    "caption": "The ambush has scattered the letters. Chapter 2 is spent carrying them back to the satchel zone among fast swarms. Chapter 3 brings the sandstorm, shown as warning rings falling from the sky, with archers at range.",
+    "player_does": "Picks up letters, delivers them for a short strength boost, then dodges rings and arrows until the storm passes."
+   },
+   {
+    "beat": "climax",
+    "title": "The post and the gate",
+    "caption": "Shield bandits and bombers attack the mail post in chapter 4. In chapter 5 the messenger holds the gate zone against a mixed group and one charging beast, the hardest stand before the chief.",
+    "player_does": "Protects the mail post core, then stays in the gate zone while dodging the beast and striking back."
+   },
+   {
+    "beat": "end",
+    "title": "The chief wants one letter",
+    "caption": "The bandit chief steps out and demands the letter that can end his rule. When he falls, the road is open and the letter gets through.",
+    "player_does": "Reads the boss's attacks, dashes clear, strikes in the openings and finishes the delivery."
+   }
+  ],
+  "hud": [
+   "Player health",
+   "Chapter number and goal",
+   "Goal progress: letters delivered, mail post health or gate hold",
+   "Strength boost time left",
+   "Boss health in the final fight",
+   "Clock counting up for the leaderboard"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Opening story line: the last messenger, the satchel and the letter that must arrive."
+   },
+   {
+    "t": "0:20",
+    "what": "Chapter 1, clear: beat the grunts who ambush the road."
+   },
+   {
+    "t": "1:40",
+    "what": "Chapter 2, collect: carry scattered letters to the satchel zone while swarms attack. Each delivery gives a short strength boost."
+   },
+   {
+    "t": "3:00",
+    "what": "Chapter 3, survive: outlast the sandstorm of falling warning rings and a few archers."
+   },
+   {
+    "t": "4:20",
+    "what": "Chapter 4, defend: protect the mail post core from shield bandits and bombers."
+   },
+   {
+    "t": "5:40",
+    "what": "Chapter 5, capture: hold the gate zone against a mixed group and one beast."
+   },
+   {
+    "t": "7:00",
+    "what": "Boss: the bandit chief speaks his intro line and fights for the letter, for about 2 minutes."
+   },
+   {
+    "t": "9:00",
+    "what": "The chief is beaten and the letter is delivered. The final time is shown."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Messenger start",
+     "x": 0.5,
+     "y": 0.88,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Satchel zone",
+     "x": 0.5,
+     "y": 0.65,
+     "r": 0.09,
+     "kind": "story"
+    },
+    {
+     "name": "Scattered letters",
+     "x": 0.2,
+     "y": 0.6,
+     "r": 0.09,
+     "kind": "story"
+    },
+    {
+     "name": "Mail post core",
+     "x": 0.8,
+     "y": 0.55,
+     "r": 0.09,
+     "kind": "story"
+    },
+    {
+     "name": "Gate zone",
+     "x": 0.5,
+     "y": 0.37,
+     "r": 0.09,
+     "kind": "goal"
+    },
+    {
+     "name": "Bandit chief",
+     "x": 0.5,
+     "y": 0.14,
+     "r": 0.11,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can adults who only sometimes play action games finish in about 9 minutes, and does it feel medium rather than easy or punishing?",
+   "Do players understand that the falling rings are the sandstorm?",
+   "Do players notice the strength boost and deliver letters on purpose to get it?",
+   "After playing, can they retell the one story: whose letter it was and why the chief wanted it?"
+  ],
+  "decisions": [
+   {
+    "what": "Story and threats",
+    "choice": "A messenger protects letters from bandits and sandstorms across one desert journey.",
+    "by": "creator",
+    "quote": "keeps the letters safe from bandits and sandstorms"
+   },
+   {
+    "what": "Story shape and difficulty",
+    "choice": "One delivery from start to finish, at medium difficulty.",
+    "by": "creator",
+    "quote": "one clear story, medium difficulty"
+   },
+   {
+    "what": "Chapter structure",
+    "choice": "Five chapters (clear, collect, survive, defend, capture), then the bandit chief.",
+    "by": "option"
+   },
+   {
+    "what": "Letter reward",
+    "choice": "Each letter delivered to the satchel zone gives a short strength boost.",
+    "by": "option"
+   },
+   {
+    "what": "Length of each part",
+    "choice": "20 s opening, five chapters of about 80 s and a boss of about 2 min: 9 minutes in all. Real times vary with the player.",
+    "by": "default"
+   },
+   {
+    "what": "How difficulty rises",
+    "choice": "New enemy kinds arrive one or two at a time, and the beast appears only in chapter 5.",
+    "by": "option"
+   },
+   {
+    "what": "Climax moment",
+    "choice": "The mail post and gate stands are the climax, and the boss and delivery close the story.",
+    "by": "default"
+   },
+   {
+    "what": "How the sandstorm looks",
+    "choice": "Warning rings falling from the sky. There is no real wind or blowing sand.",
+    "by": "engine"
+   },
+   {
+    "what": "Looks of characters and props",
+    "choice": "Enemies keep the kit's own looks and letters use a simple pickup shape. Story lines make them bandits and letters. The palette guides the mood, while the desert theme sets the actual light colours.",
+    "by": "engine"
+   },
+   {
+    "what": "Clock",
+    "choice": "No time limit. The clock only counts up for the leaderboard.",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "noon",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "narrative",
+    "beat": "start",
+    "how": "The opening line gives one clear reason for the journey, and each chapter's line carries the same delivery forward."
+   },
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Defending the mail post and holding the gate against a beast combine every skill learned so far."
+   },
+   {
+    "feeling": "narrative",
+    "beat": "end",
+    "how": "The chief demands the one letter that can end his rule, so beating him resolves the story."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Last Satchel",
+  "description": "A solo desert sword game: guard the letters through bandits and a sandstorm, and deliver the one that ends the chief's rule.",
+  "game": {
+   "title": "The Last Satchel",
+   "goal": "Keep the letters safe through five chapters, then beat the bandit chief and deliver the last one.",
+   "story": "You are the desert's last messenger. In your satchel is one letter that can end a bandit chief's rule. Bandits hold the road, a sandstorm is rising, and nobody else is left to carry it. Draw your sword and get it through.",
+   "rules": [
+    "Fight with a 3-hit sword combo. Watch for the warning rings, then dash clear.",
+    "Chapter 2: touch the 8 scattered letters to pick them up, then step into the satchel zone to deliver them. You can carry several at once.",
+    "Each delivery makes your sword hit twice as hard for a short while. A new delivery restarts the boost, so one letter at a time keeps you strong for longer.",
+    "Chapter 3: warning rings fall like the storm. Stay alive until it passes.",
+    "Chapter 4: keep the mail post alive until the attack ends. Chapter 5: stand in the gate zone until it is fully held.",
+    "The clock only counts up for the leaderboard. Take the time you need."
+   ]
+  },
+  "config": {
+   "theme": "desert",
+   "scene": "dunes",
+   "light": "day",
+   "hero": {
+    "look": "ranger",
+    "body": "#8a4b2f",
+    "cape": "#4f8fa3"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Bandit Chief",
+    "intro": "One letter in that satchel can end my rule. Hand it over, messenger, or fall here."
+   },
+   "chapters": [
+    {
+     "title": "Ambush on the Road",
+     "line": "One letter can free this desert. The chief's bandits have found you first.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 6
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Letters in the Sand",
+     "line": "The ambush tore your satchel open. Bring every letter back before the bandits take them.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 5
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Sandstorm",
+     "line": "The letters are safe, but the sky turns against you. Outlast the storm and the archers in it.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 3
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 80,
+      "text": "Outlast the sandstorm"
+     }
+    },
+    {
+     "title": "The Mail Post",
+     "line": "The old mail post shelters your letters. Shield bandits and bombers have come to burn it.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "bomber",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 80,
+      "text": "Protect the mail post"
+     }
+    },
+    {
+     "title": "Hold the Gate",
+     "line": "Past this gate waits the chief. Hold it against his guard and his charging beast.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 45,
+      "text": "Hold the gate zone"
+     }
+    }
+   ],
+   "script": "var TOTAL = 8;\nvar BOOST = 8;\nvar active = false;\nvar carried = 0;\nvar delivered = 0;\nvar boost = 0;\nvar spawnWait = 4;\nvar zoneId = null;\nvar zx = 0;\nvar zz = 2;\n\nfunction showHud() {\n  var t = 'Letters ' + delivered + '/' + TOTAL + ' | Carrying ' + carried;\n  if (boost > 0) { t += ' | Strength ' + Math.ceil(boost) + ' s'; }\n  game.hud(t);\n}\n\nfunction endLetters() {\n  active = false;\n  if (zoneId !== null) { game.remove(zoneId); }\n  zoneId = null;\n  game.hud('');\n}\n\ngame.on('start', function () {\n  game.say('The Last Satchel', 'You carry the one letter that can end the chief\\'s rule.');\n});\n\ngame.on('chapter', function (index) {\n  var i;\n  if (index !== 1) {\n    if (active) { endLetters(); }\n    return;\n  }\n  game.hold();\n  active = true;\n  carried = 0;\n  delivered = 0;\n  boost = 0;\n  spawnWait = 4;\n  zoneId = game.zone({ x: zx, z: zz, r: 1.8, tag: 'satchel', color: '#4f8fa3' });\n  for (i = 0; i < TOTAL; i++) {\n    game.item({ tag: 'letter', color: '#f6e7c8', shape: 'crate' });\n  }\n  showHud();\n});\n\ngame.on('pickup', function (e) {\n  if (!active || e.tag !== 'letter') { return; }\n  carried += 1;\n  showHud();\n});\n\ngame.on('tick', function (dt) {\n  var s, dx, dz, side;\n  if (!active) { return; }\n  s = game.state;\n  if (boost > 0) { boost = Math.max(0, boost - dt); }\n  dx = s.player.x - zx;\n  dz = s.player.z - zz;\n  if (carried > 0 && dx * dx + dz * dz <= 1.8 * 1.8) {\n    delivered += carried;\n    game.score(50 * carried);\n    carried = 0;\n    boost = BOOST;\n    game.power(2, BOOST);\n    game.fx(zx, zz, '#f6e7c8');\n    if (delivered >= TOTAL) {\n      endLetters();\n      game.say('Every letter is safe', 'The satchel is whole again.');\n      game.next();\n      return;\n    }\n  }\n  spawnWait -= dt;\n  if (spawnWait <= 0) {\n    spawnWait = 4;\n    if (s.enemies.length < 4) {\n      side = game.rand(0, 1) < 0.5 ? -1 : 1;\n      game.enemy('swarm', side * (s.arena.w - 1), game.rand(-3, 3));\n    }\n  }\n  showHud();\n});\n\ngame.on('win', function () {\n  game.say('The letter is delivered', 'The road is open, and the chief\\'s rule is over.');\n});\n"
+  },
+  "followed": [
+   {
+    "what": "Story and threats",
+    "how": "Every chapter line follows one messenger guarding letters from bandits and a sandstorm."
+   },
+   {
+    "what": "Story shape and difficulty",
+    "how": "One delivery runs from the ambush to the final win line. Hero speed is normal and no chapter has more than 7 starting enemies, aiming for medium difficulty."
+   },
+   {
+    "what": "Chapter structure",
+    "how": "Five chapters in the approved order, then the Bandit Chief. Chapter 2 plays as collect: its base goal is set to clear and held, and the script ends it when all 8 letters are delivered, because the built-in collect goal has no carrying."
+   },
+   {
+    "what": "Letter reward",
+    "how": "Delivering to the satchel zone gives double sword damage for 8 seconds, with the time left on the objective line during chapter 2. Letters delivered together share one boost."
+   },
+   {
+    "what": "Length of each part",
+    "how": "Survive and defend last 80 s each and the gate needs 45 s of holding. The opening line, the other chapters and the boss depend on the player, so the 9 minutes need a playtest."
+   },
+   {
+    "what": "How difficulty rises",
+    "how": "Grunts, then swarms, then archers, then shields and bombers. The beast appears only in chapter 5."
+   },
+   {
+    "what": "Climax moment",
+    "how": "Chapters 4 and 5 are the mail post and gate stands. The boss and the delivery line close the story."
+   },
+   {
+    "what": "How the sandstorm looks",
+    "how": "Chapter 3 uses rain, the falling warning rings, with no wind or blowing sand."
+   },
+   {
+    "what": "Looks of characters and props",
+    "how": "Enemies keep their kit looks, letters are pale crate pickups, and the desert theme sets the light colours."
+   },
+   {
+    "what": "Clock",
+    "how": "There is no time limit, and the rules say the clock only counts up for the leaderboard."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "desert, dunes",
+    "by": "prototype"
+   },
+   {
+    "field": "light",
+    "value": "day, for the noon lighting",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "5, then the boss",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "engine"
+   },
+   {
+    "field": "script rule",
+    "value": "carry letters, gain strength",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter 2 goal",
+    "value": "clear, held by script",
+    "by": "default"
+   },
+   {
+    "field": "letters and boost",
+    "value": "8 letters, x2 for 8 s, 50 points each",
+    "by": "default"
+   },
+   {
+    "field": "enemy counts",
+    "value": "6, 5 plus refills, 3, 6, 7",
+    "by": "default"
+   },
+   {
+    "field": "goal seconds",
+    "value": "80, 80, 45",
+    "by": "default"
+   },
+   {
+    "field": "hero",
+    "value": "ranger, leather and blue",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

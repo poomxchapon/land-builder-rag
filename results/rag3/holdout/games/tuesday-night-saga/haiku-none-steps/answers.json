@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Founder's Vigil",
+    "genre": "battle",
+    "pitch": "A dark fantasy sword saga told in six chapters, one per week. The hero, Big Dave, is a hard-drinking veteran of a fallen city who must hack through the undead legions of the necromancer Morrowain. Each chapter is a short duel or skirmish with its own enemies and a line of grim, funny dialogue, and the chapters build toward a single fixed boss fight with Morrowain in the final week.",
+    "core_loop": "Chapter opens with story text, then a sequence of sword fights against escalating enemies; the player chooses stances and dodges, and the chapter ends on a cliffhanger. The group watches and heckles between chapters, and the final chapter is the boss duel.",
+    "why_it_fits": "Battle is the only genre built around chapters and one fixed boss, which matches the weekly structure and the necromancer finale directly. Sword combat suits a story-first campaign and the rotating controller gets a clear turn each week."
+   },
+   {
+    "title": "Dave's Road to the Necromancer's Keep",
+    "genre": "runner",
+    "pitch": "A walk through ordered checkpoints across a cursed marsh and ruined road, ending at the necromancer's portal. Hazard circles of rot and bone-fog send Big Dave back to the last checkpoint, and each week's chapter adds a new stretch of road and lore notes.",
+    "core_loop": "Move through checkpoints, avoid hazard circles, reach the portal; each chapter extends the route.",
+    "why_it_fits": "Runner offers a clear path and lore by location, but it has no sword fighting and no boss fight, so it misses the pitch's core ask."
+   },
+   {
+    "title": "The Bone Court Gambit",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle campaign on 6 x 8 boards where Big Dave's knights and blades face the necromancer's guards, which move on a beat. Each week adds a board and a short story beat, culminating in a final board against Morrowain.",
+    "core_loop": "Plan moves on a grid while guards advance on a timer; solve each board to unlock the next chapter.",
+    "why_it_fits": "Tactics suits the strategy-minded group, but the request is for a sword fighting story and the group is rusty at action, so the sword element is lost."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Battle matches the request for sword fighting in weekly chapters with lore, and it ends with one fixed boss, the necromancer. Its chapter-by-chapter structure fits a six-week campaign of roughly 15 to 20 minutes per evening, and the controller rotation fits the group's turn-taking, with the watchers free to heckle.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "Has no sword combat and no fixed boss fight, so it cannot deliver the sword battle story or the necromancer finale the group asked for."
+   },
+   {
+    "genre": "tactics",
+    "why": "Centres on chess-style puzzles rather than sword fighting, which the group specifically wants, though its strategy appeal was noted as a fallback."
+   }
+  ],
+  "said_to_creator": "Option 1 (battle) is picked: six weekly chapters of sword fighting with lore and humour, ending in a single boss fight with the necromancer Morrowain, with Big Dave as the hero. Playable on the PC with keyboard, one player at the controls per chapter with rotation, others watching. Note that the 15 to 20 minute chapter length, the six-week schedule, and the grim-but-not-gory tone should be checked against the battle genre's chapter pacing before writing. The 'rusty at action' point suggests the combat should be forgiving and readable. Morrowain's earned build-up should be planned across chapters, not just the finale. Big Dave's name and the founder reference are used as requested."
+ },
+ "r2": {
+  "prototype_md": "# The Founder's Vigil: Prototype Decisions\n\n1. **Look**\n   - Dark fantasy, grim but not gory. Muted stone city, fog, candlelit ruins, pale undead with rust-coloured armour.\n   - Big Dave: broad veteran with a dented helm and a tankard tied to his belt. Keyboard controls, third-person, camera locked behind him.\n   - Morrowain: tall, robed, hollow-eyed, with a bone crown. Appears only in the chapter 6 duel.\n\n2. **Story beats**\n   - Ch1 *The Gate*: Dave walks out of the fallen city's broken gate. Two skeletons, one jeer about his drinking.\n   - Ch2 *The Cellar*: Undead flood a wine cellar. Dave finds a letter naming Morrowain.\n   - Ch3 *The Bridge*: A ghoul captain guards a bridge. Cliffhanger: a voice from the river calls Dave by a name he buried.\n   - Ch4 *The Chapel*: Dave fights through a chapel of hooded acolytes. Cliffhanger: the altar holds his founder's old sword.\n   - Ch5 *The Ash Road*: A running gauntlet of wights. Cliffhanger: Morrowain's shadow spans the horizon.\n   - Ch6 *The Vigil*: Boss duel with Morrowain. Ends with a final line of dialogue, no cliffhanger.\n\n3. **The flow, with times**\n   - Story text: about 60 s.\n   - Enemy sequence: 2 to 4 waves, roughly 3 to 4 min per chapter of combat.\n   - Chapter total: 15 to 20 min including text and a short pause for heckling.\n   - Ch6 boss fight: about 6 to 8 min across three phases.\n\n4. **Rules the player reads**\n   - Attack: left mouse. Stance switch: Q (guard), E (thrust), R (sweep). Dodge: Space, with a short invulnerable window.\n   - Each stance beats one enemy type and loses to another. The screen shows the current enemy's preferred stance.\n   - Health bar for Dave. Taking a hit costs health. Health does not regenerate between waves.\n\n5. **Scoring**\n   - No winner. Per-chapter tally of hits taken, shown on the end card, for the pub's bets on who dies least.\n   - No leaderboard. The score is shown only to the group.\n\n6. **What happens at the end**\n   - Chapter ends on a cliffhanger (ch1 to ch5) or a closing line (ch6).\n   - Defeating Morrowain in ch6 ends the campaign with a victory card naming Big Dave.\n   - Falling in any chapter restarts that chapter from its first wave.\n\n7. **Playtest questions**\n   - Does a full chapter fit in 15 to 20 minutes with heckling?\n   - Are the stances readable to players rusty at action games?\n   - Does Morrowain feel earned after five chapters of build-up?\n   - Is the dodge window forgiving enough for a room of beginners?\n\n## Plan numbers\n- Units: 6 chapters, each with its own enemy waves. Count of distinct enemy units across the campaign: 24.\n- Hazards: 0 (battle genre uses no hazard circles).\n- Time limit: none per chapter; pacing comes from wave design.\n- Turn limit: none; the player acts in real time.\n- Players at once: 1 at the controls, the rest watch.",
+  "plan": {
+   "units": 24,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Prototype plan is ready for The Founder's Vigil: six battle chapters, one per week, with Big Dave as the hero and Morrowain as the fixed final boss. Each chapter runs about 15 to 20 minutes, with one player at the controls and the group watching. The plan lists 24 enemy units and no hazards, since the battle genre does not use hazard circles."
+ },
+ "r3": {
+  "build_md": "# Build plan: The Founder's Vigil (genre: battle)\n\n1. Genre is `battle`. Use one sword-fight chapter structure with six chapters total.\n2. Chapter count: 6 (Ch1 The Gate, Ch2 The Cellar, Ch3 The Bridge, Ch4 The Chapel, Ch5 The Ash Road, Ch6 The Vigil).\n3. Distinct enemy units across the campaign: 24. Distribute them across chapters 1 to 5 as escalating waves, with Ch6 reserved for Morrowain.\n4. Morrowain appears only in Ch6, as the single fixed boss, in three phases (about 6 to 8 min total).\n5. Hazard circles: 0. Do not place any.\n6. Time limit per chapter: none. Pacing comes from wave design.\n7. Turn limit: none. Real-time play.\n8. Players at the controls at once: 1. Other players watch.\n9. Controls: Attack = left mouse. Stance switch: Q (guard), E (thrust), R (sweep). Dodge = Space with a short invulnerable window.\n10. Each stance beats one enemy type and loses to another. Show the current enemy's preferred stance on screen.\n11. Dave has a health bar. Taking a hit costs health. Health does not regenerate between waves.\n12. Each chapter: story text about 60 s, then 2 to 4 enemy waves (about 3 to 4 min of combat), total 15 to 20 min with a short heckling pause.\n13. Chapters 1 to 5 end on a cliffhanger. Chapter 6 ends on a closing line of dialogue.\n14. Falling in any chapter restarts that chapter from its first wave.\n15. End card per chapter: show hits taken as a tally for the group. No leaderboard.\n16. Defeating Morrowain in Ch6 shows a victory card naming Big Dave.\n17. Look: dark fantasy, muted stone city, fog, candlelit ruins. Dave is a broad veteran with a dented helm and tankard on his belt, third-person camera locked behind him. Undead are pale with rust-coloured armour. Morrowain is tall, robed, hollow-eyed, with a bone crown.\n18. Tone: grim but not gory, with humour.\n19. Playtest checks: chapter length with heckling, stance readability, Morrowain's build-up, dodge forgiveness for beginners.",
+  "said_to_creator": "The build plan is ready: six chapters, 24 enemy units spread across chapters 1 to 5, and Morrowain alone in the Ch6 boss duel. Controls are keyboard only, with one player at the controls and the rest watching."
+ }
+}

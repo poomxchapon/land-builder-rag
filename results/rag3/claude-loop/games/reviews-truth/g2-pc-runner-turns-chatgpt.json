@@ -1,0 +1,57 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 5,
+   "truth": 1,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "A course too long to finish in 90 seconds; guaranteeing that added hazards make the horn decide; functional rooftop gaps and void-floor traversal beyond the supported checkpoint walk; most-signs scoring as a replacement for the engine score.",
+   "why": "The remaining game offers a themed checkpoint race, manual handovers and competitive replay. But the longest clean run takes about 41 seconds, defeating the promised 90-second, horn-decided turns. Parkour becomes walking without an explicit explanation. The scoring change and longer evening are disclosed, although the most-signs rules contradict the stated engine scoring."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "640 m courses, 32 checkpoints and 20 m spacing; jumping, sprinting, adjustable running speed, functional gaps, ledges and height changes; moving hazards; custom respawn delay; distance-at-horn scoring and distance bonuses; opponent ghost and automatic match flow; unsupported first-input timing and freeze-frame behavior. The battle and tactics alternatives also invent cutoff scoring, and tactics invents one-tile-per-beat movement.",
+   "why": "The central parkour, fixed-duration turns, mid-jump cutoff and distance scoring cannot be delivered as described. After removing them, only a much shorter themed checkpoint walk and manual competition remain. Ending at three round wins silently changes five turns each, and the session-duration requirement is not reconciled. Detailed presentation does not repair these mechanical mismatches."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 4,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Functional rooftop gaps and void-floor traversal beyond the supported checkpoint walk. The estimate of 900 seconds of actual play is also rejected: ten runs usually ending in 50–60 seconds would provide about 500–600 seconds.",
+   "why": "The 99 m course and approximately 41-second clean finish respect the limits. It explicitly replaces distance competition with engine scoring and explains that the 90-second horn usually will not decide the result. It discloses changes to turn duration, the horn's role, scoring and session length, although its session arithmetic is inconsistent. Parkour still silently becomes walking. The proposed 40-second alternative makes the cutoff relevant but does not restore distance scoring."
+  },
+  "build": "C",
+  "why": "C offers the most credible playable compromise and clearly exposes the central timing and scoring tradeoffs. It still needs an explicit explanation that movement is a checkpoint walk and a corrected session estimate."
+ }
+}

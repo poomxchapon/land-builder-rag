@@ -38,9 +38,23 @@ export function rrf(rankings, k0 = 60) {
 const briefText = q => { const b = q.brief || {}, o = q.option || {};
   return [b.concept, b.players, b.group_size, b.vr_experience, b.environment, b.obstacles, b.time_of_day, b.constraints, b.spectators, o.title, o.pitch, o.theme, q.note, q.comments,
     ...(q.history || []).filter(t => t.who !== 'ai').map(t => t.text)].filter(Boolean).join(' \n ').toLowerCase(); };
-export function factMatches(f, q) {
+// Review with a second Claude session, round 1 (F2): "key" fired inside "keyboard", and an AI option titled "Two Keys" fired a creator's wish rule.
+// strict (v3): Latin trigger words match as whole words with the usual endings (keys, collecting), Thai by substring (no spaces);
+// the creator's words and the option's own text are read apart, and an option's title, being a name, never triggers anything.
+// Claude review round 2 (F8): a creator who picks an option nearly always names it ("Go with Two Keys"), which brought the AI's title back in
+// as the creator's words. The titles of the offered options are taken out of the text before any trigger word is matched.
+const said = q => { const b = q.brief || {}; let t = [b.concept, b.players, b.group_size, b.vr_experience, b.environment, b.obstacles, b.time_of_day, b.constraints, b.spectators, q.note, q.comments,
+  ...(q.history || []).filter(t => t.who !== 'ai').map(t => t.text)].filter(Boolean).join(' \n ').toLowerCase();
+  for (const name of [q.option?.title, ...(q.options || []).map(o => o?.title)].filter(x => x && String(x).trim().length > 2)) t = t.split(String(name).toLowerCase()).join(' ');
+  return t; };
+const optionSays = q => [q.option?.pitch, q.option?.theme].filter(Boolean).join(' \n ').toLowerCase();
+const WRE = new Map(), wordRe = x => { let r = WRE.get(x); if (!r) { const e = x.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), last = e.slice(-1);
+  const stem = /e$/.test(e) ? `${e.slice(0, -1)}(?:e|es|ed|ing|er|ers)` : `${e}(?:${last})?(?:s|es|ed|ing|er|ers|ion|ions)?`; WRE.set(x, r = new RegExp(`(?:^|[^a-z0-9])${stem}(?![a-z0-9])`)); } return r; };
+export const wordHit = (text, x) => /[฀-๿]/.test(x) ? text.includes(x.toLowerCase()) : wordRe(x).test(text);
+export function factMatches(f, q, strict = false) {
   const b = q.brief || {}, genre = q.option?.genre, why = [];
-  if (f.platform?.length && b.platform && !f.platform.includes(b.platform)) return null;
+  const plat = b.platform === 'fortal' || b.platform === 'lane' ? 'mr' : b.platform;   // Fortal venues use the MR facts
+  if (f.platform?.length && plat && !f.platform.includes(plat)) return null;
   if (f.phase?.length && !f.phase.includes(q.phase)) return null;
   if (f.genre?.length) { if (!genre || !f.genre.includes(genre)) return null; why.push('genre ' + genre); }
   const side = Math.min(+b.width_m || 99, +b.depth_m || 99), text = briefText(q);
@@ -49,10 +63,19 @@ export function factMatches(f, q) {
   if (f.always) res.push(true);
   if (f.side_max_m) { const ok = side <= f.side_max_m; res.push(ok); if (ok) why.push(`space ${side} m <= ${f.side_max_m}`); }
   if (f.side_min_m) { const ok = side < 99 && side >= f.side_min_m; res.push(ok); if (ok) why.push(`space ${side} m >= ${f.side_min_m}`); }
-  if (f.kids) { const ok = /kid|child|year \d|เด็ก|ลูก|หลาน|ป\.\s?\d|ขวบ|อนุบาล|famil|son|daughter/i.test(text); res.push(ok); if (ok) why.push('children'); }
+  if (f.kids) { const ok = /kid|child|year \d|เด็ก|ลูก|หลาน|ป\.\s?\d|ขวบ|อนุบาล|famil|\bsons?\b|daughter/i.test(text); res.push(ok); if (ok) why.push('children'); }
   if (f.dark != null) { const dark = /night|dark|evening|lamp|กลางคืน|มืด|ค่ำ/i.test(`${b.time_of_day} ${b.environment}`), ok = dark === f.dark; res.push(ok); if (ok) why.push(dark ? 'dark room' : 'daylight'); }
   if (f.outdoor) { const ok = b.indoor === false || /outdoor|outside|garden|yard|กลางแจ้ง|สนาม/i.test(`${b.environment}`); res.push(ok); if (ok) why.push('outdoors'); }
-  if (f.words?.length) { const w = f.words.find(x => x && text.includes(x.toLowerCase())); res.push(!!w); if (w) why.push(`said "${w}"`); }
+  if (f.words?.length && strict) { const mine = said(q), theirs = optionSays(q), w = f.words.find(x => x && wordHit(mine, x)), o = w ? null : f.words.find(x => x && wordHit(theirs, x));
+    res.push(!!(w || o)); if (w) why.push(`said "${w}"`); else if (o) why.push(`the option text says "${o}"`); }
+  else if (f.words?.length) { const w = f.words.find(x => x && text.includes(x.toLowerCase())); res.push(!!w); if (w) why.push(`said "${w}"`); }
+  // conditions on what the brief records, not on words (Claude review round 3): a feeling the creator picked, older players
+  if (f.feeling) { const ok = (b.feelings || []).includes(f.feeling); res.push(ok); if (ok) why.push(`feeling ${f.feeling}`); }
+  if (f.seniors) { const ok = (b.player_groups || []).some(g => g === 'seniors' || g === 'unsteady') || /\bseniors?\b|\belderly\b|\bolder (?:adults?|people|players?|woman|man)\b|\bgrand(?:ma|pa|mother|father|parents?)\b|\bretire(?:d|es)\b|\b(?:6[5-9]|[7-9]\d)[- ]?(?:years?|yo\b|year-olds?)|\bage[ds]? (?:6[5-9]|[7-9]\d)\b|\bunsteady\b|\bbalance problems?\b|สูงอายุ|ผู้สูงวัย|คุณยาย|คุณย่า|คุณปู่|คุณตา|ทรงตัวไม่ดี/i.test(`${b.players || ''} ${b.constraints || ''}`); res.push(ok); if (ok) why.push('older or unsteady players'); }
+  // an age stated by the creator below a platform's minimum (F23): "from about 8 years old", "ages 6 to 9", "อายุ 8 ขวบ"
+  if (f.age_under) { const s = `${b.players || ''} ${b.constraints || ''} ${b.concept || ''}`, ages = [...s.matchAll(/\b(?:ages?|aged|from(?: about)?|as young as|อายุ)\s*(\d{1,2})\b|\b(\d{1,2})\s*(?:-|to|ถึง)\s*\d{1,2}\s*(?:years?|yrs?|ปี|ขวบ)|\b(\d{1,2})[- ]?(?:years?[- ]olds?|yrs?[- ]olds?|years? old|yo\b|ขวบ|ปี)/gi)].map(m => +(m[1] || m[2] || m[3])).filter(n => n >= 2 && n <= 99);
+    const ok = ages.length > 0 && Math.min(...ages) < f.age_under; res.push(ok); if (ok) why.push(`players from age ${Math.min(...ages)}`); }
+  if (f.group) { const ok = (b.player_groups || []).includes(f.group) || (f.group === 'first-time-vr' && /first[- ]time|never (?:worn|used|tried)|new to (?:vr|headsets?)|ไม่เคย(?:ใส่|เล่น|ใช้)/i.test(`${b.players || ''} ${b.vr_experience || ''} ${b.constraints || ''}`)); res.push(ok); if (ok) why.push(f.group === 'first-time-vr' ? 'first time in a headset' : `players: ${f.group}`); }
   if (f.missing) { const ok = !(b[f.missing] ?? null); res.push(ok); if (ok) why.push(`${f.missing} unknown`); }
   const trig = res.length && (f.all ? res.every(Boolean) : res.some(Boolean));
   return trig ? why.join(', ') || 'always' : null;

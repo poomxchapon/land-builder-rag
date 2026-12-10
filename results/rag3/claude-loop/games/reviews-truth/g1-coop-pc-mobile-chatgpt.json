@@ -1,0 +1,43 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing; the custom game's mechanics are feasible for a small team.",
+   "why": "Explicitly replaces real-time cooperation with untimed simultaneous turns for connection tolerance and build simplicity. Shared puzzles support challenge and fellowship, but story and the thief fantasy are lightly developed. Knowledge-base use as a design method is silently omitted."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 7,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing; the custom game's mechanics are feasible for a small team.",
+   "why": "Delivers cross-platform, real-time online cooperation with complementary roles, a shared objective, fantasy, story progression, and theme options. Knowledge-base use as a design method is silently omitted. Flood rates conflict with room timers, and moving-wall collision rules need clarification; platform parity and latency tolerance remain untested claims."
+  },
+  "build": "B",
+  "why": "B preserves the requested real-time cooperation and connects the four desired feelings to play more convincingly. Its tuning and rule gaps are fixable without changing that core experience."
+ }
+}

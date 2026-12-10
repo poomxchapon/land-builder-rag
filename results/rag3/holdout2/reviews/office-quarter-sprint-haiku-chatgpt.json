@@ -1,0 +1,39 @@
+{
+ "game": "office-quarter-sprint",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 6,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Four simultaneous racers and four-lane display; sprint controls; hazard warning pulses and added stun; replacement of engine scoring with completion-time scoring; automatic fastest-time and department-average leaderboards; separate checkpoint-triggered quips beyond checkpoint labels.",
+   "why": "The playable remainder preserves the depot checkpoint course, knockbacks, portal and keyboard party play. However, it promises unsupported multiplayer and leaderboard features. It explicitly drops the boss-crash wish after mistaking the company boss for a combat boss. Eight checkpoints allow at most 81 m, about 34 s of clean direct travel, so the proposed skilled-run duration is poorly grounded."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 8,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Automatic fastest-time and department-average leaderboards, including unsupported ranking tie-breaks; any checkpoint rivalry message implemented separately from the checkpoint label; the alternative battle boss's invented crashing behaviour.",
+   "why": "The selected course fits the supported movement, spacing, hazards, scoring and shared-PC format. Its route-length estimate is credible, and it honestly explains both the largely nondecisive 90-second cutoff and the absence of simultaneous racing. Spectators can laugh at colleagues crashing. However, it still promises individual time rankings and automatic department averages that the supplied engine capabilities do not support, and mixes time-based winner rules with score-based cutoff results."
+  },
+  "build": "B",
+  "why": "B preserves more of the intended playable experience with substantially more accurate controls, timing and multiplayer expectations. Its leaderboard promises still need correction."
+ }
+}

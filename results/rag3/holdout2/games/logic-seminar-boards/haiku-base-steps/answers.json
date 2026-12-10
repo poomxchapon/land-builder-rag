@@ -1,0 +1,189 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Proof Path: Tactics Ladder",
+    "genre": "tactics",
+    "pitch": "Six 6x8 boards in a logic-course sequence. Each board asks the student to plan an ordered route through targets while guards patrol on a fixed beat. Boards grow harder by adding targets, tables and cracked squares, not by speeding guards.",
+    "core_loop": "Study the board, plan the order of captures, click the route, watch guards move, adjust. Clear a board to unlock the next. Each hit adds 5 s to the clock and is shown at the end.",
+    "why_it_fits": "Chess pieces and guards on a rhythm match the pitch directly. Fixed boards per number let students compare lines on the same puzzle. Leaderboard by boards cleared then time fits the requested class ranking. The brief says 'harder week by week', which the board ramp satisfies."
+   },
+   {
+    "title": "Pieces and Patrols Runner",
+    "genre": "runner",
+    "pitch": "A walking route of checkpoints with hazard circles, ending at a portal. The student plans a clean path through the hazards.",
+    "core_loop": "Walk to each checkpoint in order, avoid hazard circles, reach the portal.",
+    "why_it_fits": "Keyboard-friendly and simple, but the brief is about chess pieces and planning under constraints. Walking with hazards is a weaker match for proof-style thinking."
+   },
+   {
+    "title": "Chapter Battle Sequence",
+    "genre": "battle",
+    "pitch": "A sword battle in chapters ending in a boss. Chapters vary between fast clearing and route choice.",
+    "core_loop": "Fight enemies with melee on the keyboard, clear chapters, face the boss.",
+    "why_it_fits": "Offers action, but the brief asks for planning and logic practice rather than combat, so it settles the wrong question."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Tactics is the only shape that matches the chess-piece pitch and the planning-under-constraints aim. Its fixed boards per number suit a leaderboard by fewest moves, though the engine ranks by boards cleared then time, not by move count, so that difference must be stated. Guards stay at 3.5 s on every board, which keeps the puzzle about thinking rather than reaction speed.",
+  "ruled_out": [
+   {
+    "genre": "custom",
+    "why": "No custom genre is needed; the three engine genres cover the brief."
+   }
+  ],
+  "said_to_creator": "The engine ranks tactics by boards cleared, then by total time including 5 s per hit, not by fewest moves. A fewest-moves leaderboard cannot be built here, so the leaderboard will use the engine's ranking. Automatic grading into the university system is not something this tool provides. Guards will stay at a 3.5 s beat on every board and difficulty will rise through more targets, tables and cracked squares. The engine places the pieces itself, so exact positions and forced solutions cannot be fixed by hand.",
+  "used": [
+   {
+    "decision": "Choose tactics as the main genre for a chess-piece planning brief",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Keep guards at 3.5 s on every board and raise difficulty through targets and tables",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Board budget of 2 to 6 targets, 0 to 4 guards, 0 to 4 tables, 0 to 4 cracked squares",
+    "card": "gn-tune-tactics-boards-with-small-legible"
+   },
+   {
+    "decision": "Each stage raises its own demand while holding others steady",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "decision": "Six boards with a new piece every two boards and a final leaderboard",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Leaderboard ranks by boards cleared then time, not fewest moves",
+    "card": "limit: tactics leaderboard ranking"
+   },
+   {
+    "decision": "Design for PC keyboard and mouse at home",
+    "card": "rv-platform-not-a-target"
+   },
+   {
+    "decision": "Pick three options that differ in genre, goal and time",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Guard count at most 2 on board 1",
+    "card": "limit: tactics guards on board 1"
+   },
+   {
+    "decision": "No time limit on the session",
+    "card": "fact: no time limit"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Proof Path: Tactics Ladder, prototype\n\n## 1. Look\n- Six 6 x 8 boards seen from above, clean and flat, with a warm paper-like palette: cream floor squares, dark wood-brown for alternate squares.\n- Colour language on the floor: green rings = squares your piece can move to; orange numbered markers = targets, to be taken in number order; red squares = attacked now; light orange squares = attacked after the next guard move.\n- Guards are simple grey tokens with no visible piece names. Your piece is a single bold token in a deep blue.\n- Tables are small dark blocks that stop lines of movement. Cracked squares are faint diagonal-line tiles.\n- No title art or text on the board itself beyond the numbers on targets and a small clock and heart counter in the corner.\n\n## 2. Story beats (one short line per board, reinforcing its lesson)\n- Board 1, \"The Quiet Hall\": a student slips through an empty hall with a few night-watch guards. Lesson: learn the colours and how your piece moves.\n- Board 2, \"The Long Gallery\": more targets, the route order starts to matter. Lesson: plan two captures ahead.\n- Board 3, \"The Tables\": furniture blocks the paths. Lesson: detour around blockers.\n- Board 4, \"The Cracked Floor\": unstable tiles that must be avoided. Lesson: keep the route safe as well as short.\n- Board 5, \"The Palace Watch\": several guards and tables together. Lesson: combine order, safety and blockers.\n- Board 6, \"The Vault\": the most targets, most guards and most cracks. Lesson: the full set of constraints at once.\n\n## 3. Flow with times (about 8 minutes for a full run)\n- 0:00 Rules card: the four colours and how to click a square.\n- 0:20 Board 1 and Board 2 with the rook: 2 then 3 targets, 1 to 2 guards.\n- 2:30 Board 3 and Board 4 with the knight: tables and cracked squares appear.\n- 5:00 Board 5 and Board 6 with the queen: most guards and cracks.\n- 7:30 Final time and leaderboard.\n\nEach board ends when all its targets are captured. Stepping on a red square costs a heart; a board is not reset by a single mistake.\n\n## 4. Rules the player reads\n- Click a square to move your piece when it is green.\n- Take the orange numbered targets in order, 1 first.\n- Never end a move on a red square. Light orange squares will be attacked after the next guard move, so plan around them.\n- Guards move every 3.5 seconds on every board, the gentlest beat.\n- You have 3 hearts. Each hit costs one heart and adds 5 seconds to your time.\n- There is no time limit. Take as long as you need.\n- Mouse only: click squares on PC.\n\n## 5. Scoring\n- Ranked by boards cleared first, then total time including the 5 seconds added per hit.\n- Each finished run shows the number of hits and the final time.\n- A lost run shows the board reached.\n- Each board is the same for every student, so lines can be compared.\n\n## 6. What happens at the end\n- After Board 6, show boards cleared, hit count and final time, then the class leaderboard for this set.\n- A lost run shows the board reached and the same leaderboard.\n\n## 7. Difficulty ramp (numbers)\n- Boards 1 to 6 use the rook, then the knight, then the queen, with a new piece every two boards.\n- Targets grow from 2 to 6; tables from 0 to 4; cracked squares from 0 to 4.\n- Guards grow from 1 to 4, with at most 2 on board 1.\n- Guard beat is 3.5 seconds on every board.\n\n## 8. Playtest questions\n- Can a first-year read the four colours within the first board without a rules text?\n- Does the difference between boards feel like a real step up in thinking rather than a change of speed?\n- Do students who are slow with the mouse still reach a satisfying route on Board 6?\n- Does the \"attacked next\" warning give enough time to change a plan?\n- Does seeing the same board as classmates make students compare routes, and does that comparison feel like the satisfying click of a proof?\n- Is the 5-second hit penalty enough to make careful planning worth more than a fast, risky run?",
+  "plan": {
+   "units": 6,
+   "hazards": 4,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a tactics puzzle: one chess piece moves across six boards, planning an ordered route past guards that step on a fixed beat. There is no fighting and no walking course. There is no time limit, so nothing ends a run by the clock, as you asked. The ranking is boards cleared first, then total time, with 5 seconds added per hit. The engine ranks by time rather than by fewest moves, so the leaderboard will show hits and final time rather than move count. The guard beat is fixed at 3.5 seconds on every board, which is the gentlest the engine allows, so difficulty rises through more targets, tables and cracked squares rather than faster guards. Automatic grading into your university system is not something this tool can do, so the leaderboard is the class view only.",
+  "used": [
+   {
+    "decision": "Colour language on the floor and rules named by colour",
+    "card": "gn-tactics-colour-language"
+   },
+   {
+    "decision": "Board ramp by piece, targets, tables, cracks and guard count",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Ranking by boards cleared then time, with 5 s per hit",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Guard beat held at 3.5 s; difficulty from targets and tables",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Flow of 8 minutes with a new piece every two boards",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Guards described by role, not by piece kind",
+    "card": "gn-tactics-guard-kinds-auto"
+   },
+   {
+    "decision": "Board stories and numbers only, no exact square positions",
+    "card": "gn-tactics-code-places"
+   },
+   {
+    "decision": "Solo time-trial feel for classmates to compare",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Key art not part of this step",
+    "card": "none"
+   },
+   {
+    "decision": "No time limit, as the creator asked",
+    "card": "none"
+   },
+   {
+    "decision": "Mouse-only play on PC, since the engine has no keyboard control for tactics",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Play mode: solo, 1 player at once. Build all six boards on a 6 x 8 grid, numbered 1 to 6, the same for every student.\n2. Pieces: boards 1 and 2 use the rook, boards 3 and 4 the knight, boards 5 and 6 the queen. The player's piece is one bold deep-blue token.\n3. Targets per board (orange numbered markers, taken in order from 1): 2, 3, 3, 4, 5, 6.\n4. Guards per board (grey tokens, no piece names shown): 1, 2, 2, 3, 3, 4. Board 1 has at most 2 guards. The engine chooses each guard's piece kind and patrol path; story text refers to guards only by role.\n5. Tables per board (blocking dark blocks): 0, 0, 2, 2, 3, 4.\n6. Cracked squares per board (faint diagonal tiles, damaging): 0, 0, 0, 2, 3, 4.\n7. Guard beat: 3.5 seconds on every board.\n8. Floor colours: green ring = legal destination; orange numbered = target; red = attacked now; light orange = attacked after the next guard move.\n9. Board 1 Quiet Hall story line: a student slips through an empty hall with the night watch. Board 2 The Long Gallery: more targets, order matters. Board 3 The Tables: detour around blockers. Board 4 The Cracked Floor: keep the route safe as well as short. Board 5 The Palace Watch: order, safety and blockers together. Board 6 The Vault: all constraints at once. Each story line is one short sentence and names no guard piece.\n10. Hearts: 3. Each guard hit costs one heart and adds 5 seconds to the clock. A single mistake does not reset the board. A board is cleared when all its targets are captured.\n11. Clock: runs throughout, shown in the corner with the heart counter. There is no time limit; nothing on the clock ends play.\n12. Input: mouse click on a square to move (green squares only).\n13. Rules card at the start: the four colours and how to click a square. No other rules text on the board.\n14. Run end: after board 6 cleared, or after the third heart is lost. A win shows boards cleared, hit count and final time. A loss shows the board reached.\n15. Leaderboard: one local list for this set. Rank by boards cleared (highest first), then total time including 5 seconds per hit (lowest first). Show hit count and final time for each entry.\n16. Playtest notes to log: can first-years read the four colours on board 1, does each board feel like a new step in thinking, does the attacked-next warning leave time to change a plan, and does the 5-second penalty favour careful routes.",
+  "said_to_creator": "The engine ranks students by boards cleared first, then by time with 5 seconds added per hit; it does not rank by fewest moves, and moves are not counted. Results are kept in a list on each student's own machine, so there is no shared class leaderboard and no automatic grade export to your university system. On PC, the engine plays by mouse clicks on squares, not keyboard only, so students will need a mouse.",
+  "used": [
+   {
+    "decision": "Guard counts per board 1, 2, 2, 3, 3, 4 with at most 2 on board 1",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Guards described by story role only; engine picks piece kinds and paths",
+    "card": "gn-tactics-guard-kinds-auto"
+   },
+   {
+    "decision": "Board 1 guard cap of 2",
+    "card": "[engine limit: tactics, at most 2 guards on board 1]"
+   },
+   {
+    "decision": "Piece progression rook, knight, queen every two boards with ordered targets and safe squares",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Target, table and crack counts stepping up through the board budget ranges",
+    "card": "gn-tune-tactics-boards-with-small-legible"
+   },
+   {
+    "decision": "Leaderboard ranked by boards cleared then time, 5 seconds per hit, hits and time shown, loss shows board reached, separate list per set",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Guard beat fixed at 3.5 seconds on every board",
+    "card": "[engine limit: guard beat 1.5 to 3.5 s]"
+   },
+   {
+    "decision": "Same boards for every student, computed from board number",
+    "card": "[engine limit: tactics boards identical per number]"
+   },
+   {
+    "decision": "No time limit",
+    "card": "[engine limit: tactics has no time limit]"
+   },
+   {
+    "decision": "Mouse click input on PC",
+    "card": "[engine limit: tactics on PC uses mouse]"
+   },
+   {
+    "decision": "Three hearts, each hit costs a heart and adds 5 seconds",
+    "card": "[engine limit: tactics 3 hearts, 5 s per hit]"
+   },
+   {
+    "decision": "Colour language and rules card from the approved prototype",
+    "card": "none"
+   }
+  ]
+ }
+}

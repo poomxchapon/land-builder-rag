@@ -1,0 +1,39 @@
+{
+ "game": "dance-studio-steps",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 4,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "12 marks (the engine allows 4 to 8 checkpoints); the chime, light bloom and dimmed path back on arrival or reset (arrival only shows a label, adds points and plays a tone); the opening cue where the portal shimmers on and the marks ignite one by one (animations loop all the time); the 'gentle reset sound' as a designed audio cue; the tie-break on fewer resets as an engine feature; the 1:30 to 1:45 end sequence, which stretches past the 90 s turn",
+   "why": "The genre pick is right, but the core numbers break the engine. Twelve marks cannot be built, and a lot of the graceful feel rests on arrival effects and an opening sequence the engine cannot make. The plan gives no coordinates or spacing check on the 7 x 9 m floor. The turn quietly grows to 105 s. The playable remainder is a generic runner with an unspecified number of stops."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "'All stops in one straight line' for 8 stops (the 1.8 m minimum spacing needs 12.6 m and the floor allows 9.72 m; only 'where possible' softens this); a checkpoint labelled 'Pass the mirror corner', which contradicts its own no-corner rule; the 25-point hazard penalty as an engine feature; the intro card that points to story beats which do not exist",
+   "why": "It uses a valid count of 7 checkpoints and states the floor bounds, hazard clearances, lane width, arrival limits and tone-only audio. It openly explains its changes: the board ranks by score, the class sees bodies through the mirror, and the age concern is flagged. The straight-line route of 8 stops cannot fit, so the layout needs turns. The label contradiction and the dangling intro reference are sloppy. Even so, what remains is a buildable dance-floor runner close to the pitch."
+  },
+  "build": "B",
+  "why": "Both pick the runner, but A promises 12 marks and arrival effects the engine cannot make. B stays within the checkpoint count and arrival limits and states its changes. B's straight-line layout flaw is fixable by adding turns."
+ }
+}

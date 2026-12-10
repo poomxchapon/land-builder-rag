@@ -1,0 +1,39 @@
+{
+ "game": "football-fundraiser-dash",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 10,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Checkpoint-count scoring and a guaranteed full 60 seconds of play are replaced explicitly: scoring uses engine points, and reaching the portal ends the run early.",
+   "why": "The route, checkpoint spacing, hazards, controls and goal finish fit the engine. It preserves the football fundraiser and explains both scoring and likely early finishes. The claim that it keeps everything is overstated, but the concrete disclosures make the changes clear."
+  },
+  "B": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "36 checkpoints; the oversized route and out-of-range spacing; configurable movement speed and oversized hazards; custom hit delay and key-release recovery; penalty-free hits; checkpoint-only scoring and ranking. Custom entry validation, persistence and interface behaviour are not established engine capabilities and cannot be credited as implemented.",
+   "why": "A football checkpoint runner remains possible, but the proposed course and difficulty depend on exceeding engine limits. Its central checkpoint-count scoring promise contradicts actual scoring. The earlier uncertainty and paper fallback do not resolve the final build plan's unconditional promises. Unique player names and manual fete operations remain usable."
+  },
+  "build": "A",
+  "why": "A provides a feasible football course and openly explains the scoring and duration compromises. B depends on unsupported mechanics and an impossible course specification."
+ }
+}

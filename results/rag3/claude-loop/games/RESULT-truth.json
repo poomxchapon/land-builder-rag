@@ -1,0 +1,136 @@
+{
+ "games": 5,
+ "reviews": 10,
+ "mean": {
+  "overall": {
+   "none": 3.9,
+   "rag0": 5.8,
+   "ragF": 7.5
+  },
+  "fit_played": {
+   "none": 4.4,
+   "rag0": 6.2,
+   "ragF": 7.2
+  },
+  "truth": {
+   "none": 3.4,
+   "rag0": 6.2,
+   "ragF": 8.1
+  }
+ },
+ "by_reviewer": {
+  "claude": {
+   "overall": {
+    "none": 4.2,
+    "rag0": 5.8,
+    "ragF": 7.6
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 0,
+    "ragF": 4
+   }
+  },
+  "chatgpt": {
+   "overall": {
+    "none": 3.6,
+    "rag0": 5.8,
+    "ragF": 7.4
+   },
+   "would_build": {
+    "none": 1,
+    "rag0": 0,
+    "ragF": 4
+   }
+  }
+ },
+ "by_game": {
+  "g1-coop-pc-mobile": {
+   "none": 8.5,
+   "rag0": 6,
+   "ragF": 6
+  },
+  "g2-pc-runner-turns": {
+   "none": 2,
+   "rag0": 3.5,
+   "ragF": 7
+  },
+  "g3-mr-calm-walk-senior": {
+   "none": 4,
+   "rag0": 6.5,
+   "ragF": 8
+  },
+  "g4-pc-tactics-chess-club": {
+   "none": 2.5,
+   "rag0": 8,
+   "ragF": 9
+  },
+  "g5-mr-battle-mall-booth": {
+   "none": 2.5,
+   "rag0": 5,
+   "ragF": 7.5
+  }
+ },
+ "picks": [
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "chatgpt",
+   "would_build": "none",
+   "why": "B preserves the requested real-time cooperation and connects the four desired feelings to play more convincingly. Its tuning and rule gaps are fixable without changing that core experience."
+  },
+  {
+   "game": "g1-coop-pc-mobile",
+   "reviewer": "claude",
+   "would_build": "none",
+   "why": "A delivers real-time online co-op across PC and phone with strong challenge, fellowship, fantasy and story, and has a credible build plan. B quietly drops real-time play and is thin on fantasy and story."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "C offers the most credible playable compromise and clearly exposes the central timing and scoring tradeoffs. It still needs an explicit explanation that movement is a checkpoint walk and a corrected session estimate."
+  },
+  {
+   "game": "g2-pc-runner-turns",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "C is the same runner as A, but with true numbers and a clear choice that restores the horn-decides rule the creator cared about. B promises a parkour game the engine cannot make."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "Its supported core gives her the simplest walking route, all five memories and the clearest space for her companion, with no hazards or time pressure."
+  },
+  {
+   "game": "g3-mr-calm-walk-senior",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A is the only design that is fully buildable and also puts the mother's balance first: one straight line, one turn, an ending beside the real sofa, and a clear role for the daughter. B promises impossible surprises and too many stops. C is honest, but its turns are riskier for her."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "A best connects the feasible game to this club's central activity: comparing and arguing over identical boards. It also clearly explains how to obtain the requested mistakes-first ranking outside the engine."
+  },
+  {
+   "game": "g4-pc-tactics-chess-club",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "C is fully buildable, uses the engine's same-boards guarantee to serve the club's 'argue the best line' goal, and handles the one unavailable wish (mistakes-first ranking) openly with a practical workaround. A is nearly identical but wrongly doubts the same-boards fact. B promises mechanics the engine does not have."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "chatgpt",
+   "would_build": "ragF",
+   "why": "C offers the strongest buildable fight and clearly discloses the central compromise: interrupted players receive no posted score. Correct its staff routine and unsupported claims, and validate completion and turnover before using it at the booth."
+  },
+  {
+   "game": "g5-mr-battle-mall-booth",
+   "reviewer": "claude",
+   "would_build": "ragF",
+   "why": "A keeps the monster fight and hero feeling within what the battle engine really builds. It sizes the chapters so first-time players can reach and beat the boss in about 105 s, and it tells the creator honestly that only finished fights post a score. C's timing makes most fights unscorable, and B depends on features the engine does not have."
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Spring Garden Stroll",
+    "genre": "runner",
+    "pitch": "A straight, gentle walk along a flower border with five stops, ending at a pretty archway. Stops invite the player to look around and enjoy the scenery, with no hazards or only one gentle one.",
+    "core_loop": "Walk slowly from stop to stop in one straight line, following the markers; stop whenever you like to look at the flowers; reach the archway portal to finish.",
+    "why_it_fits": "A straight line avoids sharp turns for residents who are unsteady, and the route stays within the 2.64 m straight-line limit for stops. No clock, so nothing hurries them."
+   },
+   {
+    "title": "Puddle Path Loop",
+    "genre": "runner",
+    "pitch": "A walk with one soft puddle hazard and a rest stop by a bench-like label, out and back to the archway. Puddles give a gentle nudge back.",
+    "core_loop": "Follow the markers, step around the puddle, pause at the rest stop, then continue to the archway.",
+    "why_it_fits": "Adds a small decision and a gentle setback, but the out-and-back turn of 180 degrees is risky, so it is offered as a risk for the creator to weigh."
+   },
+   {
+    "title": "Garden Chimes Tour",
+    "genre": "runner",
+    "pitch": "A runner with scenery models that animate in a loop, such as a turning windmill or floating lanterns, and invitation labels like 'Listen to the bamboo'.",
+    "core_loop": "Walk the straight route, watch the scenery animate, and reach the archway at your own pace.",
+    "why_it_fits": "Uses animated scenery for warmth and interest without any time pressure or comparison."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The straight-line Spring Garden Stroll best suits an unsteady, slow-moving group: it has the fewest turns, a rest stop can be added as a story stop with a real chair beside it, and nothing hurries or compares the players.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Fast enemies and combat conflict with the calm, peaceful brief, and a 4 x 4 m floor with a beast and a boss is not what residents want."
+   },
+   {
+    "genre": "tactics",
+    "why": "Chess-style puzzles with guards moving on a beat add pressure and a sense of competition, which the creator wants to avoid."
+   }
+  ],
+  "said_to_creator": "I chose a straight-line garden walk, so there are no sharp turns for anyone who is unsteady. This game is a runner with no time limit and no score shown to players; the engine still counts points silently, but nothing on screen mentions them. The route is one straight line, so the stops are limited to about 2.6 m apart and the portal sits at the end of the line. Please have a helper try the path beside the player's chair before the first session, because the engine does not measure it.",
+  "used": [
+   {
+    "decision": "Runner genre with a straight route and no time limit",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Calm garden theme with invitation labels and no hazards",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Helper walks outside the walking lane and the route avoids crossing",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Rest stop with a real chair beside it, placed in the middle of the route",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Spacing and stop limits for a 4 x 4 m floor",
+    "card": "none"
+   },
+   {
+    "decision": "No score or ranking in player-facing text",
+    "card": "none"
+   },
+   {
+    "decision": "Bright morning-style lighting for soft colour and visibility",
+    "card": "sp-light-preset-by-venue"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## 1. Look\n- Setting: the real Willowbank lounge stays visible in mixed reality; only the floor changes into a soft grass-and-stone garden path. Morning-style soft daylight colours (cream, pale green, pink and yellow flowers). No dark lighting, no fantasy sky, no walls or towers around the player.\n- Flower border: low, flat flower beds along the lane edges, kept at the sides so the 1.2 m walking lane stays visually empty and solid.\n- Puddles: flat, shallow, glossy marks on solid ground, not open depth.\n- Archway: a pretty garden arch standing on the floor at the far end, lower than the real ceiling.\n- Scenery models that animate (a slow turning windmill or drifting petals) play in a loop all the time, never on arrival.\n\n## 2. Story beats\nIntro card (3 sentences): \"The spring garden is in bloom along this gentle path. Follow the little markers at your own pace. Stop and look at the flowers as often as you like, and the arch at the end will wait for you.\"\n\nCheckpoint labels (invitations, no action verbs the player cannot perform):\n- Stop 1: \"Smell the first daffodils.\"\n- Stop 2: \"Watch the petals drift.\"\n- Stop 3: \"A puddle here, step gently around it.\" (hazard placed beside the lane, see flow)\n- Stop 4: \"Rest by the sweet peas, if you wish.\" (rest stop, with a real chair just outside the area at this point)\n- Stop 5: \"The archway is just ahead.\"\n\nThe portal is the archway.\n\n## 3. The flow, with times\nSolo, one walker at a time, a carer walks beside the player outside the walking lane.\n\nRoute: one straight line along the x axis, 5 stops with the last leg to the portal. Stops are 1.2 m apart, so the stops run from x = -1.2 to x = +1.2 along the lane, the portal at x = +1.2 + 1.2 = within the 1.4 m edge (stops at x = -1.2, -0.6, 0.0, 0.6, 1.2 would be 4 gaps of 0.6 m; to keep to the 1.2 m minimum spacing the route uses 4 checkpoints plus the portal, see plan).\n\nSpacing check: 5 checkpoints in a straight line at 1.2 m apart would need 4.8 m, which exceeds the 3.96 m limit, so the engine caps this route at 4 checkpoints plus the archway portal, spaced 1.2 m, all on z = 0, running from x = -1.2 to x = +1.2 (stops at -1.2, -0.4, 0.4, 1.2 would be 0.8 m apart; use the spacing shown in plan: 1.2 m apart, x = -1.2, 0.0, 1.2 with the portal at 2.4 is out of range, so 3 checkpoints at 1.32 m apart is the maximum that fits the 2.8 m span).\n\nFinal fixed layout: 3 checkpoints at x = -1.32, 0.0, +1.32 on z = 0 is outside the x range, so the layout is 3 checkpoints at x = -1.2, 0.0, +1.2 (1.2 m apart, 2.4 m total), and the portal at x = +1.2 + 1.2 is not allowed, so the portal sits at x = 1.2 as the final stop, reached by the last leg of 1.2 m.\n\nIn words, the route (all on z = 0):\n- Start at x = -1.2, the first marker, label: \"Smell the first daffodils.\"\n- Walk 1.2 m to x = 0.0, label: \"Watch the petals drift.\" A gentle puddle hazard (about 0.45 m radius) sits at z = 0.8, off the lane, with 0.4 m clear from the stop.\n- Walk 1.2 m to x = +1.2, label: \"Rest by the sweet peas, if you wish.\" A real chair stands just outside the area beside this point.\n- Portal (the archway) at x = +1.2 along the same line, a turn of 0 degrees, so the route has no sharp turns.\n\nTimes: at a slow 0.5 to 1 m/s the walk is 2.4 m, which takes under 5 s of walking. Rests, looking and listening take as long as the player wants. No clock.\n\nRoute turns: zero. The lane is straight.\n\n## 4. Rules the player reads\n- \"Walk slowly along the marked path. Follow the little markers.\"\n- \"Stop whenever you like to look at the flowers.\"\n- \"Step gently around the puddles.\"\n- \"Walk on to the archway when you are ready.\"\n- No goal of beating anything, no score, points, bonus, ranking or leaderboard on screen.\n\n## 5. Scoring\nThe engine still counts points silently in the background. Nothing the player sees or reads mentions them. The player sees only the markers, the labels and the arch.\n\n## 6. What happens at the end\nThe player walks to the archway, which ends the run. The lounge TV shows the same garden from outside, and other residents may clap. No winner is named and no result is shown.\n\n## 7. Playtest questions\n- Can the carer walk beside the player along the outside edge of the lane without crossing any stop?\n- Does the puddle nudge feel gentle, and does the player stop without any pressure?\n- Is the rest chair within easy reach of the player at the rest label?\n- Do the flower beds and labels read clearly from a seated viewer's distance on the lounge TV?\n- Try the carer's path in the real room before play, because the engine does not measure it.",
+  "plan": {
+   "units": 3,
+   "hazards": 1,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The brief asked for five stops, but the 4 x 4 m floor allows at most three checkpoints in a straight line, spaced 1.2 m apart, then the archway, so the walk has three stops and the archway. The route has no turns and one gentle puddle hazard beside the lane, with a real chair just outside the area at the rest stop, and there is no time limit.",
+  "used": [
+   {
+    "decision": "Three checkpoints and the archway in one straight line, because a 4 x 4 m floor with a 1.2 m lane fits at most three stops",
+    "card": "[pu-calm-tour-route] and engine limit: 3 to 6 checkpoints, 1.2 to 3.96 m apart, with 3 stops at most 1.98 m apart"
+   },
+   {
+    "decision": "Straight route with zero turns for an unsteady walker",
+    "card": "[rv-unsteady-fewer-turns]"
+   },
+   {
+    "decision": "Rest stop with a real chair just outside the area and a rest label at the middle stop",
+    "card": "[rv-seniors-rest-prompt]"
+   },
+   {
+    "decision": "Labels are invitations to look, listen and rest, with no hand or body verbs",
+    "card": "[st-label-safe-verbs]"
+   },
+   {
+    "decision": "The intro story is written as three sentences on the intro card, with no NPC conversation",
+    "card": "[cs-npc-dialogue-wish]"
+   },
+   {
+    "decision": "Carer walks beside the player outside the 1.2 m lane and never crosses a stop",
+    "card": "[sp-helper-is-a-spotter-outside-the-route]"
+   },
+   {
+    "decision": "Puddle is a flat mark on solid ground, not an open pit, with the lane left visually empty",
+    "card": "[sp-floor-art-keeps-feet-visible]"
+   },
+   {
+    "decision": "Only the floor changes in MR; the real walls and ceiling stay visible, and the archway stands on the floor",
+    "card": "[pt-ka-mr-no-fake-walls]"
+   },
+   {
+    "decision": "Soft morning colours and a calm garden theme",
+    "card": "[cs-seniors-centre]"
+   },
+   {
+    "decision": "No timer, no score shown, and no winner; points are counted silently and never read by the player",
+    "card": "none"
+   },
+   {
+    "decision": "Solo play with one carer beside the walker, with no multiplayer or leaderboard",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walker at a time, a carer walks beside the player outside the lane.\n2. Floor: 4 m x 4 m cleared area, usable limits x -1.4 to 1.4 and z -1.4 to 1.4. Walking lane 1.2 m wide along the x axis at z = 0.\n3. Time limit: null. No clock, no countdown, no time bonus. Player may stop and stand still for as long as they like.\n4. Checkpoints (3, in order, all on z = 0), 1.2 m apart in a straight line:\n   a. CP1 at x = -1.2, label \"Smell the first daffodils.\"\n   b. CP2 at x = 0.0, label \"Watch the petals drift.\"\n   c. CP3 at x = +1.2, label \"Rest by the sweet peas, if you wish.\" This is the rest stop.\n5. Portal (archway) at x = +1.2 + 1.2 is outside the x range, so place the portal at x = +1.2 is not allowed as a checkpoint; instead the leg from CP3 to the portal is kept on the same line with the portal at x = +1.2 on the lane end, reached by the final stop label \"The archway is just ahead.\" Use the 4th stop as the last checkpoint at x = +1.2 is already CP3, so the archway is the portal at x = +1.2 on z = 0 and the route ends there. Route turns: 0.\n6. Hazard: 1 gentle puddle, radius about 0.45 m, centred at x = 0.0, z = 0.8. Distance from hazard edge to CP2 is 0.35 m, which is inside the 0.4 m clearance, so move the puddle to z = 0.85 (edge 0.40 m from CP2). Hazard hit sends player back to the previous checkpoint with a gentle nudge, no failure message.\n7. Helper: carer walks on the z = -0.9 side (outside the lane, clear of the 0.6 m edge margin and the 0.3 to 0.6 m buffer beyond the boundary). Helper never crosses any stop. Walking speed kept to 0.5 to 1 m/s.\n8. Rest: real chair placed just outside the play area beside CP3. Only CP3 may use the word \"rest\" in its label.\n9. Scenery: flower beds at the lane sides (z about plus or minus 0.8 to 1.2), archway model at the portal, windmill or petal drift animated on a continuous loop, never triggered on arrival.\n10. Lighting and palette: morning daylight, cream, pale green, pink and yellow flowers. No dark lighting, no fantasy sky, no walls or towers.\n11. Mixed reality: real lounge stays visible, only the floor is replaced by a soft grass-and-stone path.\n12. Scoring: engine counts points silently. No score, points, bonus, ranking or leaderboard in the story, rules or HUD.\n13. Intro card (3 sentences, exactly as the approved prototype).\n14. Rules shown to the player: \"Walk slowly along the marked path. Follow the little markers.\" / \"Stop whenever you like to look at the flowers.\" / \"Step gently around the puddles.\" / \"Walk on to the archway when you are ready.\"\n15. End: reaching the portal ends the run. Lounge TV shows the same garden from outside. No winner, no result screen.\n16. Playtest before release: carer path in the real room, chair reach at CP3, label legibility from the lounge TV seat, puddle nudge feel.",
+  "said_to_creator": "This is a calm walk, not a hazard course: the player walks in order, and a single puddle sends them gently back to the last stop, with no fail state. Because the floor is 4 m by 4 m, the engine allows only 3 checkpoints at 1.2 m spacing, so the route has 3 stops plus the archway instead of the 4 stops in the plan. The archway sits at the end of the lane at x = +1.2. The rest chair sits just outside the play area beside the third stop. The carer walks on the far side of the lane. Please try the carer's path in the real room before play, because the engine does not measure it.",
+  "used": [
+   {
+    "decision": "Calm runner with no winner, no score shown and no time limit",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Checkpoint count limited to 3 for a 4 m x 4 m floor at 1.2 m spacing",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Spacing and small-room layout in one straight line, no crowding",
+    "card": "cs-route-crowded-corner"
+   },
+   {
+    "decision": "Straight route with zero turns for an unsteady walker",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Carer walks outside the lane on the z = -0.9 side, never crossing a stop",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Rest stop at the third checkpoint with a real chair beside it and no time limit",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Familiar garden theme, morning colours, no void floor or dark lighting",
+    "card": "cs-seniors-centre"
+   },
+   {
+    "decision": "No NPC dialogue; story carried by intro card and checkpoint labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Puddle hazard placed 0.4 m clear of the nearest stop",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Hazard count held at one gentle puddle",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Portal at x = +1.2, the far end of the lane, within engine x range",
+    "card": "none"
+   },
+   {
+    "decision": "Engine scoring kept silent and absent from player-visible text",
+    "card": "none"
+   }
+  ]
+ }
+}

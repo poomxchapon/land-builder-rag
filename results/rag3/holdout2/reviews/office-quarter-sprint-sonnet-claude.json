@@ -1,0 +1,39 @@
+{
+ "game": "office-quarter-sprint",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing significant. Legs of 7.3 m, 10 checkpoints, 0.8 m hazards, labels, a 90 s turn limit and the score rules all fit the engine.",
+   "why": "A playable 80 m depot dash with a gentle opening for non-gamers and a clear difficulty ramp. It says plainly that four racers on one screen cannot be built, that fastest times and department averages need a host stopwatch because the game ranks by score, that the 90 s cutoff will rarely bite, and that the boss is read as the real boss taking a turn. The checkpoint labels and the host sheet suit the party."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "The 4 m/s speed (the engine is 2.4 m/s), the x-y yard coordinates with legs far beyond the 9 m maximum (for example 32 m from the start to Depot 1), sliding hazards, 1.2 m hazard radii, the crash sound, screen shake and CRASH! message, the 1 s control lockout, name and department entry, the arrow-key option, and a time-based leaderboard to 0.1 s.",
+   "why": "Once the impossible parts are struck out, what remains is a plain runner with 5 checkpoints and static hazards, so most of the specific plan cannot be built as written. It promises a big CRASH! on every knock-back for the boss laughs, which the engine cannot show, and a leaderboard of finish times with names and departments, which it cannot keep. Its handling of four on screen, the host-worked averages and the throughput maths is honest and useful."
+  },
+  "build": "A",
+  "why": "A is buildable as written, tuned for a mixed crowd, and honest about every gap. B's plan breaks the engine's spacing, speed and hazard rules and promises effects and a leaderboard that cannot be delivered."
+ }
+}

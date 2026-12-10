@@ -1,7 +1,7 @@
 {
  "built": "2026-11-13T11:01:28.306Z",
  "method": "engine fact cards (pitfall, default, genre-rule, question); tags give platform/genre/phase; Kimi wrote the triggers, code-checked",
- "n": 92,
+ "n": 108,
  "facts": [
   {
    "id": "cs-shooting-wish",
@@ -31,7 +31,8 @@
     "ธนู",
     "ซุ่มยิง"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-shooting"
   },
   {
    "id": "cs-inventory-wish",
@@ -84,14 +85,20 @@
     "talk",
     "dialogue",
     "npc",
-    "quest",
     "speak",
     "พูด",
     "คุย",
     "บทสนทนา",
-    "เควส"
+    "เควส",
+    "a quest",
+    "side quest",
+    "main quest",
+    "quests",
+    "quest giver"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-npc",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F15: \"Quest\" is the headset's name; only \"a quest\", \"side quest\", \"quests\" and the like trigger now"
   },
   {
    "id": "cs-voice-chat-wish",
@@ -116,7 +123,8 @@
     "วอล์กกี้",
     "คุยกับเพื่อน"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-voice"
   },
   {
    "id": "cs-crafting-wish",
@@ -162,7 +170,8 @@
     "options"
    ],
    "side_max_m": 3,
-   "priority": 3
+   "priority": 3,
+   "topic": "small-room"
   },
   {
    "id": "cs-too-many-checkpoints-small",
@@ -178,7 +187,8 @@
     "options",
     "build"
    ],
-   "side_max_m": 5,
+   "side_max_m": 6.2,
+   "edited": "by hand: the builder calls a floor small when its usable side is under 5 m = 6.2 m with 0.6 m kept clear on both sides",
    "priority": 3
   },
   {
@@ -204,7 +214,8 @@
     "สิ่งกีดขวาง",
     "กับดัก"
    ],
-   "priority": 2
+   "priority": 2,
+   "needs_hazards": true
   },
   {
    "id": "cs-dark-theme-daylight",
@@ -252,15 +263,15 @@
     "build"
    ],
    "always": true,
-   "priority": 3
+   "priority": 3,
+   "topic": "battle-chapter1"
   },
   {
    "id": "cs-guard-beat-fast-mr",
    "title": "Tactics guards moving too fast in MR",
    "kind": "pitfall",
    "platform": [
-    "mr",
-    "pc"
+    "mr"
    ],
    "genre": [
     "tactics"
@@ -269,7 +280,8 @@
     "build"
    ],
    "always": true,
-   "priority": 2
+   "priority": 2,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 5, F35): the card is about mixed reality and was sent to PC builds"
   },
   {
    "id": "cs-unsolvable-board",
@@ -379,12 +391,16 @@
     "mr",
     "pc"
    ],
-   "genre": [],
+   "genre": [
+    "runner"
+   ],
    "phase": [
     "build"
    ],
    "always": true,
-   "priority": 3
+   "priority": 3,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F22): only the runner has a time limit; the rule was sent to battle and tactics builds too",
+   "needs_clock": true
   },
   {
    "id": "gn-battle-chapter1-grunts-only",
@@ -401,7 +417,8 @@
     "build"
    ],
    "always": true,
-   "priority": 3
+   "priority": 3,
+   "topic": "battle-chapter1"
   },
   {
    "id": "gn-battle-mr-six-cap",
@@ -496,8 +513,10 @@
    "phase": [
     "options"
    ],
-   "always": true,
-   "priority": 3
+   "priority": 3,
+   "side_max_m": 4,
+   "fit": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F24: sent at the options step before a genre is chosen, when the smaller side of the floor is 4 m or less"
   },
   {
    "id": "gn-battle-mr-no-running",
@@ -902,19 +921,9 @@
     "options",
     "prototype"
    ],
-   "words": [
-    "layout",
-    "arena",
-    "room-scale",
-    "pc sword",
-    "headset",
-    "เลย์เอาต์",
-    "สนาม",
-    "ห้อง",
-    "ชุดหูฟัง",
-    "ดาบพีซี"
-   ],
-   "priority": 3
+   "priority": 3,
+   "always": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3): F15: its words (headset, layout, arena, room) are in nearly every MR interview; it is now sent when the genre is battle, without words"
   },
   {
    "id": "gn-start-desktop-melee-movement-at-5",
@@ -1437,7 +1446,8 @@
     "options"
    ],
    "side_max_m": 3,
-   "priority": 3
+   "priority": 3,
+   "topic": "small-room"
   },
   {
    "id": "sp-light-preset-by-venue",
@@ -1470,7 +1480,11 @@
     "build"
    ],
    "always": true,
-   "priority": 2
+   "priority": 2,
+   "topic": "label-verbs",
+   "keep": [
+    "prototype"
+   ]
   },
   {
    "id": "st-feel-fellowship-words",
@@ -1487,17 +1501,17 @@
     "build"
    ],
    "words": [
-    "fellowship",
-    "together",
     "teamwork",
     "cooperat",
-    "shared",
-    "ร่วมกัน",
-    "ด้วยกัน",
-    "ทีม",
-    "ความสามัคคี"
+    "co-op",
+    "as a team",
+    "work together",
+    "ความสามัคคี",
+    "ร่วมมือ"
    ],
-   "priority": 2
+   "priority": 2,
+   "skip_if_method": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review rounds 3 and 4): \"together\" was an ordinary word (F20); the fellowship feeling was broader still and fired for rivals and a club (F26). It now fires only on teamwork words in the creator's text, and not in a custom game"
   },
   {
    "id": "st-env-vr-only-decor",
@@ -1536,7 +1550,8 @@
     "build"
    ],
    "always": true,
-   "priority": 2
+   "priority": 2,
+   "topic": "label-verbs"
   },
   {
    "id": "th-flow-battle-ramp",
@@ -1704,7 +1719,8 @@
     "ยิง",
     "ปืน"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-shooting"
   },
   {
    "id": "un-impossible-npc-talk",
@@ -1734,7 +1750,8 @@
     "ชาวบ้าน",
     "เควส"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-npc"
   },
   {
    "id": "un-impossible-inventory-crafting",
@@ -1815,7 +1832,8 @@
     "คุยกับเพื่อน",
     "สื่อสารในทีม"
    ],
-   "priority": 3
+   "priority": 3,
+   "topic": "wish-voice"
   },
   {
    "id": "un-impossible-player-builds",
@@ -1935,17 +1953,16 @@
    "title": "Default lighting: match the real light, not the theme wish",
    "kind": "default",
    "platform": [
-    "mr",
-    "pc"
+    "mr"
    ],
    "genre": [],
    "phase": [
-    "interview",
     "options",
     "build"
    ],
-   "always": true,
-   "priority": 1
+   "priority": 1,
+   "missing": "time_of_day",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 1, F3): was always on for PC and MR interviews, where it took a rule slot with nothing to say. Now only in mixed reality, when the time of day is not known, in options and build"
   },
   {
    "id": "un-default-constraints",
@@ -2019,11 +2036,423 @@
    ],
    "words": [
     "realistic",
-    "real",
     "lifelike",
-    "สมจริง"
+    "สมจริง",
+    "photoreal",
+    "photorealistic",
+    "looks real",
+    "look real",
+    "feel real",
+    "feels real",
+    "true to life"
    ],
-   "priority": 2
+   "priority": 2,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 2, F7): the bare word \"real\" fired on \"in real time\"; removed"
+  },
+  {
+   "id": "rv-race-not-finished",
+   "title": "A timed race needs an ending for players who do not finish",
+   "kind": "pattern",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "priority": 2,
+   "edited": "by hand, 2 Dec 2026: sent when play can end before the player finishes (cutoffState in rag3.mjs), not on race words. Review round 1 made it a rule; round 2 showed race words fire on a stopwatch race and miss a buzzer",
+   "cutoff": true
+  },
+  {
+   "id": "rv-wish-play-together",
+   "title": "Playing with friends: say what \"together\" can mean here, and ask which one",
+   "kind": "question",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "priority": 3,
+   "topic": "wish-coop",
+   "words": [
+    "co-op",
+    "coop",
+    "cooperative",
+    "co-operative",
+    "multiplayer",
+    "with my friend",
+    "with a friend",
+    "with my friends",
+    "as a team",
+    "teammate",
+    "online",
+    "pvp",
+    "versus",
+    "against each other",
+    "two players",
+    "2 players",
+    "เล่นกับเพื่อน",
+    "เล่นด้วยกัน",
+    "ออนไลน์",
+    "ร่วมมือ",
+    "แข่งกับเพื่อน",
+    "เล่นสองคน",
+    "team",
+    "teams",
+    "duel",
+    "1v1",
+    "2v2",
+    "against my",
+    "voice chat",
+    "roles",
+    "ทีม",
+    "ดวล",
+    "ช่วยกัน"
+   ],
+   "edited": "by hand, 7 Dec 2026 (Claude review round 1, F1): a co-op brief got no rule at interview or options",
+   "gate": "social"
+  },
+  {
+   "id": "rv-platform-not-a-target",
+   "title": "Phone, tablet or console: not a target, say so in the first answer",
+   "kind": "pitfall",
+   "platform": [],
+   "genre": [],
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "priority": 3,
+   "words": [
+    "mobile",
+    "phone",
+    "smartphone",
+    "iphone",
+    "android",
+    "tablet",
+    "ipad",
+    "touch screen",
+    "touchscreen",
+    "console",
+    "playstation",
+    "xbox",
+    "nintendo",
+    "steam deck",
+    "cross-play",
+    "crossplay",
+    "มือถือ",
+    "โทรศัพท์",
+    "แท็บเล็ต",
+    "ไอแพด",
+    "คอนโซล",
+    "smart tv",
+    "handheld",
+    "vr headset other than quest"
+   ],
+   "edited": "by hand, 7 Dec 2026 (Claude review round 1, F4): a platform the engines do not build got no rule and no question",
+   "gate": "device"
+  },
+  {
+   "id": "rv-options-list-more-than-you-keep",
+   "title": "List five or six game shapes, then keep the three that differ most",
+   "kind": "heuristic",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "phase": [
+    "options"
+   ],
+   "always": true,
+   "priority": 2,
+   "topic": "options-differ",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 2): always on at the options step",
+   "keep": true
+  },
+  {
+   "id": "rv-stopped-from-outside",
+   "title": "A battle or tactics game that is stopped from outside: plan the ending yourself",
+   "kind": "pitfall",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "battle",
+    "tactics"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "cutoff": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F21): the cutoff lesson existed only for the runner"
+  },
+  {
+   "id": "rv-furthest-at-cutoff",
+   "title": "\"Whoever gets furthest when time runs out\" needs a course nobody finishes, and a tie rule",
+   "kind": "pitfall",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "runner"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "priority": 2,
+   "cutoff": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F14)"
+  },
+  {
+   "id": "rv-seniors-rest-prompt",
+   "title": "Older players: build rest into the route as a story stop",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "seniors": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
+   "topic": "older-players",
+   "safety": true,
+   "safety_group": "older"
+  },
+  {
+   "id": "sp-players-seniors",
+   "title": "Seniors: steady floor, slow pace, large clear text",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "seniors": true,
+   "topic": "older-players",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
+   "safety": true,
+   "safety_group": "older"
+  },
+  {
+   "id": "rv-unsteady-fewer-turns",
+   "title": "For an unsteady walker, fewer turns matter more than more stops",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 4,
+   "seniors": true,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F16): safety cards for older or unsteady players are routed by who plays, at every step where the route is placed, whatever the theme is",
+   "safety": true,
+   "safety_group": "older"
+  },
+  {
+   "id": "sp-quest-minimum-age-10",
+   "title": "A Quest headset is for players aged 10 and over",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "interview",
+    "options"
+   ],
+   "priority": 3,
+   "age_under": 10,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F23): an age limit of the headset is a fact about the platform; sourced from Meta pages read that day",
+   "safety": true,
+   "safety_group": "age"
+  },
+  {
+   "id": "sp-helper-is-a-spotter-outside-the-route",
+   "title": "A helper beside the player is a spotter: give them a place that is not on the route",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "prototype",
+    "build"
+   ],
+   "priority": 4,
+   "words": [
+    "stand next to",
+    "stands next to",
+    "beside her",
+    "beside him",
+    "next to her",
+    "next to him",
+    "helper",
+    "carer",
+    "caregiver",
+    "nurse",
+    "spotter",
+    "hold her hand",
+    "hold his hand",
+    "ผู้ช่วย",
+    "ผู้ดูแล",
+    "พยาบาล",
+    "ยืนข้าง"
+   ],
+   "edited": "by hand, 7 Dec 2026 (Claude review round 3, F17)",
+   "safety": true,
+   "safety_group": "helper"
+  },
+  {
+   "id": "pt-flow-mr-first-time",
+   "title": "First-time VR players: add 15-20 s of standing still at the start",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "prototype"
+   ],
+   "priority": 3,
+   "group": "first-time-vr",
+   "safety": true,
+   "topic": "first-time",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays",
+   "safety_group": "first-time"
+  },
+  {
+   "id": "sp-players-first-time-vr",
+   "title": "First-time VR players need a calm first minute",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [],
+   "phase": [
+    "options",
+    "build"
+   ],
+   "priority": 3,
+   "group": "first-time-vr",
+   "safety": true,
+   "topic": "first-time",
+   "edited": "by hand, 7 Dec 2026 (Claude review round 4, F30): routed by who plays",
+   "safety_group": "first-time"
+  },
+  {
+   "id": "rv-wish-jump-climb",
+   "title": "Parkour, jumping, climbing: the runner walks. Say so, and say what stands in for it",
+   "kind": "pitfall",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [],
+   "phase": [
+    "interview",
+    "options",
+    "prototype"
+   ],
+   "priority": 3,
+   "words": [
+    "parkour",
+    "jump",
+    "jumps",
+    "leap",
+    "climb",
+    "sprint",
+    "wall run",
+    "double jump",
+    "กระโดด",
+    "ปีน",
+    "พาร์คัวร์"
+   ],
+   "edited": "by hand, 7 Dec 2026 (Claude review round 6): the designer obeyed \"do not assume jumping\" and never told the creator that his parkour race has no jumping"
+  },
+  {
+   "id": "rv-battle-crowd-behind-the-player",
+   "title": "A sword battle with people watching: the fight faces away from them",
+   "kind": "pitfall",
+   "platform": [
+    "mr"
+   ],
+   "genre": [
+    "battle"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "priority": 3,
+   "safety": true,
+   "safety_group": "crowd",
+   "words": [
+    "crowd",
+    "audience",
+    "spectator",
+    "watch",
+    "booth",
+    "queue",
+    "party",
+    "mall",
+    "event",
+    "คนดู",
+    "ผู้ชม",
+    "บูธ",
+    "งาน"
+   ],
+   "edited": "by hand, 7 Dec 2026 (Claude review round 6): the spectator card for walking games put the boss on the audience side of a sword fight"
+  },
+  {
+   "id": "rv-tactics-beat-is-thinking-time",
+   "title": "In a planning puzzle, a faster beat adds reflex, not depth",
+   "kind": "pattern",
+   "platform": [
+    "mr",
+    "pc"
+   ],
+   "genre": [
+    "tactics"
+   ],
+   "phase": [
+    "prototype",
+    "build"
+   ],
+   "always": true,
+   "skilled": true,
+   "priority": 3,
+   "edited": "by hand, 7 Dec 2026 (Claude review round 6, H8): the lesson reached one designer by search and not the other; for experienced players it is now routed by the brief"
   }
- ]
+ ],
+ "topics_note": "topic (7 Dec 2026, review round 3): rules whose cards say nearly the same thing share a topic, and only the best ranked rule of a topic takes a slot. Four groups: three pairs with cosine 0.86 or more between the card embeddings (dev/rag3/fact-topics.mjs) and the NPC pair (0.81) that the review reproduced. Four more pairs at 0.82 to 0.84 (guard beat, dark theme in daylight, light preset, tiny room) were tried and left alone: grouping them lowered precision on the 36-step test (0.801 against 0.807). 7 Dec 2026, Claude review round 3: the designer named three more pairs as saying one thing. battle-chapter1 is grouped (no loss on the 36 steps). The label-verbs pair and the checkpoint-count pair were tried and left alone: grouping them cost essential recall in the same run (0.616 to 0.592 and to 0.582), because the grader counts both cards of each pair as essential. Round 4: the designer showed the label-verbs pair was all-or-nothing at the runner prototype (both cut). The pair is grouped again and one of them keeps a slot at the prototype step, where labels are written."
 }

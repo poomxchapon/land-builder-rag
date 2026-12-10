@@ -1,0 +1,823 @@
+{
+ "id": "harvest-night",
+ "set": "fortal",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 43.19,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15737,
+    "output": 4399,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-gentle-family-ghost-market-walk",
+    "un-audience-feelings-set-family-pace",
+    "st-feel-fellowship-words",
+    "un-example-full-vague-brief",
+    "th-mda-fellowship",
+    "un-conflict-scary-for-young-kids",
+    "cu-thai-ghost-tone-scale",
+    "sp-spec-cheering-hints",
+    "sp-use-short-solo-turns-for-a"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 66.133,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.plan.time_limit_s: a mr_game game has no time limit (its clock counts up for the leaderboard): set it to null and do not promise a countdown"
+    ]
+   ],
+   "usage": {
+    "input": 38215,
+    "output": 7905,
+    "thinking": 0
+   },
+   "rag": [
+    "pt-style-spooky-cute",
+    "st-feel-fellowship-words",
+    "st-env-real-room-story",
+    "un-audience-feelings-set-family-pace",
+    "cu-thai-ghost-tone-scale",
+    "pt-logline-formula",
+    "pt-rev-too-scary",
+    "st-voice-families",
+    "th-mda-fellowship"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 193.554,
+   "attempts": 2,
+   "problems": [
+    [
+     "the plan has 4 play phases but the approved prototype says 3: keep 3",
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: script"
+    ]
+   ],
+   "usage": {
+    "input": 52214,
+    "output": 23151,
+    "thinking": 0
+   },
+   "rag": [
+    "st-feel-fellowship-words",
+    "st-env-real-room-story",
+    "sp-use-short-solo-turns-for-a",
+    "un-audience-feelings-set-family-pace",
+    "sp-spec-cheering-hints",
+    "cs-gentle-family-ghost-market-walk"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Last Cart Before Moonrise",
+    "pitch": "Your family is the harvest crew, and the mischievous ghosts of the field want every pumpkin and sheaf back. Pick, carry, guard and load the cart together, then face the big, sleepy Field King in one last push.",
+    "core_loop": "Pick a crop, carry it to the cart, and tap ghosts with lantern light before they float off with the load.",
+    "mechanics": "mr_game, 8:00 in all: 10 s countdown, 3 phases of 100 s, two 15 s breaks, a 110 s boss and 30 s of results. With 5 players: 2 Carriers bring crops, 2 Lantern Guards shoo ghosts (2-3 taps of light), and 1 Cart Keeper loads crops and wakes tired teammates. Jobs swap at each break; with fewer players the jobs merge, and a sixth is a third Carrier. Ghosts drift in from outside the field. Phase 1 has one crop bed, phase 2 adds a second, phase 3 adds ghosts that take crops off the cart. Boss: Carriers bring lamp oil, Guards shine on the Field King, and the Keeper protects the cart until he yawns and goes home. A tired player is revived by a teammate standing beside them. No game over; one team score, an MVP and a title for everyone.",
+    "feelings": [
+     "fellowship",
+     "fantasy"
+    ],
+    "feelings_how": "Fellowship: the cart fills only when carrying, guarding and loading work together. Fantasy: each player is a lantern-lit harvest hand defending the farm.",
+    "environment_fit": "The cart stands in the middle of the 15 x 8 m field with two crop beds towards the short ends, more than 1 m from every edge and 1.5 m from each other. Ghosts come from beyond the edges with a 1.2 s warning, at least 4 m from any player and never from behind. Steady indoor light keeps warm harvest colours readable, so the game does not depend on darkness.",
+    "players_fit": "Five people hold three simple jobs, so a 9-year-old and a grandparent both matter. First-timers practise each action in the wait area before staff press Start.",
+    "theme": "A harvest farm at dusk: pumpkins, wheat sheaves, a wooden cart, paper lanterns and round, sleepy ghosts",
+    "lighting": "evening",
+    "route": "Hub and spokes: short walks between the central cart and the two crop beds",
+    "risks": [
+     "Quest headsets are meant for ages 10 and up: 9-year-olds need a parent's decision and an adult on the team, with staff checking the fit.",
+     "The Cart Keeper moves least, so the job swap at each break must be clear or that player may feel left out.",
+     "Three jobs plus a boss is a lot for first-timers, so phase 1 must teach slowly."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Families see people carrying with both hands, lifting lanterns and gathering round the middle of the field. They can cheer, call out which job needs help and applaud the final titles.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The harvest against the ghosts is the brief's own conflict, and it builds to a shared boss.",
+     "mr_fit": "Short walks on a 15 x 8 m field, but the paths meet at the cart and can get busy.",
+     "players_fit": "Everyone has a job, but first-timers must learn it quickly.",
+     "buildability": "Carrying, stations, foes, revives and a boss are all standard parts; the job swap needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "It turns the concept directly into rules: bringing in the harvest is the score, and ghosts taking it back is the threat. Linked jobs create the fellowship, while round, sleepy ghosts that yawn and go home keep the pressure from becoming frightening.",
+    "sources": [
+     "un-audience-feelings-set-family-pace",
+     "un-conflict-scary-for-young-kids",
+     "cu-thai-ghost-tone-scale",
+     "sp-spec-cheering-hints"
+    ]
+   },
+   {
+    "title": "The Lantern Wagon",
+    "pitch": "Walk beside a glowing wagon as it rolls slowly home with the harvest. Keep its lanterns lit, mend its wheels and turn the hungry ghosts away, from one end of the field to the other and back.",
+    "core_loop": "Walk with the wagon, bring it what it needs, and shoo away ghosts before they lift crops off it.",
+    "mechanics": "mr_game, 8:00 in all: 10 s countdown, 3 phases of 100 s, two 15 s breaks, a 110 s boss and 30 s of results. The wagon rolls at a slow walk and stops at stations. With 5 players: 2 Guards face the ghosts with light, 2 Fetchers bring oil and wheel pegs from the stations, and 1 Wagon Hand fits them and revives tired teammates. Phase 1 rolls out, phase 2 loads at the far end while ghosts approach from two sides, phase 3 starts the return. Boss: the Scarecrow Ghost blocks the last stretch, and lighting all three wagon lanterns while Guards tap his patches with light makes him bow and step aside. Jobs merge for fewer players and a sixth becomes a third Guard. The wagon stops whenever someone stands in front. No game over; one team score, an MVP and a title for everyone.",
+    "feelings": [
+     "fantasy",
+     "fellowship"
+    ],
+    "feelings_how": "Fantasy: you are the escort of a magical wagon crossing haunted fields. Fellowship: it rolls only while the crew keeps it lit, mended and guarded.",
+    "environment_fit": "The wagon uses the long 15 m side, going out and back along the middle of the 8 m depth with clear walking space on both sides. Stations stay at least 1 m from the edge, and ghosts enter from beyond the field in view of the players. Steady indoor light keeps the wagon easy to see.",
+    "players_fit": "The wagon always shows newcomers where to be, its slow pace prevents running, and five people get three jobs.",
+    "theme": "A moonlit country lane with a lantern wagon, haystacks, a gentle scarecrow and drifting cartoon ghosts",
+    "lighting": "evening",
+    "route": "Out and back along the long side of the field",
+    "risks": [
+     "Five people round one moving wagon can crowd each other: it must roll very slowly and stop when anyone is in front.",
+     "Quest headsets are meant for ages 10 and up: 9-year-olds need a parent's decision and adult help."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "escape",
+     "social": "together",
+     "route": "out-and-back"
+    },
+    "spectator_view": "Families see the crew move along the field as a convoy and turn together when ghosts come. They can walk along outside the field, cheer, and welcome the crew home at the end.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 4,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "A journey with a homecoming is memorable, but the rolling stretches have less to do.",
+     "mr_fit": "It uses the full 15 m, but 5 people share space with a moving object.",
+     "players_fit": "One shared focus helps first-timers, although crowding may confuse younger players.",
+     "buildability": "The moving wagon, safe stopping and stations need more tuning than fixed stations."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "A moving harvest gives the team one thing to care for and a simple answer to where to go next. The journey strengthens the fantasy, and the slow wagon sets a pace that suits people wearing a headset for the first time.",
+    "sources": [
+     "cs-gentle-family-ghost-market-walk",
+     "un-audience-feelings-set-family-pace",
+     "cu-thai-ghost-tone-scale"
+    ]
+   },
+   {
+    "title": "The Ghosts' Harvest Supper",
+    "pitch": "The ghosts keep taking the harvest back because nobody ever invited them to supper. Find out what they miss, gather it together and share the meal that brings the harvest home.",
+    "core_loop": "Look for clues and crops, bring them to the shared place, then gather to open the next part of the story.",
+    "mechanics": "experience, 8:00 in all: 10 s countdown, 3 stages of 150 s and 20 s of results. Stage 1, Gather: everyone finds and carries crops to the baskets while shy ghosts float some back to the beds. Stage 2, Feed: each ghost shows the crop it longs for, and players match it to win the ghost over. Stage 3, Supper: players set the table, light its lanterns and gather in the marked ring as the ghosts return the harvest. In each stage 2 Finders, 2 Carriers and 1 Lantern Keeper depend on each other, and jobs change between stages. There are always enough crops and spots for 6, and one player can do all the jobs. Each stage ends when its goal is met or its time is up, with a clear hint of what comes next. One team score and a title for everyone.",
+    "feelings": [
+     "fellowship",
+     "fantasy"
+    ],
+    "feelings_how": "Fellowship: the group learns, feeds and sits down to supper together. Fantasy: players become the farm family who befriend the field's ghosts.",
+    "environment_fit": "The group moves round the 15 x 8 m field in a wide loop: crop beds, ghost clearing, supper table. Everything to reach is at least 1 m from the edge and stations keep 1.5 m apart. Ghosts stay outside the field until befriended, then remain in view at a distance. Warm colours suit the steady indoor light.",
+    "players_fit": "There is no fighting to learn and nobody is knocked down, so cautious children and first-timers can succeed at walking pace while everyone keeps a job.",
+    "theme": "A storybook harvest festival with baskets, a long supper table, warm lanterns and round, hungry ghosts",
+    "lighting": "evening",
+    "route": "A wide loop through three places, ending at the supper table",
+    "risks": [
+     "Less pressure: older children who hoped to fight off the ghosts may find it too calm.",
+     "Quest headsets are meant for ages 10 and up: 9-year-olds need a parent's decision and adult help."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "story",
+     "social": "together",
+     "route": "loop"
+    },
+    "spectator_view": "Families see the group search, carry and finally gather in a ring round the supper. They can cheer each delivery and clap when the whole crew stands together at the end.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The story and ending are warm, but it has the least tension over saving the harvest.",
+     "mr_fit": "A wide loop at walking pace with no foes approaching suits the field very well.",
+     "players_fit": "It is the gentlest choice for ages 9 and up with no headset experience.",
+     "buildability": "Find, feed and gather are standard stage goals, though matching needs clear hints."
+    },
+    "confidence": "medium",
+    "genre": "experience",
+    "why": "It answers the not-frightening constraint most fully by making the ghosts guests with a reason for taking the harvest. Shared goals keep the whole family together, and the supper gives fellowship a clear final picture.",
+    "sources": [
+     "cu-thai-ghost-tone-scale",
+     "cs-gentle-family-ghost-market-walk",
+     "un-audience-feelings-set-family-pace"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Last Cart Before Moonrise is the closest match to the brief: the team really brings in a harvest before gentle ghosts take it back, and all five players have linked jobs."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Last Cart Before Moonrise",
+  "logline": "You are a five-person harvest crew, carrying pumpkins and sheaves to one cart and shooing cheeky ghosts with lantern light through 3 phases, because the cart only fills when every job helps the others.",
+  "pillars": [
+   "Every job matters: carrying, guarding and loading need each other",
+   "Harvest hands at dusk: the real floor becomes your family's farm",
+   "Cheeky, never frightening: round ghosts that yawn, sigh and float home"
+  ],
+  "art": {
+   "style": "Stylized flat-shaded low-poly, spooky-cute harvest farm with round, big-eyed ghosts",
+   "mood": "Warm, playful and a little mischievous, like the last job before supper",
+   "prompt_style": "spooky-cute low-poly, round friendly ghosts with big eyes, purple moonlit shadows, warm lantern glow, playful eerie mood, flat-shaded harvest farm at dusk",
+   "palette": [
+    "#F28C28",
+    "#F2C14E",
+    "#8A5A34",
+    "#6F8F4E",
+    "#75619C",
+    "#FFF1D6"
+   ],
+   "palette_names": [
+    "Pumpkin orange",
+    "Wheat gold",
+    "Cart wood",
+    "Field green",
+    "Dusk purple",
+    "Ghost cream"
+   ]
+  },
+  "key_art": {
+   "caption": "The crew's last push: carriers bring lamp oil, guards shine, the keeper watches the cart, and the Field King begins to yawn.",
+   "prompt": "First-person view through a mixed reality headset in a large indoor hall, real walls, steady indoor light and families watching from the side all visible, only the floor changed into a low-poly harvest field of wheat stubble and pumpkins. In the middle stands a wooden cart piled with pumpkins and sheaves. Five family members wearing headsets work around it: two carry glowing lamp oil jars with both hands, two hold up warm paper lanterns, one stands by the cart. Beyond the far edge of the field a huge round cream-coloured ghost king with big sleepy eyes and a straw crown gives a wide yawn, while small round smiling ghosts drift away. Eye-level camera, warm orange lantern glow, soft purple shadows, spooky-cute flat-shaded low-poly, playful mood."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "First pumpkins",
+    "caption": "Phase 1. Staff press Start, and the hall floor turns into your farm. One crop bed is ripe, and a few slow, round ghosts drift in to see what they can borrow.",
+    "player_does": "2 Carriers pick up crops and walk them to the cart, 2 Lantern Guards tap ghosts with light 2-3 times, and 1 Cart Keeper loads each crop."
+   },
+   {
+    "beat": "middle",
+    "title": "Two beds, then busy hands",
+    "caption": "Phase 2 opens the second crop bed at the other end. After the next break, phase 3 sends ghosts to lift crops off the cart. Jobs swap at both breaks, and a tired teammate wakes when a friend stands beside them.",
+    "player_does": "Swap jobs, share out the two beds, guard both walking lines, load the cart and stand beside tired teammates to wake them."
+   },
+   {
+    "beat": "climax",
+    "title": "The Field King wants supper",
+    "caption": "The big, sleepy Field King rises slowly beyond the far edge of the field, facing the crew. His little ghosts reach for the cart while lamp oil makes every lantern shine brighter.",
+    "player_does": "Carriers bring lamp oil from the two beds to the cart, the Keeper tops up the lanterns and protects the load, and Guards shine on the King until he yawns."
+   },
+   {
+    "beat": "end",
+    "title": "Moonrise, and everyone home",
+    "caption": "The Field King goes to bed, or moonrise sends him home with a smaller harvest saved. Either way the cart is counted as one team score, with an MVP and a title for every person.",
+    "player_does": "Gather round the cart, see the team score and own title, and take a bow for the watching families."
+   }
+  ],
+  "hud": [
+   "Your job and its next step, shown on the floor in front of you",
+   "Cart load and team score, shown at the cart",
+   "Phase number and time played so far (counting up), shown beside the cart",
+   "Lantern brightness, shown on the lantern in your hand",
+   "Floor marker showing a tired teammate",
+   "Field King's sleepiness, shown on the floor in front of him (boss only)"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "After practice in the wait area, staff press Start: 10 s to get ready while the farm appears and each player sees their job"
+   },
+   {
+    "t": "0:10",
+    "what": "Phase 1 (100 s): one crop bed and a few slow ghosts, so first-timers learn pick, carry, light and load"
+   },
+   {
+    "t": "1:50",
+    "what": "Break (15 s): ghosts rest and jobs swap, with each new job shown on the floor"
+   },
+   {
+    "t": "2:05",
+    "what": "Phase 2 (100 s): the second crop bed opens and more ghosts come from both ends"
+   },
+   {
+    "t": "3:45",
+    "what": "Break (15 s): second job swap, with a new Cart Keeper"
+   },
+   {
+    "t": "4:00",
+    "what": "Phase 3 (100 s): ghosts also lift crops off the cart, so the Keeper calls for help"
+   },
+   {
+    "t": "5:40",
+    "what": "Boss (110 s): the Field King. Same jobs as phase 3: bring lamp oil, shine, protect the cart until he yawns and goes home"
+   },
+   {
+    "t": "7:30",
+    "what": "Results (30 s): team score, MVP and a title for everyone; session ends at 8:00"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "path": [],
+   "zones": [
+    {
+     "name": "Crew start",
+     "x": 0.5,
+     "y": 0.78,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Harvest cart",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.07,
+     "kind": "goal"
+    },
+    {
+     "name": "Pumpkin bed (phase 1; lamp oil in the boss)",
+     "x": 0.2,
+     "y": 0.5,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "Wheat bed (opens in phase 2; lamp oil in the boss)",
+     "x": 0.8,
+     "y": 0.5,
+     "r": 0.07,
+     "kind": "story"
+    },
+    {
+     "name": "Field King, beyond the far edge",
+     "x": 0.5,
+     "y": 0.04,
+     "r": 0.04,
+     "kind": "boss"
+    },
+    {
+     "name": "Watching families, outside the field",
+     "x": 0.5,
+     "y": 0.97,
+     "r": 0.03,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a first-time player pick up, carry and deliver a crop within the first 30 s of phase 1 without staff help?",
+   "Does the Cart Keeper feel as busy and useful as the Carriers and Guards?",
+   "After a 15 s job swap, does every player know their new job before ghosts return?",
+   "Does any child step back or stop in fear when the Field King rises, or do they smile?"
+  ],
+  "decisions": [
+   {
+    "what": "What the crew is trying to do",
+    "choice": "Fill one shared cart with crops while ghosts try to carry them off",
+    "by": "creator",
+    "quote": "a team brings in a harvest before the ghosts of the field take it back"
+   },
+   {
+    "what": "Who plays, and the headset age",
+    "choice": "Families with children aged 9 and up, five at once",
+    "by": "creator",
+    "quote": "families with children aged 9 and up",
+    "conflict": "Quest headsets are meant for ages 10 and up. Safer: 10 and up in headsets, with 9-year-olds cheering from the side. If you keep 9, ask for a parent's decision, an adult on the team and a staff check of the fit. Keep 9?"
+   },
+   {
+    "what": "A job for every player",
+    "choice": "With five: 2 Carriers, 2 Lantern Guards and 1 Cart Keeper. Jobs merge with fewer players, and a sixth is a third Carrier",
+    "by": "option"
+   },
+   {
+    "what": "Job swaps",
+    "choice": "Jobs swap at both breaks, so three different people are Keeper. The boss keeps the phase 3 jobs, so not everyone tries every job",
+    "by": "default"
+   },
+   {
+    "what": "How frightening the ghosts are",
+    "choice": "Round, big-eyed and smiling. They sigh and float home, and the Field King yawns",
+    "by": "card",
+    "card": "pt-style-spooky-cute"
+   },
+   {
+    "what": "The shape of the 8 minutes",
+    "choice": "10 s to get ready, 3 phases of 100 s, two 15 s breaks, a 110 s boss and 30 s of results. Phases set the length; there is no overall time limit, and the clock players see counts up",
+    "by": "option"
+   },
+   {
+    "what": "How it gets harder",
+    "choice": "More ghosts and more to juggle, never faster ghosts. Numbers and boss strength scale with the players",
+    "by": "engine"
+   },
+   {
+    "what": "Getting tired",
+    "choice": "No game over. A teammate standing beside a tired player wakes them sooner; if all are tired, everyone gets up after 10 s",
+    "by": "engine"
+   },
+   {
+    "what": "Where ghosts come from",
+    "choice": "Outside the field, after a 1.2 s warning, at least 4 m from any player and never from behind",
+    "by": "engine"
+   },
+   {
+    "what": "If the Field King is still awake when the boss phase ends",
+    "choice": "Moonrise sends him home anyway, and the crew scores what is on the cart",
+    "by": "default"
+   },
+   {
+    "what": "Where the climax faces",
+    "choice": "The King rises beyond the long edge opposite the families, assuming they watch from the other long side",
+    "by": "default"
+   },
+   {
+    "what": "The families in the story",
+    "choice": "The watching families are the village waiting for the harvest. They cheer and have no task",
+    "by": "card",
+    "card": "st-env-real-room-story"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 3,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 5
+  },
+  "feelings": [
+   {
+    "feeling": "fellowship",
+    "beat": "middle",
+    "how": "Two beds, one cart and tired teammates to wake mean the crew has to look after each other."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "Oil from the Carriers, top-ups from the Keeper and light from the Guards are all needed to make the King yawn."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "The hall floor becomes the family's farm, and each player takes up a harvest hand's job."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "climax",
+    "how": "The crew stands lantern-lit around its full cart, facing a giant sleepy king of the field."
+   }
+  ]
+ },
+ "build": {
+  "name": "Last Cart Before Moonrise",
+  "description": "A five-person family harvest crew loads one cart while round, cheeky ghosts try to borrow it all back.",
+  "game": {
+   "title": "Last Cart Before Moonrise",
+   "goal": "Fill the cart together, shoo the ghosts, and send the sleepy Field King home to bed.",
+   "story": "It is dusk on the farm and your family is the harvest crew. The round ghosts of the field want every pumpkin and sheaf back before supper. The village is watching from beside the field, waiting for its harvest. Carry, guard and load together, then help the big, sleepy Field King go to bed before moonrise.",
+   "rules": [
+    "Carriers: pick up one crop at a time and walk it to the cart (+5).",
+    "Lantern Guards: shine on a ghost 2 times and it sighs and floats home (+5).",
+    "Cart Keeper: stand in the gold circle to load waiting crops (+10 each). If the Keeper is tired, anyone can load.",
+    "Jobs swap at both breaks. With fewer players, one person holds more than one job.",
+    "From phase 3, a ghost can lift a crop off the cart (-10) when nobody stands in the gold circle.",
+    "Boss: load lamp oil to make the lanterns bright for 15 s. Fewer little ghosts come and each one sent home is worth 10.",
+    "Tired? A teammate standing beside you wakes you sooner. If everyone is tired, all get up after 10 s.",
+    "Walk, never run. One team score, an MVP and a title for everyone."
+   ]
+  },
+  "gdd": {
+   "pitch": "A family of five becomes a harvest crew at dusk. Carriers, Lantern Guards and a Cart Keeper need each other to fill one cart while round, sleepy ghosts borrow the crops, and together they send the Field King to bed.",
+   "players": "Families with children aged 9 and up, five at once; the rules work for 1 to 6. Most have never worn a headset. Quest headsets are meant for ages 10 and up, so a 9-year-old needs a parent's decision, an adult on the team and a staff check of the fit.",
+   "space": "Happitat MR field, 15 x 8 m, indoors (x -7.5 to 7.5, z -4 to 4). The engine starts players along z = 0, so the cart stands 1.6 m away at (0, -1.6), a small move from the exact centre in the prototype. The Keeper's gold circle (radius 0.6 m) is at (0, 0.2), 1.8 m from the cart; its floor marking does not block the start line. The pumpkin bed is at (-4.5, -1.6) and the wheat bed at (4.5, -1.6), each 4.5 m from the cart. Beds are floor circles with crops inside, so the only station is the cart. Everything to reach is more than 1 m from the edge. Carriers walk left and right to the cart, and Guards use the open floor around them. Ghosts come from outside the field. Families are assumed to watch from the z = 4 side; the prototype places the King beyond the opposite side, but the engine chooses the exact safe spot.",
+   "core_loop": "Pick a crop, walk it to the cart, the Keeper loads it, and Guards shine on ghosts before they reach the crew or lift the load.",
+   "session_flow": "Wait (90 s, staff may start sooner): practise picking up, carrying and loading without scoring; staff coach the lantern move. Countdown (10 s): jobs appear. Harvest phase 1 (100 s): pumpkin bed only, a ghost group about every 12 s. Break (15 s): jobs swap. Then one 215 s engine phase holds the next three steps, timed by the script: harvest phase 2 (100 s), the wheat bed opens and bigger groups come about every 10 s; second break (15 s), no new ghosts are sent and jobs swap, though ghosts already on the field stay; harvest phase 3 (100 s), nibblers join and crops can be lifted off an unattended cart every 10 s. Boss (110 s): same jobs; Carriers bring lamp oil, the Keeper loads it, Guards shine on the Field King. Results (30 s): score, MVP and titles. Countdown to results is 10 + 100 + 15 + 215 + 110 + 30 = 480 s if the boss lasts its full time; an earlier yawn can shorten it. The engine sees 3 play and boss phases, matching the plan's 3 units.",
+   "roles": "With five: 2 Carriers, 2 Lantern Guards, 1 Cart Keeper. Four: 2, 1, 1. Three: one of each. Two: a Carrier who also keeps, and a Guard. One: every job. A sixth is a third Carrier. Jobs rotate one place at each break, so five players have three different Keepers. Job names are on the shared HUD. Only the Keeper can load unless every Keeper is tired; anyone may carry or shine to help.",
+   "scoring": "One team score. Delivery to the cart: +5 (found). Loading a crop or oil: +10 (help). Ghost sent home: +5 (hit), or +10 while lanterns are bright. Crop lifted from the cart: -10. Field King yawning: +50 for the team. The engine may add its own points for hits and revives. Results show an MVP and a title for every player.",
+   "safety": "The engine places ghosts outside the field, at least 4 m from players, never behind them, after a 1.2 s warning. Walking pace only, short routes and one item at a time. Nothing flies at heads. No shake, full-view flashes or head-locked panels. Ghosts are called round and sleepy, and the script has no scare moments. Staff check every headset fit.",
+   "staff": "Staff use the staff page to see every headset and to Start, skip, end and reset, with a 1 s hold to confirm. Skipping the 215 s phase goes straight to the boss, so staff skip it only when a group runs late. In the wait they coach each action and place an adult with any 9-year-old. During play they remind families of job swaps, watch walking pace and help a stuck or uncomfortable player.",
+   "spectators": "Watching families are the village waiting for its harvest. From the side, assumed to be the z = 4 long side, they see people carrying, raising lanterns and gathering near the cart. They can cheer, call out which job needs help and applaud the titles, with no task and no entry to the field.",
+   "test_plan": "Bot test: runs from wait to results with 1, 5 and 6 players, no script error, the second swap and phase 3 start inside the 215 s phase, beds refill, cart load never drops below zero, and the session completes with or without the boss defeated. First play test: do first-timers understand their job in phase 1? Are swaps clear in 15 s, above all the second one with ghosts still about? Does the Keeper stay busy? Is 20 boss hits right for five? Do 9-year-olds find the ghosts funny? Does the middle of the field stay uncrowded?",
+   "standard": [
+    {
+     "rule": "space-venue",
+     "how": "Built for the 15 x 8 m field; everyone moves by walking."
+    },
+    {
+     "rule": "space-clear-lines",
+     "how": "The cart is 1.6 m from the start line, beds are 4.5 m from the cart, and every reachable thing is over 1 m from the edge."
+    },
+    {
+     "rule": "space-safe-spawns",
+     "how": "The script only asks for a number of ghosts; the engine chooses safe places and gives the warning."
+    },
+    {
+     "rule": "space-safe-landing",
+     "how": "Crops appear in floor beds and nothing is thrown."
+    },
+    {
+     "rule": "comfort-no-shake-flash",
+     "how": "Only small spark and confetti effects at the cart, with no camera effects."
+    },
+    {
+     "rule": "comfort-no-run",
+     "how": "Walks are about 4.5 m and ghosts stay at speed 0.6."
+    },
+    {
+     "rule": "ui-hold-to-confirm",
+     "how": "Skip, end and reset on the staff page need a 1 s hold."
+    },
+    {
+     "rule": "game-phases",
+     "how": "Wait, countdown, two engine play phases holding three harvest phases with two breaks (the second timed by the script), boss and results."
+    },
+    {
+     "rule": "game-no-game-over",
+     "how": "Teammates wake each other, everyone gets up after 10 s if all are tired, and moonrise ends an unfinished boss kindly."
+    },
+    {
+     "rule": "game-difficulty-by-count",
+     "how": "More ghosts, a second bed and cart lifting; ghost speed stays the same."
+    },
+    {
+     "rule": "game-scale-by-players",
+     "how": "The engine scales ghosts and boss, and the script merges jobs for 1 to 6."
+    },
+    {
+     "rule": "game-team-score",
+     "how": "One team score, an MVP and titles for helping, finding and hitting."
+    },
+    {
+     "rule": "game-roles",
+     "how": "Carriers bring, the Keeper loads and Guards protect; jobs swap at breaks."
+    },
+    {
+     "rule": "staff-page",
+     "how": "Staff start, skip, end and reset, and see every headset."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "No phase depends on a goal, so every phase can end by its timer."
+    },
+    {
+     "rule": "session-length",
+     "how": "480 s from countdown to the end of results, within the 15-minute limit."
+    }
+   ]
+  },
+  "config": {
+   "type": "game",
+   "scene": "grove",
+   "light": "dusk",
+   "players": 5,
+   "phases": [
+    {
+     "id": "practice",
+     "title": "Practice",
+     "kind": "wait",
+     "seconds": 90,
+     "line": "Try picking up a pumpkin, walking it to the cart and standing in the gold circle."
+    },
+    {
+     "id": "ready",
+     "title": "Get ready",
+     "kind": "countdown",
+     "seconds": 10,
+     "line": "The farm is waking up. Find your job!"
+    },
+    {
+     "id": "harvest1",
+     "title": "First pumpkins",
+     "kind": "play",
+     "seconds": 100,
+     "line": "Carry pumpkins to the cart. Guards, shine on the ghosts!"
+    },
+    {
+     "id": "swap1",
+     "title": "Swap jobs",
+     "kind": "break",
+     "seconds": 15,
+     "line": "The ghosts are resting. Look for your new job."
+    },
+    {
+     "id": "harvest2",
+     "title": "Two beds, then busy hands",
+     "kind": "play",
+     "seconds": 215,
+     "line": "The wheat bed is open. Share out both ends of the farm!"
+    },
+    {
+     "id": "king",
+     "title": "The Field King",
+     "kind": "boss",
+     "seconds": 110,
+     "line": "Bring lamp oil, keep the cart and shine until the King yawns!"
+    },
+    {
+     "id": "home",
+     "title": "Everyone home",
+     "kind": "results",
+     "seconds": 30,
+     "line": "The harvest is counted. Take a bow for the village!"
+    }
+   ],
+   "foes": [
+    {
+     "id": "drifter",
+     "name": "Sleepy Drifter",
+     "look": "ghost",
+     "hits": 2,
+     "speed": 0.6
+    },
+    {
+     "id": "nibbler",
+     "name": "Cart Nibbler",
+     "look": "ghost",
+     "hits": 2,
+     "speed": 0.6
+    }
+   ],
+   "boss": {
+    "name": "The Field King",
+    "look": "ghost",
+    "hits": 20,
+    "intro": "The big, sleepy Field King wants his supper. Help him find his bed!"
+   },
+   "items": [
+    {
+     "id": "pumpkin",
+     "name": "Pumpkin",
+     "shape": "fruit",
+     "color": "#F28C28"
+    },
+    {
+     "id": "wheat",
+     "name": "Wheat sheaf",
+     "shape": "crate",
+     "color": "#F2C14E"
+    },
+    {
+     "id": "oil",
+     "name": "Lamp oil",
+     "shape": "potion",
+     "color": "#FFF1D6"
+    }
+   ],
+   "stations": [
+    {
+     "id": "cart",
+     "name": "Harvest cart",
+     "look": "chest",
+     "x": 0,
+     "z": -1.6
+    }
+   ],
+   "titles": [
+    {
+     "name": "Heart of the Crew",
+     "stat": "help"
+    },
+    {
+     "name": "Keeper of the Cart",
+     "stat": "help"
+    },
+    {
+     "name": "Pumpkin Champion",
+     "stat": "found"
+    },
+    {
+     "name": "Golden Sheaf Carrier",
+     "stat": "found"
+    },
+    {
+     "name": "Brightest Lantern",
+     "stat": "hit"
+    },
+    {
+     "name": "Ghost Bedtime Expert",
+     "stat": "hit"
+    }
+   ],
+   "script": "var V = game.vars;\nvar LAYOUT = {1: 'A', 2: 'CG', 3: 'CGK', 4: 'CCGK', 5: 'CCGGK', 6: 'CCGGKC'};\nV.kind = 'wait'; V.id = ''; V.shift = 0; V.load = 0; V.crops = 0; V.oil = 0;\nV.ids = {}; V.time = 0; V.clock = 0; V.wave = 5; V.grow = 0; V.work = 0; V.steal = 0;\nV.bright = 0; V.yawned = false;\nfunction role(i, n) {\nvar s = LAYOUT[Math.max(1, Math.min(6, n))];\nreturn s.charAt((i + V.shift) % s.length);\n}\nfunction isKeeper(r, n) { return r === 'K' || r === 'A' || (n === 2 && r === 'C'); }\nfunction showJobs() {\nvar ps = game.players(), c = [], g = [], k = [], i, r;\nfor (i = 0; i < ps.length; i++) {\nr = role(i, ps.length);\nif (r === 'C' || r === 'A') c.push(ps[i].name);\nif (r === 'G' || r === 'A') g.push(ps[i].name);\nif (isKeeper(r, ps.length)) k.push(ps[i].name);\n}\ngame.hud('jobs', 'Carry: ' + c.join(', ') + ' | Light: ' + g.join(', ') + ' | Keeper: ' + k.join(', '));\n}\nfunction bedKind(side) {\nif (V.kind === 'boss') return 'oil';\nif (side === 1) return (V.kind === 'play' && V.id !== 'harvest1') ? 'wheat' : null;\nreturn (V.kind === 'play' || V.kind === 'wait') ? 'pumpkin' : null;\n}\nfunction fillBeds() {\nvar used = {}, id, s, side, kind;\nfor (id in V.ids) used[V.ids[id]] = true;\nfor (s = 0; s < 8; s++) {\nside = s < 4 ? 0 : 1;\nkind = bedKind(side);\nif (!kind || used[s]) continue;\nid = game.item(kind, {x: (side ? 4.5 : -4.5) + (s % 2 ? 0.45 : -0.45), z: -1.6 + (s % 4 < 2 ? -0.45 : 0.45)});\nif (id) V.ids[id] = s;\n}\n}\nfunction bedZone(id, x, name) {\ngame.zone(id, {x: x, z: -1.6, r: 0.9, color: '#6F8F4E', label: V.kind === 'boss' ? 'Lamp oil' : name});\n}\nfunction setField() {\nvar id;\nfor (id in V.ids) game.remove(id);\nV.ids = {};\ngame.remove('keeper'); game.remove('bed_a'); game.remove('bed_b');\nif (V.kind === 'results') return;\ngame.zone('keeper', {x: 0, z: 0.2, r: 0.6, color: '#F2C14E', label: 'Cart Keeper: load here'});\nif (bedKind(0)) bedZone('bed_a', -4.5, 'Pumpkin bed');\nif (bedKind(1)) bedZone('bed_b', 4.5, 'Wheat bed');\nfillBeds();\n}\nfunction active() { return V.kind === 'play' || V.kind === 'boss'; }\nfunction sendWave() {\nif (V.kind === 'boss') game.foe('drifter', {n: V.bright > 0 ? 1 : 3});\nelse game.foe('drifter', {n: V.id === 'harvest1' ? 1 : 2});\nif (V.id === 'harvest3') game.foe('nibbler', {n: 1});\n}\ngame.on('start', function () { showJobs(); });\ngame.on('phase', function (e) {\nV.kind = e.kind; V.id = e.id; V.clock = 0;\nV.wave = 5; V.grow = 0; V.work = 0; V.steal = 0; V.bright = 0;\nif (e.kind === 'countdown') { V.crops = 0; V.oil = 0; V.load = 0; V.time = 0; V.shift = 0; V.yawned = false; }\nif (e.id === 'swap1' || e.id === 'harvest2') V.shift = 1;\nif (e.kind === 'boss') V.shift = 2;\nsetField(); showJobs();\nif (e.kind === 'boss') game.boss();\n});\ngame.on('deliver', function (e) {\nif (e.station !== 'cart') return;\nif (e.kind === 'oil') V.oil++; else V.crops++;\nif (active()) game.score(e.player, 5, 'found');\n});\ngame.on('pickup', function (e) { delete V.ids[e.item]; });\ngame.on('defeat', function (e) {\nif (e.kind !== 'drifter' && e.kind !== 'nibbler') {\nif (V.kind === 'boss' && !V.yawned) {\nV.yawned = true; game.score('team', 50, 'hit');\ngame.say('The Field King yawns and goes home to bed!');\n}\nreturn;\n}\nif (active() && e.by) game.score(e.by, V.bright > 0 ? 10 : 5, 'hit');\n});\ngame.on('down', function () { game.say('A teammate is tired. Stand beside them to wake them.'); });\nfunction inCircle(p) { return !p.down && p.x * p.x + (p.z - 0.2) * (p.z - 0.2) <= 0.5; }\nfunction loadOne(p) {\nif (V.oil > 0 && V.kind === 'boss') { V.oil--; V.bright = 15; game.say('The lanterns shine brighter!'); }\nelse if (V.crops > 0) { V.crops--; if (active()) V.load++; }\nelse return;\nif (active()) game.score(p.id, 10, 'help');\ngame.fx('spark', {x: 0, z: -1.6});\n}\nfunction stages(dt) {\nif (V.kind !== 'play') return;\nV.clock += dt;\nif (V.id === 'harvest2' && V.clock >= 100) {\nV.id = 'rest'; V.shift = 2; showJobs();\ngame.say('No new ghosts for now. Swap jobs and meet your new Cart Keeper.');\n} else if (V.id === 'rest' && V.clock >= 115) {\nV.id = 'harvest3'; V.wave = 2; V.steal = 0;\ngame.say('Phase 3: ghosts can lift crops off the cart. Keep someone in the gold circle!');\n}\n}\ngame.on('tick', function (e) {\nvar ps = game.players(), i, k, loader = null, guarded = false, awake = false, f;\nif (V.kind === 'results') return;\nif (V.kind !== 'wait') V.time += e.dt;\nstages(e.dt);\nfor (i = 0; i < ps.length; i++) if (!ps[i].down && isKeeper(role(i, ps.length), ps.length)) awake = true;\nfor (i = 0; i < ps.length; i++) {\nif (!inCircle(ps[i])) continue;\nguarded = true;\nk = isKeeper(role(i, ps.length), ps.length);\nif (!loader && (!awake || k)) loader = ps[i];\n}\nV.work += e.dt;\nif (loader && V.work >= 1) { V.work = 0; loadOne(loader); }\nV.grow += e.dt;\nif (V.grow >= 3) { V.grow = 0; fillBeds(); }\nV.bright = Math.max(0, V.bright - e.dt);\nif (active() && V.id !== 'rest') {\nV.wave -= e.dt;\nif (V.wave <= 0) { V.wave = (V.id === 'harvest1' || V.kind === 'boss') ? 12 : 10; sendWave(); }\n}\nif (V.id === 'harvest3' || V.kind === 'boss') {\nV.steal += e.dt;\nif (V.steal >= 10) {\nV.steal = 0; f = game.state().foes;\nif (f && typeof f !== 'number') f = f.length;\nif (f > 0 && !guarded && V.load > 0) {\nV.load--; game.score('team', -10, 'found');\ngame.say('A ghost lifted a crop! Keep someone in the gold circle.');\n}\n}\n}\ngame.hud('cart', 'On the cart: ' + V.load + ' | Waiting to load: ' + (V.crops + V.oil));\ngame.hud('time', 'Time played: ' + Math.floor(V.time) + ' s');\ngame.hud('light', V.bright > 0 ? 'Lanterns: bright ' + Math.ceil(V.bright) + ' s' : 'Lanterns: warm');\n});\ngame.on('results', function () {\ngame.say((V.yawned ? 'The Field King is in bed.' : 'Moonrise sends the Field King home.') + ' Crops on the cart: ' + V.load + '. Well done, crew!');\ngame.fx('confetti', {x: 0, z: -1.6});\n});"
+  },
+  "followed": [
+   {
+    "what": "What the crew is trying to do",
+    "how": "Crops go to one shared cart and are loaded for points; ghosts can lift them off from phase 3."
+   },
+   {
+    "what": "Who plays, and the headset age",
+    "how": "Set for five. The design keeps 9 and up with the age-10 warning, parent's decision, adult on the team and staff fit check."
+   },
+   {
+    "what": "A job for every player",
+    "how": "Five players get 2 Carriers, 2 Guards and 1 Keeper, with merging below five and a third Carrier at six. Loading belongs to the Keeper; jobs show on a shared HUD."
+   },
+   {
+    "what": "Job swaps",
+    "how": "The script rotates jobs at both breaks, giving five players three different Keepers; the boss keeps phase 3 jobs."
+   },
+   {
+    "what": "How frightening the ghosts are",
+    "how": "Names and lines are sleepy and kind, and the King yawns. Engine ghosts keep their own look, so the exact round, big-eyed face in the art cannot be promised."
+   },
+   {
+    "what": "The shape of the 8 minutes",
+    "how": "10 + 100 + 15 + 215 + 110 + 30 = 480 s. The 215 s engine phase holds phase 2 (100 s), the second break (15 s) and phase 3 (100 s), so the engine counts 3 play and boss phases. In that second break no new ghosts are sent, but those on the field stay. The HUD clock counts up; an early yawn may shorten play."
+   },
+   {
+    "what": "How it gets harder",
+    "how": "More ghosts, a second bed and cart lifting. All ghosts keep speed 0.6; the engine scales numbers and the boss."
+   },
+   {
+    "what": "Getting tired",
+    "how": "Uses the engine's teammate revive and 10 s team recovery; the panel asks friends to help."
+   },
+   {
+    "what": "Where ghosts come from",
+    "how": "The script gives only numbers; the engine handles distance, warning and direction."
+   },
+   {
+    "what": "If the Field King is still awake when the boss phase ends",
+    "how": "The results panel says moonrise sends him home and reports the crops on the cart."
+   },
+   {
+    "what": "Where the climax faces",
+    "how": "The cart and beds are on the far half, opposite the families' assumed side. The engine picks the King's safe spot, so the exact far-edge place must be checked in the play test."
+   },
+   {
+    "what": "The families in the story",
+    "how": "The intro names them as the village waiting for its harvest. They cheer and have no task."
+   },
+   {
+    "what": "Lamp oil and the HUD (engine limits)",
+    "how": "The script cannot change lantern strength or read boss health. Loaded oil brings fewer helpers and more points for 15 s, leaving Guards free to shine. Brightness and jobs are shared HUD lines, with no custom sleepiness meter or phase number; the panel announces phase 3."
+   }
+  ],
+  "sources": [
+   {
+    "field": "phases",
+    "value": "3 play and boss phases, 480 s",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "carry, load, guard, swaps, oil",
+    "by": "prototype"
+   },
+   {
+    "field": "phase 2 and 3 in one block",
+    "value": "215 s, break timed by script",
+    "by": "default"
+   },
+   {
+    "field": "players",
+    "value": "5",
+    "by": "creator"
+   },
+   {
+    "field": "practice length",
+    "value": "90 s",
+    "by": "default"
+   },
+   {
+    "field": "cart position",
+    "value": "moved 1.6 m off the start line",
+    "by": "engine"
+   },
+   {
+    "field": "points, waves, boss hits",
+    "value": "5, 10, -10, 50; 10-12 s; 20 hits",
+    "by": "default"
+   },
+   {
+    "field": "lamp oil effect",
+    "value": "fewer ghosts, double points, 15 s",
+    "by": "default"
+   },
+   {
+    "field": "families in the story",
+    "value": "the waiting village",
+    "by": "card",
+    "card": "st-env-real-room-story"
+   },
+   {
+    "field": "revive and safe spawns",
+    "value": "10 s; 4 m; 1.2 s warning",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

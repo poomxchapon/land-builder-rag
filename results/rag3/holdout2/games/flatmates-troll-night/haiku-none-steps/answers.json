@@ -1,0 +1,59 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Chapter Blade: The Ember Warden",
+    "genre": "battle",
+    "pitch": "A sword fight in chapters, each one a harder run of foes that builds to a single massive final boss the whole flat takes turns against.",
+    "core_loop": "Read the boss's telegraphed swings, parry or dodge, strike in the gap, and survive to the next chapter. One chapter per turn, and a death ends the round.",
+    "why_it_fits": "Chapters plus one fixed boss is exactly what the pitch asks for, and sword combat suits a 3.5 by 4 metre lounge in Quest mixed reality. Hard, sweaty and dramatic matches the tension of a single fatal mistake."
+   },
+   {
+    "title": "Gauntlet of Hazards",
+    "genre": "runner",
+    "pitch": "Walk an ordered course of checkpoints dodging hazard circles that send you back, ending at a portal.",
+    "core_loop": "Move through checkpoints, avoid hazards, reach the portal faster than the others.",
+    "why_it_fits": "Walking on a real floor in mixed reality works well and the hazards are punishing, but it has no swords, no chapters and no boss, so it misses the core of the pitch."
+   },
+   {
+    "title": "Crown of Squares",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle on a 6 by 8 board where guards move on a beat.",
+    "core_loop": "Plan piece moves around guards that step in rhythm and solve each board before they catch you.",
+    "why_it_fits": "It is hard and rewards sharp play, but it is a board puzzle rather than a sword fight, and it has no physical lounge element for the group."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Battle is the only option with swords, chapters and one fixed final boss, which are the defining features in the pitch. Its one-death-ends-your-round rule and per-chapter turns fit the group's hard, dramatic, trash-talking style, and the per-player leaderboard can rank the flatmates for the washing-up forfeit.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "No sword combat, no chapter structure and no boss; checkpoints and hazards do not match the pitch."
+   },
+   {
+    "genre": "tactics",
+    "why": "Chess-piece boards on 6 by 8 grids are not a sword battle and do not use the lounge floor."
+   },
+   {
+    "genre": "custom",
+    "why": "The tool builds only runner, battle and tactics games, so a custom genre cannot be built here."
+   }
+  ],
+  "said_to_creator": "The design tool can build the sword battle with chapters and one final boss, and it supports taking turns, racing on individual copies with a leaderboard, or watching, so the lowest-ranked flatmate can be decided by the leaderboard. It cannot text the chore rota to the loser, since messaging is outside what this tool builds, so the rota will need to be shared another way. The 3.5 by 4 metre floor should be cleared before play to keep everyone safe during swings."
+ },
+ "r2": {
+  "prototype_md": "# Chapter Blade: The Ember Warden - Prototype Decisions\n\n1. **Look**\n   - Mixed reality on Quest, lounge floor as the arena (about 3.5 x 4 m).\n   - The Ember Warden: a towering armoured figure with glowing ember cracks in its plating, drawn large enough to dominate the room.\n   - Telegraphs are shown by red-orange arcs that flare on the boss's shoulder or weapon arm before each swing, with a short audio sting.\n   - Player sword has a faint trail so swings read clearly from across the room.\n\n2. **Story beats**\n   - Chapter 1: The Ember Warden wakes in a cinder hall. Five escalating foes stand between the player and the gate.\n   - Chapter 2: Gate opens onto the warden's forge. Two heavier foes guard the way.\n   - Chapter 3: The Warden itself rises. The final boss fight begins, with the whole flat taking turns as the same warden.\n   - Ending: The warden's ember core cracks open, or the player falls and the round ends.\n\n3. **The flow, with times**\n   - 0:00 - 0:10: Title and tutorial prompt (one parry, one dodge, one strike).\n   - 0:10 - 0:20: Chapter 1 intro card, foes spawn in sequence.\n   - 0:20 - 2:00: Chapter 1 fight (five foes).\n   - 2:00 - 2:15: Chapter transition, gate opens.\n   - 2:15 - 4:00: Chapter 2 fight (two heavy foes).\n   - 4:00 - 4:15: Boss intro.\n   - 4:15 - 8:00: Boss fight, three phases with rising telegraph speed.\n   - 8:00 - 8:20: Result screen and leaderboard entry.\n\n4. **Rules the player reads**\n   - Watch the red-orange arc. When it flares, dodge or parry.\n   - Parry on the flash of the arc to stagger the boss.\n   - Strike only in the recovery gap after a swing.\n   - One death ends the chapter attempt for that turn.\n   - Each flatmate plays their own copy; leaderboard ranks by furthest chapter and then time.\n\n5. **Scoring**\n   - Points for each foe defeated, parry bonus, and clean-chapter bonus.\n   - Boss damage counts toward a phase score.\n   - Leaderboard: furthest chapter reached, then total score, then time.\n\n6. **What happens at the end**\n   - Victory: warden's core breaks, victory card, score posted.\n   - Defeat: round ends, leaderboard updates, lowest ranked player is flagged for the chore rota.\n\n7. **Playtest questions**\n   - Are telegraphs readable from 3 m away in the lounge lighting?\n   - Does one death per turn feel fair or too punishing for the boss fight?\n   - Is the boss phase length right for a single turn?\n   - Do the parry windows feel forgiving enough for sweaty, dramatic play?\n   - Does the chapter-by-chapter pacing keep spectators engaged while they wait?",
+  "plan": {
+   "units": 8,
+   "hazards": 12,
+   "time_limit_s": 480,
+   "turn_limit_s": 480,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've written the prototype plan for Chapter Blade: The Ember Warden as a battle-genre game: three chapters (five foes, then two heavy foes, then the boss) with a three-phase final fight, built for one player at a time on Quest mixed reality. The plan sets 8 units, 12 hazards, and an 8-minute turn limit. Each flatmate takes one chapter per turn, and the leaderboard ranks on furthest chapter, then score, then time. The ideal chore-rota text message isn't in this prototype, since the tool only builds the three genres and can't send texts."
+ },
+ "r3": {
+  "build_md": "1. **Scene setup:** Mixed reality on Quest, lounge floor as arena, calibrated to about 3.5 x 4 m.\n2. **Boss model:** The Ember Warden, large armoured figure with glowing ember cracks in its plating, scaled to dominate the room.\n3. **Telegraph system:** Red-orange arc flares on shoulder or weapon arm before each swing, paired with a short audio sting.\n4. **Player sword:** Faint trail on swings so they read from across the room.\n5. **Flow timing:** Title and tutorial 0:00-0:10; Chapter 1 intro 0:10-0:20; Chapter 1 fight 0:20-2:00 (five foes); transition 2:00-2:15; Chapter 2 fight 2:15-4:00 (two heavy foes); boss intro 4:00-4:15; boss fight 4:15-8:00; result 8:00-8:20.\n6. **Chapter 1 foes:** Five escalating foes spawned in sequence.\n7. **Chapter 2 foes:** Two heavier foes guarding the gate.\n8. **Boss phases:** Three phases, telegraph speed rising each phase.\n9. **Parry rule:** Parry on the flash of the arc to stagger the boss.\n10. **Strike rule:** Strike only in the recovery gap after a swing.\n11. **Death rule:** One death ends the chapter attempt for that turn.\n12. **Scoring:** Points per foe defeated, parry bonus, clean-chapter bonus, boss damage counted toward phase score.\n13. **Leaderboard:** Rank by furthest chapter, then total score, then time. Each flatmate plays their own copy.\n14. **Victory end:** Warden core breaks, victory card shown, score posted.\n15. **Defeat end:** Round ends, leaderboard updates, lowest ranked player flagged for chore rota.\n16. **Time limits:** Turn limit and time limit both 480 s; one player at controls at a time.\n17. **Playtest checks:** Telegraph readability at 3 m, fairness of one death per turn, boss phase length per turn, parry window forgiveness, spectator pacing.",
+  "said_to_creator": "The build plan is ready: 17 numbered steps covering the Quest mixed reality lounge setup, the Ember Warden and its telegraphs, the timed chapter flow, the rules, scoring, leaderboard, and end states, plus the five playtest checks. Time and turn limits are both set to 480 seconds with one player at the controls."
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Crown Breaker: Friday Night Gauntlet",
+  "description": "Four punishing chapters and a brutal crowned boss, built for a long stream of failing and trying again.",
+  "game": {
+   "title": "Crown Breaker: Friday Night Gauntlet",
+   "goal": "Survive four chapters, then break the crown of The Crown Breaker.",
+   "story": "Chat has come to watch you bleed. Four chapters of grunts, shields and a hound stand between you and The Crown Breaker, a crowned warrior who calls grunts and slams red rings. Dash the rings, land the third hit, break the crown.",
+   "rules": [
+    "Move with WASD, aim with the mouse, swing the sword with left click.",
+    "Every third hit of a combo does double damage and reaches further.",
+    "Space or right click dashes and briefly dodges attacks, so use it to leave red rings.",
+    "Kill three enemies within 6 seconds for a Rage Streak: your sword hits harder for 6 seconds and you gain 100 points.",
+    "You have 10 health. Clear chapters end when every enemy is down; survive chapters end when the timer runs out.",
+    "The boss slams red rings, calls grunts every few seconds and gets faster below half health. If you die, the run restarts from chapter 1."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "night",
+   "hero": {
+    "look": "knight",
+    "body": "#c9a227",
+    "cape": "#8b1a1a"
+   },
+   "speed": 1.1,
+   "boss": {
+    "name": "The Crown Breaker",
+    "intro": "Chat has watched you bleed all night. Dash the red rings, land the third hit, break the crown."
+   },
+   "chapters": [
+    {
+     "title": "Warm-up for Chat",
+     "line": "Six grunts walk in. Learn the combo and the dash before it gets ugly.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 6
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Shields Up",
+     "line": "Hold out for 30 seconds. The third hit breaks a shield.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 30,
+      "text": "Survive the shield wall"
+     }
+    },
+    {
+     "title": "The Hound",
+     "line": "The Crown Breaker's hound is loose. Dash its charge, then land the third hit.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 4
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Last Breath",
+     "line": "A short breather before the crown. Stay alive for 40 seconds.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 40,
+      "text": "Hold until the doors open"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.last = -99;\ngame.vars.warned = false;\ngame.on(\"kill\", function (e) {\n  var t = game.state.time;\n  if (t - game.vars.last < 6) {\n    game.vars.streak = game.vars.streak + 1;\n  } else {\n    game.vars.streak = 1;\n  }\n  game.vars.last = t;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.5, 6);\n    game.score(100);\n    game.fx(e.x, e.z, \"#ffcc33\");\n    game.say(\"Rage Streak\", \"Three kills in a row: your sword hits harder!\");\n  }\n});\ngame.on(\"hurt\", function (d) {\n  if (game.state.hp <= 3 && !game.vars.warned) {\n    game.vars.warned = true;\n    game.say(\"Last Breath\", \"Chat is watching. Dash the rings.\");\n  }\n});\ngame.on(\"chapter\", function (i) {\n  game.vars.streak = 0;\n  game.vars.warned = false;\n});\n"
+  },
+  "art_change": "Dark arena with torchlight and a gold and crimson palette. The closest built-in look is the dark theme in the ruined keep at night; the exact palette, any channel logo and a custom boss model cannot be added.",
+  "followed": [
+   {
+    "what": "Look: dark torch-lit arena, gold and crimson, readable red rings",
+    "how": "Dark theme, keep scene, night light, with a gold and crimson hero. Enemy and boss looks are the engine's own."
+   },
+   {
+    "what": "Story beats: boss named from the intro card, chapter 3 foreshadows him",
+    "how": "Boss is The Crown Breaker with the approved intro line, and chapter 3 uses the hound line."
+   },
+   {
+    "what": "Flow: 4 chapters then the boss, clear, survive, clear, survive",
+    "how": "Chapters 1 to 4 use the approved goals, 30 s and 40 s for survive, and the enemy counts of 6, 7, 9 and 5."
+   },
+   {
+    "what": "Per-chapter speed 1.0 to 1.3",
+    "how": "The engine has one speed setting, so the whole game uses 1.1. Chapters get harder through enemy mix and count."
+   },
+   {
+    "what": "Cleared chapter gives a pause and +2 health",
+    "how": "This is an engine rule and is left as is."
+   },
+   {
+    "what": "Boss: 48 health, faster below half, calls grunts, red rings",
+    "how": "These are the engine's fixed boss moves, so the boss is brutal as built."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the controls, the third-hit double damage, the dash, the 10 health and the restart on death."
+   },
+   {
+    "what": "Scoring",
+    "how": "Kill scores, chapter bonuses and the win bonus are engine rules. The script adds only 100 per Rage Streak."
+   },
+   {
+    "what": "End: no time limit, die and restart",
+    "how": "No time limit is set. Death restarts from chapter 1 so the stream can run for 3 hours."
+   },
+   {
+    "what": "Viewer voting on the boss's moves (creator wish)",
+    "how": "The engine cannot take votes or change boss moves from chat, so this is not built. The closest is the Rage Streak and Last Breath call-outs, which give chat moments to react to."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "dark, keep, night",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 then boss",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "script rule",
+    "value": "Rage Streak and Last Breath call-out",
+    "by": "default"
+   },
+   {
+    "field": "speed",
+    "value": "1.1 for the whole game",
+    "by": "default"
+   },
+   {
+    "field": "viewer voting",
+    "value": "not built",
+    "by": "engine"
+   },
+   {
+    "field": "boss moves and health",
+    "value": "48 health, fixed moves",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

@@ -1,0 +1,608 @@
+{
+ "id": "river-delta",
+ "set": "mr",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 40.14,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12484,
+    "output": 3958,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 37.632,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14007,
+    "output": 3945,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 57.687,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15592,
+    "output": 6305,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Spring to Sea",
+    "pitch": "Become two travellers following one drop of water across the hall, from a mountain spring to the open sea. The ground changes under your feet, and every stop gives you a clue about why.",
+    "core_loop": "Walk to the next stop, look at what the river has done to the land, step around a hazard, carry on downstream.",
+    "mechanics": "Walking course with 7 checkpoints in order: 1 Spring, 2 Steep valley, 3 Waterfall, 4 Big bend: outside bank, 5 Big bend: inside bank, 6 Floodplain, 7 Delta, then the sea as the portal. Stops 1-3 are the upper course, 4-5 the middle course and 6-7 the lower course. 3 hazards, one per course: loose rocks below the waterfall, a crumbling outer bank and deep mud near the delta. Touching one sends you back to the last checkpoint. Time limit 300 s. Shared floor for 2: they start one after the other and keep two big steps (about 1.2 m) apart.",
+    "feelings": [
+     "discovery",
+     "narrative"
+    ],
+    "feelings_how": "Discovery comes from comparing the land at each stop; narrative comes from one journey with a clear start, middle and end.",
+    "environment_fit": "The usable 5.8 x 6.8 m floor splits into three bands of about 2.2 m, one for each part of the river, so a 1.2 m path fits with scenery beside it. Bright colours suit the bright hall, and it avoids glow, darkness and the bottomless floor.",
+    "players_fit": "Walking is the only control, so students new to headsets can start at once, and pairs can compare what they notice.",
+    "theme": "Low-poly river landscape: grey mountain rocks and pines, green meadow bends, then a sandy delta and blue sea",
+    "lighting": "morning",
+    "route": "A zig-zag downstream: spring at the far end, three bands crossing the hall, sea at the end nearest the class",
+    "risks": [
+     "Short labels carry only a little teaching, so a worksheet or a short talk afterwards would help the learning stick.",
+     "Two students may bunch up at a stop, so the rules must remind them to stay two big steps apart."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "explore",
+     "social": "together",
+     "route": "zigzag"
+    },
+    "spectator_view": "The class sees the pair trace the river's winding path and step around hazards. They can call out which part of the river they think the pair has reached and cheer at the sea, staying outside the play area.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "The changing land and the hazards keep interest, but there is little challenge for confident 14-year-olds.",
+     "mr_fit": "It is real walking on a clear indoor floor, and the three bands fit 5.8 x 6.8 m.",
+     "players_fit": "It suits mixed headset experience and pairs; the teaching depends partly on reading the labels.",
+     "buildability": "It uses only checkpoints, hazards, scenery and a portal."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "The walking route is the river itself, so moving through the game is the lesson. It delivers both exploring and story, and a calm course fits the no running rule. Each of the three courses gets its own area, stops and hazard.",
+    "sources": []
+   },
+   {
+    "title": "The River's Move",
+    "pitch": "You are the river, and the hall floor is a giant board. Plan each step through three boards, from mountain to sea, and choose a way past the things that block you.",
+    "core_loop": "Read the board, plan a legal move, walk to that square, reach the landmarks in order.",
+    "mechanics": "Chess-piece board game with 3 boards and a story line before each. Board 1, upper course: a rook, whose straight lines stand for a steep valley. Board 2, middle course: a bishop, whose diagonals suggest bends. Board 3, lower course: a knight, whose changes of direction suggest channels splitting in a delta. Targets captured in a set order stand for landmarks, named in the story lines. Guards stand for obstacles and move every 3 s or slower; players avoid the squares they attack. Cracked squares and tables add planning. No time limit: the clock only counts up, and the boards are sized for about 5 minutes in total. Both students are on the floor, one after the other, two big steps apart.",
+    "feelings": [
+     "narrative",
+     "discovery"
+    ],
+    "feelings_how": "The story line on each board tells the next part of the journey, and players discover the safe way through.",
+    "environment_fit": "A 6 x 8 board fits the usable 5.8 x 6.8 m floor with squares of about 0.85 m. The clear, level hall suits careful stepping, and bright light keeps the squares readable.",
+    "players_fit": "12 to 14 year olds can handle the planning, and partners can talk through moves. Students who do not know chess need a short explanation.",
+    "theme": "A clean board with mountain, meadow and coast told through the story lines",
+    "lighting": "morning",
+    "route": "Free movement on a 6 x 8 board, travelling broadly from the far edge to the near edge in lanes of squares",
+    "risks": [
+     "Chess moves are only a loose picture of how rivers behave, so the story lines must do the real teaching.",
+     "Squares are smaller than the 1.2 m gap, so two students on one board must leave a square between them; test this first."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "story",
+     "social": "together",
+     "route": "lanes"
+    },
+    "spectator_view": "The class sees the pair pause, point, discuss and step from square to square. A teacher can sketch the board on paper so the class can suggest moves from outside the play area.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Planning moves on a life-size board is satisfying, though the pauses slow the journey.",
+     "mr_fit": "The board fits the floor, but 0.85 m squares are tight for two people.",
+     "players_fit": "The age suits puzzles, but some students will not know the chess pieces.",
+     "buildability": "Code builds and proves the boards; the river theme rests mostly on story lines."
+    },
+    "confidence": "low",
+    "genre": "tactics",
+    "why": "Three boards match the three parts of the river, and careful stepping respects no running. Partners have a reason to talk. It offers the most thinking of the three, at the cost of a less visible river.",
+    "sources": []
+   },
+   {
+    "title": "Guardians of the River",
+    "pitch": "A pair of river guardians protects the water on its way to the sea. Each chapter brings a new part of the river, something to gather and slow foes to drive away with a sword.",
+    "core_loop": "Collect what the river carries, take it to the right zone, strike the foes that walk in, step out of warning rings.",
+    "mechanics": "Sword action with 3 chapters, then a boss. Chapter 1, upper course: collect angular stones from the steep valley and carry them downstream. Chapter 2, middle course: hold the inside of a bend, where slower water drops its load. Chapter 3, lower course: defend the delta core where fine sediment settles. Boss at the sea: a beast called the Flood. Foes are mostly basic ones plus a few tiny fast ones, in small waves. No time limit; the clock only counts up, and the chapters are sized for about 5 minutes. Both start one after the other and keep two big steps apart, with more space whenever they swing.",
+    "feelings": [
+     "narrative",
+     "discovery"
+    ],
+    "feelings_how": "Each chapter is a scene in the water's journey, and carrying stones and sediment shows what the river moves and drops.",
+    "environment_fit": "Foes walk in slowly from the edges of the 5.8 x 6.8 m usable floor, and players stay near the middle, so nobody needs to run. A daytime village scene and forest colours stay readable in bright light.",
+    "players_fit": "Teenagers get an active game and a shared job, but excited students need a reminder to walk and swing gently.",
+    "theme": "Forest colours in a daytime village scene",
+    "lighting": "morning",
+    "route": "A central hub: step out to collect or hold a zone, then return to the middle",
+    "risks": [
+     "Two students swinging controllers in this space could hit each other, so an adult should watch, and fewer foes or turns would be safer.",
+     "Fighting may pull attention from the geography, and the one scene cannot change into mountain, meadow and coast."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "The class sees sword swings, sidesteps and carrying, and can cheer for the boss fight from well outside the play area. They cannot see the foes unless the view is shown on a screen.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 3,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Sword action, carrying and a boss give the most excitement in five minutes.",
+     "mr_fit": "The floor is large enough, but two swinging players need care.",
+     "players_fit": "Teenagers will enjoy it, but it serves the lesson and the calm rule less well.",
+     "buildability": "Collecting, holding and defending are all standard chapter goals; the scenery stays fixed."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "Collect, hold and defend turn erosion, transport and deposition into jobs the pair performs. Three chapters give the three river parts and the story a rising shape. It is the most energetic choice, with the greatest supervision need.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Spring to Sea is my pick because the walk itself is the river's journey, so it teaches all three parts calmly and fits two students in this hall best."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Spring to Sea",
+  "logline": "You and a partner are travellers following one drop of water across the hall, from a mountain spring to the open sea, reading clues in the land to find out how a river changes on the way.",
+  "pillars": [
+   "The walk is the river: every step goes downstream",
+   "The land shows the change: look first, then read the clue",
+   "Calm steps, side by side in spirit: walk, notice, never run"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: grey mountain, green meadow, sandy delta",
+   "mood": "Bright, fresh and curious, like a morning field trip",
+   "prompt_style": "stylized low-poly 3D, flat shaded, clear bright morning colours, grey rocks and pines, green meadows, sandy delta, blue water",
+   "palette": [
+    "#7C8794",
+    "#2F6B4F",
+    "#8CC152",
+    "#E3C88A",
+    "#2E9BD6",
+    "#F4F7F5"
+   ],
+   "palette_names": [
+    "Mountain rock",
+    "Pine",
+    "Meadow",
+    "Delta sand",
+    "River blue",
+    "Waterfall white"
+   ]
+  },
+  "key_art": {
+   "caption": "At the big bend, the mountains are behind you and the sea is still ahead.",
+   "prompt": "First-person view through a mixed reality headset in a bright school hall in the morning, real pale walls and windows visible, only the floor changed into a stylized low-poly flat shaded landscape. A clear walkable path follows a blue river around a wide green meadow bend, with a steep crumbling outer bank on one side marked by a flat red circle and a gentle sandy inner bank on the other. Behind are small grey rocks, pines and a white waterfall, ahead a sandy delta and blue sea. A second student in a headset stands calmly a little further along the path. Bright even light, no text."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Upper course: a thin stream",
+    "caption": "At the far end of the hall, water trickles from grey rock. The stream has cut a steep valley, and a waterfall drops where hard rock lies over softer rock.",
+    "player_does": "Walks from the Spring to the Steep valley and the Waterfall, then steps around the loose rocks below it."
+   },
+   {
+    "beat": "middle",
+    "title": "Middle course: two sides of a bend",
+    "caption": "The land opens into green meadow. The outside bank is steep and worn away, where the water is fastest. The inside bank is a low beach, where slower water drops sand and stones.",
+    "player_does": "Visits the outside bank, steps around the crumbling edge, then visits the inside bank and compares the two."
+   },
+   {
+    "beat": "climax",
+    "title": "Lower course: land made by the river",
+    "caption": "Wide flat land spreads out close to the class. Floods have left fine mud on the floodplain, and at the delta the river drops its mud and sand and builds new land.",
+    "player_does": "Crosses the Floodplain, steps around the deep mud in view of the class, and reaches the Delta."
+   },
+   {
+    "beat": "end",
+    "title": "The sea",
+    "caption": "The drop of water has reached the open sea. From here you can look back across the whole river you walked.",
+    "player_does": "Walks into the sea portal, sees the score, and turns to look back at the spring while the class cheers."
+   }
+  ],
+  "hud": [
+   "Next stop label",
+   "Stops reached out of 7",
+   "Time left from 5:00",
+   "Score"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "The intro card tells the story. The first student starts; the second follows two big steps (about 1.2 m) behind."
+   },
+   {
+    "t": "0:30",
+    "what": "Upper course: stop 1 Spring, stop 2 Steep valley, stop 3 Waterfall."
+   },
+   {
+    "t": "1:40",
+    "what": "Step around hazard 1, the loose rocks below the waterfall, and turn into the middle course."
+   },
+   {
+    "t": "2:00",
+    "what": "Middle course: stop 4 Big bend: outside bank, hazard 2 the crumbling bank, stop 5 Big bend: inside bank."
+   },
+   {
+    "t": "3:10",
+    "what": "Lower course: stop 6 Floodplain, then hazard 3, the deep mud, close to the class."
+   },
+   {
+    "t": "4:00",
+    "what": "Stop 7 Delta: the river builds new land."
+   },
+   {
+    "t": "4:30",
+    "what": "Walk into the sea portal, see the score and look back at the whole river."
+   },
+   {
+    "t": "5:00",
+    "what": "Time limit of 300 s ends the play. Handing over the headsets happens after this."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.17,
+     0.19
+    ],
+    [
+     0.33,
+     0.19
+    ],
+    [
+     0.57,
+     0.19
+    ],
+    [
+     0.82,
+     0.19
+    ],
+    [
+     0.78,
+     0.34
+    ],
+    [
+     0.72,
+     0.5
+    ],
+    [
+     0.5,
+     0.47
+    ],
+    [
+     0.28,
+     0.5
+    ],
+    [
+     0.22,
+     0.78
+    ],
+    [
+     0.41,
+     0.77
+    ],
+    [
+     0.6,
+     0.8
+    ],
+    [
+     0.84,
+     0.8
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Start by the spring",
+     "x": 0.17,
+     "y": 0.19,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Steep valley (2)",
+     "x": 0.57,
+     "y": 0.19,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Waterfall (3)",
+     "x": 0.82,
+     "y": 0.19,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Loose rocks",
+     "x": 0.87,
+     "y": 0.34,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Big bend: outside (4) and inside (5) banks",
+     "x": 0.28,
+     "y": 0.5,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Crumbling bank",
+     "x": 0.5,
+     "y": 0.58,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Floodplain (6) to Delta (7)",
+     "x": 0.6,
+     "y": 0.8,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Deep mud",
+     "x": 0.41,
+     "y": 0.88,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "The sea (portal)",
+     "x": 0.84,
+     "y": 0.8,
+     "r": 0.07,
+     "kind": "goal"
+    },
+    {
+     "name": "The class, outside the play area",
+     "x": 0.5,
+     "y": 1,
+     "r": 0.05,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "After one play, can students name the upper, middle and lower course and one feature of each?",
+   "Can students explain why the two banks of the bend look different?",
+   "Do two students stay two big steps apart, above all at the stops and turns?",
+   "Does the timer or time bonus make anyone hurry, and is 300 s enough to look and read?"
+  ],
+  "decisions": [
+   {
+    "what": "What the game teaches",
+    "choice": "Upper, middle and lower course, each with its own band of floor, stops and hazard",
+    "by": "creator",
+    "quote": "three real parts of a river"
+   },
+   {
+    "what": "Pace",
+    "choice": "Walking only; the rules say to walk and never run",
+    "by": "creator",
+    "quote": "no running",
+    "conflict": "The engine's time bonus rewards a faster finish, which could tempt students to hurry. Dropping the time limit and not comparing scores would be calmer. Keep the 300 s limit?"
+   },
+   {
+    "what": "How many walk at once",
+    "choice": "Two students on one shared floor",
+    "by": "creator",
+    "quote": "2 at once"
+   },
+   {
+    "what": "Spacing between the two",
+    "choice": "They start one after the other and keep two big steps (about 1.2 m) apart",
+    "by": "option"
+   },
+   {
+    "what": "Stops and hazards",
+    "choice": "7 stops in order and 3 hazards: loose rocks, crumbling bank and deep mud",
+    "by": "option"
+   },
+   {
+    "what": "Time limit",
+    "choice": "300 s, shown as a countdown",
+    "by": "option"
+   },
+   {
+    "what": "Hazards and score",
+    "choice": "A hazard costs 25 points and sends you back to the last stop. Each stop gives 100; the sea gives 300 plus a time bonus",
+    "by": "engine"
+   },
+   {
+    "what": "How the clues are told",
+    "choice": "Short stop labels, the intro story and the scenery; there are no quizzes or speaking characters",
+    "by": "engine"
+   },
+   {
+    "what": "Climax moment",
+    "choice": "The deep mud and delta, on the side nearest the class",
+    "by": "default"
+   },
+   {
+    "what": "Colours",
+    "choice": "Grey, green, sand and blue, so each part of the river is easy to tell apart in bright light",
+    "by": "default"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 7,
+   "hazards": 3,
+   "time_limit_s": 300,
+   "lighting": "morning",
+   "players_at_once": 2
+  },
+  "feelings": [
+   {
+    "feeling": "discovery",
+    "beat": "middle",
+    "how": "Students compare the two banks of one bend and work out why one is worn away and the other is built up."
+   },
+   {
+    "feeling": "narrative",
+    "beat": "climax",
+    "how": "The journey of one drop reaches its turning point as the river drops what it carried and builds the delta beside the sea."
+   }
+  ]
+ },
+ "build": {
+  "name": "Spring to Sea",
+  "description": "Two travellers follow one drop of water across the hall, from a mountain spring through the upper, middle and lower course to the sea.",
+  "game": {
+   "title": "Spring to Sea",
+   "goal": "Walk downstream through 7 stops in order, look for what the river has done to the land, and reach the sea.",
+   "story": "You and your partner are travellers following one drop of water from a mountain spring to the open sea. On the way it crosses three parts of a river: the upper course, the middle course and the lower course. At every stop, look at the land first, then read the clue. What does the river wear away, and what does it build?",
+   "rules": [
+    "Walk calmly and never run. The time bonus is never worth hurrying for.",
+    "Start one after the other and stay two big steps (about 1.2 m) apart.",
+    "Visit the 7 stops in order: 1-3 upper course, 4-5 middle course, 6-7 lower course.",
+    "At each stop, look at the land first, then read the clue.",
+    "Step around the 3 red circles: loose rocks, crumbling bank and deep mud. Touching one costs 25 points and sends you back to your last stop.",
+    "If you are sent back, walk back calmly and let your partner pass first.",
+    "Each stop gives 100 points. The sea gives 300 plus a time bonus.",
+    "You have 300 seconds (5 minutes)."
+   ],
+   "timeLimit": 300
+  },
+  "lighting": "morning",
+  "spectator_plan": "The class stands outside the play area along the near side, beside the lower course and the sea. They watch the pair step around the deep mud, reach the delta and walk into the sea, and they can call out which part of the river they think the pair has reached and cheer at the finish.",
+  "layout_brief": "OVERVIEW. MR walking course (Quest 3 passthrough) for 2 students aged 12 to 14 sharing one floor, in a bright school hall in the morning. The real hall, walls and classmates stay visible; only the floor changes. Lighting preset: morning. Solid ground everywhere, no void floor. 7 checkpoints, 3 hazards, 1 portal, time limit 300 s. Walking only, no running.\n\nCOORDINATES AND SPACE. Floor 7 m wide (x, left to right) by 8 m deep (y, 0 at the far end, 8 at the class side). Keep everything at least 0.6 m from the edge: usable x 0.6 to 6.4, y 0.6 to 7.4, which is 5.8 x 6.8 m. No real obstacles. The class stands outside the area along the y = 8 side.\n\nPLAYERS AND CELLS. 5.8 x 6.8 = 39.44 m2. At 6 m2 each, 39.44 / 6 = 6.57, so the floor holds 6; only 2 walk here, 19.72 m2 each. They share one route and one spawn, start one after the other and keep about 1.2 m (two big steps) apart. Do not build separate lanes.\n\nTHREE BANDS, 6.8 / 3 = about 2.27 m each. Upper course y 0.6 to 2.87: grey mountain rock (#7C8794) with pines (#2F6B4F). Middle course y 2.87 to 5.13: green meadow (#8CC152). Lower course y 5.13 to 7.4: flat floodplain grass turning to delta sand (#E3C88A) on the right, with blue sea (#2E9BD6) at the portal. Waterfall foam is #F4F7F5. Keep the ground flat everywhere; show relief only with props beside the path.\n\nROUTE. Zig-zag, about 17 m long, clear path 1.2 m wide (0.6 m each side of the centre line). Centre line: spawn (1.19, 1.52), CP1 (2.31, 1.52), CP2 (3.99, 1.52), CP3 (5.74, 1.52), bypass A (5.10, 2.72), CP4 (5.04, 4.00), bypass B (3.50, 3.76), CP5 (1.96, 4.00), CP6 (1.54, 6.24), bypass C (2.87, 6.16), CP7 (4.20, 6.40), portal (5.88, 6.40). Spawn faces +x, along the first band. Bypass points are only bends in the path, not checkpoints.\n\nCHECKPOINTS IN ORDER, radius about 0.35 m, each with its label.\n1. (2.31, 1.52) \"Spring: water leaves the rock\".\n2. (3.99, 1.52) \"Steep valley: the stream cuts down\".\n3. (5.74, 1.52) \"Waterfall: hard rock over soft rock\".\n4. (5.04, 4.00) \"Big bend, outside bank: fast water\".\n5. (1.96, 4.00) \"Big bend, inside bank: slow water\".\n6. (1.54, 6.24) \"Floodplain: floods leave fine mud\".\n7. (4.20, 6.40) \"Delta: the river drops its load\".\nPORTAL (5.88, 6.40), radius about 0.45 m: \"The sea\".\n\nHAZARDS, exactly 3, red circles of radius 0.25 m, each beside its segment so players step around it with at least 0.6 m from the centre line to its edge.\nH1 loose rocks at (6.09, 2.72), segment CP3 to CP4, below the waterfall. Bypass A bends the path left; the circle stays inside the usable edge (6.34).\nH2 crumbling bank at (3.50, 4.64), segment CP4 to CP5, on the outer edge of the bend. Bypass B bends the path toward the far end. Show it with small cracked earth pieces.\nH3 deep mud at (2.87, 7.04), segment CP6 to CP7, on the class side, so spectators see players step around it. Bypass C keeps the path away from it. Its near edge is y 7.29, inside the usable area. Flat brown mud patch.\n\nTHE RIVER. Draw it as a flat blue ribbon, never raised, so it is safe to walk over. Upper course: thin (about 0.3 m), from the spring along the path to the waterfall. Middle course: wider (about 0.5 m), a single curve through about (4.9, 3.0), (4.3, 3.9), (3.5, 4.1), (2.4, 4.7) and (1.3, 5.1). The inside of this curve is the far-left side, where CP5 sits; the outside is the near-right side, where CP4 and H2 sit. Lower course: widest (about 0.7 m), along the path, splitting into flat fingers after CP7 that reach the sea. The ribbon must get wider downstream.\n\nHERO PIECES AND VIGNETTES, all outside the 1.2 m path. (a) Spring: a small rock cluster against the far edge near (1.6, 0.75), up to 0.5 m tall, with water at its foot. (b) Steep valley: low grey rocks either side of CP2, at y 0.6 to 0.85 and y 2.2 to 2.7, under 0.6 m tall so both players can see each other, with a few small pines for x 1.0 to 4.0 in the second strip. (c) Waterfall: a shallow rock piece with white and blue water at about (5.7, 0.7), no more than 0.8 m tall, a dark hard slab on top of a paler soft layer. (d) Outside bank: a small steep earth edge, about 0.3 m tall, at about (6.0, 4.3). (e) Inside bank: a flat low beach of pale sand with a few flat pebbles at about (1.0, 3.9), clearly different from (d). (f) Floodplain: flat grass and thin brown silt patches at about (0.8, 6.9). (g) Delta: flat sand fans with thin water fingers between (4.6, 5.4) and (5.4, 7.2); anything crossing the path is flat ground paint. (h) Sea: flat blue water around the portal, filling the corner. Meadow tufts and flowers under 0.3 m in the strip y 4.9 to 5.4, x 3.0 to 6.2. Any larger mountain, tree or sky backdrop is VR only and hidden in MR.\n\nKEEP CLEAR. The whole 1.2 m path, 0.6 m around every checkpoint, the spawn (room for the first student, with the second waiting outside the area until the first is two big steps ahead), the edge margin, and the whole class side: nothing over 0.3 m tall at y above 5.6, so spectators see the mud, delta and sea moments. No people, animals with roles, quizzes, speaking characters, brands, extra stops or extra hazards. No looking up is needed.\n\nVIEW FROM THE SPAWN. The player looks along a grey rocky stream bed with the first stop close ahead and the waterfall at the end of the band. To the right the green meadow and, beyond it, the sand and blue sea beside the class are visible over low props, so the whole journey can be read at a glance. From the portal, players turn to look back over the same low scenery at the whole river.\n\nSPECTATORS AND KEY MOMENTS. The class is along y = 8, outside the area. Key moment 1 (climax): H3 deep mud, then CP7 Delta. Key moment 2: the sea portal. The far-left spring and the far-right waterfall stay visible in the distance as bodies turning across the hall.",
+  "followed": [
+   {
+    "what": "What the game teaches",
+    "how": "Three bands of floor: upper course (stops 1-3), middle course (stops 4-5) and lower course (stops 6-7), each with one hazard."
+   },
+   {
+    "what": "Pace",
+    "how": "The first rule says walk and never run, and that the time bonus is not worth hurrying for. The 300 s limit stays as approved; the warning that it may tempt students to hurry still stands."
+   },
+   {
+    "what": "How many walk at once",
+    "how": "Two students share one route and one floor of 5.8 x 6.8 m."
+   },
+   {
+    "what": "Spacing between the two",
+    "how": "A rule says to start one after the other and stay two big steps (about 1.2 m) apart."
+   },
+   {
+    "what": "Stops and hazards",
+    "how": "7 stops in order, with loose rocks after stop 3, the crumbling bank after stop 4 and deep mud after stop 6."
+   },
+   {
+    "what": "Time limit",
+    "how": "The game's time limit is 300 s, shown as a countdown."
+   },
+   {
+    "what": "Hazards and score",
+    "how": "The rules state 25 points lost and a return to the last stop, 100 per stop, and 300 plus a time bonus at the sea."
+   },
+   {
+    "what": "How the clues are told",
+    "how": "Only stop labels, the intro story and the scenery tell the clues; the layout forbids quizzes and speaking characters."
+   },
+   {
+    "what": "Climax moment",
+    "how": "The deep mud (2.87, 7.04) and the delta (4.20, 6.40) are in the band nearest the class, with only low props there."
+   },
+   {
+    "what": "Colours",
+    "how": "Grey rock, green meadow, sand delta and blue water use the approved palette under morning light."
+   }
+  ],
+  "counts": {
+   "checkpoints": 7,
+   "hazards": 3
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "300",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "morning",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "7",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "players at once",
+    "value": "2, together",
+    "by": "creator"
+   },
+   {
+    "field": "score and send-back",
+    "value": "+100, -25, +300 plus time bonus",
+    "by": "engine"
+   },
+   {
+    "field": "clue wording in labels",
+    "value": "short clue after each stop name",
+    "by": "default"
+   },
+   {
+    "field": "rule when sent back",
+    "value": "walk back, let partner pass",
+    "by": "default"
+   },
+   {
+    "field": "hazard and stop sizes",
+    "value": "0.25 m and 0.35 m radius",
+    "by": "default"
+   },
+   {
+    "field": "prop heights and river curve",
+    "value": "low props, flat ribbon",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

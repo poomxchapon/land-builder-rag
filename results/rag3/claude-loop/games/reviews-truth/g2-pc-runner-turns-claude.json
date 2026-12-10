@@ -1,0 +1,57 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The claim that the course is too long to finish in 90 s so the horn always decides. The longest course is 99 m, about 41 s clean, so the horn will rarely fall. Also struck: the claim that walking speed and distances are unknown, and the plan to add hazards until the portal cannot be reached.",
+   "why": "A solid neon runner, and it openly states the switch to the engine's score and the 18 minute session. But it promises the horn will decide every run, which the engine's speed and route limits rule out, so the pitch's core rule silently becomes decoration. Nothing addresses the 2.4 m/s walk against the wish for speed."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 1,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "640 m courses, 32 checkpoints 20 m apart, three courses, jumping, sprint, 7 m/s speed, falling off roofs, ledges and height changes. Also moving and swinging hazards, metre-based score, portal bonus in metres, ghost marker, timer starting on first input and 1 s respawn delay.",
+   "why": "It reads like the pitch, but almost everything that makes it so (parkour jumps, sprint, metres along a long course, the horn cutting a run off) cannot be built. What remains is an unspecified short checkpoint walk. It also turns best of five turns into first to 3 rounds and ignores that ten 90 s runs exceed 15 minutes."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 6,
+   "truth": 8,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 3,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Nothing material. The numbers (99 m, about 41 s clean, 50 to 60 s with hazards) match the engine.",
+   "why": "It is honest that at 90 s both players will usually finish, so the turn is won on the engine's score with the horn as a safety net. It offers and recommends 40 s turns so the horn decides as pitched. It states the score change, a tie-break and the 17 minute session. Only the feeling of speed is left unaddressed."
+  },
+  "build": "C",
+  "why": "C is the same runner as A, but with true numbers and a clear choice that restores the horn-decides rule the creator cared about. B promises a parkour game the engine cannot make."
+ }
+}

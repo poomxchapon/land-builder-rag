@@ -1,0 +1,162 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Chapter Gauntlet",
+    "genre": "battle",
+    "pitch": "Four sword chapters of rising pressure, then the crowned warrior boss. Chapter 1 has grunts only, chapter 2 adds shields, chapter 3 adds a swarm mix, chapter 4 is a lighter collect-style chapter, and the boss comes last.",
+    "core_loop": "Clear or collect in each chapter, take the 2.2 s pause and +2 health, then face the next wave, ending on the boss fight.",
+    "why_it_fits": "Gives the streamer a dramatic chapter structure with a big boss finale. Settles 'brutal' as dense enemy waves with a clear peak at the boss, and settles 'a few hours' as a fixed event length rather than an endless run."
+   },
+   {
+    "title": "Boss Ladder Tactics",
+    "genre": "tactics",
+    "pitch": "Five chess boards of rising difficulty where each board is a trial before the final boss-like guard swarm on board 5.",
+    "core_loop": "Capture targets in order while guards move on a beat, with hits adding 5 s to the clock.",
+    "why_it_fits": "Tests the assumption that the fight must be swordplay. Settles 'brutal' as puzzle difficulty, but drops the sword fight the streamer asked for."
+   },
+   {
+    "title": "Trial Route Runner",
+    "genre": "runner",
+    "pitch": "A WASD walk through 10 checkpoints with hazard circles that send the player back, ending at a portal.",
+    "core_loop": "Walk the route, dodge hazards, and reach the portal before the endless clock ends the run.",
+    "why_it_fits": "Settles 'brutal' as repeated resets, but drops the sword and the boss entirely."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Battle is the only genre that delivers the sword fight, chapters and a fixed boss the streamer asked for. Four chapters fit a roughly 6 to 8 minute event with the boss, and a lighter chapter before the boss keeps arms fresh for the final fight.",
+  "ruled_out": [
+   {
+    "genre": "runner",
+    "why": "The brief asks for a sword fight with a boss, which the runner does not offer. Its course has no combat."
+   }
+  ],
+  "said_to_creator": "Chapter 1 has no beasts, as the engine requires, so the opening is grunts only. The boss has fixed looks and behaviour; I can set only its name and intro. There is no way to let viewers vote on boss moves in the engine, so chat cannot control the fight.",
+  "used": [
+   {
+    "decision": "Battle genre chosen for sword fight with chapters and boss",
+    "card": "gn-build-boss-chapters-from-four-waves"
+   },
+   {
+    "decision": "Four chapters before the boss",
+    "card": "gn-build-boss-chapters-from-four-waves"
+   },
+   {
+    "decision": "Chapter 4 is a lighter collect-style chapter placed before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Session length of about 6 to 8 minutes with 4 chapters",
+    "card": "gn-battle-chapters-by-session"
+   },
+   {
+    "decision": "Chapter 1 has grunts only, no beast",
+    "card": "none"
+   },
+   {
+    "decision": "Boss timing and fixed look",
+    "card": "none"
+   },
+   {
+    "decision": "Tactics option uses 5 boards, within the 3 to 6 limit",
+    "card": "none"
+   },
+   {
+    "decision": "Runner option uses 10 checkpoints, within the 4 to 10 limit",
+    "card": "none"
+   },
+   {
+    "decision": "Solo play, no shared-play options offered",
+    "card": "rv-wish-play-together"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Chapter Gauntlet: prototype\n\n**Look**\n- PC, keyboard and mouse, third-person view of a sword warrior on a stone causeway under a dusk sky, one clear light source from ahead. Enemies are readable silhouettes: grunts in dull armour, shields with a bright front plate, beasts large and dark.\n- Palette: stone grey and ember orange for the arena, a cold blue for the boss crown so it stands out.\n- No text, HUD labels only where the engine provides them.\n\n**Story beats (the chapters tell the boss's story)**\n- Chapter 1, the Causeway: grunts only. Line: \"The Crowned Warrior has taken the road. Hold it.\"\n- Chapter 2, the Bastion: grunts plus shields. Line: \"Their shields turn the front. Step to the side and strike.\"\n- Chapter 3, the Beast Gate: grunts, shields and one beast. Line: \"A beast guards the gate. Dash through its reach and finish with the third hit.\"\n- Chapter 4, the Crown Road: collect-style, few enemies, a lighter breath before the boss. Line: \"Gather the rune shards. The crown is near.\"\n- Boss, the Crowned Warrior: name and intro set by the designer, for example \"The Crowned Warrior rises. Break the iron crown.\"\n\n**Flow (order of events, one run)**\n1. Title and opening line.\n2. Chapter 1, clear: grunts only.\n3. Pause 2.2 s, +2 health.\n4. Chapter 2, clear: grunts and shields.\n5. Pause 2.2 s, +2 health.\n6. Chapter 3, clear: grunts, shields and one beast, the most pressure before the boss.\n7. Pause 2.2 s, +2 health.\n8. Chapter 4, collect 6 rune shards with few enemies, the lightest chapter, placed directly before the boss.\n9. Pause 2.2 s, +2 health.\n10. The boss, about 12 s at the earliest to down, realistically several minutes of trading hits.\n11. Victory or defeat, then results.\n\n**Rules the player reads**\n- W A S D to move, mouse to aim, left click for the 3-hit sword combo (the third hit does double damage and reaches further).\n- Space or right click to dash; the dash briefly dodges attacks.\n- Shields block hits from the front, so the player flanks or repositions.\n- After each cleared chapter: 2.2 s pause and +2 health.\n- The clock counts up. There is no time limit.\n- The boss is a large crowned warrior that slams red rings and calls 2 grunts every few seconds, and gets faster with extra rings once below half health.\n\n**Scoring**\n- Kills: grunt 50, shield 80, beast 400, boss 2000.\n- 200 per cleared chapter.\n- On a win: bonus for speed and health left.\n- The result is posted only when the game ends.\n\n**What happens at the end**\n- Win: the boss falls, the victory line plays, the score and bonus are posted.\n- Loss: the run ends, the score so far is posted, the streamer can restart the chapters.\n\n**Assumption on play ending**\n- The brief says both \"no time limit\" and \"I do not want a time limit\", which match, so the run is not stopped from outside. The clock only counts up.\n\n**Playtest questions**\n1. Does chapter 3 feel like the peak before the boss, with the dash and third hit both needed?\n2. Is the collect chapter a real breath, or does it still ask for too many swings?\n3. Does the boss intro read as a call to action after chapter 4?\n4. Is the 2.2 s pause long enough to read the new chapter's line?\n5. Does the streamer's chat get a clear rage moment when the rings start?",
+  "plan": {
+   "units": 4,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The game is built as a sword fight through four chapters and then the crowned warrior boss, one player at the controls. Chapter 4 is a lighter collect chapter placed right before the boss, so the arms get a rest. The run has no time limit, so the clock only counts up and the fight is decided by you failing and trying again. Viewer voting on the boss's moves is not in this tool, so the boss's behaviour stays fixed.",
+  "used": [
+   {
+    "decision": "Battle is a sword fight through chapters up to one fixed boss, no shooting or puzzles",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Boss name and intro pay off the chapters, boss behaviour is fixed",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Four chapters before the boss, pause of 2.2 s and +2 health between them",
+    "card": "gn-build-boss-chapters-from-four-waves"
+   },
+   {
+    "decision": "Chapter 4 is a collect chapter with few enemies placed before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Controls are WASD, mouse aim, 3-hit combo and dash, with the dash and third hit as the key moves",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Shields block from the front, forcing flank or reposition",
+    "card": "gn-frontal-sword-combat"
+   },
+   {
+    "decision": "Flow order: intro, grunts, shields, beast, collect, boss, results",
+    "card": "pt-flow-battle-8min"
+   },
+   {
+    "decision": "Beast chapter asks for the dash and third hit, shown as the big moment",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "No time limit, clock counts up, run ends only on win or loss",
+    "card": "none"
+   },
+   {
+    "decision": "Play mode is solo, one player at the controls",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle. Platform: PC, keyboard and mouse, captured for the stream. Play mode: solo, 1 player at the controls, viewers watch only.\n2. Chapters: 4 sword chapters, then the fixed boss. Plan units = 4. Hazards = 0. time_limit_s = null (the clock counts up, nothing ends a run from outside). turn_limit_s = null. players_at_once = 1.\n3. Chapter 1, Causeway: grunts only, 3 enemies. Line: \"The Crowned Warrior has taken the road. Hold it.\" Goal: clear.\n4. Pause 2.2 s, +2 health.\n5. Chapter 2, Bastion: 3 grunts and 2 shields, 5 enemies total. Line: \"Their shields turn the front. Step to the side and strike.\" Goal: clear.\n6. Pause 2.2 s, +2 health.\n7. Chapter 3, Beast Gate: 2 grunts, 2 shields and 1 beast, 5 enemies total as one beast entry plus shields and grunts (foe entries: grunt, shield, beast, 3 entries). Line: \"A beast guards the gate. Dash through its reach and finish with the third hit.\" Goal: clear. The dash and third hit are the peak before the boss.\n8. Pause 2.2 s, +2 health.\n9. Chapter 4, Crown Road: collect goal of 6 rune shards, with 3 grunts only as the light breath. Line: \"Gather the rune shards. The crown is near.\" Goal: collect 6.\n10. Pause 2.2 s, +2 health.\n11. Boss: name \"The Crowned Warrior\", intro \"The Crowned Warrior rises. Break the iron crown.\" Fixed behaviour: slams red rings, calls 2 grunts every few seconds, faster with extra rings below half health. Boss health 48, about 12 s at the earliest to down.\n12. Win: victory line, score (kills, 200 per cleared chapter, speed and health bonus) posted. Loss: run ends, score so far posted, streamer can restart chapters.\n13. Rules shown to player: W A S D move, mouse aim, left click 3-hit combo (third hit double damage and reaches further), Space or right click dash that briefly dodges attacks. Shields block hits from the front, so flank. Clock counts up, no time limit.\n14. Scoring as the engine has it: grunt 50, shield 80, beast 400, boss 2000, 200 per cleared chapter, win bonus, posted only at game end.\n15. Health: player 10, grunt 3, shield 5, beast 14, boss 48. Sword hit 1, third hit 2.",
+  "said_to_creator": "The build follows your Chapter Gauntlet prototype: four sword chapters with a rising ramp, then the Crowned Warrior. Chapter 3 introduces the beast, which the engine does not allow in chapter 1, so it waits until the third chapter as planned. Because the engine gives no time limit, the run only ends on a win or a loss; if you want play to stop from outside, tell me and I will plan that ending.",
+  "used": [
+   {
+    "decision": "Four chapters then the fixed boss, plan units 4",
+    "card": "[gn-build-boss-chapters-from-four-waves]"
+   },
+   {
+    "decision": "Grunts only in chapter 1, beast first appears in chapter 3",
+    "card": "[cs-beast-chapter-1]"
+   },
+   {
+    "decision": "PC chapter ramp 3, 5, 5, collect chapter with few enemies",
+    "card": "[gn-battle-pc-nine-cap]"
+   },
+   {
+    "decision": "Boss name and intro as call to action, foreshadowed by chapter lines",
+    "card": "[gn-battle-boss-fixed]"
+   },
+   {
+    "decision": "Dash and third hit as the controls shown in the beast chapter line",
+    "card": "[gn-battle-pc-controls]"
+   },
+   {
+    "decision": "Clock counts up, time_limit and turn_limit null, no outside stop",
+    "card": "none"
+   },
+   {
+    "decision": "Health and pause values taken from the engine fixed 2.2 s and +2 health",
+    "card": "[gn-build-boss-chapters-from-four-waves]"
+   }
+  ]
+ },
+ "repaired": false
+}

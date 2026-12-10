@@ -1,0 +1,213 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Crown of Dishes",
+  "description": "A hard five-chapter sword fight in the flat lounge against the Sink King. Lowest score does the washing up.",
+  "game": {
+   "title": "Crown of Dishes",
+   "goal": "Get through five chapters and cut down the Sink King with the highest score in the flat.",
+   "story": "The Sink King has claimed the flat and his lackeys guard a mountain of dirty plates. Fight through his guard, hold the sink, and cut him down. Whoever scores lowest serves him for a week.",
+   "rules": [
+    "Swing the right controller to attack. The third hit of a combo hits twice as hard.",
+    "Step out of the red rings. Walk only, no running.",
+    "Beat each chapter's goal to move on: clear, defend the mug, or hold the sink.",
+    "Suds streak: 3 kills within 6 seconds make your sword hit harder for 6 seconds and add 50 points.",
+    "You have 10 health. Lose it all and your run is over. A golden heart may appear in chapter 3 and heals 2.",
+    "Beat the Sink King. After all five runs, the lowest score does the dishes."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight",
+    "body": "#4b2a6b",
+    "cape": "#d4af37"
+   },
+   "speed": 1.1,
+   "boss": {
+    "name": "The Sink King",
+    "intro": "The pile has a crown. Cut him down or scrub forever."
+   },
+   "chapters": [
+    {
+     "title": "Sponge Thieves",
+     "line": "His lackeys want your sponge.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Pan Lids",
+     "line": "They brought pan lids.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Last Clean Mug",
+     "line": "Defend the last clean mug.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 45,
+      "text": "Protect the mug"
+     }
+    },
+    {
+     "title": "Take Back the Sink",
+     "line": "Take back the sink. Something crowned is stirring.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 4
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 30,
+      "text": "Hold the sink"
+     }
+    },
+    {
+     "title": "The King's Last Guard",
+     "line": "The King's last guard.",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.last = -99;\ngame.on('start', function () {\n  game.vars.streak = 0;\n  game.vars.last = -99;\n});\ngame.on('chapter', function (i) {\n  game.vars.streak = 0;\n  if (i === 2) {\n    game.timer(20, 'soap');\n  }\n  if (i === 4) {\n    game.enemy('swarm', 0, -3);\n  }\n});\ngame.on('kill', function (e) {\n  var t = game.state.time;\n  if (t - game.vars.last <= 6) {\n    game.vars.streak = game.vars.streak + 1;\n  } else {\n    game.vars.streak = 1;\n  }\n  game.vars.last = t;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.power(1.5, 6);\n    game.score(50);\n    game.fx(e.x, e.z, '#d4af37');\n    game.say('Suds streak', 'Your sword hits harder for 6 seconds.');\n  }\n});\ngame.on('timer', function (tag) {\n  if (tag === 'soap') {\n    game.item({ tag: 'soap', color: '#d4af37', shape: 'heart' });\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'soap') {\n    game.heal(2);\n    game.fx(e.x, e.z, '#d4af37');\n  }\n});\n"
+  },
+  "art_change": "The engine's dark theme with the keep scene is the closest to deep purple and tarnished gold. The real lounge stays visible and there is no custom sink, mug or crown model inside the game. The hero's purple and gold colours are set on the knight.",
+  "followed": [
+   {
+    "what": "Look: mixed reality in the lounge, mock-royal purple and gold, red for danger",
+    "how": "The dark theme at dusk with a purple and gold knight hero. The real room is visible, and red rings stay the only red."
+   },
+   {
+    "what": "Five chapters then the Sink King, no beasts",
+    "how": "Five chapters with the prototype's titles, lines, enemies and goals, then the boss The Sink King with the prototype's intro line. No beast appears anywhere."
+   },
+   {
+    "what": "Chapter goals: clear, clear, defend 45 s, capture 30 s, clear",
+    "how": "Each chapter uses exactly these goals, so there are three different kinds."
+   },
+   {
+    "what": "Chapter 5 includes 1 swarm",
+    "how": "A chapter holds at most 3 enemy kinds, so the script adds the single swarm enemy when chapter 5 starts. The total is 6, the MR limit."
+   },
+   {
+    "what": "Speeds rising from 0.9 to 1.3",
+    "how": "The engine has one speed for the whole game, so it is set to 1.1. This is a default to tune in playtest, up to 1.4."
+   },
+   {
+    "what": "No time limit, clock counts up",
+    "how": "No time limit is set. The clock counts up for the leaderboard."
+   },
+   {
+    "what": "Rules the player reads: swing, step out of rings with no running, goals, 10 health, beat the King",
+    "how": "All appear in the rules, with no dash or run mentioned, plus the Suds streak and the golden heart."
+   },
+   {
+    "what": "Scoring and flat rules (kills, chapter bonus, one counted run each, lowest score washes up)",
+    "how": "The engine scores kills and cleared chapters, and the goal line names the lowest score as the loser. The one counted run, the photo of the score and the tie rule are flat rules outside the game."
+   },
+   {
+    "what": "One player at a time, four watch from outside the 3.5 x 4 m floor",
+    "how": "The game is built for one hero in the arena at once, and the other four watch the player's moves from the side."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep",
+    "by": "default"
+   },
+   {
+    "field": "light",
+    "value": "dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "5 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "speed",
+    "value": "1.1",
+    "by": "default"
+   },
+   {
+    "field": "script rule",
+    "value": "Suds streak and golden heart",
+    "by": "default"
+   },
+   {
+    "field": "swarm in chapter 5",
+    "value": "added by script",
+    "by": "engine"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

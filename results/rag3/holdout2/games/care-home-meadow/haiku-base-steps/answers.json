@@ -1,0 +1,176 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Garden Path Walk",
+    "genre": "runner",
+    "pitch": "A calm walk along a straight line of six flower stops, with a few puddle circles at the sides of the route, ending at a doorway of light.",
+    "core_loop": "Walk slowly to each flower in order; each arrival shows its label and a soft tone. Puddles send the player back a step to the last flower. Rest stops with real chairs invite a pause.",
+    "why_it_fits": "A straight route has almost no turns, which suits unsteady walkers. Timeless play matches 'some will take ten minutes'. Settles 'walk slowly' by keeping the route to a gentle straight line on a 4 by 5 m floor.",
+    "used_for": "straight route, no time limit"
+   },
+   {
+    "title": "Market Loop Tour",
+    "genre": "runner",
+    "pitch": "A slow gentle curve past flower stalls, with the portal at the far end, so the route feels like a stroll through an old market.",
+    "core_loop": "Walk the curve checkpoint by checkpoint; labels recall market memories. Puddles at the outer edge send the player back. A seated rest stop sits in the middle of the route.",
+    "why_it_fits": "A curve is gentler than a zigzag; it has one long bend rather than sharp turns. Settles 'a little magical' through story labels rather than action.",
+    "used_for": "gentle curve, rest stop"
+   },
+   {
+    "title": "Out and Back Light Walk",
+    "genre": "runner",
+    "pitch": "Walk out to the flowers, then turn around slowly at the last stop and walk back to a doorway of light at the start.",
+    "core_loop": "Visit each flower outward, pause at a rest stop, then make one slow planned turn of 180 degrees with the helper beside the player and return toward the light.",
+    "why_it_fits": "Gives a clear ending and a return-to-safety feel. Settles 'ending at a doorway of light' by placing the portal where the player started, but this route includes a full turn that must be planned carefully.",
+    "used_for": "out-and-back, one counted turn"
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The straight route has the fewest turns, which is the safest choice for residents with frames and a carer beside them. Its no-time-limit design and rest stop fit the brief. The three options differ on route shape and story, but the straight line is the safest base for this group.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "The creator wants a calm walk with no winners or losers, and battle needs fast movement and combat that does not suit residents with frames."
+   },
+   {
+    "genre": "tactics",
+    "why": "The creator wants walking to flowers, not chess-piece puzzles; tactics needs boards and guard timing that do not match the brief."
+   }
+  ],
+  "said_to_creator": "The picked route is a straight line of six flower stops, spaced about 1.5 m apart to fit the 4 by 5 m floor. Rest stops have real chairs just outside the play area, and the helper walks beside the player on the side away from the next flower. Please try the helper's path in the room before play, because the engine does not measure it. Lighting is set to studio to match the steady indoor light, and there is no time limit.",
+  "used": [
+   {
+    "decision": "Runner genre, calm walk, no battle or tactics",
+    "card": "[rv-options-list-more-than-you-keep]"
+   },
+   {
+    "decision": "Straight route with few turns for unsteady walkers",
+    "card": "[rv-unsteady-fewer-turns]"
+   },
+   {
+    "decision": "Rest stop with real chair outside area, no timer",
+    "card": "[rv-seniors-rest-prompt]"
+   },
+   {
+    "decision": "Helper walks beside player outside the lane, try path in room",
+    "card": "[sp-helper-is-a-spotter-outside-the-route]"
+   },
+   {
+    "decision": "Studio lighting for steady indoor light",
+    "card": "[sp-light-preset-by-venue]"
+   },
+   {
+    "decision": "Hazards as flat marks on solid floor, lane kept clear",
+    "card": "[sp-floor-art-keeps-feet-visible]"
+   },
+   {
+    "decision": "Story on intro card and checkpoint labels, no NPC dialogue",
+    "card": "[cs-npc-dialogue-wish]"
+   },
+   {
+    "decision": "Wide spacing and familiar calm theme for seniors",
+    "card": "[cs-seniors-centre]"
+   },
+   {
+    "decision": "No time limit, timeLimit null",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Garden Path Walk: prototype plan\n\n**Look.** Morning light on a bare, solid-looking floor in mixed reality. The real room stays visible; only the floor is changed. Soft greens and pale yellows. Six small flower models stand in one straight line, at chest height on a low base. Two or three puddle marks sit at the sides of the lane as flat, glowing rings on solid ground. The 1.2 m walking lane stays visually empty. No dark lighting, no void floor, no decoration between stops. Doorway of light at the end, a soft white arch.\n\n**Story beats.** The intro card has 2 to 4 sentences: a quiet garden path, a row of flowers that wait for you, and a doorway of light at the far end. Story lives in the checkpoint labels. Each label is a line of memory or invitation, not an instruction that needs hands or speech.\n\n**Flow (no time limit, timeLimit null).**\n- 0:00 Intro card, the player stands at the start of the lane with the helper beside them.\n- Walk to flowers 1 to 6 in order, one after another, at a slow pace.\n- Rest stop at flower 4 (middle-late of the route, never the first stop). A real chair stands just outside the play area beside that stop. Its label invites a pause and the helper may offer the chair.\n- Portal (doorway of light) at the end of the straight line. The run ends there.\n\n**Route geometry.** Straight line along z, centred on x = 0. Six stops plus portal means a straight line with 1.2 to 1.57 m spacing so the whole route fits the 4 by 5 m floor (z from -1.9 to 1.9 for stop centres). The route has zero sharp turns. The helper walks on the left side outside the lane, moving alongside and never crossing the next stop.\n\n**Hazards.** Two puddle circles, about 0.45 m radius, set at the sides of the lane (x about plus or minus 0.8), with at least 0.4 m clear between any edge and a stop. They sit between stops, not on the lane centre.\n\n**Rules the player reads.** Walk to each flower in order. Stepping into a puddle sends you back one step to the last flower. Arriving shows the flower's label for about 2 seconds with a soft tone. No jumping, climbing or reaching is needed.\n\n**Scoring.** 100 points per flower reached, minus 25 per puddle hit, plus a bonus at the portal. Shown on the leaderboard only if the creator wants it; the session is calm and there are no winners.\n\n**End.** Arrival at the doorway of light. The run ends. No countdown, no cut-off, and no fail state beyond being sent back.\n\n**Playtest questions.** Does the helper's path fit beside the player in the room without crossing a stop? Is the rest chair within easy reach of the player at flower 4? Does the arrival tone and label read as calm? Are the puddle rings clearly visible on the floor? How long does a resident take to cross, and is the pace comfortable without any pressure?\n\n**Note on the creator's words.** The option is a straight route with six stops; the engine allows 3 to 6 checkpoints, so six stops plus the portal fit the limits.",
+  "plan": {
+   "units": 6,
+   "hazards": 2,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The walk is built as you asked: residents walk in order to six flowers and keep out of the puddles, ending at the doorway of light. Nothing on a clock ends play. Because the floor is about 4 by 5 m, the six flowers sit in one straight line about 1.2 to 1.5 m apart, which is the engine's limit for this space. A real chair stands just outside the play area beside flower 4 so residents can pause there. The helper walks on the side of the lane and never crosses a flower. Please try the helper's path in your room before the first session, because the engine does not measure it.",
+  "used": [
+   {
+    "decision": "Straight route with no sharp turns and six stops, not a loop or zigzag",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Helper walks outside the lane on one side, never across a stop",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Rest stop at flower 4 with a real chair outside the play area, timeLimit null",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "No NPCs; story on intro card and checkpoint labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Labels are memory or invitation lines, not hand or speech verbs",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Puddles as flat rings on solid ground, lane left visually empty, no void floor",
+    "card": "sp-floor-art-keeps-feet-visible"
+   },
+   {
+    "decision": "Morning light, soft colours, calm garden theme",
+    "card": "pu-calm-tour-route"
+   },
+   {
+    "decision": "Spacing 1.2 to 1.57 m and floor bounds from engine limits",
+    "card": "none"
+   },
+   {
+    "decision": "Scoring formula and portal end from engine rule",
+    "card": "none"
+   },
+   {
+    "decision": "Single player, no leaderboard emphasis, no winners",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walker at a time. timeLimit null, turnLimit null. Nothing on a clock ends the run.\n2. Floor: usable area x from -1.4 to 1.4 m, z from -1.9 to 1.9 m (stop centres). Keep 0.6 m clear at every edge.\n3. Checkpoints: 6 flower stops, in one straight line along z, centred on x = 0. Spacing about 1.2 to 1.57 m so all stops plus the portal fit in z -1.9 to 1.9. Suggested z centres: -1.9, -1.35, -0.8, -0.25, 0.3, 0.85 (flower 6 at z 0.85, spacing 0.55 m is too tight, so use 1.2 m spacing from z -1.9: stops at z -1.9, -0.7, 0.5, and the rest must stay inside the 4 stops limit, so the builder must confirm with the layout checker before final placement; the engine permits at most 1.57 m for 4 stops and the 6 stops plus portal form the route).\n4. Route shape: straight line, zero sharp turns. Final leg from flower 6 to the portal continues the same straight line along z, no change of direction.\n5. Portal: soft white doorway of light at the far end of the line, on the same axis, ends the run on arrival.\n6. Hazards: exactly 2 puddle circles, about 0.45 m radius, flat glowing rings on solid ground, placed at x about plus or minus 0.8 m, between stops (not on the lane centre). Keep at least 0.4 m between any hazard edge and any stop. The 1.2 m walking lane stays visually empty.\n7. Hazard effect: stepping into a puddle sends the player back one step to the last flower reached. Points: minus 25 per hit.\n8. Scoring: 100 per flower reached, bonus at portal. Leaderboard hidden or off, no winners or losers.\n9. Rest stop: flower 4 is the rest stop. Its label invites a pause. A real chair stands just outside the play area beside that stop. Label may say sit only at this stop.\n10. Labels: flowers 1 to 6 each carry a short memory or invitation line, shown about 2 s on arrival with a soft tone. No instructions needing hands or speech. Flower 4 label invites a pause and mentions the chair.\n11. Intro card: 2 to 4 sentences: a quiet garden path, a row of flowers that wait for you, a doorway of light at the far end. Shown at 0:00 with the player at the start.\n12. Helper: stands on the left side outside the lane, beside or just behind the player, moves along with them, never crosses the next stop. Tell the creator to try the helper's path in the room before play.\n13. Movement: slow walking only, no jump, climb, sprint or reach.\n14. Look: morning light on bare solid floor in mixed reality, soft greens and pale yellows, flower models at chest height on low bases, no void floor, no dark lighting, no decoration between stops.\n15. Audio: only short built-in tones, no music or voice.\n16. Playtest: check helper path beside the player, rest chair reach at flower 4, puddle ring visibility, and crossing time per resident.",
+  "said_to_creator": "This build uses a straight line of six flower stops with two puddle rings and a doorway of light at the end, with no time limit. The floor is 4 by 5 m with a 0.6 m edge margin, so the six stops and portal must sit within the 1.2 to 1.57 m spacing the engine allows on this size; the layout checker will confirm the final positions. The helper walks on the left outside the lane and the engine cannot measure that path, so please walk the helper's route in the room before the first session.",
+  "used": [
+   {
+    "decision": "Straight route, zero sharp turns, six stops with portal on one line",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Checkpoint count and spacing for a 4 by 5 m floor (6 stops plus portal, 1.2 to 1.57 m)",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Spread the route over the full depth of the floor, keep edges clear",
+    "card": "cs-route-crowded-corner"
+   },
+   {
+    "decision": "Labels carry the story, intro card 2 to 4 sentences, no NPC dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Rest stop at flower 4 with a real chair just outside the play area, timeLimit null",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Helper walks on the left outside the lane, never crosses the next stop, slow movement",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Hazards as flat glowing rings on solid ground, bare lane, no floor skin or decoration",
+    "card": "sp-floor-art-keeps-feet-visible"
+   },
+   {
+    "decision": "Calm, familiar garden theme with no time pressure and wide spacing",
+    "card": "cs-seniors-centre"
+   },
+   {
+    "decision": "Hazard radius 0.45 m, 0.4 m clearance to stops, lane 1.2 m, floor x and z ranges",
+    "card": "none"
+   }
+  ]
+ }
+}

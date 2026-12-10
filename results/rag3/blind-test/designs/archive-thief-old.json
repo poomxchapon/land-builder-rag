@@ -1,0 +1,621 @@
+{
+ "id": "archive-thief",
+ "set": "tactics",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 43.055,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14451,
+    "output": 4147,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-turn-taking-tactics-time-trial",
+    "gn-tactics-pvp-pitfall",
+    "gn-tactics-story-wrap",
+    "cs-pc-gamers",
+    "cs-pc-fantasy-story",
+    "st-example-tactics",
+    "cs-pc-classroom-lab",
+    "un-default-play-mode",
+    "th-formal-players-objectives"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 32.894,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16242,
+    "output": 3546,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-tactics-story-wrap",
+    "gn-turn-taking-tactics-time-trial",
+    "st-example-tactics",
+    "pt-flow-tactics-8min",
+    "st-tactics-arc",
+    "pt-sb-tactics-beats",
+    "gn-build-tactics-around-ordered-captures-and",
+    "cs-pc-fantasy-story",
+    "st-tactics-piece-roles"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 17.959,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17531,
+    "output": 1853,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-tactics-story-wrap",
+    "st-example-tactics",
+    "gn-turn-taking-tactics-time-trial",
+    "st-tactics-arc",
+    "gn-build-tactics-around-ordered-captures-and",
+    "st-tactics-piece-roles"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Five Folios",
+    "pitch": "You are a thief who takes the shape of a chess piece, and the archive is five boards deep. Read the guards' lines, find the order that works, and leave with all five manuscripts.",
+    "core_loop": "Study the guards' attacked squares and their beat, plan the line, then capture the parts of the manuscript in order without landing on a watched square.",
+    "mechanics": "Tactics on 5 boards of 6 x 8, one manuscript per board. The targets are its parts, captured in a set order. Board 1, knight: plan several jumps ahead, because the nearest target is rarely one jump away. Board 2, rook: tables cut the long lanes, so the question is where to stop. Board 3, bishop: you live on one colour and look for the safe diagonals. Board 4, knight again: cracked squares limit your footing, so the obvious path is not the one to take. Board 5, queen: every line is open to you, but the guards cover most of the squares you want. Guards rise from 2 to 3 or more and their beat tightens from about 2.5 s to 1.5 s. Solo, no time limit: the clock only counts up for the leaderboard.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from planning a line and then timing it against the beat; fantasy comes from being the piece, a thief who changes shape for each room.",
+    "environment_fit": "Made for a computer with mouse and keyboard: the board and the watched squares can be read on one screen, seated, with no real room needed.",
+    "players_fit": "Club players already know the moves and attacked squares, so there is little to teach and the difficulty can start high.",
+    "theme": "A night archive told through the story lines: reading room, long stacks, map gallery, broken cellar and sealed vault. The boards keep the tactics kit's own look.",
+    "lighting": "night",
+    "route": "Zig-zag lines across each board, set by the piece's own move and the order of the captures.",
+    "risks": [
+     "The guards patrol on a beat and do not think like an opponent, so strong players may solve a board quickly and then race only the clock.",
+     "Code generates each board and proves it can be solved, but each board's special idea must be checked by playing it."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "collect",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Anyone glancing at the screen can follow the piece, its current target and the watched squares, and compare clear times on the leaderboard.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Deep for planners, but a solved board has less to offer the second time.",
+     "mr_fit": "Scored as fit to the PC platform: one readable board on one screen, though the beat adds mouse pressure.",
+     "players_fit": "Adult club chess players asked for real difficulty, and chess movement is the whole game.",
+     "buildability": "Five boards and four piece kinds are native to the engine; holding one clear idea per board needs tuning."
+    },
+    "confidence": "high",
+    "genre": "tactics",
+    "why": "The brief describes a chess-piece thief and wants each board to have its own idea, which is what the tactics engine offers. Five manuscripts map directly to five boards, and a different constraint on each one raises the difficulty through thinking as well as speed.",
+    "sources": [
+     "gn-tactics-story-wrap",
+     "gn-tactics-pvp-pitfall",
+     "gn-turn-taking-tactics-time-trial",
+     "cs-pc-gamers",
+     "th-formal-players-objectives"
+    ]
+   },
+   {
+    "title": "The Black Archive",
+    "pitch": "The alarm has gone off and stealth is over. Fight through five halls with sword and dash, win a manuscript in each, then face the Archivist who holds the way out.",
+    "core_loop": "Read the warning rings, dash clear, strike in the gap, and meet the hall's own goal to win its manuscript.",
+    "mechanics": "Battle with 5 chapters and a boss, third person with a 3-hit combo and a dash. Each hall has a different goal: clear the gatehouse of grunts; collect the scattered leaves among swarms; hold a zone in the map room against shields and archers; defend the copying desk from bombers; survive the collapsing stacks with rain and a beast. The game's own rule: each hall won leaves a manuscript on the floor, and carrying it to a marked zone gives a short speed boost. Then the boss, the Archivist. Solo, no time limit: the clock only counts up.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Fantasy is the master thief fighting the way out; challenge is reading mixed enemies under pressure.",
+    "environment_fit": "Uses the PC's third-person camera, mouse and keyboard, so fast dashes are comfortable; no real space is needed.",
+    "players_fit": "Suits adults who like reading threats and priorities, but it tests reflexes more than chess skill.",
+    "theme": "Dark theme in the ruined keep scene at night, standing in for the archive. Enemies keep their own look.",
+    "lighting": "night",
+    "route": "A hub in each hall: the fight centres on one open floor, with trips out to the zones and back.",
+    "risks": [
+     "There is no chess movement: the thief is a chess piece only in the story, not in how it plays or looks.",
+     "Adults who came for thinking may find the reflex difficulty the wrong kind of hard."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. On the screen the warning rings, dashes and boss fight are easy to follow without explanation.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Five different goals and a boss give variety and a strong climax.",
+     "mr_fit": "Scored as fit to the PC platform: third-person sword and dash suit mouse and keyboard very well.",
+     "players_fit": "The brief's chess players get hard play, but nothing that uses their chess.",
+     "buildability": "All five goals and the enemy kinds exist; only the carry rule needs its own script."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "The engine has five chapter goals, so each of the five manuscripts can have its own idea in action form. It gives the strongest thief fantasy and a real climax, at the cost of the chess that the concept starts from.",
+    "sources": [
+     "cs-pc-gamers",
+     "th-formal-players-objectives",
+     "cs-pc-fantasy-story"
+    ]
+   },
+   {
+    "title": "Last Bell at the Archive",
+    "pitch": "You have 15 minutes before the last bell. Walk the spiralling archive inward, take five manuscripts past the watched floor, and slip out through the hidden door.",
+    "core_loop": "Find the next stop, read the gap between the red circles, walk a clean line, and bank the checkpoint.",
+    "mechanics": "Runner walked with WASD: 10 checkpoints in order, two for each manuscript (reach the room, then take the book), and the exit portal at the end. 10 hazards are the fixed floor spots the watch can see, two per room, and each room has its own idea: a straight gap, a double bend, a narrow pair, a false shortcut, and the vault ring. Touching one sends you back to the last checkpoint and costs 25 points. Time limit 900 s, solo, with a leaderboard.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Fantasy is prowling a huge archive at night; challenge is keeping a clean line for the best score before the bell.",
+    "environment_fit": "On a computer the archive can be far larger than any room, seen while walking with WASD, with no real floor to fit.",
+    "players_fit": "Easy to control for adults of any gaming skill, but route reading is a lighter test than club players expect.",
+    "theme": "A moonlit library of tall shelves, reading desks and giant chess-piece statues if the model library has suitable ones; otherwise fantasy castle pieces.",
+    "lighting": "night",
+    "route": "A spiral from the outer gate inward to the vault, where the portal stands.",
+    "risks": [
+     "Hazards are fixed circles that do not patrol, so once the route is learned the difficulty drops.",
+     "A clean walk may take far less than 15 minutes, so the time limit may only matter for careful first runs."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "escape",
+     "social": "solo",
+     "route": "spiral"
+    },
+    "spectator_view": "No spectators are planned. Anyone near the screen sees the walk through the archive, and the final score can be compared on the leaderboard.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Good atmosphere, but the action is mostly walking and avoiding.",
+     "mr_fit": "Scored as fit to the PC platform: WASD works, but walking is less rich with keys than on foot.",
+     "players_fit": "Club players want real difficulty, and fixed hazards offer little calculation.",
+     "buildability": "Checkpoints, hazards, portal and time limit are all native to the engine."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This option makes the archive itself the star and gives the theft a deadline the other two genres cannot have. It is the simplest to build and the most atmospheric, but it answers the request for real difficulty least.",
+    "sources": [
+     "cs-pc-gamers",
+     "th-formal-players-objectives",
+     "un-default-play-mode"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Five Folios is my pick because it is the only option where chess skill is the difficulty, with five boards for five manuscripts and a separate idea on each."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Five Folios",
+  "logline": "You are a thief who takes the shape of a chess piece: read the guards' lines in five archive rooms, find the capture order's one good route, and leave with all five manuscripts.",
+  "pillars": [
+   "Think first: every board is a chess problem with its own idea",
+   "Fair but hard: watched squares and the next target can always be read",
+   "You are the piece: each new shape has a reason in the heist"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a giant chessboard with clean, readable squares",
+   "mood": "Quiet, tense, a night break-in",
+   "prompt_style": "stylized low-poly 3D, flat shaded, giant chessboard at night, deep blue shadows, warm parchment highlights, clear red watched squares, quiet heist tension",
+   "palette": [
+    "#141B33",
+    "#2E3A5C",
+    "#E8D9B0",
+    "#C9973F",
+    "#C43D3D"
+   ],
+   "palette_names": [
+    "Night ink",
+    "Shelf blue",
+    "Parchment",
+    "Lamp gold",
+    "Watched red"
+   ]
+  },
+  "key_art": {
+   "caption": "The sealed vault: the queen is one move from the last part of the fifth folio, and the guards' lines are about to shift.",
+   "prompt": "Third-person high three-quarter camera over a giant 6 by 8 chessboard in a dark night setting, stylized low-poly 3D, flat shaded. A single pale queen chess piece, the player, stands on a safe square in the foreground. Three dark guard chess pieces stand across the board, and the squares they attack are tinted red. One target piece with a warm gold highlight stands at the far side next to a red square. Two simple tables block lines. Deep blue shadows, warm parchment light on the board, tense and quiet, as seen on a computer screen during play."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Reading room: the knight",
+    "caption": "Over the desks like a cat burglar. Two guards, three parts of the first folio, and the nearest part is several jumps away.",
+    "player_does": "As the knight, studies the watched squares, plans a chain of jumps and captures the parts in order."
+   },
+   {
+    "beat": "middle",
+    "title": "Long stacks and map gallery: rook, then bishop",
+    "caption": "The thief becomes a rook to run the straight aisles, where tables decide where to stop. Then a bishop, slipping between the maps on one colour while a third guard joins the watch.",
+    "player_does": "As the rook, picks safe stopping squares; as the bishop, finds the safe diagonals and waits for the right beat."
+   },
+   {
+    "beat": "climax",
+    "title": "Broken cellar into the sealed vault: knight, then queen",
+    "caption": "The knight returns where cracked squares spoil the obvious path. Then the thief takes the archive's strongest shape: every line is open to the queen, but three guards cover most of the squares she wants, on the fastest beat.",
+    "player_does": "As the knight, plans around the cracked squares; as the queen, takes five parts in order, the last one beside a watched square on the right beat."
+   },
+   {
+    "beat": "end",
+    "title": "Five folios, one clear time",
+    "caption": "The fifth folio is complete and the archive is empty. The thief leaves, and the final time goes on the leaderboard.",
+    "player_does": "As the victorious queen, sees the total time and decides whether a cleaner line could beat it."
+   }
+  ],
+  "hud": [
+   "Board number and story line",
+   "Current piece",
+   "Next target and parts left",
+   "Watched squares marked on the board",
+   "Clock counting up"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Intro card: the heist, the capture order and the watched squares"
+   },
+   {
+    "t": "0:30",
+    "what": "Board 1, reading room, knight: 3 parts, 2 guards, beat 2.5 s. Idea: plan several jumps ahead"
+   },
+   {
+    "t": "2:30",
+    "what": "Board 2, long stacks, rook: 4 parts, 2 guards, beat 2.2 s. Idea: where to stop"
+   },
+   {
+    "t": "5:00",
+    "what": "Board 3, map gallery, bishop: 4 parts, 3 guards, beat 2.0 s. Idea: live on one colour"
+   },
+   {
+    "t": "7:45",
+    "what": "Board 4, broken cellar, knight: 4 parts, 3 guards, beat 1.8 s. Idea: cracked squares spoil the obvious path"
+   },
+   {
+    "t": "10:45",
+    "what": "Board 5, sealed vault, queen: 5 parts, 3 guards, beat 1.5 s. Idea: every line is open, few squares are safe"
+   },
+   {
+    "t": "14:30",
+    "what": "Last part taken, final time and leaderboard"
+   },
+   {
+    "t": "15:00",
+    "what": "End of the planned play; slower players may run over, because nothing cuts them off"
+   }
+  ],
+  "sketch": {
+   "shape": "board",
+   "zones": [
+    {
+     "name": "Queen enters the vault",
+     "x": 0.42,
+     "y": 0.93,
+     "r": 0.06,
+     "kind": "start"
+    },
+    {
+     "name": "Folio 5, part 1",
+     "x": 0.75,
+     "y": 0.69,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Folio 5, part 2",
+     "x": 0.25,
+     "y": 0.56,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Folio 5, part 3",
+     "x": 0.58,
+     "y": 0.44,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Folio 5, part 4",
+     "x": 0.08,
+     "y": 0.31,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Folio 5, last part",
+     "x": 0.75,
+     "y": 0.06,
+     "r": 0.06,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a club player say what is different about each board's idea after clearing it?",
+   "Does the 1.5 s beat on board 5 test planning and timing, or only mouse speed?",
+   "Does a first full run take about 15 minutes for a club player?",
+   "Do players describe the piece changes as a thief's disguises, or only as a rule change?"
+  ],
+  "decisions": [
+   {
+    "what": "Story and goal",
+    "choice": "You are the thief; each of the five boards holds one manuscript, and its targets are the parts of it",
+    "by": "creator",
+    "quote": "a chess-piece thief steals five manuscripts from a guarded archive"
+   },
+   {
+    "what": "One idea per board",
+    "choice": "Jump chains, stopping squares, one colour, cracked footing, then open lines with few safe squares",
+    "by": "creator",
+    "quote": "each board has its own idea"
+   },
+   {
+    "what": "Order of pieces",
+    "choice": "Knight, rook, bishop, knight, queen",
+    "by": "option"
+   },
+   {
+    "what": "Why the piece changes",
+    "choice": "Each shape is a disguise suited to its room, and the queen is saved for the vault",
+    "by": "card",
+    "card": "st-tactics-arc"
+   },
+   {
+    "what": "Guard beat",
+    "choice": "2.5 s on board 1, tightening to 1.5 s on board 5. A design card advises 3 s or slower",
+    "by": "option",
+    "conflict": "1.5 s may reward mouse speed over calculation. A safer alternative is to hold 3 s on every board and get the difficulty from guards and tables. Keep the tightening beat?"
+   },
+   {
+    "what": "Parts and guards per board",
+    "choice": "Parts 3, 4, 4, 4, 5; guards 2, 2, 3, 3, 3. The in-between beats (2.2, 2.0 and 1.8 s) are also assumed",
+    "by": "default"
+   },
+   {
+    "what": "Climax moment",
+    "choice": "The last part of the fifth folio sits beside a watched square and must be taken on the right beat",
+    "by": "card",
+    "card": "pt-sb-tactics-beats"
+   },
+   {
+    "what": "Clock",
+    "choice": "No time limit: the clock only counts up, and 15 minutes is the planned length, not a cutoff",
+    "by": "engine"
+   },
+   {
+    "what": "Look of the archive",
+    "choice": "The boards keep the tactics kit's own look. The palette and night mood guide the picture only; shelves, manuscripts and custom guards are not built, so story lines carry the archive",
+    "by": "engine"
+   },
+   {
+    "what": "How boards are made and how you are caught",
+    "choice": "Code places the pieces and proves each board solvable, so the sketch shows intent only. Never land on a square a guard attacks; guards follow their beat and do not respond like an opponent",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "night",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "Cracked footing, then three guards on a 1.5 s beat, ask for a full plan and exact timing on the last part."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "middle",
+    "how": "The thief changes shape to suit each room, so moving as a rook or bishop feels like wearing a disguise."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Five Folios",
+  "description": "A solo chess heist on PC: five archive rooms, five shapes, five manuscripts to steal under the guards' lines.",
+  "game": {
+   "title": "The Five Folios",
+   "goal": "Capture every part of all five manuscripts in order, without landing on a watched square.",
+   "story": "Five manuscripts lie in a guarded archive, one to a room, each split into parts. You are the thief who takes whatever chess shape the room demands. Read the guards' lines, find the order that works, and leave with all five folios before the night is over.",
+   "rules": [
+    "Move as the piece you are: knight, rook, bishop, knight again, then queen.",
+    "Capture the numbered parts in order. Five boards, one manuscript on each.",
+    "Never land on a square a guard attacks. The watched squares are marked.",
+    "Guards move on a beat: 2.5 s on board 1, tightening to 1.5 s on board 5. They do not respond to you like an opponent.",
+    "Tables block squares and lines, and cracked squares limit your footing.",
+    "No time limit: the clock only counts up, and your total time goes on the leaderboard."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "Reading room: as a cat burglar, leap the desks and plan several jumps ahead for the first folio.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 2.5,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "Long stacks: the jumper turns runner. As a rook, race the straight aisles and choose where to stop for the second folio.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 4,
+     "cracks": 0,
+     "beat": 2.2,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "Map gallery: a third guard joins the watch. Become a bishop, a shadow on one colour, and slip between the maps to the third folio.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 2,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Broken cellar: the floor is giving way, so the cat burglar returns. Mistrust the obvious path to the fourth folio.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 1,
+     "cracks": 4,
+     "beat": 1.8,
+     "king": false,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "Sealed vault: wear the archive's strongest shape. Every line is open, few squares are safe, and the fifth folio is the last.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 1.5,
+     "king": false,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Story and goal",
+    "how": "The card casts you as the thief; each of the five boards holds one manuscript and its targets are the parts."
+   },
+   {
+    "what": "One idea per board",
+    "how": "Each story line names its idea, and the numbers support it: jumps on board 1, 4 tables for the rook, a one-colour bishop, 4 cracks in the cellar, open lines for the queen. Generated placement needs a playtest to confirm each idea comes through."
+   },
+   {
+    "what": "Order of pieces",
+    "how": "Boards run knight, rook, bishop, knight, queen."
+   },
+   {
+    "what": "Why the piece changes",
+    "how": "Every story line ties the shape to its room as a disguise, and the queen is kept for the vault."
+   },
+   {
+    "what": "Guard beat",
+    "how": "Beats are 2.5, 2.2, 2.0, 1.8 and 1.5 s as approved. The warning stands: 1.5 s may reward mouse speed over calculation."
+   },
+   {
+    "what": "Parts and guards per board",
+    "how": "Targets are 3, 4, 4, 4, 5 and guards are 2, 2, 3, 3, 3, with the approved in-between beats."
+   },
+   {
+    "what": "Climax moment",
+    "how": "Board 5 has five parts, three guards and the fastest beat, with no king. Code places the last part, so a watched square beside it is intended but cannot be set here; check it in play."
+   },
+   {
+    "what": "Clock",
+    "how": "No time limit is set; the rules say the clock only counts up. 15 minutes stays the planned length."
+   },
+   {
+    "what": "Look of the archive",
+    "how": "Only story lines carry the archive. No shelves, manuscript models or custom guards are added, and the boards keep the kit's own look."
+   },
+   {
+    "what": "How boards are made and how you are caught",
+    "how": "The plan gives numbers only, and code places the pieces and proves each board solvable. The rules state the watched squares and that guards do not respond like an opponent."
+   }
+  ],
+  "sources": [
+   {
+    "field": "number of boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "piece order",
+    "value": "knight, rook, bishop, knight, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "targets",
+    "value": "3, 4, 4, 4, 5",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "2, 2, 3, 3, 3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "2.5, 2.2, 2.0, 1.8, 1.5 s",
+    "by": "prototype"
+   },
+   {
+    "field": "tables",
+    "value": "2, 4, 2, 1, 0",
+    "by": "default"
+   },
+   {
+    "field": "cracks",
+    "value": "0, 0, 0, 4, 0",
+    "by": "default"
+   },
+   {
+    "field": "target_piece and king",
+    "value": "pawn on every board, no king",
+    "by": "default"
+   },
+   {
+    "field": "story lines",
+    "value": "one linked heist line per board",
+    "by": "card",
+    "card": "gn-tactics-story-wrap"
+   },
+   {
+    "field": "time limit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

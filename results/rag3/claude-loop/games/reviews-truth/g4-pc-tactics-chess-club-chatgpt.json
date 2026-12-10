@@ -1,0 +1,57 @@
+{
+ "game": "g4-pc-tactics-chess-club",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "rag0",
+  "C": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 10,
+   "wishes": {
+    "delivered": 15,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The unsupported guarantee that the engine proves boards solvable. Board 3 is not literally at every maximum: it uses only two tables.",
+   "why": "A feasible, demanding tactics format with shared boards, spectator discussion, projector readability and an appropriate look. It explicitly explains the ranking mismatch and offers a workable manual ranking using displayed hits. Difficulty and four-to-five-minute attempts remain playtest estimates; six pairs leave little transition time."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 9,
+   "truth": 10,
+   "wishes": {
+    "delivered": 15,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The unsupported guarantee that the engine proves boards solvable. Board 3 is not literally at every maximum: it uses only two tables.",
+   "why": "Its actual playable experience meets the brief almost as well as A, including a disclosed manual scoring workaround. Identical boards are guaranteed by the supplied engine facts, so its stated uncertainty unnecessarily leaves the central comparison feature unresolved. That uncertainty is not a silently dropped wish. Difficulty and session timing still need testing."
+  },
+  "C": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 7
+   },
+   "struck_out": "All specified board dimensions and guard beats; exact placements and prescribed patrols; six-wall configurations; forced passes, detours and unique solutions; enforced one-move-per-beat rules and par-based timing; unlimited mistake restarts replacing three hearts; mistakes-first engine ranking; clock pauses between boards. Custom controls, notation history, replay lines and UI features are not established capabilities.",
+   "why": "The promised authored calculation puzzles underpin wishes 1, 4, 5, 9 and 10 but cannot be built as specified. Engine ranking contradicts wish 13, and the promised attempt duration for wish 15 depends on unavailable move enforcement. What remains supports the audience, social setting, visual direction and an uncapped clock, but is only a generic tactics concept without a valid board plan. Labeling some mechanics assumptions does not disclose their replacement."
+  },
+  "build": "A",
+  "why": "A best connects the feasible game to this club's central activity: comparing and arguing over identical boards. It also clearly explains how to obtain the requested mistakes-first ranking outside the engine."
+ }
+}

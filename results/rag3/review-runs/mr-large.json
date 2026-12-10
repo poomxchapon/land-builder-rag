@@ -1,0 +1,636 @@
+{
+ "id": "3",
+ "label": "design review",
+ "status": "done",
+ "log": [
+  "reading the pitch",
+  "→ review_facts · Kimi k3.1-pro",
+  "✓ structure ok · 9 s",
+  "retrieving evidence for each area",
+  "25 more rule(s) apply but did not fit: gn-battle-mr-space-min, gn-battle-mr-no-running, gn-tactics-guard-ramp, gn-runner-checkpoints-by-size, gn-build-tactics-around-ordered-captures-and, un-default-constraints, cs-guard-beat-fast-mr, cs-key-art-ui-text, cs-route-crowded-corner, gn-battle-scoring, gn-tactics-guard-kinds-auto, gn-tactics-mr-beat-floor, gn-tactics-mr-square-size, gn-tactics-colour-language, gn-runner-scoring, st-label-safe-verbs, st-pitfall-label-promises-mechanic, th-flow-battle-ramp, th-flow-tactics-ramp, th-core-loop-per-genre, un-question-spectators, un-word-realistic, gn-tactics-king-final, sp-light-preset-by-venue, un-default-lighting",
+  "reviewing",
+  "→ review · Kimi k3.1-pro",
+  "… thinking / writing (0.0k chars)",
+  "… thinking / writing (0.0k chars)",
+  "! 2 problem(s): $.findings[3].evidence: copy the words of the pitch or material this rests on exactly (join two quotes with \" | \")",
+  "↻ asking Kimi to fix 2 problem(s)",
+  "… thinking / writing (0.0k chars)",
+  "✓ structure ok after 1 fix(es) · 78 s"
+ ],
+ "t0": 1796124879702,
+ "result": {
+  "facts": {
+   "facts": [
+    {
+     "field": "platform",
+     "value": "Mixed reality on Quest 3 with passthrough",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "A mixed reality walking game for Quest 3 passthrough."
+    },
+    {
+     "field": "genre",
+     "value": "Mixed reality walking game",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "mixed reality walking game"
+    },
+    {
+     "field": "theme",
+     "value": "Moon garden",
+     "status": "inferred",
+     "from": "pitch",
+     "quote": "Moon Garden."
+    },
+    {
+     "field": "players",
+     "value": "Children aged 8 to 10",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "One child aged 8 to 10"
+    },
+    {
+     "field": "player_count",
+     "value": "1",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "One child"
+    },
+    {
+     "field": "participation",
+     "value": "Solo play",
+     "status": "inferred",
+     "from": "pitch",
+     "quote": "One child aged 8 to 10 walks"
+    },
+    {
+     "field": "controls",
+     "value": "Physical walking is the main action",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "walks through eight checkpoints in order"
+    },
+    {
+     "field": "controls",
+     "value": "Whether controllers or hand tracking are used is not said",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "physical_space",
+     "value": "Indoor hall of 9 by 12 metres",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "a hall of 9 by 12 metres"
+    },
+    {
+     "field": "virtual_space",
+     "value": "Size of the virtual course is not said",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "match_length",
+     "value": "Four minutes (240 seconds)",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "One play lasts four minutes."
+    },
+    {
+     "field": "tutorial",
+     "value": "No tutorial is mentioned",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "local_setup",
+     "value": "Number of headsets and the operator setup are not said",
+     "status": "unknown",
+     "from": "none"
+    },
+    {
+     "field": "other",
+     "value": "Eight checkpoints are walked through in order",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "walks through eight checkpoints in order"
+    },
+    {
+     "field": "other",
+     "value": "Two thorn circles must be avoided",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "avoids two thorn circles"
+    },
+    {
+     "field": "other",
+     "value": "Played indoors in the afternoon",
+     "status": "explicit",
+     "from": "pitch",
+     "quote": "played indoors in the afternoon"
+    },
+    {
+     "field": "other",
+     "value": "The consequence of touching a thorn circle is not said",
+     "status": "unknown",
+     "from": "none"
+    }
+   ],
+   "disagreements": [],
+   "brief": {
+    "platform": "mr",
+    "genre": "mr_game",
+    "concept": "Moon Garden. A mixed reality walking game for Quest 3 passthrough. One child walks through eight checkpoints in order and avoids two thorn circles.",
+    "players": "One child aged 8 to 10",
+    "group_size": "1",
+    "width_m": 9,
+    "depth_m": 12,
+    "environment": "Indoors, in a hall",
+    "time_of_day": "Afternoon",
+    "constraints": "Quest 3 passthrough. Eight checkpoints in order. Two thorn circles to avoid. One play lasts four minutes."
+   },
+   "match_seconds": 240
+  },
+  "brief": {
+   "platform": "mr",
+   "concept": "Moon Garden. A mixed reality walking game for Quest 3 passthrough. One child walks through eight checkpoints in order and avoids two thorn circles.",
+   "players": "One child aged 8 to 10",
+   "group_size": "1",
+   "width_m": 9,
+   "depth_m": 12,
+   "environment": "Indoors, in a hall",
+   "time_of_day": "Afternoon",
+   "constraints": "Quest 3 passthrough. Eight checkpoints in order. Two thorn circles to avoid. One play lasts four minutes.",
+   "venue": "space"
+  },
+  "findings": [
+   {
+    "area": "platform",
+    "status": "needs_info",
+    "evidence": "One child aged 8 to 10 | Quest 3 passthrough",
+    "source": {
+     "type": "card",
+     "id": "pu-edu-age-bands"
+    },
+    "reason": "The card gives Meta's minimum age for Quest as 10 with a parent-managed account, so players aged 8 and 9 fall below it. The pitch does not say who approved the headset for them. This is a sourced concern, so the requested age and platform stay as written.",
+    "change": "Keep the pitch, but have the organiser check the current headset age rule and parental consent before any child aged 8 or 9 plays.",
+    "verify": "Before the first session, check each child's age against the current Meta rule and record the parent's decision."
+   },
+   {
+    "area": "platform",
+    "status": "no_issue_found",
+    "evidence": "walks through eight checkpoints in order and avoids two thorn circles",
+    "source": {
+     "type": "engine"
+    },
+    "reason": "The runner supports ordered checkpoints, hazard circles and a finish portal on a real floor. Nothing in the pitch needs talking, carrying or branching."
+   },
+   {
+    "area": "controls",
+    "status": "needs_info",
+    "evidence": "Whether controllers or hand tracking are used is not said",
+    "source": {
+     "type": "input"
+    },
+    "reason": "Walking is the stated action, but how the child starts the game and closes the intro card is unknown. A child holding unused controllers may look for buttons during the walk.",
+    "change": "State the start input and who performs it. Keep walking as the only action during play.",
+    "verify": "Watch three children start a play and note any who press buttons or wait for help."
+   },
+   {
+    "area": "controls",
+    "status": "suggestion",
+    "evidence": "A mixed reality walking game for Quest 3 passthrough.",
+    "source": {
+     "type": "card",
+     "id": "th-first-time-child-mr-comfort"
+    },
+    "reason": "The pitch describes no tutorial. If these children are new to headsets, comfortable real walking with clearly ordered destinations suits them, and the first checkpoint can teach the action without a separate stage.",
+    "change": "Use one intro card of 2 to 4 sentences, and let checkpoint 1 teach walking to the marked stop.",
+    "verify": "Count how many children reach checkpoint 1 without spoken help after reading the card."
+   },
+   {
+    "area": "players",
+    "status": "no_issue_found",
+    "evidence": "One child aged 8 to 10",
+    "source": {
+     "type": "input"
+    },
+    "reason": "Solo play is clear and fits the runner. Nothing in the pitch asks for a second player, a shared screen or cooperative roles."
+   },
+   {
+    "area": "players",
+    "status": "needs_info",
+    "evidence": "Number of headsets and the operator setup are not said",
+    "source": {
+     "type": "input"
+    },
+    "reason": "If other children wait for a turn, the waiting place and the adult who fits the headset affect both safety and throughput. The pitch does not say whether a queue exists.",
+    "change": "State the number of headsets, the attending adult and whether children wait. Keep anyone waiting outside the walking area.",
+    "verify": "Run two turns back to back, time the headset change and check that nobody enters the walking area."
+   },
+   {
+    "area": "space",
+    "status": "no_issue_found",
+    "evidence": "a hall of 9 by 12 metres",
+    "source": {
+     "type": "engine"
+    },
+    "reason": "The usable area is x -3.9 to 3.9 and z -5.4 to 5.4. A zigzag with x alternating -2.7 and 2.7, and z rising from -5.0 to 4.8 in steps of 1.4, fits all eight stops inside it.",
+    "verify": "Mark the eight stops with tape and walk the route with a 1.2 m wide lane."
+   },
+   {
+    "area": "space",
+    "status": "needs_info",
+    "evidence": "a hall of 9 by 12 metres",
+    "source": {
+     "type": "card",
+     "id": "sp-measure-the-real-floor-and-locate"
+    },
+    "reason": "The hall size is given, but furniture, pillars and the truly clear floor are not. Any obstacle inside the area would change the route.",
+    "change": "Measure the clear floor and mark every obstacle before fixing coordinates. Move stops off any obstacle.",
+    "verify": "Walk the full route without the headset and check that the lane and the 0.6 m edges are clear."
+   },
+   {
+    "area": "challenge",
+    "status": "suggestion",
+    "evidence": "avoids two thorn circles",
+    "source": {
+     "type": "engine"
+    },
+    "reason": "Thorns far from the route would never matter. Placed in the mouths of two zigzag turns, they catch a child who drifts inside the turn or heads for a later stop out of order, so the child decides how closely to hold each line without any branching.",
+    "change": "Place thorns at (2.7, -2.2) and (-2.7, 2.0). The first sits between stops 2 and 4, the second between stops 5 and 7.",
+    "verify": "Record each child's line through both turns, and ask whether they changed it because of the thorns."
+   },
+   {
+    "area": "challenge",
+    "status": "no_issue_found",
+    "evidence": "walks through eight checkpoints in order",
+    "source": {
+     "type": "card",
+     "id": "pu-edu-age-bands"
+    },
+    "reason": "The card suggests 5 to 7 checkpoints for ages 8 to 10, but it concerns learning games and the engine allows 8. The requested eight stay, and nothing supports making the course easier."
+   },
+   {
+    "area": "engine",
+    "status": "suggestion",
+    "evidence": "avoids two thorn circles",
+    "source": {
+     "type": "engine"
+    },
+    "reason": "The pitch does not say what touching thorns does, but the engine defines it: a hazard circle sends the player back. Stating it prevents a plan that promises lives, points or damage, none of which is needed here.",
+    "change": "Write on the intro card that touching thorns sends the child back.",
+    "verify": "Ask each child after one play what the thorns do."
+   },
+   {
+    "area": "engine",
+    "status": "no_issue_found",
+    "evidence": "eight checkpoints in order and avoids two thorn circles",
+    "source": {
+     "type": "engine"
+    },
+    "reason": "In the proposed zigzag each leg is sqrt(5.4^2 + 1.4^2) = 5.58 m, within 1.8 to 6 m. Each thorn centre is 1.4 m from its nearest stops, leaving 0.8 m from its edge, and about 1.36 m from the nearest route lines, so a 1.2 m lane stays clear."
+   },
+   {
+    "area": "engine",
+    "status": "needs_info",
+    "evidence": "One play lasts four minutes.",
+    "source": {
+     "type": "card",
+     "id": "cs-time-limit-range"
+    },
+    "reason": "A limit of 240 s is valid, as is null, but a limit does not make a play last that long. The proposed seven legs total about 39.1 m, roughly 56 s at an assumed 0.7 m/s, so the remaining time depends on looking, reading and retries.",
+    "change": "Set timeLimit to 240 and keep the long zigzag with a short label to read and a scene to notice at each stop. Adjust after timing real plays.",
+    "verify": "Time five children from start to portal and compare with 240 s, noting walking, looking and retry time separately."
+   }
+  ],
+  "revised": {
+   "core_loop": "Read the next checkpoint label, find that stop in the moon garden, choose a walking line that stays clear of the thorns, and reach it to move on to the next. Touching a thorn circle sends the child back. After all eight checkpoints in order, the portal ends the play.",
+   "controls": "The child walks on the real floor in Quest 3 passthrough, and walking is the only action during play. The start input, by controller or hand, is still to be confirmed. An adult fits the headset and starts the play if needed.",
+   "tutorial": "Before the match an intro card says: 'The moon garden is waking. Walk to its eight lights in order. Thorns send you back.' Checkpoint 1 then teaches walking to a marked stop, with no thorns nearby.",
+   "match_flow": [
+    {
+     "name": "Fitting and intro card",
+     "seconds": 45,
+     "in_match": false,
+     "what": "An adult fits the headset, and the child reads the story and the thorn rule."
+    },
+    {
+     "name": "First light",
+     "seconds": 30,
+     "in_match": true,
+     "what": "Learn to walk to a marked stop by reaching checkpoint 1."
+    },
+    {
+     "name": "Crossing the garden",
+     "seconds": 40,
+     "in_match": true,
+     "what": "Make the first long crossing to checkpoint 2, reading its label and looking at the scenery."
+    },
+    {
+     "name": "First thorn turn",
+     "seconds": 60,
+     "in_match": true,
+     "what": "Reach checkpoints 3 and 4, holding a line around the first thorn circle between stops 2 and 4."
+    },
+    {
+     "name": "Second thorn turn",
+     "seconds": 70,
+     "in_match": true,
+     "what": "Reach checkpoints 5, 6 and 7, with the second thorn circle on the opposite side between stops 5 and 7."
+    },
+    {
+     "name": "Last light and portal",
+     "seconds": 40,
+     "in_match": true,
+     "what": "Cross to checkpoint 8, watch for the portal and walk into it to finish."
+    },
+    {
+     "name": "Headset off",
+     "seconds": 30,
+     "in_match": false,
+     "what": "An adult removes the headset and asks what the thorns did and which turn was hardest."
+    }
+   ]
+  },
+  "test_assumption": "Reading labels, looking around and steering past two thorn circles will fill a four-minute play for children aged 8 to 10, although walking the proposed 39.1 m route takes only about one minute.",
+  "evidence": {
+   "areas": {
+    "platform": [
+     "cs-npc-dialogue-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-mr-six-cap",
+     "gn-battle-boss-fixed",
+     "un-never-default-platform",
+     "un-compare-platforms-by-whole-group-participation",
+     "pu-edu-age-bands",
+     "un-audience-feelings-set-family-pace"
+    ],
+    "controls": [
+     "cs-npc-dialogue-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-mr-six-cap",
+     "gn-battle-boss-fixed",
+     "un-audience-feelings-set-family-pace",
+     "th-first-time-child-mr-comfort",
+     "un-never-default-platform",
+     "pu-edu-age-bands"
+    ],
+    "players": [
+     "cs-npc-dialogue-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-mr-six-cap",
+     "gn-battle-boss-fixed",
+     "sp-use-short-solo-turns-for-a",
+     "un-audience-feelings-set-family-pace",
+     "un-compare-platforms-by-whole-group-participation",
+     "cs-birthday-party"
+    ],
+    "space": [
+     "cs-npc-dialogue-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-mr-six-cap",
+     "gn-battle-boss-fixed",
+     "un-audience-feelings-set-family-pace",
+     "sp-use-short-solo-turns-for-a",
+     "sp-measure-the-real-floor-and-locate",
+     "sp-tiny-mr-room-gentle-route"
+    ],
+    "challenge": [
+     "cs-npc-dialogue-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-mr-six-cap",
+     "gn-battle-boss-fixed",
+     "un-audience-feelings-set-family-pace",
+     "un-ask-audience-before-game-options",
+     "cs-seniors-centre",
+     "cs-birthday-party"
+    ],
+    "engine": [
+     "cs-npc-dialogue-wish",
+     "cs-beast-chapter-1",
+     "cs-time-limit-range",
+     "gn-battle-chapter1-grunts-only",
+     "gn-battle-mr-six-cap",
+     "gn-battle-boss-fixed",
+     "un-audience-feelings-set-family-pace",
+     "pu-edu-age-bands",
+     "cs-birthday-party",
+     "un-ask-audience-before-game-options"
+    ]
+   },
+   "unknown": [],
+   "left_out": [
+    "gn-battle-mr-space-min",
+    "gn-battle-mr-no-running",
+    "gn-tactics-guard-ramp",
+    "gn-runner-checkpoints-by-size",
+    "gn-build-tactics-around-ordered-captures-and",
+    "un-default-constraints",
+    "cs-guard-beat-fast-mr",
+    "cs-key-art-ui-text",
+    "cs-route-crowded-corner",
+    "gn-battle-scoring",
+    "gn-tactics-guard-kinds-auto",
+    "gn-tactics-mr-beat-floor",
+    "gn-tactics-mr-square-size",
+    "gn-tactics-colour-language",
+    "gn-runner-scoring",
+    "st-label-safe-verbs",
+    "st-pitfall-label-promises-mechanic",
+    "th-flow-battle-ramp",
+    "th-flow-tactics-ramp",
+    "th-core-loop-per-genre",
+    "un-question-spectators",
+    "un-word-realistic",
+    "gn-tactics-king-final",
+    "sp-light-preset-by-venue",
+    "un-default-lighting"
+   ],
+   "cards": [
+    {
+     "id": "cs-npc-dialogue-wish",
+     "title": "No NPC conversations: put the story on the intro card and checkpoint labels",
+     "text": "Players cannot talk to characters and characters cannot answer. A 'talk to the village elder' idea becomes a still elder model beside the route plus a checkpoint label like 'Bring the lantern to the elder'. The story itself lives on the intro card (2-4 sentences) and in the order of the checkpoint labels.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: said \"quest\""
+    },
+    {
+     "id": "cs-beast-chapter-1",
+     "title": "Beast enemy in the first chapter",
+     "text": "The beast is big and charges, and the check rejects it in chapter 1. Early chapters should teach one thing at a time: grunts to learn striking, then shields to learn hitting from the side, then a beast once players can step aside. In MR keep each chapter at 6 enemies or fewer; on PC up to 9.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "cs-time-limit-range",
+     "title": "Time limits outside 30-3600 seconds or written in minutes",
+     "text": "game.timeLimit is seconds between 30 and 3600, or null. Writing 5 (meaning minutes) gives a 5-second game and is rejected. When the brief gives a session length, a walking course's limit must be within 10% of that length in seconds or be null, so do not set it from route length. For submission or relaxing games use null so no one is rushed.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-battle-chapter1-grunts-only",
+     "title": "Chapter one is grunts only, and never a beast",
+     "text": "The checker rejects a beast in chapter 1, and for good reason: the first chapter is where the player learns that a swing hits and a red ring hurts. Use 2 to 3 grunts and no rain. On PC this is a short warm-up; in MR it gives a first-time headset player time to find the controller-sword before anything charges.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-battle-mr-six-cap",
+     "title": "In MR a battle chapter holds at most 6 enemies",
+     "text": "In MR the player stands in a real room, so the checker allows at most 6 enemies in a chapter (PC allows 9). Enemies also walk at about 60 percent of their PC speed in MR. Treat 4 as a normal MR chapter and 6 as the climax; more bodies around a real person feels crowded and makes rings hard to escape in a small room.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "gn-battle-boss-fixed",
+     "title": "The boss is one fixed fight: you choose only its name and intro line",
+     "text": "Every battle ends with the same boss behaviour: a large crowned warrior that slams red rings at the player, calls 2 grunts every few seconds, and gets faster with extra rings once below half health. The design only sets boss.name and boss.intro. Make the name and intro pay off the story the chapters told (\"The Frost Warden wakes. Break the ice crown.\").",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "rule: always"
+    },
+    {
+     "id": "un-never-default-platform",
+     "title": "Never default the platform",
+     "text": "MR and PC are different games: MR needs a real floor, walking and passthrough rules; PC has mouse and keyboard and no room. Guessing wrong wastes the whole design. If the creator has not said, ask in the first or second question with choices 'Quest headset walking a real floor', 'computer game', 'not sure'. If 'not sure', explain the difference in one line and ask again.",
+     "source": "FortalLand engine",
+     "kind": "engine",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "un-compare-platforms-by-whole-group-participation",
+     "title": "Compare platforms by whole-group participation",
+     "text": "When a creator wants a whole class involved but is unsure between MR and PC, explain the participation model before discussing theme: MR lets about 2 to 6 players walk at once while classmates watch and cheer, but needs Quest 3 headsets and clear floor, whereas PC is usually one player per screen and works best with several computers. Confirm actual device counts and the usable venue next, since two borrowed headsets and a desk-filled classroom may point to a two-player gym activity rather than a classroom PC game.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "pu-edu-age-bands",
+     "title": "Learning games by age band",
+     "text": "Ages 5-7: 4-5 checkpoints, labels of 1-3 words with picture-clear models, no time limit, no tactics guards. Ages 8-10: 5-7 checkpoints, short fact labels, tactics with rook or bishop and one slow guard. Ages 11-14: up to 8-10 checkpoints, cause-and-effect labels, tactics with knight or queen, battle as a metaphor. For MR, follow the headset maker's minimum age (Meta sets 10+ for Quest, with a parent-managed account); younger classes play on PC.",
+     "source": "Meta Quest safety and age guidance; design practice",
+     "kind": "named",
+     "ref": {
+      "source": "Meta Quest safety and age guidance"
+     },
+     "via": "dense"
+    },
+    {
+     "id": "un-audience-feelings-set-family-pace",
+     "title": "Let audience and desired feelings set family-game pacing",
+     "text": "Ask who will play, including age, simultaneous group size and VR experience, then ask for up to three desired feelings before tuning the route. For children under 8 or ages 3 to 7 playing with parents and new to VR, sensation and fantasy usually call for a calm, beautiful shared walk with gentle hazards and no sudden scares; about 8 minutes is a useful default round. Group size affects required floor space, while first-time headset use calls for simpler controls and a shorter walk.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "th-first-time-child-mr-comfort",
+     "title": "Default young first-time MR players to comfortable wonder",
+     "text": "For mostly first-time MR players aged about 10 to 11, default to calm walking discovery rather than fright or vertigo. Avoid void-floor effects, sudden scares, and pressure to move quickly; create wonder through floating models, scale, lighting, and clearly ordered destinations instead. Ask about acceptable scariness and dizziness early because these constraints affect scenery, lighting, hazards, and pacing.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "sp-use-short-solo-turns-for-a",
+     "title": "Use short solo turns for a first headset party",
+     "text": "For a first-time MR party with one headset and 6 to 10 five-year-olds, use solo turns of about 3 minutes in a clear 3 x 3 m indoor area. Keep the sofa and queue outside the walking route so family and friends can watch and cheer safely. Friendly scenery, no ghosts or jump scares, and a clearly visible finish suit young first-time players while keeping the rotation moving.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "cs-birthday-party",
+     "title": "Birthday party in a garden: treasure walk race by turns",
+     "text": "Brief: an 8-year-old's birthday, home lawn, afternoon, 10 friends. Decisions: MR outdoors daytime, noon lighting, bright candy or pirate theme; lawn 6 x 6 m with a tree listed as an obstacle and circled by the route; runner with 5 checkpoints as 'treasure' labels, 2 hazards as sticky jam; 1 kid at a time, 3-minute turns, leaderboard. Two racers at once would each need a cell of at least 2 x 2 m, and this lawn gives cells only 1.9 m wide, so 2 at a time needs a lawn at least 6.2 m on one side. Key moment: blowing-out-candles style finish portal near the cake table.",
+     "source": "design practice",
+     "kind": "advice",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "sp-measure-the-real-floor-and-locate",
+     "title": "Measure the real floor and locate obstacles",
+     "text": "In MR, ask early for clear-floor dimensions and whether furniture sits in the middle or only around the edges; accept metres or paces, using 1 pace ≈ 0.75 m. Floor size and obstacles determine route shape, checkpoint or hiding-spot count, and safe walking lines. For a gentle home game, preserve a 1.2 m clear route, keep content off real furniture, and maintain a 0.6 m margin from area edges.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "sp-tiny-mr-room-gentle-route",
+     "title": "Adapt honestly to a tiny MR room",
+     "text": "Treat a creator's estimate of 3 steps by 3 steps as roughly 2.2 x 2.2 m, below the recommended 3 x 3 m for MR walking games; 4 steps is roughly 3 m. Check whether the area can be expanded, but respect a refusal caused by booking cost or lack of alternatives. In a fixed tiny room, offer only a short, gentle story route with no startling moments, and allow extra room when a child walks hand in hand with an adult.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "un-ask-audience-before-game-options",
+     "title": "Ask age, group size and VR experience first",
+     "text": "Before proposing game options, establish the players' ages, how many play together and whether they have used VR. These answers determine route length, stage difficulty, suitable excitement and where an attendant may need to help: ages 4–7 need short, friendly routes, while ages 8–12 can accept more challenge. Give concrete choices such as solo, 2–3 friends or siblings, 4–6 with mixed experience, and first-time versus experienced VR users.",
+     "source": "Land Builder users and simulated creators 2026, Land Builder design sessions (creator and AI)",
+     "kind": "session",
+     "ref": null,
+     "via": "dense"
+    },
+    {
+     "id": "cs-seniors-centre",
+     "title": "Seniors' centre: a calm garden walk with stops",
+     "text": "Brief: 'Elderly group, community room 6 x 8 m, many never used VR.' Decisions: MR indoors with studio or morning light; runner with 5 checkpoints spaced 2-3 m apart on a gentle loop, no hazards or very few, timeLimit null; theme a flower garden or old market; no void floor; seated rest chairs outside the area; labels at chest height. Tactics option with a rook (straight walks) and a 3.5 s beat for those who like puzzles. Key moment: arriving at the portal beside their friends.",
+     "source": "Meta/Oculus VR comfort and MR design guidelines",
+     "kind": "named",
+     "ref": {
+      "source": "Meta/Oculus VR comfort and MR design guidelines"
+     },
+     "via": "dense"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "attempts": 3,
+  "problems": [
+   [
+    "$.findings[3].evidence: copy the words of the pitch or material this rests on exactly (join two quotes with \" | \")",
+    "$.findings[10].evidence: copy the words of the pitch or material this rests on exactly (join two quotes with \" | \")"
+   ]
+  ],
+  "usage": {
+   "input": 22508,
+   "output": 10087
+  },
+  "fixes": []
+ },
+ "elapsed": 89.144
+}

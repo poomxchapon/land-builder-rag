@@ -1,0 +1,39 @@
+{
+ "game": "lounge-gentle-walk",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Little to strike. The fixed 100-per-checkpoint score is not backed by the engine facts. The chair is described as both about 1 m outside the lane and outside the play area, which do not quite agree for a stop near the centre.",
+   "why": "The diagonal route checks out: each leg is 1.2 m (0.96 by 0.72), all stops are inside the limits, there are no hazards, no clock and no turns. It ends at a pretty shell-arch portal. The pacing guide honestly says walking takes under 10 s and the rest of the session is looking and resting. It tells the creator that labels last only 2 s, that staff stopping the session happens outside the game, and that the carer's path and chair must be tried in the room. The carer and lane placement on a diagonal is slightly less clear than a straight line along x."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The prototype flow's 1.27 m first leg to stop 1, later corrected. The 'gentle final approach' turn in the option text, since the route is straight. The fixed 100-points-per-stop claim. The portal label. The chair at z -1.6 to -1.8 is called outside the boundary, but it is still on the 5 x 4 m floor.",
+   "why": "The straight route along z = 0 checks out: legs are 1.27 m, under the 1.57 m maximum for four points in a line. The carer side and chair side are clearly separated, and the extra safety notes are good (clear margins, no pets, the arrival tone cannot be turned off). It delivers the same gentle no-clock walk to a doorway. The prototype and build plan contradict each other on the start and the labels and need fixing between sections, so it is less clean than A."
+  },
+  "build": "A",
+  "why": "Both deliver the same safe, no-hazard, no-clock straight walk to a seaside doorway, with correct geometry and honest notes. A is internally consistent from options to build plan. B carries several self-contradictions (the first-leg distance, a 'final approach' turn on a straight route, the chair position) that it has to correct partway through."
+ }
+}

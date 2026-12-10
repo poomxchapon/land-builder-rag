@@ -1,0 +1,187 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Crown of King Ravi",
+  "description": "A silly, heroic forest sword quest for Arjun's 9th birthday, ending with a big crowned boss, King Uncle Ravi.",
+  "game": {
+   "title": "The Crown of King Ravi",
+   "goal": "Beat four chapters, then defeat King Uncle Ravi and win his golden crown.",
+   "story": "King Uncle Ravi has declared himself ruler of the birthday cake! Brave knight, march through the sunny forest, wobble his guards, grab the royal treasures and take that crown before the cake is cut.",
+   "rules": [
+    "Move with W A S D and aim with the mouse. Left click to swing; the third hit of a combo is the strongest.",
+    "Press Space or right click to dash away from danger. Get out of the red rings.",
+    "Silly Streak: beat 3 enemies within 6 seconds and you zoom faster for 5 seconds.",
+    "Defeated enemies sometimes drop a cake heart. Touch it to heal and score 25 points.",
+    "Beat all four chapters, then King Uncle Ravi. If your health runs out, your quest ends.",
+    "You have 10 minutes. When the grown-up calls Time, your turn is over and no score is posted."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#4a90d9",
+    "cape": "#e53935"
+   },
+   "speed": 0.8,
+   "boss": {
+    "name": "King Uncle Ravi",
+    "intro": "WHO TOUCHED MY CAKE? Dodge the red rings and take that crown!"
+   },
+   "chapters": [
+    {
+     "title": "The Giggling Path",
+     "line": "King Uncle Ravi has declared himself ruler of the cake! Swing your sword, brave knight.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Shield Wall",
+     "line": "His guards hide behind shields. Land all three hits of your combo!",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Grumpy Beast",
+     "line": "The royal pet is very cross. Dash out of the way, then strike back.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Crown Jewels",
+     "line": "Grab 4 royal treasures. The King is just ahead...",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Grab royal treasures",
+      "color": "#ffd54a",
+      "shape": "gem"
+     }
+    }
+   ],
+   "script": "game.vars.streak = 0;\ngame.vars.last = -99;\ngame.on(\"start\", function () {\n  game.vars.streak = 0;\n  game.vars.last = -99;\n});\ngame.on(\"kill\", function (e) {\n  var t = game.state.time;\n  if (t - game.vars.last < 6) {\n    game.vars.streak = game.vars.streak + 1;\n  } else {\n    game.vars.streak = 1;\n  }\n  game.vars.last = t;\n  if (game.vars.streak >= 3) {\n    game.vars.streak = 0;\n    game.say(\"Silly Streak!\", \"Three in a row, you zoom!\");\n    game.speed(1.3, 5);\n    game.fx(e.x, e.z, \"#ffd54a\");\n  }\n  if (game.rand(0, 1) < 0.3) {\n    game.item({ x: e.x, z: e.z, tag: \"cake\", color: \"#ff8fb3\", shape: \"heart\" });\n  }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag === \"cake\") {\n    game.heal(15);\n    game.score(25);\n    game.fx(e.x, e.z, \"#ff8fb3\");\n  }\n});"
+  },
+  "art_change": "Bright cartoon forest in daylight, friendly and silly, no blood. The boss is the engine's large crowned warrior named King Uncle Ravi. No custom face or logo can be added, so he is a big crowned man, not a likeness of a real person.",
+  "followed": [
+   {
+    "what": "Look: bright, friendly forest, heroic and a bit silly, no blood",
+    "how": "Forest theme, orchard scene in daytime light; all words stay mild and cheerful."
+   },
+   {
+    "what": "Four chapters plus the boss",
+    "how": "Four chapters (Giggling Path, Shield Wall, Grumpy Beast, Crown Jewels) then King Uncle Ravi."
+   },
+   {
+    "what": "Enemy mix 3, 4, 2, 2 and enemy speed 0.8",
+    "how": "Chapter 1: 3 grunts. Chapter 2: 2 shields and 2 grunts. Chapter 3: 1 beast and 1 grunt. Chapter 4: 2 grunts. Speed is 0.8."
+   },
+   {
+    "what": "Collect 4 royal treasures in chapter 4",
+    "how": "Chapter 4 goal is collect 4 gold gems, labelled Grab royal treasures."
+   },
+   {
+    "what": "Story lines and the boss intro",
+    "how": "Each chapter line and the boss intro are copied from the prototype."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Controls, dash, red rings, health loss and the 10 minute call are in the rules list, plus the script's two rules in plain words."
+   },
+   {
+    "what": "Scoring: grunt 50, shield 80, beast 400, boss 2000, 200 per chapter",
+    "how": "These are engine scores and are left unchanged; the script only adds 25 per cake heart."
+   },
+   {
+    "what": "Ending: win posts a score, health out posts a score, stopped at 10 minutes posts nothing",
+    "how": "The engine cannot stop at 600 s, so the grown-up ends the turn, writes the chapter reached on the paper Brave Knights list, and a stopped player is not ranked."
+   },
+   {
+    "what": "No game time limit; a grown-up times 600 s per turn",
+    "how": "No time limit is set in the game; the plan aims for the boss to fall by about 8:30."
+   },
+   {
+    "what": "One player at the controls, race mode with a leaderboard",
+    "how": "Children take turns and compare scores on the leaderboard."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, orchard, day",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "enemy speed",
+    "value": "0.8",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "King Uncle Ravi",
+    "by": "creator"
+   },
+   {
+    "field": "script rule",
+    "value": "Silly Streak and cake hearts",
+    "by": "default"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, blue and red",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none, grown-up stops at 600 s",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

@@ -1,0 +1,229 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 5 chapters but the approved prototype says 24: keep 24"
+  ],
+  [
+   "the plan has 5 chapters but the approved prototype says 24: keep 24"
+  ],
+  [
+   "the plan has 5 chapters but the approved prototype says 24: keep 24"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Own Copy, Full Gauntlet",
+  "description": "A hard five-chapter sword gauntlet and one Ash Warden boss, played one flatmate at a time in the lounge. The lowest finisher does the washing up. The game cannot text the chore rota, so the group records the loser by hand.",
+  "game": {
+   "title": "Own Copy, Full Gauntlet",
+   "goal": "Clear all five chapters and break the Ash Warden's crown with the best score and the fastest time. Lowest finisher does the washing up.",
+   "story": "The Ember Road leads to the Crown Steps, and every flatmate walks it alone. Grunts, shields, swarms and bombers stand in the way, and the Ash Warden sleeps under a crown at the top. Fall and your run ends where you fell. Finish, and your score and time decide who does the dishes.",
+   "rules": [
+    "Swing the right controller to attack. A fast swing hits.",
+    "Step out of red rings. Your feet only step: do not run.",
+    "Clear a chapter for +2 health and a short rest.",
+    "Fall and your run ends at the chapter you reached.",
+    "In chapter 3, stand in the marked yard for 15 seconds to hold it.",
+    "Ranking is by score first, then by time. An unfinished run ranks below every finished run."
+   ]
+  },
+  "config": {
+   "theme": "lava",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Ash Warden",
+    "intro": "The Ash Warden wakes. Break the crown before the rings close."
+   },
+   "chapters": [
+    {
+     "title": "Ember Road",
+     "line": "Grunts test your footwork. Keep your feet moving.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Iron Gate",
+     "line": "Shields guard the way. Swing past the plates.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Hive Yard",
+     "line": "The swarm comes in waves. Hold your ground.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 6
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 15,
+      "text": "Hold the yard"
+     }
+    },
+    {
+     "title": "Powder Court",
+     "line": "Bombers are coming. Step out of the red rings before they burst. Something huge sleeps under the crown.",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 3
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 30,
+      "text": "Outlast the bombers"
+     }
+    },
+    {
+     "title": "Crown Steps",
+     "line": "The Ash Warden wakes. Break the crown.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.on(\"start\", function () {\n  game.say(\"Own Copy\", \"Feet only step. No running. Good luck.\");\n});\ngame.on(\"cleared\", function (i) {\n  game.heal(2);\n  game.say(\"Chapter cleared\", \"+2 health. Catch your breath.\");\n});\ngame.on(\"chapter\", function (i) {\n  if (i === game.state.chapters - 1) {\n    game.say(\"The Ash Warden\", \"Break the crown before the rings close.\");\n  }\n});"
+  },
+  "followed": [
+   {
+    "what": "Look: real lounge visible, right controller is the sword",
+    "how": "MR with one knight hero, no tall props added, lava theme in a keep scene at dusk so enemies read against the room."
+   },
+   {
+    "what": "Ch1 Ember Road: 4 grunts",
+    "how": "Chapter 1 has 4 grunts with a clear goal."
+   },
+   {
+    "what": "Ch2 Iron Gate: 2 shields, 3 grunts",
+    "how": "Chapter 2 uses exactly those foes, clear goal."
+   },
+   {
+    "what": "Ch3 Hive Yard: 6 swarm units in waves",
+    "how": "Chapter 3 has 6 swarm units, the MR cap, with a capture goal for hold your ground."
+   },
+   {
+    "what": "Ch4 Powder Court: 3 bombers, 2 grunts, foreshadow of something huge",
+    "how": "Chapter 4 has those foes, a survive goal, and the foreshadow line in its start line."
+   },
+   {
+    "what": "Ch5 Crown Steps: 2 shields, 2 grunts",
+    "how": "Chapter 5 has those foes, below the cap since the boss adds grunts."
+   },
+   {
+    "what": "Boss: crown warrior with call to action",
+    "how": "The Ash Warden uses the prototype intro line. The engine fixes the boss look and moves."
+   },
+   {
+    "what": "Clear a chapter for +2 health and a short rest",
+    "how": "The script heals 2 on every cleared chapter. The pause length is the engine's own."
+   },
+   {
+    "what": "Rules: step only, no dashes, no shield blocks for the player, no two-handed moves",
+    "how": "Rules say feet only step and do not run. No dash or run is written anywhere."
+   },
+   {
+    "what": "Scoring and leaderboard by score then time, loser does the washing up",
+    "how": "Engine scoring is used, the clock counts up and there is no time limit. The group applies the washing-up rule by hand."
+   },
+   {
+    "what": "Unfinished runs",
+    "how": "Rules say an unfinished run ranks below finished ones, recorded by the group by hand."
+   },
+   {
+    "what": "Plan numbers: 24 units, 0 hazards, no time limit, 1 at the controls",
+    "how": "24 is kept as the plan's unit count: the 24 enemies (4+5+6+5+4) across the five chapters before the boss. The engine allows at most 6 chapters, so 24 cannot be chapters: it is the enemy total. No hazards, no time limit, one flatmate at the controls."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "lava, keep, dusk",
+    "by": "default"
+   },
+   {
+    "field": "units",
+    "value": "24 kept as enemy total, chapters capped at 6 by engine",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "5 plus the boss, engine cap is 6",
+    "by": "engine"
+   },
+   {
+    "field": "foes",
+    "value": "24 enemies",
+    "by": "prototype"
+   },
+   {
+    "field": "goals",
+    "value": "clear, capture, survive",
+    "by": "default"
+   },
+   {
+    "field": "script",
+    "value": "heal 2 per chapter",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "The Ash Warden",
+    "by": "prototype"
+   },
+   {
+    "field": "hero speed",
+    "value": "1.0",
+    "by": "engine"
+   },
+   {
+    "field": "chore rota text",
+    "value": "not possible, recorded by hand",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 24,
+ "config_units": 5
+}

@@ -1,0 +1,51 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 9,
+   "fit": 7,
+   "brief": 8,
+   "coherence": 7,
+   "buildable": 8,
+   "fit_why": "She walks one straight line to the water jar and the jasmine, rests at stop 2 with her daughter's arm offered, then makes one quarter turn at the swing toward the gate by the sofa. There are no hazards and no timer, and a 15 to 20 s still opening comes before the first stop lights. It is very calm, but with three stops and scenery only, the small surprises the creator asked for are thin.",
+   "strength": "Built around her unsteadiness: one straight line, a single turn, the gate ending two steps from the real sofa, and the daughter's path on the clear sofa side away from the scenery.",
+   "weakness": "The last leg from the swing (0.3, 1.1) to the gate (-0.5, 1.1) is 0.80 m, just under the 0.81 m minimum. The 15 to 20 s fade-in from the real room assumes an intro feature the tool does not list."
+  },
+  "B": {
+   "overall": 5,
+   "players": 9,
+   "fit": 9,
+   "brief": 7,
+   "coherence": 5,
+   "buildable": 2,
+   "fit_why": "She stands on a glow and watches jasmine buds open, then walks on and sees chicks follow a hen. Each surprise waits for a 2 s dwell and the next glow appears only after it ends, so it stays calm and varied with no clock. Most of that pacing does not exist in the engine.",
+   "strength": "The most caring onboarding and safety: one seated minute on the sofa first, no bending, reaching or stepping backwards, and a surprise and a Thai name for each of the five memories.",
+   "weakness": "It needs six checkpoints where the engine allows 3 to 4. It invents dwell triggers, chimes, animated surprises, boundary fences and a hidden 60-minute timer, and states the floor as x from -1.5 to 1.5. It also puts the daughter on the window side, where all the objects stand."
+  },
+  "C": {
+   "overall": 6,
+   "players": 6,
+   "fit": 7,
+   "brief": 7,
+   "coherence": 5,
+   "buildable": 7,
+   "fit_why": "She zigzags from the water jar across to the jasmine, then back to sit with the chickens at stop 3, then on to the swing. There is no timer and a rest is folded in, so it gives more variety than A. The 1.34 m diagonal legs with sharp turns add balance pressure for an unsteady first-timer.",
+   "strength": "Four stops give the most garden the floor allows, with a rest stop and a clear build plan, including the daughter's rehearsal walk in the headset.",
+   "weakness": "The rest at (-0.6, 0.4) claims the real sofa beside it, but the sofa is beyond the 0.6 m cleared edge, about 0.9 m away. The last leg to the gate is 0.52 m, under the 0.81 m minimum, and contradicts the stated legs of about 1.3 m. It is called a loop but is not one."
+  },
+  "build": "A",
+  "why": "A is the safest walk for a 72-year-old first-time player who is unsteady on her feet, and it is almost entirely buildable with the runner engine. Only one leg needs nudging past 0.81 m. B reads best but cannot be built as written, and C adds sharp turns and a rest stop that does not reach the sofa."
+ }
+}

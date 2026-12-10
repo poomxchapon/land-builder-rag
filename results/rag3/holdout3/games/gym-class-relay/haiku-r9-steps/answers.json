@@ -1,0 +1,133 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Sports Hall Checkpoint Sprint",
+    "genre": "runner",
+    "pitch": "Walk a 5-6 checkpoint route marked on the sprung floor, weaving past hazard circles that send you back to the last checkpoint. Reach the portal before the 120 s clock runs out.",
+    "core_loop": "Read the route, walk to each checkpoint in order, time each leg against the clock and steer around hazards to keep pace.",
+    "why_it_fits": "Matches the pitch directly: real-floor walking, ordered markers, zones that send players back, and a fastest-finish leaderboard with a 120 s cutoff."
+   },
+   {
+    "title": "Chapter Duel Warm-Up",
+    "genre": "battle",
+    "pitch": "A sword battle in 3 chapters of grunts against one crowned boss, played with the sword on the sports hall floor.",
+    "core_loop": "Clear grunts with sword hits, survive and reach the boss, then land clean combos on it.",
+    "why_it_fits": "Offers a sporty, urgent feel but drops the walking-through-markers idea and the fixed 120 s rotation fit, since battle has no time limit and a boss fight may outlast a turn."
+   },
+   {
+    "title": "Floor Tactics Board",
+    "genre": "tactics",
+    "pitch": "Walk a chess-piece puzzle on a floor-sized 6 x 8 board, capturing targets in order while guards move on a beat.",
+    "core_loop": "Plan a route for your piece, step onto squares, and avoid guard lines before the beat moves them.",
+    "why_it_fits": "Gives a shared, comparable board for all students, but needs thinking time rather than purposeful movement, so it fits the sporty urgency less well."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Runner is the only shape that gives sporty purposeful walking, a 120 s cutoff that matches the turn length, and a checkpoint-count fallback for players who do not finish.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "The creator wants walking only with no running, and battle is melee combat with no time limit, so it does not fit the 2-minute rotation or the walk-based feeling."
+   }
+  ],
+  "said_to_creator": "The game will be a walking course on the sports hall floor, with checkpoints and hazard circles. The leaderboard will rank by fastest finish, then by checkpoints reached, and a player who has not finished when the 120 s clock stops will be ranked by checkpoints reached. Run in solo mode, one student at a time.",
+  "used": [
+   {
+    "decision": "Chose runner genre for real-floor walking with ordered checkpoints and a 120 s cutoff",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Kept turns short and used a cutoff with checkpoint count as the fallback ranking",
+    "card": "pu-edu-class-rotation"
+   },
+   {
+    "decision": "Route kept within the 12 x 10 m floor with 0.6 m edge margin and 4-8 checkpoints",
+    "card": "none"
+   },
+   {
+    "decision": "Battle ruled out because walking only and no time limit conflict with the brief",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## 1. Look\n- Setting: the sports hall, half-marked 12 x 10 m floor in mixed reality, real room visible, only the floor changes.\n- Palette: bright, readable colours on the sprung wood (white route markers, amber checkpoints, red hazard circles, a green portal). Neutral gym lighting, no neon or horror tones.\n- Hazards are flat red circles on the floor, no jump-scare props, nothing placed near the walls.\n\n## 2. Story beats\n- Card 0 (story, on start): \"The sprint circuit is open. Reach the gate before the clock stops you.\"\n- Checkpoint labels use arrival verbs only: C1 \"Reach the first marker.\", C2 \"Pass the blue beacon.\", C3 \"Enter the mid-court gate.\", C4 \"Visit the far corner.\", C5 \"Find the last cone.\"\n- Portal label: \"Cross the finish line.\"\n- Story is light; the drive is pace and timing.\n\n## 3. The flow (120 s, 5 checkpoints, walking only)\n- 0:00 start card and first view.\n- 0:10 checkpoint 1, a straight walk.\n- 0:30 first hazard pair beside the lane.\n- 0:50 checkpoint 3, the middle of the floor, the best view of the hall.\n- 1:10 tight hazard step before checkpoint 4.\n- 1:30 checkpoint 5 (the last stop).\n- 1:40 leg to the portal, a single turn.\n- 1:50 portal and score. At 2:00 the turn ends in any case.\n- Key moment: checkpoint 3 at the centre, placed by about the middle of the route, so slow players still reach it.\n- Each checkpoint is 3 to 5 m from the next, all inside the 12 x 10 m area and kept 0.6 m from every edge.\n\n## 4. Rules the player reads\n- Walk to each marker in order. Stay out of the red circles.\n- A hazard sends you back to the last checkpoint you reached.\n- You have 120 seconds. Walking only: no running, jumping or climbing.\n- When time runs out, your run stops and your score counts.\n\n## 5. Scoring\n- 100 points per checkpoint reached.\n- minus 25 points per hazard hit.\n- Bonus at the portal for finishing.\n- Leaderboard: fastest finish first; a run cut off is ranked by checkpoints reached.\n- Tie-break: the time at which the last checkpoint was reached (earlier wins).\n- The engine score takes 25 points off per hazard step, so a run that got further can score lower. The leaderboard ranks by checkpoints first, then the tie-break, so the rule is kept as the creator asked.\n\n## 6. End of the run\n- Finish: \"You reached the gate.\" with time and score.\n- Time-out: \"Good effort. You reached checkpoint N.\" with score; the helper walks the player out.\n- A clean run takes about 40 to 60 s at 0.5 to 1 m/s over roughly 30 m, so it is shorter than one turn. Cut-off runs are possible for slow players; ranking covers this case.\n\n## 7. Playtest questions\n- Can a first-timer read the route at a glance from the start card?\n- Does the hazard circle read clearly on the sprung floor?\n- Does a slow walker still reach checkpoint 3 before the cutoff?\n- Are the label verbs understood without explanation?\n- Is 120 s enough for the class to rotate in the planned time?",
+  "plan": {
+   "units": 5,
+   "hazards": 4,
+   "time_limit_s": 120,
+   "turn_limit_s": 120,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a walking course with no jumping or fighting, as you asked; the player walks the marked route and avoids the red hazard circles. The run is cut off at 120 s and the score at that moment still counts. The leaderboard ranks by fastest finish first, then by checkpoints reached, with the time of the last checkpoint as the tie-break. The engine score takes 25 points off each hazard hit, so a run that got further can show a lower score; the leaderboard uses checkpoints reached first, so that is what decides the ranking. The 120 s turn is the longest part of the flow; a clean run finishes well inside it.",
+  "used": [
+   {
+    "decision": "Walking-only flow on a 120 s clock, five checkpoints, portal at the end",
+    "card": "pt-flow-runner-2min"
+   },
+   {
+    "decision": "Key moment at checkpoint 3, placed by the middle of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Time-out ending with kind line and score counted on the leaderboard",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Clean-run time kept shorter than one turn; tie-break by time of last checkpoint and score rule stated",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Checkpoint labels use arrival verbs only (reach, pass, enter, visit, find, cross)",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Bright gym lighting, no horror or sudden scares, hazards as flat circles",
+    "card": "sp-create-mr-scares-without-provoking-a"
+   },
+   {
+    "decision": "Session length and single player at the controls for class rotation",
+    "card": "pu-edu-class-rotation"
+   },
+   {
+    "decision": "Route kept inside the floor limits with 0.6 m edge margin and 0.7 m hazard clearance",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo play. One student at the controls, the rest of the class taking turns. Quest mixed reality on the sports hall floor, walking only (no jump, climb or sprint).\n2. Floor usable area: x from -5.4 to 5.4 m, z from -4.4 to 4.4 m (0.6 m kept clear at every edge).\n3. Time: game.timeLimit = 120 s and turn limit = 120 s. The run stops at 120 s in any case.\n4. Start: first view at (0.0, -4.0), facing +z. Story card on start: 'The sprint circuit is open. Reach the gate before the clock stops you.'\n5. Checkpoint C1 at (0.0, -2.0), label 'Reach the first marker.'\n6. Checkpoint C2 at (2.6, 0.6), label 'Pass the blue beacon.'\n7. Checkpoint C3 at (-2.2, 0.0), label 'Enter the mid-court gate.' This is the key moment, placed about 13 m along the 24 m route, before the last third.\n8. Checkpoint C4 at (-3.6, 3.4), label 'Visit the far corner.' Kept 1.0 m from the z edge and 2.4 m from the x edge so the helper has room beside it.\n9. Checkpoint C5 at (1.2, 3.2), label 'Find the last cone.'\n10. Portal at (3.6, -1.6), label 'Cross the finish line.' The leg C5 to portal is one turn.\n11. Leg lengths: start to C1 2.0 m; C1 to C2 3.7 m; C2 to C3 4.8 m; C3 to C4 3.7 m; C4 to C5 4.8 m; C5 to portal 5.4 m. Total about 24.4 m. Every spacing is inside 1.8 to 6 m. Walking lane 1.2 m wide along each leg.\n12. Hazards: flat red circles, radius 0.6 m, no props, none near walls. Hazard A (1.0, -0.8), hazard B (-0.2, -0.6), hazard C (-2.9, 1.9), hazard D (-1.2, 3.7). Each hazard centre is at least 1.4 m from every stop centre, so the edge gap is at least 0.7 m.\n13. Hazard hit: the player returns to the last checkpoint reached (the start point before C1). Each hit costs 25 points.\n14. Scoring: 100 per checkpoint reached, minus 25 per hazard hit, plus a 100-point bonus at the portal for finishing.\n15. Ranking: finished runs first, by lowest time. Cut-off runs next, by most checkpoints reached. Tie-break at equal checkpoints: earlier time at which the last checkpoint was reached wins. The leaderboard uses this ranking, not the on-screen score.\n16. Finish screen: 'You reached the gate.' with time and score.\n17. Time-out screen: 'Good effort. You reached checkpoint N.' with score. The helper walks the player out.\n18. Helper stands clear of all stops and hazards, never inside a 0.6 m edge margin. Spectators stay along the long wall outside the floor area.\n19. Audio: short built-in tones only. Do not rely on sound or voice for any cue; the labels and the view carry the route.\n20. Playtest checks: start card readable at a glance; red circles read on sprung wood; slow walker reaches C3 before 120 s; label verbs understood without explanation; 120 s turn fits the class rotation.",
+  "said_to_creator": "Built as the walk-only course you asked for: students walk the sports hall floor through five ordered markers and keep out of red hazard circles, with no jumping, climbing or fighting. On screen, each run's score is 100 per checkpoint, minus 25 per hazard hit, plus a portal bonus, so a run that got further can show a lower score. The leaderboard does not use that score: it ranks by fastest finish first, then by checkpoints reached for cut-off runs, as you asked. Two cut-off runs with the same checkpoint count are split by the earlier time at which they reached that checkpoint.",
+  "used": [
+   {
+    "decision": "Time limit set to 120 s, equal to one turn, with a cut-off at 120 s for every run",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Five checkpoints plus portal on a 12 x 10 m floor (usable side 8.8 m), spaced 3.7 to 5.4 m",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Time-out screen with kind line and checkpoint count; helper walks player out; key moment before last third",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Clean run about 24 m, shorter than one turn, so ranking by checkpoints covers cut-off runs; tie-break by earlier time at last checkpoint reached",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Stop coordinates, hazard positions and 0.7 m clearance checked against engine floor limits and hazard edge rule",
+    "card": "none"
+   },
+   {
+    "decision": "Portal bonus of 100 points, since the creator did not give one",
+    "card": "none"
+   },
+   {
+    "decision": "Leaderboard follows creator rule of fastest finish first, with on-screen score kept separate",
+    "card": "none"
+   }
+  ]
+ }
+}

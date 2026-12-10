@@ -1,0 +1,170 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Crown of King Ravi",
+    "genre": "battle",
+    "pitch": "A heroic, silly sword quest through a friendly forest. Four short chapters lead to a big crowned man called King Uncle Ravi, who is the same for every child. Children take turns and compare scores.",
+    "core_loop": "Chapter 1: clear 3 grunts. Chapter 2: clear shield-bearers with grunts, 4 enemies. Chapter 3: beat one beast and 1 grunt. Chapter 4: a lighter breather, collecting 4 things past 2 grunts. Then the boss. Enemies are slowed a little.",
+    "why_it_fits": "It gives Arjun swords, chapters and a big final boss. It settles \"a few\" as four chapters plus the boss, with a gentle start and a new challenge each time.",
+    "sources": [
+     "gn-battle-kids-ramp",
+     "gn-battle-goals-for-low-stamina-arms",
+     "pu-party-birthday-star"
+    ]
+   },
+   {
+    "title": "Hold the Cake Castle",
+    "genre": "battle",
+    "pitch": "The hero guards the party against King Uncle Ravi's silly army. The crowd shouts where trouble is coming from while the player fights.",
+    "core_loop": "Chapter 1: survive for 30 s. Chapter 2: capture a spot held by a few grunts and a shield-bearer. Chapter 3: defend for 45 s against grunts and a small swarm. Then the boss.",
+    "why_it_fits": "It settles \"fights his way through\" as holding and taking ground, not only defeating everyone. The watching children get a job as lookouts.",
+    "sources": [
+     "rv-options-list-more-than-you-keep",
+     "rv-wish-play-together",
+     "gn-battle-kids-ramp"
+    ]
+   },
+   {
+    "title": "Quest for the Lost Sword",
+    "genre": "runner",
+    "pitch": "A keyboard-only dash through a castle to reach a portal, dodging hazard circles. There is no sword fighting and no boss fight.",
+    "core_loop": "Walk with the keys to 8 checkpoints in order, each labelled with a step of the sword legend. Hazard circles send you back. The fastest clean run does best.",
+    "why_it_fits": "It tests whether \"obsessed with swords\" needs actual fighting. It needs no mouse and gives very quick turns, but it drops the boss you asked for.",
+    "sources": [
+     "rv-options-list-more-than-you-keep"
+    ]
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the only shape that delivers swords, a few chapters and the same big boss in a straightforward ramp that suits nine-year-olds. The boss gives every child the same final test, and the short chapters give the watching crowd plenty to shout about.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "It is a chess-piece puzzle played by clicking squares, with no sword fighting or boss."
+   }
+  ],
+  "said_to_creator": "Do you have a mouse or touchpad? The sword game moves with W A S D, but aims with the mouse and swings with a left click, so it cannot be played on the keyboard alone. Ravi's face can't go on the boss, so he will be the big crowned man, named King Uncle Ravi.\n\nThe sword game cannot stop itself at 10 minutes, so use a kitchen timer. A score is posted only when a game ends, so for a child stopped at cake time, write down the chapter they reached. I have planned for children taking turns on your one computer, as you described, not racing on separate copies. Nine full turns could take up to 90 minutes before cake.",
+  "used": [
+   {
+    "decision": "Battle with a fixed crowned boss that only takes a custom name",
+    "card": "Engine limits: battle"
+   },
+   {
+    "decision": "Four chapters with 3 to 4 enemies early, one late beast and a friendly forest",
+    "card": "gn-battle-kids-ramp"
+   },
+   {
+    "decision": "A lighter collect chapter just before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Children take turns, following the creator's words over the \"race\" fact",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Manual timer for the 10 minute limit and noting the chapter reached",
+    "card": "Engine limits: battle"
+   },
+   {
+    "decision": "Three options with two battle shapes and one that breaks the fighting assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Warning that a mouse is needed",
+    "card": "Engine limits: battle"
+   },
+   {
+    "decision": "Tactics ruled out",
+    "card": "Engine limits: tactics"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Crown of King Ravi: prototype\n\n**Plan numbers:** PC battle, 4 chapters plus the boss, 11 chapter enemies (3, 4, 2, 2), enemy speed 0.8, 4 things to collect in chapter 4, 1 player at the controls, race mode with a leaderboard. No game time limit. A grown-up times each turn at 600 s.\n\n## 1. Look\n- A bright, friendly forest, heroic and a bit silly. No blood or gore in any of the words.\n- The boss is the engine's large crowned warrior, named **King Uncle Ravi**.\n- Key art prompt: \"Third-person view from low behind a small hero swinging a sword in a sunny cartoon forest clearing, a big man-shaped warrior wearing a golden crown charging from the far side, a red warning ring on the grass between them, two small enemies in the distance, warm cheerful light, no blood, no text, logos or interface.\"\n\n## 2. Story beats\n1. **The Giggling Path** (clear, 3 grunts): \"King Uncle Ravi has declared himself ruler of the cake! Swing your sword, brave knight.\"\n2. **The Shield Wall** (clear, 2 shields and 2 grunts): \"His guards hide behind shields. Land all three hits of your combo!\"\n3. **The Grumpy Beast** (clear, 1 beast and 1 grunt): \"The royal pet is very cross. Dash out of the way, then strike back.\"\n4. **The Crown Jewels** (collect 4, with 2 grunts): \"Grab 4 royal treasures. The King is just ahead...\"\n5. **Boss, King Uncle Ravi:** \"WHO TOUCHED MY CAKE? Dodge the red rings and take that crown!\"\n\n## 3. Flow (estimates, to be checked in playtest)\n| Time | What happens |\n|---|---|\n| 0:00 | Opening line |\n| 0:20 | Chapter 1 |\n| 1:10 | Chapter 2 |\n| 2:20 | Chapter 3 |\n| 3:40 | Chapter 4, the breather |\n| 4:30 | Boss |\n| about 6:30 | Typical finish |\n| 8:30 | Latest target for the boss to be down |\n| 10:00 | Grown-up calls time |\n\n## 4. Rules the player reads\n- Move with W A S D. Aim with the mouse.\n- Left click to swing. The third hit of a combo is the strongest.\n- Press Space or right click to dash away from danger.\n- Get out of the red rings.\n- Beat all four chapters, then King Uncle Ravi. If your health runs out, your quest ends.\n- You have 10 minutes. When the grown-up calls \"Time!\", your turn is over.\n\n## 5. Scoring\n- Grunt 50, shield 80, beast 400, King Uncle Ravi 2000.\n- 200 for each cleared chapter.\n- Winning adds a bonus for speed and health left.\n\n## 6. What happens at the end\n- **Win:** victory and score, posted to the leaderboard.\n- **Health runs out:** the game ends and the score is posted.\n- **Stopped at 10 minutes:** the game does not know, so the screen simply carries on until the grown-up ends the turn. No score is posted. The grown-up writes down the chapter reached on a paper \"Brave Knights\" list. Stopped players are not ranked on the leaderboard; the paper list honours how far they got.\n\n## 7. Playtest questions\n1. Can a child of about 9 finish in under 8 minutes 30 seconds on the first try?\n2. Is the beast in chapter 3 too hard? If so, slow enemies to 0.7.\n3. Do children find dash without being told twice?\n4. Does anyone linger in the boss fight to collect points from the grunts he calls?\n5. Do the defeats on screen look mild enough for the stricter parents?\n6. Do the watching children know what to shout (\"Dash!\", \"Red ring!\")?\n\n## Decisions and who made them\n- Swords, chapters, a final boss, the same boss for everyone: creator.\n- Keyboard computer (with mouse for aiming), turns, 10 minute cap, nothing bloody: creator (mouse use comes from the engine).\n- Four chapters, enemy mix, speed, story lines, stopped-player rule: designer.\n- Boss look and attacks, scoring: engine.",
+  "plan": {
+   "units": 4,
+   "hazards": 11,
+   "time_limit_s": null,
+   "turn_limit_s": 600,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The boss can't have Uncle Ravi's face, so he is a big crowned warrior named King Uncle Ravi, the same for every child. You will need a mouse as well as the keyboard, for aiming and swinging.\n\nThe game can't stop itself at 10 minutes, so please have a grown-up run a timer. A child who is stopped gets no leaderboard score; my suggestion is to write their chapter on a \"Brave Knights\" list. With nine children, turns could add up to 90 minutes, so plan the cake around that.",
+  "used": [
+   {
+    "decision": "Four chapters plus the fixed boss, with the boss only named and given an intro line",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Collect chapter with only 2 grunts just before the boss",
+    "card": "gn-battle-goals-for-low-stamina-arms"
+   },
+   {
+    "decision": "Controls limited to move, aim, 3-hit combo and dash, with dash taught in the beast chapter",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "No beast in chapter 1, and a new challenge in each chapter",
+    "card": "pt-flow-battle-3min"
+   },
+   {
+    "decision": "Boss reached around 4:30, well before the 10 minute stop, with a rule for stopped players",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Key art from behind the hero with one big enemy and a red ring",
+    "card": "pt-ka-pc-battle-camera"
+   },
+   {
+    "decision": "Key art prompt in English with no text or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Scoring and the end of the game follow the engine's rules",
+    "card": "none"
+   },
+   {
+    "decision": "Enemy speed 0.8 and the silly cake story",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "# Build plan: The Crown of King Ravi\n\n1. **Setup:** genre battle, PC, forest theme, 1 player at the controls, race mode with a leaderboard, enemy speed 0.8, no game time limit, no rain.\n2. **Chapter 1, The Giggling Path:** goal clear. Foes: 3 grunts. Line: \"King Uncle Ravi has declared himself ruler of the cake! Swing your sword, brave knight.\"\n3. **Chapter 2, The Shield Wall:** goal clear. Foes: 2 shields, 2 grunts. Line: \"His guards hide behind shields. Land all three hits of your combo!\"\n4. **Chapter 3, The Grumpy Beast:** goal clear. Foes: 1 beast, 1 grunt. Line: \"The royal pet is very cross. Dash out of the way, then strike back.\"\n5. **Chapter 4, The Crown Jewels:** goal collect 4. Foes: 2 grunts. Line: \"Grab 4 royal treasures. The King is just ahead...\"\n6. **Boss:** name \"King Uncle Ravi\". Intro: \"WHO TOUCHED MY CAKE? Dodge the red rings and take that crown!\" Look and attacks are the engine's: a large crowned warrior who slams red rings, calls 2 grunts every few seconds, and gets faster with extra rings below half health.\n7. **Rules the player reads:**\n   - Move with W A S D. Aim with the mouse.\n   - Left click to swing. The third hit of a combo is the strongest.\n   - Press Space or right click to dash away from danger.\n   - Get out of the red rings.\n   - Beat all four chapters, then King Uncle Ravi. If your health runs out, your quest ends.\n   - The game has no timer that stops you. When the grown-up calls \"Time!\" at 10 minutes, your turn is over, and an unfinished game gets no leaderboard score.\n8. **Engine values (no changes):** player health 10, healing 2 after each chapter. Grunt 3 health, shield 5, beast 14, boss 48. Score: grunt 50, shield 80, beast 400, boss 2000, 200 per cleared chapter, plus a speed and health bonus on a win.\n9. **Words and tone:** heroic and silly, with no blood or gore in any text.\n10. **Pacing targets (estimates):** chapter 1 at 0:20, chapter 2 at 1:10, chapter 3 at 2:20, chapter 4 at 3:40, boss at 4:30, typical finish about 6:30, boss down by 8:30 (510 s).\n11. **Party running (outside the game):** a grown-up times 600 s per child. A win or a loss posts a score. If a child is stopped, write their name and chapter reached (or \"reached the King\") on a paper \"Brave Knights\" list, then end that game before the next child starts.\n12. **Playtest before the party:**\n    - Can a child of about 9 finish within 510 s? If the beast or the pace is too hard, set enemy speed to 0.7.\n    - Do children find the dash?\n    - Does anyone stay in the boss fight to farm points from the called grunts?\n    - Are the defeats mild enough for strict parents?\n    - Is the family computer's mouse or trackpad comfortable to use with W A S D?",
+  "said_to_creator": "1. You said keyboard only, but this sword game needs a mouse too: W A S D moves, the mouse aims and left click swings. Please have a mouse (or a working trackpad) ready, and let Arjun try it before the party.\n2. The game cannot stop itself at 10 minutes, so a grown-up needs to time each turn. A win or a loss goes on the leaderboard, but a child stopped for time gets no score there, so keep a paper \"Brave Knights\" list of how far they got.",
+  "used": [
+   {
+    "decision": "Four chapters with grunts first, then shields, one late beast and a light final chapter; forest theme and no rain",
+    "card": "[gn-battle-kids-ramp]"
+   },
+   {
+    "decision": "No beast in chapter 1; it arrives in chapter 3",
+    "card": "[cs-beast-chapter-1]"
+   },
+   {
+    "decision": "Chapter totals of 3, 4, 2 and 2, kept from the approved prototype and well under the cap of 9",
+    "card": "[gn-battle-pc-nine-cap]"
+   },
+   {
+    "decision": "Only the boss name and intro are set, foreshadowed in chapters 1 and 4",
+    "card": "[gn-battle-boss-fixed]"
+   },
+   {
+    "decision": "Boss targeted to be down by 510 s, with a paper list and no leaderboard score for stopped players",
+    "card": "[rv-stopped-from-outside]"
+   },
+   {
+    "decision": "Mouse aiming and clicking, health, scoring and no game time limit",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Enemy speed 0.8, with 0.7 as the playtest fallback",
+    "card": "none"
+   },
+   {
+    "decision": "Heroic, silly story lines with nothing bloody",
+    "card": "none"
+   }
+  ]
+ }
+}

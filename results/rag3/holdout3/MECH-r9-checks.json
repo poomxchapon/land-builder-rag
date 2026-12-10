@@ -1,0 +1,1540 @@
+{
+ "checks_of": "rift-builder-rag3-pin",
+ "checked": 180,
+ "all": {
+  "r9": {
+   "designs": 60,
+   "custom_game": 0,
+   "with_a_break": 10,
+   "breaks": 10
+  },
+  "r11": {
+   "designs": 60,
+   "custom_game": 0,
+   "with_a_break": 1,
+   "breaks": 1
+  },
+  "r11c": {
+   "designs": 60,
+   "custom_game": 0,
+   "with_a_break": 1,
+   "breaks": 1
+  }
+ },
+ "haiku": {
+  "r9": {
+   "designs": 30,
+   "custom_game": 0,
+   "with_a_break": 4,
+   "breaks": 4
+  },
+  "r11": {
+   "designs": 30,
+   "custom_game": 0,
+   "with_a_break": 0,
+   "breaks": 0
+  },
+  "r11c": {
+   "designs": 30,
+   "custom_game": 0,
+   "with_a_break": 0,
+   "breaks": 0
+  }
+ },
+ "sonnet": {
+  "r9": {
+   "designs": 30,
+   "custom_game": 0,
+   "with_a_break": 6,
+   "breaks": 6
+  },
+  "r11": {
+   "designs": 30,
+   "custom_game": 0,
+   "with_a_break": 1,
+   "breaks": 1
+  },
+  "r11c": {
+   "designs": 30,
+   "custom_game": 0,
+   "with_a_break": 1,
+   "breaks": 1
+  }
+ },
+ "paired": {
+  "arms": [
+   "r9",
+   "r11"
+  ],
+  "only_r9_breaks": 9,
+  "only_r11_breaks": 0,
+  "both": 1,
+  "p_two_sided_exact_sign": 0.0039
+ },
+ "rows": [
+  {
+   "game": "bike-shop-dash",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "bike-shop-dash",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "bike-shop-dash",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "bike-shop-dash",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "bike-shop-dash",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "bike-shop-dash",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "care-home-pathway",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "care-home-pathway",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "care-home-pathway",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "care-home-pathway",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "care-home-pathway",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "care-home-pathway",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 600 s is as long as the whole match (600 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "chess-club-ladder",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clinic-rehab-steps",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clinic-rehab-steps",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clinic-rehab-steps",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clinic-rehab-steps",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 600 s is as long as the whole match (600 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "clinic-rehab-steps",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clinic-rehab-steps",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clubhouse-agility-drill",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clubhouse-agility-drill",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clubhouse-agility-drill",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clubhouse-agility-drill",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clubhouse-agility-drill",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "clubhouse-agility-drill",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "escape-room-board",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "football-fundraiser-sprint",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "football-fundraiser-sprint",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "football-fundraiser-sprint",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "football-fundraiser-sprint",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "football-fundraiser-sprint",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "football-fundraiser-sprint",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": [
+    "plan.units 12: the engine takes 3 to 6 chapters"
+   ]
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "friday-sword-turns",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "garage-birthday-run",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "garage-birthday-run",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "garage-birthday-run",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "garage-birthday-run",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "garage-birthday-run",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "garage-birthday-run",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": [
+    "plan.units 0: the engine takes 3 to 6 chapters"
+   ]
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "grandson-birthday-quest",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "gym-class-relay",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "gym-class-relay",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "gym-class-relay",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "gym-class-relay",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "gym-class-relay",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "gym-class-relay",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "hotel-lobby-trail",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "hotel-lobby-trail",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "hotel-lobby-trail",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "hotel-lobby-trail",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "hotel-lobby-trail",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "hotel-lobby-trail",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lecture-hall-puzzle",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "library-quiet-guards",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "living-room-twins",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "living-room-twins",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "living-room-twins",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "living-room-twins",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "living-room-twins",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "living-room-twins",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lounge-gentle-walk",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lounge-gentle-walk",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lounge-gentle-walk",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lounge-gentle-walk",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lounge-gentle-walk",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "lounge-gentle-walk",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "museum-gallery-walk",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "museum-gallery-walk",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "museum-gallery-walk",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "museum-gallery-walk",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "museum-gallery-walk",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "museum-gallery-walk",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "office-boss-showdown",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "open-house-demo",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "open-house-demo",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "open-house-demo",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "open-house-demo",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "open-house-demo",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "open-house-demo",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "rook-bedtime-puzzles",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "tactics",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": [
+    "plan.units 17: the engine takes 3 to 6 chapters"
+   ]
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 600 s is as long as the whole match (600 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "scout-campfire-chapters",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 600 s is as long as the whole match (600 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "battle",
+   "custom": false,
+   "breaks": [
+    "plan.units 30: the engine takes 3 to 6 chapters"
+   ]
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "stream-night-duel",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "battle",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "studio-hazard-dance",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "studio-hazard-dance",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "studio-hazard-dance",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "studio-hazard-dance",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "studio-hazard-dance",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "studio-hazard-dance",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "trade-booth-sprint",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 90 s is as long as the whole match (90 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "trade-booth-sprint",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "trade-booth-sprint",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "trade-booth-sprint",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 90 s is as long as the whole match (90 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "trade-booth-sprint",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "trade-booth-sprint",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "waiting-room-hop",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "waiting-room-hop",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "waiting-room-hop",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "waiting-room-hop",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 180 s is as long as the whole match (180 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "waiting-room-hop",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "waiting-room-hop",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "ward-playroom-walk",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "ward-playroom-walk",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "ward-playroom-walk",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "ward-playroom-walk",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "ward-playroom-walk",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "ward-playroom-walk",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "warehouse-party-dash",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "warehouse-party-dash",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "warehouse-party-dash",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "warehouse-party-dash",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "warehouse-party-dash",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "warehouse-party-dash",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "wedding-hall-race",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": [
+    "against the structured brief: turn cutoff 120 s is as long as the whole match (120 s): a turn is shorter than the match"
+   ]
+  },
+  {
+   "game": "wedding-hall-race",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "wedding-hall-race",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "wedding-hall-race",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "wedding-hall-race",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "wedding-hall-race",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "word-checkpoint-run",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "word-checkpoint-run",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "word-checkpoint-run",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "word-checkpoint-run",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "word-checkpoint-run",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "word-checkpoint-run",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "youth-hall-portal",
+   "designer": "haiku",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "youth-hall-portal",
+   "designer": "haiku",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "youth-hall-portal",
+   "designer": "haiku",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "youth-hall-portal",
+   "designer": "sonnet",
+   "arm": "r9",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "youth-hall-portal",
+   "designer": "sonnet",
+   "arm": "r11",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  },
+  {
+   "game": "youth-hall-portal",
+   "designer": "sonnet",
+   "arm": "r11c",
+   "genre": "runner",
+   "custom": false,
+   "breaks": []
+  }
+ ]
+}

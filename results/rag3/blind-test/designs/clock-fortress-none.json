@@ -1,0 +1,629 @@
+{
+ "id": "clock-fortress",
+ "set": "battle",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 35.174,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 12281,
+    "output": 3464,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 30.113,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13820,
+    "output": 3117,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 57.703,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17605,
+    "output": 6044,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Eleven Strokes to Midnight",
+    "pitch": "You are the clockmaker, sword in hand, fighting up through your own giant clock as its wind-up soldiers turn on you. Five chapters ask for five different kinds of fighting, then the Midnight Regent waits at the top.",
+    "core_loop": "Read the soldiers, dash clear of their attacks, land the 3-hit combo, and finish the chapter's own goal.",
+    "mechanics": "Battle genre, third person, 5 chapters of about 2 minutes plus a boss of about 2 minutes. 1) Clear: grunts and shield soldiers teach flanking. 2) Collect: pick up loose gears while swarms chase you and carry them to a repair zone. 3) Capture: hold the escapement zone under archer fire. 4) Survive: bombers press in while warning rings rain from above to mark each stroke. 5) Defend: protect the mainspring core from beasts and shields. Game script: each repair or good defence gives a short 'wound up' boost of speed or strength. The overall clock only counts up for the leaderboard; the threat of twelve is carried by the story lines and the timed survive chapter.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from mixed enemy kinds and a new goal each chapter; fantasy comes from being the maker who must defeat his own creations.",
+    "environment_fit": "Played on a computer with mouse and keyboard, so there is no real room to fit. The third-person view keeps the warning rings and the enemies around the player readable on one screen.",
+    "players_fit": "Experienced action players get combos, dash timing and enemy mixes to master, with visible warnings so that a defeat feels earned.",
+    "theme": "Dark theme in the lab scene at night, the closest kit look to the inside of a machine",
+    "lighting": "night",
+    "route": "A central arena, with zones and goals placed around it that change every chapter",
+    "risks": [
+     "The kit has no clockwork models: enemies keep their own look and the giant clock is told through story lines, names, zones and simple item shapes.",
+     "Difficulty needs playtesting: too many archers, bombers and warning rings together could feel unfair."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "dodge",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Anyone glancing at the screen can follow the sword fights and the boss at once.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Five chapter goals and a boss directly answer 'every chapter plays differently'.",
+     "mr_fit": "Judged as fit to PC, with no real room: sword and dash suit mouse and keyboard, but the clock setting is only suggested.",
+     "players_fit": "Experienced action players aged 18 to 40 asked for hard but fair.",
+     "buildability": "Every goal, enemy and pickup is in the battle kit; the carry and boost script needs tuning."
+    },
+    "confidence": "high",
+    "genre": "battle",
+    "why": "The concept is a fight, and this is the only genre with real sword combat. Its five goal types give each chapter a different demand without inventing new controls, and warning rings plus the dash keep the difficulty readable. Five chapters and a boss at about 2 minutes each fill the 12-minute session.",
+    "sources": []
+   },
+   {
+    "title": "The Clockmaker's Gambit",
+    "pitch": "The wind-up soldiers march on a fixed beat, and you know every tick of it. Become a chess piece on the clock's inner plates, slip between their steps and take them out in exactly the right order.",
+    "core_loop": "Study the guards' beat, plan a path, move between ticks, and capture the targets in order.",
+    "mechanics": "Tactics genre on a 6 x 8 board, 5 boards of about 2 to 2.5 minutes. Board 1: knight, learning the beat. Board 2: rook, with tables blocking long lines. Board 3: bishop, with cracked squares. Board 4: queen, with many guards and crossing attack lines. Board 5: knight again, combining cracked squares, tables and guards as the finale. Wind-up soldiers are the guards: their attacked squares must be avoided as they move on the beat. Code proves that every board can be solved. The clock counts up for the leaderboard; there is no time limit.",
+    "feelings": [
+     "challenge",
+     "fantasy"
+    ],
+    "feelings_how": "Challenge comes from planning under a steady beat; fantasy comes from outthinking a mechanism you built yourself.",
+    "environment_fit": "Played on a computer, with no real room to fit. The whole board is small enough to read on one screen, so the planning stays clear.",
+    "players_fit": "Suits adults who enjoy mastery and fast decisions, though they will trade reflex combat for planning and timing.",
+    "theme": "Dark board, with brass plates and ticking guards told in the story lines",
+    "lighting": "night",
+    "route": "Zig-zag moves across each board from target to target",
+    "risks": [
+     "There is no sword fighting: a capture is a move onto a square, so players expecting action may be disappointed.",
+     "The striking clock is story only, since the board timer counts up and never ends the game."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "escape",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Someone beside the player could follow the board and discuss the next move.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "The ticking beat makes the puzzles tense, and the piece or the obstacles change every board.",
+     "mr_fit": "Judged as fit to PC: the whole board reads well on a screen.",
+     "players_fit": "Experienced action players get a challenge, but not the fighting they know best.",
+     "buildability": "Pieces, guards, cracked squares and tables are all in the engine, and code checks solvability."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Guards that move on a beat are the closest match in any genre to clockwork. Changing the piece or the obstacles makes each board play differently, and proven solvability makes hard boards fair. It is the alternative if you would rather outwit the soldiers than duel them.",
+    "sources": []
+   },
+   {
+    "title": "The Spiral to Twelve",
+    "pitch": "The clock strikes in twelve minutes and the only way to stop it is at the top of the story and the heart of the spiral. Thread a ring of mechanical dangers, reset ten parts in order and reach the final escapement in time.",
+    "core_loop": "Reach the next clock part, cross the danger in front of it, reset the part, and beat the time.",
+    "mechanics": "Runner genre played with WASD: 10 checkpoints in order, each a part to reset, from the winding key to the escapement, then the portal as the clock's heart. 9 hazards stand for guard posts of wind-up soldiers and grinding gears; touching one sends you back to the last checkpoint and costs 25 points. Time limit 720 s, so twelve really can strike. Each stretch has its own layout: wide curve, narrow lane, paired hazards, offset hazards. Score is +100 per checkpoint, and +300 plus a time bonus at the finish.",
+    "feelings": [
+     "fantasy",
+     "challenge"
+    ],
+    "feelings_how": "Fantasy comes from walking through a built clock world; challenge comes from clean lines past hazards against a real deadline.",
+    "environment_fit": "Played on a computer, with no real room to fit. The course can be large because the player moves with WASD instead of walking a real floor.",
+    "players_fit": "Easy to pick up, with a score to perfect, but light on action for experienced players.",
+    "theme": "Night-time fantasy clock tower, built from the closest low-poly models in the library",
+    "lighting": "night",
+    "route": "A spiral that winds inward from the rim to the clock's heart",
+    "risks": [
+     "No combat: the soldiers are only hazards on the route, so the fight in your concept is lost.",
+     "A skilled player may finish well before 12 minutes, which weakens the deadline."
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "race",
+     "social": "solo",
+     "route": "spiral"
+    },
+    "spectator_view": "No spectators are planned. Anyone watching the screen sees progress toward the centre and the time running down.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 3,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The deadline adds tension, but the stretches share one kind of play.",
+     "mr_fit": "Judged as fit to PC: WASD works well, but a walking course uses little of mouse-and-keyboard skill.",
+     "players_fit": "Experienced action players are likely to want more than avoiding hazards.",
+     "buildability": "Checkpoints, hazards and a time limit are standard; 10 distinct stretches need careful layout."
+    },
+    "confidence": "medium",
+    "genre": "runner",
+    "why": "This is the only genre with a true time limit, so it delivers 'before it strikes twelve' literally with 720 s. It also has the freest choice of scenery, which helps the giant clock feel like a place. The price is losing the fight, so choose it only if the deadline and the world matter more.",
+    "sources": []
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Eleven Strokes to Midnight is the pick because it is the only option with real sword combat, and its five different chapter goals best answer 'hard but fair, every chapter plays differently'."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Eleven Strokes to Midnight",
+  "logline": "You are a clockmaker with a sword, fighting up through your own giant clock as its wind-up soldiers turn on you, and every chapter demands a new way to fight before the Midnight Regent falls.",
+  "pillars": [
+   "Hard but fair: every serious threat can be read before it hits",
+   "Every chapter plays differently: five goals, five ways to fight",
+   "The maker against the made: you repair the clock while you fight its soldiers"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: a dark lab arena at night that stands for the inside of the clock",
+   "mood": "Tense, nocturnal and proud, with warm gold pickups against cold shadow",
+   "prompt_style": "stylized low-poly 3D, flat shaded, dark fantasy laboratory arena at night, cold blue shadows, warm gold accents, red warning rings",
+   "palette": [
+    "#14182b",
+    "#2e3a5c",
+    "#c9983f",
+    "#f2d58a",
+    "#d8343f"
+   ],
+   "palette_names": [
+    "Midnight blue",
+    "Cold steel",
+    "Brass gold",
+    "Lamp glow",
+    "Warning red"
+   ]
+  },
+  "key_art": {
+   "caption": "The clockmaker dashes out of a red ring as the Midnight Regent strikes.",
+   "prompt": "Third-person gameplay frame from behind and slightly above a lone sword-wielding hero dashing sideways out of a glowing red warning ring on the floor of a dark low-poly laboratory arena at night. A towering dark boss looms ahead in mid-attack, two small basic enemies approach from the sides, a simple gold pickup shape glows on the floor. Cold blue moonlight, warm gold accents, stylized flat-shaded low-poly 3D, dramatic depth, no text."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The First Stroke",
+    "caption": "Your own soldiers bar the door of the clock. Basic soldiers press from the front while shield soldiers make you find their backs.",
+    "player_does": "Chapter 1 (clear): learns the 3-hit combo, dashes around shields and beats every enemy."
+   },
+   {
+    "beat": "middle",
+    "title": "Repairs Under Fire",
+    "caption": "Loose gears to carry, an escapement to hold, then a rain of rings as the strokes sound. Each job changes how you must move, and good work winds you up with a short boost.",
+    "player_does": "Chapter 2 (collect): carries gears to the repair zone among swarms. Chapter 3 (capture): holds a zone under archer fire. Chapter 4 (survive): dodges bombers and falling rings until the timer ends."
+   },
+   {
+    "beat": "climax",
+    "title": "The Mainspring and the Regent",
+    "caption": "Beasts and shield soldiers charge the mainspring. Once it is safe, the Midnight Regent steps out to strike twelve with its own hand.",
+    "player_does": "Chapter 5 (defend): protects the core. Boss: reads the rings, dashes clear and strikes in the openings."
+   },
+   {
+    "beat": "end",
+    "title": "Midnight Held Back",
+    "caption": "The Regent falls and the twelfth stroke never sounds. The clock belongs to its maker again.",
+    "player_does": "Sees the final time on the leaderboard and decides whether to try for a faster run."
+   }
+  ],
+  "hud": [
+   "Player health",
+   "Chapter goal and progress (enemies, gears, hold, survive timer or core health)",
+   "Wound-up boost remaining",
+   "Boss health",
+   "Run time, counting up"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Short story line, then chapter 1 (clear): basic and shield soldiers teach combo, dash and flanking."
+   },
+   {
+    "t": "2:00",
+    "what": "Chapter 2 (collect): carry loose gears to the repair zone while swarms chase; each delivery gives a short speed boost."
+   },
+   {
+    "t": "4:00",
+    "what": "Chapter 3 (capture): hold the escapement zone under archer fire; completing it gives a strength boost for the opening of chapter 4."
+   },
+   {
+    "t": "6:00",
+    "what": "Chapter 4 (survive): bombers press in and warning rings fall until the chapter timer ends."
+   },
+   {
+    "t": "8:00",
+    "what": "Chapter 5 (defend): keep beasts and shield soldiers off the mainspring core."
+   },
+   {
+    "t": "10:00",
+    "what": "Boss: the Midnight Regent, a test of dodging and striking in the openings."
+   },
+   {
+    "t": "12:00",
+    "what": "Target end of a successful run: closing story line, final time and leaderboard."
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Player start",
+     "x": 0.5,
+     "y": 0.88,
+     "r": 0.07,
+     "kind": "start"
+    },
+    {
+     "name": "Ch 2: repair zone",
+     "x": 0.2,
+     "y": 0.65,
+     "r": 0.09,
+     "kind": "story"
+    },
+    {
+     "name": "Ch 3: escapement zone",
+     "x": 0.8,
+     "y": 0.6,
+     "r": 0.1,
+     "kind": "story"
+    },
+    {
+     "name": "Ch 5: mainspring core",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.09,
+     "kind": "story"
+    },
+    {
+     "name": "Midnight Regent",
+     "x": 0.5,
+     "y": 0.17,
+     "r": 0.11,
+     "kind": "boss"
+    }
+   ]
+  },
+  "test_questions": [
+   "After each defeat, can players name the mistake that caused it?",
+   "Can players describe how each of the five chapters asked them to play differently?",
+   "In chapter 4, can players read the falling rings and the bombers at the same time?",
+   "Does a successful run by an experienced player last close to 12 minutes?"
+  ],
+  "decisions": [
+   {
+    "what": "Difficulty",
+    "choice": "Demanding enemy mixes, with threats introduced one or two kinds at a time",
+    "by": "creator",
+    "quote": "hard but fair"
+   },
+   {
+    "what": "Chapter variety",
+    "choice": "A different goal in each chapter: clear, collect, capture, survive, defend",
+    "by": "creator",
+    "quote": "every chapter plays differently"
+   },
+   {
+    "what": "The threat of midnight",
+    "choice": "Story lines and the timed survive chapter carry it; the overall clock only counts up for the leaderboard",
+    "by": "engine",
+    "conflict": "You asked for a fight before it strikes twelve, but a battle has no overall time limit, so midnight cannot end the run. The closest offer is the chapter 4 timer. Is that enough pressure?"
+   },
+   {
+    "what": "Look of the clock and soldiers",
+    "choice": "The dark theme and lab scene at night; enemies keep their kit look, and there are no clockwork models or custom clockmaker. The palette here guides the mood and cannot be applied as custom colours",
+    "by": "engine"
+   },
+   {
+    "what": "Chapter count and boss",
+    "choice": "5 chapters, then the Midnight Regent",
+    "by": "option"
+   },
+   {
+    "what": "Reward for good play",
+    "choice": "Repairs and good defence give a short wound-up boost of speed or strength",
+    "by": "option"
+   },
+   {
+    "what": "Boss moves",
+    "choice": "The Regent uses the engine's fixed boss moves; its name and intro line are ours",
+    "by": "engine"
+   },
+   {
+    "what": "Pacing",
+    "choice": "About 2 minutes per chapter and for the boss, 12 minutes in total; retries would add time",
+    "by": "option"
+   },
+   {
+    "what": "Which reward comes when",
+    "choice": "Speed for each gear delivery in chapter 2, strength for the opening of chapter 4 after holding the escapement",
+    "by": "default"
+   },
+   {
+    "what": "Losing the mainspring",
+    "choice": "Chapter 5 is lost if the core is destroyed, and its health is always on screen",
+    "by": "default"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 5,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "night",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The core defence and the Regent test the flanking, dodging and positioning learned in earlier chapters."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "The first story line makes you the maker, facing soldiers you built with your own hands."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "climax",
+    "how": "You protect the mainspring you made and face the Regent who claims your clock."
+   }
+  ]
+ },
+ "build": {
+  "name": "Eleven Strokes to Midnight",
+  "description": "A clockmaker with a sword fights wind-up soldiers through five different chapters inside a giant clock, then faces the Midnight Regent.",
+  "game": {
+   "title": "Eleven Strokes to Midnight",
+   "goal": "Fight through five chapters of your own clock and defeat the Midnight Regent.",
+   "story": "You built the giant clock, and you wound every soldier inside it. Tonight they have turned on their maker, and their Regent means to strike twelve. Take your sword, repair what they broke, and climb to the top before the last stroke sounds.",
+   "rules": [
+    "Use your 3-hit combo and your dash. Shield soldiers block from the front, so strike their backs.",
+    "Every chapter has its own goal: beat all, collect and carry, hold a zone, survive, defend the core.",
+    "Chapter 2: carry 6 big gears, one at a time, to the gold repair zone. Each delivery gives speed for 8 s. The small gears alone do not end the chapter.",
+    "Hold the escapement in chapter 3 and you start chapter 4 wound up: stronger hits for 20 s.",
+    "Chapter 5: each beast you beat gives stronger hits for 10 s. If the mainspring core is destroyed, you lose.",
+    "Red rings warn before they hit. The run clock only counts up: aim for about 12 minutes or faster."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "lab",
+   "light": "night",
+   "hero": {
+    "look": "knight",
+    "body": "#2e3a5c",
+    "cape": "#c9983f"
+   },
+   "speed": 1.1,
+   "boss": {
+    "name": "Midnight Regent",
+    "intro": "You gave me hands, Maker. With them I will strike twelve myself."
+   },
+   "chapters": [
+    {
+     "title": "The First Stroke",
+     "line": "Your own soldiers bar the door. You know where they are weak: behind the shield.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 5
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Loose Gears",
+     "line": "The gear train is in pieces. Carry the big gears home before the swarm drags you down.",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 6
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 2,
+      "text": "Pick up small gears",
+      "color": "#f2d58a",
+      "shape": "star"
+     }
+    },
+    {
+     "title": "The Escapement",
+     "line": "The clock's heartbeat has stopped. Stand at the escapement and hold it under fire.",
+     "foes": [
+      {
+       "kind": "archer",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 60,
+      "text": "Hold the escapement",
+      "color": "#c9983f"
+     }
+    },
+    {
+     "title": "The Strokes Fall",
+     "line": "The strokes are sounding, and the clock shakes itself apart. Stay alive until they stop.",
+     "foes": [
+      {
+       "kind": "bomber",
+       "n": 4
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "survive",
+      "seconds": 90,
+      "text": "Survive the strokes",
+      "color": "#d8343f"
+     }
+    },
+    {
+     "title": "The Mainspring",
+     "line": "Everything you made runs on this spring. Keep the beasts and the shields away from it.",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 90,
+      "text": "Defend the mainspring",
+      "color": "#c9983f"
+     }
+    }
+   ],
+   "script": "var v = game.vars;\nv.ch = -1; v.zone = null; v.gear = null; v.carry = false; v.done = 0; v.clock = 0; v.boost = 0; v.reward = false;\nvar NEED = 6;\nfunction count(kind) {\n  var n = 0, list = game.state.enemies;\n  for (var i = 0; i < list.length; i++) { if (list[i].kind === kind) n++; }\n  return n;\n}\nfunction reinforce(kind, most) {\n  if (count(kind) >= most || game.state.enemies.length >= 9) return;\n  var a = game.state.arena, p = game.state.player;\n  var x = game.rand(-a.w * 0.6, a.w * 0.6);\n  var z = p.z > 0 ? -a.d * 0.75 : a.d * 0.75;\n  game.enemy(kind, x, z);\n}\nfunction newGear() { v.gear = game.item({ tag: 'gear', color: '#c9983f', shape: 'gem' }); }\nfunction gearHud() {\n  var t = (v.carry ? 'Carry the gear to the gold zone' : 'Find the big gear') + '  ' + v.done + '/' + NEED;\n  if (v.boost > 0) t += '  |  Wound up ' + Math.ceil(v.boost) + ' s';\n  game.hud(t);\n}\ngame.on('chapter', function (i) {\n  if (v.zone) { game.remove(v.zone); v.zone = null; }\n  if (v.gear) { game.remove(v.gear); v.gear = null; }\n  v.ch = i; v.clock = 0; v.carry = false; v.done = 0; v.boost = 0;\n  game.hud('');\n  if (i === 1) {\n    game.hold();\n    var a = game.state.arena;\n    v.zx = -a.w * 0.5; v.zz = a.d * 0.3;\n    v.zone = game.zone({ x: v.zx, z: v.zz, r: 2, tag: 'repair', color: '#c9983f' });\n    newGear();\n    gearHud();\n  }\n  if (i === 3 && v.reward) {\n    v.reward = false;\n    game.power(1.6, 20);\n    game.say('Wound up!', 'Stronger hits for 20 seconds');\n  }\n});\ngame.on('pickup', function (e) {\n  if (v.ch !== 1 || e.tag !== 'gear') return;\n  v.gear = null; v.carry = true;\n  game.fx(e.x, e.z, '#f2d58a');\n  gearHud();\n});\nfunction deliver() {\n  v.carry = false; v.done++;\n  game.score(50);\n  game.fx(v.zx, v.zz, '#f2d58a');\n  game.speed(1.3, 8);\n  v.boost = 8;\n  if (v.done >= NEED) {\n    game.hud('');\n    game.say('Gear train repaired', 'The clock remembers its maker');\n    game.next();\n  } else {\n    newGear();\n    gearHud();\n  }\n}\ngame.on('tick', function (dt) {\n  v.clock += dt;\n  if (v.ch === 1 && v.done < NEED) {\n    if (v.boost > 0) v.boost = Math.max(0, v.boost - dt);\n    var p = game.state.player, dx = p.x - v.zx, dz = p.z - v.zz;\n    if (v.carry && dx * dx + dz * dz < 4) { deliver(); return; }\n    gearHud();\n    if (v.clock > 5) { v.clock = 0; reinforce('swarm', 5); }\n  } else if (v.ch === 2 && v.clock > 14) {\n    v.clock = 0; reinforce('archer', 2);\n  } else if (v.ch === 3 && v.clock > 8) {\n    v.clock = 0; reinforce('bomber', 3);\n  } else if (v.ch === 4 && v.clock > 18) {\n    v.clock = 0; reinforce(count('beast') < 1 ? 'beast' : 'shield', 3);\n  }\n});\ngame.on('cleared', function (i) { if (i === 2) v.reward = true; });\ngame.on('kill', function (e) {\n  if (v.ch === 4 && e.kind === 'beast') {\n    game.power(1.5, 10);\n    game.fx(e.x, e.z, '#f2d58a');\n    game.say('Wound up!', 'Stronger hits for 10 seconds');\n  }\n});"
+  },
+  "followed": [
+   {
+    "what": "Difficulty",
+    "how": "Every chapter uses two enemy kinds, reinforcements are capped, and falling rings appear only in chapter 4."
+   },
+   {
+    "what": "Chapter variety",
+    "how": "The five chapters use clear, collect (with carrying), capture, survive and defend, in that order."
+   },
+   {
+    "what": "The threat of midnight",
+    "how": "Story lines and the 90 s survive chapter carry it. No overall time limit is set, and the rules say the clock only counts up."
+   },
+   {
+    "what": "Look of the clock and soldiers",
+    "how": "Dark theme, lab scene, night. Enemies keep their kit look and the hero is the kit knight with kit tint colours. Gears are simple gem and star pickups."
+   },
+   {
+    "what": "Chapter count and boss",
+    "how": "5 chapters, then the Midnight Regent."
+   },
+   {
+    "what": "Reward for good play",
+    "how": "Gear deliveries give speed; holding the escapement and beating beasts in the defence give strength."
+   },
+   {
+    "what": "Boss moves",
+    "how": "The boss has only our name and intro line; the script does nothing in the boss chapter."
+   },
+   {
+    "what": "Pacing",
+    "how": "Six carried gears and timed goals of 60, 90 and 90 s, with reinforcements, aim at about 2 minutes per chapter. The real length needs a playtest."
+   },
+   {
+    "what": "Which reward comes when",
+    "how": "Chapter 2 gives 1.3x speed for 8 s per delivery; chapter 4 opens with 1.6x strength for 20 s after the escapement is held."
+   },
+   {
+    "what": "Losing the mainspring",
+    "how": "Chapter 5 uses the engine's defend goal. The script leaves its objective line alone so the engine's core display is not covered, and the rules state the loss."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme, scene, light",
+    "value": "dark, lab, night",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "5 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "chapter goals",
+    "value": "clear, collect, capture, survive, defend",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none, clock counts up",
+    "by": "engine"
+   },
+   {
+    "field": "script rule",
+    "value": "carry gears, wound-up boosts",
+    "by": "prototype"
+   },
+   {
+    "field": "gear counts",
+    "value": "6 carried, 2 small",
+    "by": "default"
+   },
+   {
+    "field": "goal seconds",
+    "value": "60, 90, 90",
+    "by": "default"
+   },
+   {
+    "field": "boost strength and length",
+    "value": "1.3x 8 s, 1.6x 20 s, 1.5x 10 s",
+    "by": "default"
+   },
+   {
+    "field": "enemy numbers and reinforcements",
+    "value": "5 to 8 at start, capped",
+    "by": "default"
+   },
+   {
+    "field": "hero look, tint and speed",
+    "value": "knight, blue and brass, 1.1",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

@@ -1,0 +1,164 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-race-small-room",
+    "via": "rule: space 4 m <= 4, said \"group\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-npc-dialogue-wish",
+    "via": "rule: said \"a quest\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-mr-space-min",
+    "via": "rule: if the game is a battle: space 4 m <= 4",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-recognize-native-chess-fit",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-spectators",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-platform-not-a-target",
+    "ask": [
+     "wish"
+    ],
+    "note": "the creator wrote \"Others can choose to watch on a tablet or not, and there should be no public ranking\": is that the device the game should be played on, or is it part of the story, or used by someone watching or afterwards?"
+   }
+  ]
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-tactics-beat-is-thinking-time",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-tactics-mr-square-size",
+    "via": "rule: space 4 m >= 0.01",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-tactics-guard-kinds-auto",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-tactics-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-recognize-native-chess-fit",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-tactics-5min",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: brief.cutoff is \"no\" but its quote says the opposite: \"Nothing should ever cut them off or count down, sudden endings cause real distress.\". Do not pick one silently: say what is assumed and let the creator decide"
+   }
+  ]
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "gn-tactics-guard-ramp",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-build-tactics-around-ordered-captures-and",
+    "via": "rule: always",
+    "rests_on": "document"
+   },
+   {
+    "id": "rv-tactics-beat-is-thinking-time",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-guard-beat-fast-mr",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-chess-club",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-recognize-native-chess-fit",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-stopped-from-outside",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: the plan has no time limit and no turn cutoff, but the creator's words suggest a cutoff (\"Nothing should ever cut them off or count down, sudden endings cause real distress\"). Do not pick one silently: say what is assumed and let the creator decide"
+   }
+  ]
+ }
+}

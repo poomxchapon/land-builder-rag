@@ -1,0 +1,153 @@
+{
+ "options": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-race-small-room",
+    "via": "rule: said \"race\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "un-conflict-race-in-small-room",
+    "via": "rule: said \"race\"",
+    "rests_on": "named"
+   },
+   {
+    "id": "cs-dark-theme-daylight",
+    "via": "rule: daylight, said \"night\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-office-team-building",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pu-team-mixed-fitness",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "sp-group-race-vs-shared",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-wish-play-together",
+    "ask": [
+     "wish"
+    ],
+    "note": "the brief says \"Headset race where staff walk through checkpoints and dodge forklift-style hazards in a cleared-out warehouse at the Christmas party, with a big leaderboard and\": which kind of playing together do they mean: each on their own copy with a leaderboard, taking turns, a friend who watches and calls hints, or tasks and roles that need two players at once (which cannot be built)?"
+   }
+  ]
+ },
+ "prototype": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"Each run is capped at 3 minutes.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"Each run is capped at 3 minutes.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pu-team-mixed-fitness",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-office-team-building",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-ninety-second-booth-with-queue",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "pt-flow-runner-2min",
+    "via": "flow template nearest to 3 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "c20a0c5",
+  "cards": [
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-hazard-on-spawn",
+    "via": "rule: said \"hazard\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"Each run is capped at 3 minutes.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"Each run is capped at 3 minutes.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-office-team-building",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ }
+}

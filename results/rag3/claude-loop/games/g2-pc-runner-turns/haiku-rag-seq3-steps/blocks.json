@@ -1,0 +1,145 @@
+{
+ "options": {
+  "base": "7947ea2",
+  "cards": [
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: said \"parkour\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-battle-gamers-ramp",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "gn-tactics-race-leaderboard",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-turn-taking-tactics-time-trial",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "th-reuse-one-core-challenge-across-three",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "th-keep-versus-rounds-short-symmetric-and",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "th-mda-pairs-that-work",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "7947ea2",
+  "cards": [
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: said \"parkour\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"The horn ends the run even if you are mid-jump\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"The horn ends the run even if you are mid-jump\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-runner-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-runner-5min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-ka-runner-camera",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-runner-2min",
+    "via": "flow template nearest to 1.5 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "7947ea2",
+  "cards": [
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"The horn ends the run even if you are mid-jump\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"The horn ends the run even if you are mid-jump\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-runner-scoring",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-pc-controls",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ }
+}

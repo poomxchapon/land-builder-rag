@@ -1,0 +1,163 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Two Knights, One Dragon",
+  "description": "A bright storybook sword quest in the living room: three short chapters ending with a friendly dragon boss, one child at a time.",
+  "game": {
+   "title": "Two Knights, One Dragon",
+   "goal": "Win your fights and beat the dragon to become a Dragon Knight.",
+   "story": "Maya and Leo are young knights, and the sunny kingdom needs them. A big dragon sleeps beyond the hills, and only a brave knight with a sword can face it. Fight your way along the road, one chapter at a time, and your chapter will wait for you when the grown-up calls the handover.",
+   "rules": [
+    "You are a knight. Swing your sword (the controller) to fight.",
+    "Stay inside your space and do not walk backwards into the furniture.",
+    "Collect the golden stars in chapter 2 to get a short burst of sword power.",
+    "Stand in the glowing ring to catch your breath and heal a little.",
+    "When the grown-up says Freeze, knight, stop and hand over the headset. A fight that is stopped does not count, and your chapter waits for you.",
+    "You can stop any time you like."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#4a90d9",
+    "cape": "#e8503a"
+   },
+   "speed": 0.8,
+   "boss": {
+    "name": "Ember the Dragon",
+    "intro": "A big dragon wakes up and rumbles: who dares to knock on my hill?"
+   },
+   "chapters": [
+    {
+     "title": "The Call",
+     "line": "The kingdom calls you, young knight. Swing your sword and say hello to the first foes!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Road",
+     "line": "The road is long. Grab the golden stars and keep your courage up!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Collect golden stars",
+      "color": "#f5c518",
+      "shape": "star"
+     }
+    },
+    {
+     "title": "The Dragon",
+     "line": "The big dragon is here. Stay brave, knight, you can do it!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 20,
+      "text": "Hold the line"
+     }
+    }
+   ],
+   "script": "game.vars.ring = null;\ngame.vars.used = false;\ngame.on('start', function () {\n  game.say('Brave knight!', 'Swing your sword to begin.');\n});\ngame.on('chapter', function (i) {\n  game.vars.used = false;\n  if (game.vars.ring) { game.remove(game.vars.ring); game.vars.ring = null; }\n  if (i === 0) {\n    game.hud('Swing at the foes');\n  }\n  if (i >= 1) {\n    game.vars.ring = game.zone({x: 0, z: 1.5, r: 1.2, tag: 'rest', color: '#7fd16b'});\n  }\n});\ngame.on('enter', function (e) {\n  if (e.tag === 'rest' && !game.vars.used) {\n    game.vars.used = true;\n    game.heal(1);\n    game.fx(0, 1.5, '#7fd16b');\n    game.say('Catch your breath', 'The glowing ring heals you.');\n    game.remove(e.id);\n    game.vars.ring = null;\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'star') {\n    game.power(1.5, 8);\n    game.fx(e.x, e.z, '#f5c518');\n  }\n});\ngame.on('kill', function (e) {\n  if (game.state.chapter === 0) {\n    game.fx(e.x, e.z, '#f5c518');\n  }\n});\ngame.on('hurt', function (d) {\n  if (game.state.hp <= 1) {\n    game.heal(1);\n  }\n});"
+  },
+  "art_change": "The closest look is the forest theme in the orchard scene by day, with warm colours. The dragon boss keeps the engine's own look, so the creator should watch it first before Maya sees it. No custom characters or mascot.",
+  "followed": [
+   {
+    "what": "Look: bright storybook, warm colours, daylight, no gore",
+    "how": "Forest theme, orchard scene and day light, with a gentle slow hero speed (0.8) and soft story lines."
+   },
+   {
+    "what": "Story beats: 3 chapters (The Call, The Road, The Dragon)",
+    "how": "Exactly 3 chapters: an easy clear fight, a collect chapter with stars, then the dragon boss."
+   },
+   {
+    "what": "Flow and times: 5 minute turns, handover even mid-fight",
+    "how": "The engine has no time limit, so the referee calls Freeze, knight at 5:00. All three chapters are short and the boss should be reached by about 255 s. A stopped fight posts no result and the child restarts that chapter next turn."
+   },
+   {
+    "what": "Rules the players read",
+    "how": "The rules list says knight, sword, stay inside your space, Freeze, knight, and you can stop any time."
+   },
+   {
+    "what": "Scoring: no points, no timer score, no leaderboard",
+    "how": "The rules mention no points. The engine still counts score and a clock internally, but the game card does not show them as a goal."
+   },
+   {
+    "what": "The end: Dragon Knight title",
+    "how": "The goal line names the Dragon Knight title, which the referee announces after the boss falls."
+   },
+   {
+    "what": "Check before building: age 10 and up, device, dragon",
+    "how": "Maya (6) and Leo (8) are below Meta's age guidance, so an adult referees every turn. The boss is named Ember the Dragon, to be watched by the adult first."
+   },
+   {
+    "what": "Fair turns and separate quests",
+    "how": "Saved separate quests are not in the engine, so the referee writes down each child's chapter and restarts them there."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "engine"
+   },
+   {
+    "field": "scene",
+    "value": "orchard, day",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "heal ring and star power-up",
+    "by": "default"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none, referee stops at 300 s",
+    "by": "creator"
+   },
+   {
+    "field": "boss",
+    "value": "Ember the Dragon",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

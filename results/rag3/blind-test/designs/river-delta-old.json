@@ -1,0 +1,648 @@
+{
+ "id": "river-delta",
+ "set": "mr",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 42.913,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14935,
+    "output": 4183,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-school-hall-8x8",
+    "pu-edu-geography-journey",
+    "cs-rainy-season-indoor",
+    "pu-edu-solar-system",
+    "cs-garden-morning-kids",
+    "sp-gentle-first-mr-for-young-child",
+    "pu-edu-life-cycle",
+    "sp-shared-school-gym-layout",
+    "sp-venue-classroom"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 47.988,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16194,
+    "output": 4925,
+    "thinking": 0
+   },
+   "rag": [
+    "pu-edu-geography-journey",
+    "cs-school-hall-8x8",
+    "pt-flow-runner-8min",
+    "cs-rainy-season-indoor",
+    "st-voice-educators",
+    "pt-flow-runner-5min",
+    "pt-sb-together-mode",
+    "cs-haunted-night-teens",
+    "pu-edu-science-fair"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 63.211,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17543,
+    "output": 6937,
+    "thinking": 0
+   },
+   "rag": [
+    "pu-edu-geography-journey",
+    "cs-school-hall-8x8",
+    "cs-museum-dinosaurs",
+    "pu-edu-life-cycle",
+    "cs-rainy-season-indoor",
+    "pu-edu-solar-system"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "From Spring to Sea",
+    "pitch": "You two are the water. Walk a whole river across the hall floor, from a mountain spring to the open sea, and see the land change at every stop.",
+    "core_loop": "Walk to the next stop, look at the landform, read its short fact, avoid the danger spot, flow on.",
+    "mechanics": "Walking course with 7 checkpoints in order: 1 spring, 2 V-shaped valley, 3 waterfall (upper course); 4 meander, 5 slip-off slope (middle course); 6 floodplain, 7 delta (lower course), then the portal as the sea. 3 hazards, one per course: plunge pool, undercut bank, soft mudflat. Stepping on one sends you back to your last checkpoint. Time limit 300 s, shared floor. Players start one after the other and keep two steps (about 1.2 m) apart.",
+    "feelings": [
+     "discovery",
+     "narrative"
+    ],
+    "feelings_how": "Each bend reveals a new landform, and the seven stops tell one journey from a trickle to the sea.",
+    "environment_fit": "The route uses the 5.8 x 6.8 m usable floor, with the 8 m length as the direction from mountain to sea. Bright hall light suits clear blues, greens and sandy colours. It avoids dark scenes and glow, and tall models stay at the mountain end so they do not block the view.",
+    "players_fit": "Walking is the only control, so first-timers and students who have tried VR start equal. Short factual labels suit ages 12 to 14 without feeling childish.",
+    "theme": "Low-poly landscape: rocky mountain, green valley, wide plain and sandy coast",
+    "lighting": "morning",
+    "route": "A zigzag of wide bends from the mountain end to the sea end, walked like a meandering river with a 1.2 m clear path.",
+    "risks": [
+     "The walk itself is short, so students who skip the facts could finish well before 5 minutes.",
+     "On one shared path, a slow reader can hold up the partner behind."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "tour",
+     "social": "together",
+     "route": "zigzag"
+    },
+    "spectator_view": "The class sits along the sea end and sees two bodies trace the bends toward them. They can predict which course the pair is in, and cheer when they reach the sea portal in front of them.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Strong exploring and a clear journey, but gentle on challenge for 14-year-olds.",
+     "mr_fit": "The walk itself is the river's path, and the 8 m length gives it a direction.",
+     "players_fit": "Easy for mixed VR experience, with facts at secondary-school level.",
+     "buildability": "Uses only checkpoints, hazards, a portal and landscape models."
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "The brief asks to follow water and learn what changes, and a walking course makes that order physical. All three parts of the river get their own stops and one fitting danger. It needs no running and lets two students explore together.",
+    "sources": [
+     "pu-edu-geography-journey",
+     "cs-school-hall-8x8",
+     "sp-venue-classroom"
+    ]
+   },
+   {
+    "title": "The River's Three Moves",
+    "pitch": "Become the river on a giant floor board. In each part of its journey you move in a new way: straight and steep, bending, then spreading wide to the sea.",
+    "core_loop": "Study the board, choose a safe square, step onto it, capture the next river marker in order.",
+    "mechanics": "3 boards on a 6 x 8 grid with squares of about 0.85 m. Upper course: a rook moves in straight lines, like water cutting down. Middle course: a knight turns corners, like a meander. Lower course: a queen reaches in every direction, like water spreading over a delta. Capture targets in order, avoid the squares guards attack, and cross cracked squares with care. Guards move every 3 s or slower. One story line per board teaches that part. No time limit; the clock only counts up. Both students play together, start one after the other and keep two steps (about 1.2 m) apart.",
+    "feelings": [
+     "discovery",
+     "narrative"
+    ],
+    "feelings_how": "Students work out how the river behaves by moving like it, and the three boards form one trip to the sea.",
+    "environment_fit": "The board measures about 5.1 x 6.8 m, so it fits the usable 5.8 x 6.8 m floor. Bright, even light keeps the squares readable, and the empty hall lets the class see every step. It avoids hurry and any need for dark effects.",
+    "players_fit": "Ages 12 to 14 can handle planning puzzles, and a pair can talk through moves aloud. Each board introduces just one piece.",
+    "theme": "A clean giant board, with the river told through one story line per board",
+    "lighting": "studio",
+    "route": "Back and forth over the board: students cross toward targets, then step back to safe squares.",
+    "risks": [
+     "Students who do not know chess moves need a short introduction before the first board.",
+     "The board has no river scenery, and two people sharing it may want the same square, so this needs a playtest."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "collect",
+     "social": "together",
+     "route": "out-and-back"
+    },
+    "spectator_view": "The class watches from one long side and sees each step, pause and change of direction. They can call out hints about the next move and guess which part of the river it shows.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Satisfying planning and classmates can help, but it is slower and more abstract.",
+     "mr_fit": "Squares of 0.85 m fit the measured floor and need only calm steps.",
+     "players_fit": "Good for this age, but knowing chess moves gives some students an advantage.",
+     "buildability": "The boards are standard, but two students sharing one is untested."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Each piece's movement is an analogy for how a river behaves in that course, so the idea is learned through the feet. It gives the watching class the most to do. The analogy should be introduced as a model, because real rivers do not move in chess steps.",
+    "sources": [
+     "cs-school-hall-8x8",
+     "sp-venue-classroom"
+    ]
+   },
+   {
+    "title": "Keepers of the River",
+    "pitch": "Two river keepers guard the water on its way to the sea. Gather stones in the mountains, hold the bend, protect the delta, then face the great flood.",
+    "core_loop": "Do the river job, strike the slow foes that come in, step out of the red rings, move downstream.",
+    "mechanics": "Sword action with 3 chapters, then the boss. Upper course (collect): pick up stones broken from the steep valley. Middle course (hold a zone): stand at the outer bend, where the water is fastest and wears the bank away. Lower course (defend): protect the core as the delta builds from dropped sediment. Chapters 1 and 2 use basic foes only; chapter 3 adds shield foes. The boss is named the Great Flood. No time limit; chapters are paced for a play of about 5 minutes. The two keepers start one after the other and stay at least two steps (about 1.2 m) apart, each in their own half for sword swings.",
+    "feelings": [
+     "narrative",
+     "discovery"
+    ],
+    "feelings_how": "A three-chapter story ends in a flood, and each job shows one process: erosion, bank wearing and deposition.",
+    "environment_fit": "Each keeper gets about half of the usable 5.8 x 6.8 m floor (5.8 x 3.4 m). Foes walk in slowly from the edges, with the real hall as the backdrop. Day light keeps the red rings clear in the bright hall, and nothing needs running.",
+    "players_fit": "Students who have tried VR get action, while basic foes first give newcomers time to learn. The pair shares each goal.",
+    "theme": "Forest colours in the orchard scene by day",
+    "lighting": "default",
+    "route": "A hub: both keepers stay around the middle of their halves, stepping out to stones, zones and safe spots.",
+    "risks": [
+     "Two students swinging controllers in one room need strict halves and an adult watching.",
+     "Fighting can pull attention from the geography, and foes keep their own look, so the river lives mainly in goals and story lines."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "dodge",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "The class watches from behind a line along one wall, at least a few steps from the play area. They see swings, side-steps and the final flood fight, and can cheer and name the river part in each chapter.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 3,
+     "players_fit": 3,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "Action and a boss ending suit the age, with three different jobs.",
+     "mr_fit": "Slow foes fit the floor, but two swinging arms make it tighter than walking.",
+     "players_fit": "Exciting for teenagers, but less focused on the lesson and harder for newcomers.",
+     "buildability": "Goals come from the kit, but the river look is limited to its scenes and themes."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "This option turns the three parts of a river into three jobs, so students act out what happens in each. It has the strongest story climax of the three. It trades some of the calm exploring in the brief for energy.",
+    "sources": [
+     "cs-school-hall-8x8",
+     "cs-rainy-season-indoor"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "From Spring to Sea answers the request most directly: two students follow the water in order, meet all three parts of a river, and never need to run."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "From Spring to Sea",
+  "logline": "You and a classmate are the water: walk one river from its mountain spring to the open sea, and discover how the land changes in its upper, middle and lower course.",
+  "pillars": [
+   "The walk is the river: every step goes downstream, from mountain to sea",
+   "One true idea at each stop: see the landform, then read why it is there",
+   "A calm journey for two: look, read, wait for each other, never run"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D landscape, flat shaded, changing from grey rock to green valley to sandy coast",
+   "mood": "Fresh, bright and curious, like a clear morning outdoors",
+   "prompt_style": "stylized low-poly 3D, flat shaded, clear river blues, rocky greys, fresh greens and warm sand, bright morning light, calm sense of discovery",
+   "palette": [
+    "#2F8FD0",
+    "#8A929C",
+    "#4FA35A",
+    "#A9C96B",
+    "#E8CF96",
+    "#1F5F99"
+   ],
+   "palette_names": [
+    "River blue",
+    "Mountain rock",
+    "Valley green",
+    "Floodplain grass",
+    "Delta sand",
+    "Sea blue"
+   ]
+  },
+  "key_art": {
+   "caption": "The whole river lies ahead: from the mountain behind you, bends lead down to the delta and the sea.",
+   "prompt": "First-person view through a mixed reality headset at standing eye height in a bright school hall, real pale walls and seated students at the far end visible, only the floor changed into a low-poly landscape. A clear blue river path about 1.2 metres wide winds in wide bends away from the viewer, past grey rocks and a small waterfall, then low green banks, a flat grassy plain and a sandy delta opening into blue sea near the far end. A simple low-poly avatar of the partner stands two steps ahead on the path. A red circle marks a danger spot beside a bend. Flat shaded, even bright morning light, calm mood, no text."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "A trickle in the mountains",
+    "caption": "Upper course. Water comes out of the rock at the spring (1), then the path runs between steep slopes in the V-shaped valley (2).",
+    "player_does": "The first player walks to the spring. The second follows about two steps behind. Both read the labels."
+   },
+   {
+    "beat": "middle",
+    "title": "From waterfall to wide bends",
+    "caption": "The path turns beside the waterfall (3), with the plunge pool marked in red. In the middle course the river swings through a meander (4). At the bend, the gentle slip-off slope (5) is on the inside and the undercut bank on the outside.",
+    "player_does": "They walk around the plunge pool, compare the two banks of the bend, and keep to the inside, away from the red circle."
+   },
+   {
+    "beat": "climax",
+    "title": "The river meets the sea",
+    "caption": "Lower course. The land lies flat at the floodplain (6). After the soft mudflat, the delta (7) spreads out and the sea appears ahead. The whole journey now makes sense.",
+    "player_does": "They pass the mudflat, call out to each other, and the first waits a little past the delta until the second has reached it."
+   },
+   {
+    "beat": "end",
+    "title": "Out to sea",
+    "caption": "The portal is the open sea, right in front of the class. Each player sees their own score, and the partner's avatar arrives close behind.",
+    "player_does": "They step into the portal one after the other, turn to look back at the mountain, and tell the class what changed."
+   }
+  ],
+  "hud": [
+   "Time left (from 5:00)",
+   "Your own score",
+   "Stops reached, out of 7",
+   "Label of the next stop",
+   "Distance reminder on the rules card before play: stay two steps apart"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "The first player starts walking. The story and rules have been read before the clock starts. The second waits at the start."
+   },
+   {
+    "t": "0:20",
+    "what": "Upper course: spring (1) and V-shaped valley (2). The second player follows two steps behind."
+   },
+   {
+    "t": "1:10",
+    "what": "Waterfall (3), then around the plunge pool, the first danger spot."
+   },
+   {
+    "t": "1:50",
+    "what": "Middle course: meander (4), then the slip-off slope (5) on the inside of the bend, with the undercut bank on the outside."
+   },
+   {
+    "t": "3:00",
+    "what": "Lower course: the open floodplain (6), a calm stretch with a wide view, then past the soft mudflat."
+   },
+   {
+    "t": "3:50",
+    "what": "Climax: both reach the delta (7) and see the sea ahead."
+   },
+   {
+    "t": "4:30",
+    "what": "Through the sea portal one after the other, in front of the class. Each gets a score and time bonus."
+   },
+   {
+    "t": "5:00",
+    "what": "The time limit is reached. Headset handover happens outside this time."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.14,
+     0.1
+    ],
+    [
+     0.32,
+     0.1
+    ],
+    [
+     0.62,
+     0.1
+    ],
+    [
+     0.84,
+     0.1
+    ],
+    [
+     0.84,
+     0.225
+    ],
+    [
+     0.84,
+     0.35
+    ],
+    [
+     0.55,
+     0.35
+    ],
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.84,
+     0.6
+    ],
+    [
+     0.84,
+     0.85
+    ],
+    [
+     0.22,
+     0.85
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Start at the mountain end",
+     "x": 0.14,
+     "y": 0.1,
+     "r": 0.05,
+     "kind": "start"
+    },
+    {
+     "name": "Upper: 1 spring, 2 V-shaped valley",
+     "x": 0.47,
+     "y": 0.1,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Upper: 3 waterfall",
+     "x": 0.84,
+     "y": 0.225,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Plunge pool",
+     "x": 0.68,
+     "y": 0.225,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Middle: 4 meander, 5 slip-off slope",
+     "x": 0.34,
+     "y": 0.43,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Undercut bank (outside of bend)",
+     "x": 0.13,
+     "y": 0.475,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Lower: 6 floodplain, 7 delta",
+     "x": 0.84,
+     "y": 0.72,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "Soft mudflat",
+     "x": 0.62,
+     "y": 0.725,
+     "r": 0.04,
+     "kind": "danger"
+    },
+    {
+     "name": "Sea portal",
+     "x": 0.22,
+     "y": 0.85,
+     "r": 0.06,
+     "kind": "goal"
+    },
+    {
+     "name": "The class, outside the play area",
+     "x": 0.5,
+     "y": 1,
+     "r": 0.05,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "After one play, can students name the upper, middle and lower course and one landform from each?",
+   "Do students read the labels at all 7 stops, or does the time bonus make them hurry?",
+   "Can two players keep two steps apart when the one in front stops to read?",
+   "Can first-time headset users notice each red circle in time and walk around it calmly?"
+  ],
+  "decisions": [
+   {
+    "what": "What the game teaches",
+    "choice": "Three parts of a river: upper course (stops 1 to 3), middle course (4 and 5) and lower course (6 and 7)",
+    "by": "creator",
+    "quote": "teach three real parts of a river"
+   },
+   {
+    "what": "Pace of movement",
+    "choice": "Walking only, stated in the rules",
+    "by": "creator",
+    "quote": "no running",
+    "conflict": "The engine gives a time bonus for finishing early, which may tempt students to hurry. Safer: the teacher tells them the facts matter more than the score. Keep the score as it is?"
+   },
+   {
+    "what": "Stops and danger spots",
+    "choice": "7 stops in order, and 3 danger spots: plunge pool, undercut bank and soft mudflat",
+    "by": "option"
+   },
+   {
+    "what": "Time limit and light",
+    "choice": "300 seconds, with morning lighting",
+    "by": "option"
+   },
+   {
+    "what": "Direction of the journey",
+    "choice": "The 8 m length runs from mountain to sea, shown with landscape models",
+    "by": "card",
+    "card": "pu-edu-geography-journey"
+   },
+   {
+    "what": "How facts are told",
+    "choice": "One short, true fact per stop and no quiz, for example \"Slip-off slope: slow water drops sediment on the inside bend\"",
+    "by": "card",
+    "card": "st-voice-educators"
+   },
+   {
+    "what": "How the two players share the climax",
+    "choice": "The first waits just past the delta until the second reaches it. This is a request in the rules, and the game does not enforce it",
+    "by": "card",
+    "card": "pt-sb-together-mode"
+   },
+   {
+    "what": "What happens at a danger spot and how score works",
+    "choice": "A danger spot costs 25 points and sends you back to your last stop. Each stop gives 100, and the finish gives 300 plus a time bonus. Scores are separate, with no team score",
+    "by": "engine"
+   },
+   {
+    "what": "Supervision and bend layout",
+    "choice": "An adult stands beside the area, and danger spots sit about 1 m from the centre of the walking line so the 1.2 m path stays clear",
+    "by": "default"
+   },
+   {
+    "what": "Palette",
+    "choice": "River blue, rock grey, valley greens and delta sand, changing as you go downstream",
+    "by": "default"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 7,
+   "hazards": 3,
+   "time_limit_s": 300,
+   "lighting": "morning",
+   "players_at_once": 2
+  },
+  "feelings": [
+   {
+    "feeling": "discovery",
+    "beat": "middle",
+    "how": "At the bend, players see for themselves that one bank is gentle and the other is undercut, and the label helps them find out why."
+   },
+   {
+    "feeling": "narrative",
+    "beat": "climax",
+    "how": "The trickle they began as reaches the delta, and the sea comes into view as the end of one continuous journey."
+   }
+  ]
+ },
+ "build": {
+  "name": "From Spring to Sea",
+  "description": "A calm walk for two down one river, from a mountain spring through its upper, middle and lower course to the open sea.",
+  "game": {
+   "title": "From Spring to Sea",
+   "goal": "Follow the river through 7 stops in order, then step into the sea portal.",
+   "story": "You and your classmate are the water. You begin as a trickle from a mountain spring and flow downstream through the upper, middle and lower course of one river. At each stop, see the landform and read why it is there. At the end, the open sea is waiting.",
+   "rules": [
+    "Walk only, never run. You have 300 seconds (5 minutes).",
+    "Start one after the other and stay two steps (about 1.2 m) apart, also if one of you has to walk back.",
+    "Visit the 7 stops in order: upper course 1 to 3, middle course 4 and 5, lower course 6 and 7. Read the fact at each one.",
+    "Avoid the 3 red danger spots: plunge pool, undercut bank and soft mudflat. Each costs 25 points and sends you back to your last stop.",
+    "Each stop gives 100 points. The sea portal gives 300 plus a time bonus. Your score is your own.",
+    "Please wait for each other: the first to reach the delta waits just past it until the second arrives. Then enter the sea portal one after the other."
+   ],
+   "timeLimit": 300
+  },
+  "lighting": "morning",
+  "spectator_plan": "The class sits outside the play area along the sea end, with an adult beside the area. They see two bodies trace the bends toward them, can predict which course the pair is in, and cheer when the two meet at the delta and step into the sea portal in front of them.",
+  "layout_brief": "VENUE AND MODE. MR walking course on Quest 3 in passthrough. Indoor school hall, bright light, morning lighting preset. The real walls, light and classmates stay visible; only the floor is replaced. Real floor 7 m wide (x) by 8 m long (y), no obstacles. Coordinates are in metres: x 0 is the left side, y 0 is the mountain end, y 8 is the sea end. Walking lines and danger circles stay in the usable 5.8 x 6.8 m (x 0.6 to 6.4, y 0.6 to 7.4). The class sits outside the area beyond y 8.\n\nPLAYERS AND SPACE. Two students aged 12 to 14 walk together on one shared floor and one shared route. Arithmetic: 5.8 x 6.8 = 39.4 m2; at 6 m2 each the floor holds 6, and only 2 walk. There are no separate cells. They start one after the other and keep about 1.2 m (two steps) apart. Parallel legs of the route are 2.0 m apart between centre lines.\n\nROUTE. A zigzag of wide bends, flowing from mountain to sea, about 22.8 m long. Centre line in order: (0.98, 0.8) to (5.88, 0.8) to (5.88, 2.8) to (2.10, 2.8) to (2.10, 4.8) to (5.88, 4.8) to (5.88, 6.8) to (1.54, 6.8). Draw it as a flat river-blue ribbon with softly rounded corners. Keep 0.6 m clear on both sides of the centre line, a 1.2 m path.\n\nSPAWN at (0.98, 0.8), mountain end, facing right along the first leg. The second player waits at the start until the first reaches the spring, 1.26 m ahead.\n\n7 CHECKPOINTS, in this order, with these labels:\n1 at (2.24, 0.8): \"Spring: groundwater flows out of the rock\".\n2 at (4.34, 0.8): \"V-shaped valley: the river cuts down into rock\".\n3 at (5.88, 1.8): \"Waterfall: soft rock wears away below hard rock\".\n4 at (3.85, 2.8): \"Meander: fast water erodes the outside bend\".\n5 at (2.10, 3.8): \"Slip-off slope: slow water drops sediment on the inside bend\".\n6 at (5.88, 4.8): \"Floodplain: floods spread fine silt over flat land\".\n7 at (5.88, 6.8): \"Delta: the river slows at the sea and drops sediment\".\nCheckpoints 1 to 3 are the upper course, 4 and 5 the middle course, 6 and 7 the lower course.\nPORTAL, the open sea, at (1.54, 6.8), after checkpoint 7.\n\n3 HAZARDS, one per course, each a red circle of radius 0.35 m, about 1 m or more from every walking centre line so the 1.2 m path stays clear:\nA. Plunge pool at (4.76, 1.8), beside segment 2 to 4, on the inside of the turn at checkpoint 3. It is 1.0 m from the legs at y 0.8 and y 2.8 and 1.12 m from the leg at x 5.88.\nB. Undercut bank at (0.91, 3.8), on the outside of the bend, opposite checkpoint 5, beside segment 4 to 6. It is 1.19 m from the leg at x 2.10.\nC. Soft mudflat at (4.86, 5.8), beside segment 6 to 7. It is 1.02 m from the leg at x 5.88 and 1.0 m from the legs at y 4.8 and y 6.8. This is a 0.5 m shift from the approved sketch so that the spot really sits beside the walk from 6 to 7.\nStepping on a hazard sends the player back to the last checkpoint.\n\nHERO PIECES AND VIGNETTES (stylized low-poly, flat shaded, landscape models only):\n- Mountain, about 1.5 x 0.7 m and 1.8 m tall, centre (1.5, 1.8), grey rock, with a small rocky spring on its side facing checkpoint 1. Tallest piece.\n- Waterfall cliff, about 1.0 x 0.7 m and 1.4 m tall, centre (3.6, 1.8). The water falls on its right side toward the plunge pool. Its side facing the first leg is also one slope of the V-shaped valley.\n- Opposite valley slope: a thin rock strip at most 0.18 m deep along y 0.0 to 0.18, x 3.2 to 5.2, about 0.5 m tall.\n- Slip-off slope: a very low sandy bank, 0.8 x 0.7 m, at most 0.15 m tall, centre (3.2, 3.8), inside the bend to the right of checkpoint 5. Keep the outside of the bend free of models so the undercut bank is easy to compare with it.\n- Floodplain: flat pale grass ground around checkpoint 6, a few tiny reeds at most 0.2 m tall around (3.4, 5.8), and no tall models.\n- Delta and sea: flat branching blue channels between sand patches painted on the ground near checkpoint 7, changing to sea blue toward the portal. Low sand islands at most 0.1 m tall, centre (2.4, 5.8), no deeper than 0.7 m.\n\nGROUND COLOURS, changing downstream: mountain rock #8A929C (y 0 to 2.2), valley green #4FA35A (2.2 to 4.2), floodplain grass #A9C96B (4.2 to 6.0), delta sand #E8CF96 then sea blue #1F5F99 (6.0 to 8). River ribbon #2F8FD0.\n\nKEEP CLEAR. The whole 1.2 m path, 0.6 m around spawn and portal, all corners, and the waiting spot just past the delta at (4.4, 6.8), 1.48 m beyond checkpoint 7 and about 1.1 m from the mudflat centre. The first player is asked to wait there until the second reaches checkpoint 7; the game does not enforce it. No model taller than 0.2 m beyond y 4.2, so the class sees both players and the players can look back at the mountain. No buildings, no quiz signs, no void floor, no moving or scary models, nothing overhead.\n\nVIEW FROM SPAWN. Grey mountain close on the right-hand side, the spring stop straight ahead, then the valley and the waterfall cliff beyond, with the green and sandy ground opening toward the class at the far sea end.\n\nSPECTATOR MOMENTS. The delta meeting on the leg at y 6.8 and the sea portal happen right in front of the class, and the mudflat is easy to see behind them. The time limit is 300 s.",
+  "followed": [
+   {
+    "what": "What the game teaches",
+    "how": "Stops 1 to 3 are the upper course, 4 and 5 the middle course, 6 and 7 the lower course, in the story, rules and labels."
+   },
+   {
+    "what": "Pace of movement",
+    "how": "The first rule says walk only, never run. The score is kept as approved, so the teacher should say the facts matter more than the time bonus."
+   },
+   {
+    "what": "Stops and danger spots",
+    "how": "7 checkpoints in order and 3 hazards: plunge pool, undercut bank and soft mudflat."
+   },
+   {
+    "what": "Time limit and light",
+    "how": "Time limit 300 seconds and the morning preset."
+   },
+   {
+    "what": "Direction of the journey",
+    "how": "The 8 m length runs from the mountain at y 0 to the sea at y 8, shown with landscape models."
+   },
+   {
+    "what": "How facts are told",
+    "how": "Each checkpoint label gives one short, true fact, including the approved slip-off slope text. There is no quiz."
+   },
+   {
+    "what": "How the two players share the climax",
+    "how": "A rule asks the first to wait just past the delta. A clear waiting spot is kept at (4.4, 6.8), and the game does not enforce it."
+   },
+   {
+    "what": "What happens at a danger spot and how score works",
+    "how": "The rules state 25 points lost and back to the last stop, 100 per stop, 300 plus a time bonus at the finish, and separate scores."
+   },
+   {
+    "what": "Supervision and bend layout",
+    "how": "The spectator plan puts an adult beside the area. Hazard centres are 1.0 m or more from the walking line, leaving the 1.2 m path clear. The mudflat moved 0.5 m from the sketch to sit beside the walk from 6 to 7."
+   },
+   {
+    "what": "Palette",
+    "how": "Ground bands go from rock grey to valley green, floodplain grass, delta sand and sea blue, with a river blue path."
+   }
+  ],
+  "counts": {
+   "checkpoints": 7,
+   "hazards": 3
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "300",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "morning",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "7",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "scoring and send-back",
+    "value": "+100, -25, +300 plus time bonus",
+    "by": "engine"
+   },
+   {
+    "field": "direction of route",
+    "value": "8 m length, mountain to sea",
+    "by": "card",
+    "card": "pu-edu-geography-journey"
+   },
+   {
+    "field": "model placement",
+    "value": "landforms beside the route",
+    "by": "card",
+    "card": "cs-museum-dinosaurs"
+   },
+   {
+    "field": "label wording",
+    "value": "one fact each, mostly newly written",
+    "by": "default"
+   },
+   {
+    "field": "mudflat position",
+    "value": "moved 0.5 m from sketch",
+    "by": "default"
+   },
+   {
+    "field": "model sizes and hazard radius",
+    "value": "up to 1.8 m tall, radius 0.35 m",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

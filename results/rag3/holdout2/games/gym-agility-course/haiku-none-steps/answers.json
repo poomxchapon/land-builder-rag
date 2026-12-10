@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Checkpoint Dash",
+    "genre": "runner",
+    "pitch": "Pupils run a looping checkpoint course across the 10 by 12 metre hall in Quest mixed reality, ducking around hazard circles that send them back to the last checkpoint, and finish by stepping into a portal.",
+    "core_loop": "Run to the next checkpoint, dodge hazard circles to avoid being sent back, reach the portal, and log the best time on the class leaderboard before the whistle.",
+    "why_it_fits": "The runner genre is built for ordered checkpoints, hazard circles and a portal finish, and mixed reality walking on a real floor matches the sports hall setting. The two-minute turns fit the whistle-stop timing, and the leaderboard gives the competitive feel without any sprinting risk if hazards are sized and spaced for walking pace."
+   },
+   {
+    "title": "Chapter Duel",
+    "genre": "battle",
+    "pitch": "Pupils fight a single fixed boss through chapters with sword strikes.",
+    "core_loop": "Swing, block and strike the boss across chapters until it falls.",
+    "why_it_fits": "It has no checkpoints, hazard circles or portal, and its sword combat encourages swinging and close contact, which conflicts with the safety requirement and the fitness goal."
+   },
+   {
+    "title": "Guard Beat Puzzle",
+    "genre": "tactics",
+    "pitch": "Pupils solve chess-piece puzzles on a 6 by 8 board while guards move on a beat.",
+    "core_loop": "Plan moves on a board, time them against the guard beat, and reach the goal.",
+    "why_it_fits": "It is a seated, thinking activity with no checkpoints, hazard circles or portal, so it would not deliver the running and fitness unit the teacher wants."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Checkpoint Dash is the only option that matches the brief: ordered checkpoints, hazard circles that send players back, a portal finish, walking-scale movement in mixed reality on a real floor, two-minute turns and a class leaderboard. Hazard circles and checkpoint spacing should be set so pupils walk or jog rather than sprint into walls.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Sword combat with one fixed boss has no checkpoints or portal and encourages swinging and close contact, which is unsafe for a class of 30 in a hall."
+   },
+   {
+    "genre": "tactics",
+    "why": "Chess-piece puzzles on a 6 by 8 board are seated and cerebral, with no running, hazards or portal, so they cannot deliver the fitness unit."
+   }
+  ],
+  "said_to_creator": "Checkpoint Dash is the best fit for the fitness unit. Please mark out the 10 by 12 metre clear zone with no fixed obstacles inside it. Two headsets cannot run the whole class at once, so plan turns in rotation with the leaderboard for best times. Keep hazard circles at walking pace and check the boundary so pupils stay inside the marked area. The whistle should pause or end the game as you asked."
+ },
+ "r2": {
+  "prototype_md": "# Checkpoint Dash: Prototype Decisions\n\n1. **Look**\n- Mixed reality on Quest, overlaid on the 10 x 12 m sports hall clear zone.\n- Checkpoints are glowing floor rings, numbered in order. The next one is brighter.\n- Hazard circles are amber floor discs, 1.2 m across, with a soft pulse. They read clearly from a distance and look like cones to walk around, not objects to crash into.\n- The portal is a tall blue arch at the far end of the course.\n- Hall-friendly palette: high contrast, no dark floors or fast flashing.\n\n2. **Story beats**\n- Minimal. A calm voice says: \"Reach each ring in order. Avoid the amber circles. Step through the arch to finish.\"\n- Beat 1: Start chime and countdown.\n- Beat 2: First checkpoint reached, short cheer.\n- Beat 3: Hazard touched, gentle buzz and a return to the last ring.\n- Beat 4: Portal reached, finish fanfare and time readout.\n- Beat 5: Whistle, the course fades out.\n\n3. **The flow, with times**\n- 0:00 to 0:10: Pupil stands on the start ring. Countdown 3, 2, 1, go.\n- 0:10 onward: Run to checkpoint 1, then 2, and so on around the looping course. Each checkpoint is 6 to 10 m apart.\n- Hazard hit: Pupil is returned to the last checkpoint reached, with a 2-second freeze and a buzz. Clock keeps running.\n- Finish: Stepping into the portal stops the timer and logs the time.\n- 2:00: Whistle or timer ends the turn. Course fades and the current best is shown.\n- Between turns: 30 seconds to swap runners and reset.\n\n4. **The rules the player reads**\n- Hit every ring in order.\n- Touching an amber circle sends you back to your last ring.\n- Walk, do not sprint. Stop if you feel unwell.\n- The portal ends your run. Your time is your score.\n- The whistle ends the turn even if you are mid-course.\n\n5. **Scoring**\n- Score is the finishing time in seconds, lower is better.\n- Unfinished runs score the number of rings reached, shown separately and never ranked above a finish.\n- Every hazard hit adds a 3-second penalty, so pupils cannot rush through and benefit.\n- Class leaderboard shows best time per pupil, updated after each turn.\n\n6. **What happens at the end**\n- Whistle stops play for every device at the same moment.\n- Leaderboard appears on the headset and the teacher's screen.\n- Pupils walk back to the sideline. Hazards and rings fade out.\n\n7. **Playtest questions**\n- Are amber circles big and visible enough for 11 to 13 year olds at walking pace?\n- Is 6 to 10 m between rings the right length for a two-minute turn across different fitness levels?\n- Does the 3-second penalty discourage sprinting without making slower pupils feel hopeless?\n- Does the 2-second freeze after a hit feel fair, and does it need to be longer or shorter?\n- Can two headsets run in parallel without interfering with each other's floor tracking?\n- Do pupils keep to walking pace, or do they try to race and collide?\n- Is the whistle sync reliable when the teacher uses a physical whistle or a tablet timer?\n\n## Plan numbers\n- Units: 6 checkpoint rings, plus 1 portal.\n- Hazards: 8 amber circles.\n- Time limit: 120 seconds per turn.\n- Turn limit: 120 seconds.\n- Players at once: 1 (two headsets available, so up to 2 can run in parallel for testing).",
+  "plan": {
+   "units": 7,
+   "hazards": 8,
+   "time_limit_s": 120,
+   "turn_limit_s": 120,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've drafted the Checkpoint Dash prototype: 6 numbered checkpoint rings, a portal finish, and 8 amber hazard circles, all in a 10 by 12 metre clear zone. Each pupil gets a two-minute turn, a hazard hit sends them back to the last ring with a 3-second penalty, and the best times go on the class leaderboard. Turns run one runner at a time, with 2 headsets available for parallel testing. The playtest list at the end covers hazard size, course length, and whistle sync, which are the things to check first on the hall floor."
+ },
+ "r3": {
+  "build_md": "# Checkpoint Dash: Build Plan\n\n1. Genre: runner. Device: Quest mixed reality, overlaid on the 10 x 12 m sports hall clear zone.\n2. Units: 6 checkpoint rings plus 1 portal (7 total).\n3. Checkpoint spacing: 6 to 10 m apart, laid out as a looping course inside the 10 x 12 m zone.\n4. Checkpoints: glowing floor rings, numbered in order. Next ring is brighter.\n5. Hazards: 8 amber floor discs, 1.2 m diameter each, with a soft pulse.\n6. Hazard hit: return to last checkpoint reached, 2-second freeze, gentle buzz. Penalty: +3 seconds added to the clock.\n7. Portal: tall blue arch at the far end of the course. Stepping through stops the timer and logs the time.\n8. Time limit per turn: 120 seconds. Whistle or timer ends the turn for all devices at the same moment, even mid-course.\n9. Players at once: 1. Turn swap window: 30 seconds between turns for reset.\n10. Scoring: finishing time in seconds, lower is better. Unfinished runs score rings reached, shown separately and never ranked above a finish.\n11. Leaderboard: best time per pupil, class-wide, updated after each turn. Shown on headset and teacher screen.\n12. Story beats: start chime and countdown (3, 2, 1, go); first checkpoint cheer; hazard buzz; finish fanfare with time readout; whistle fades course.\n13. Voice line: \"Reach each ring in order. Avoid the amber circles. Step through the arch to finish.\"\n14. Palette: high contrast, no dark floors, no fast flashing.\n15. Safety: walking pace only. Show rules at start: walk, do not sprint; stop if unwell.\n16. Start sequence: 0:00 to 0:10 pupil on start ring, countdown, then run.\n17. End sequence: whistle stops all devices, hazards and rings fade, pupils walk to sideline.\n18. Playtest flags: amber circle visibility at walking pace; spacing fit across fitness levels; penalty balance; freeze duration (2 s); parallel headset tracking with 2 devices; whistle sync with physical whistle or tablet timer.",
+  "said_to_creator": "The build plan for Checkpoint Dash is ready. It sets up 6 checkpoint rings and a portal across the 10 x 12 m hall, 8 amber hazard circles, a 120-second turn limit, and one player at a time. Hitting a hazard sends the pupil back to the last ring with a 2-second freeze and a 3-second time penalty. Best times go on a class leaderboard, and the whistle stops every headset at once. The plan also lists the playtest checks to run with your two headsets."
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Storm the Castle for Love",
+  "description": "A silly sword dash through a storybook castle to reach the wedding, played in turns between courses.",
+  "game": {
+   "title": "Storm the Castle for Love",
+   "goal": "Fight through 3 chapters and beat the pompous knight to open the wedding doors.",
+   "story": "The wedding starts soon and you are on the wrong side of the castle. Swing your sword through the gatehouse, guard the cake in the banquet hall, and climb the tower where a very pompous knight objects. Mostly because nobody asked him to give a speech.",
+   "rules": [
+    "Fight through 3 chapters, then the pompous knight, to reach the wedding.",
+    "Use the keyboard. The keys are shown on screen.",
+    "One go per guest. If you are defeated, your turn is over and the next guest starts at Chapter 1.",
+    "Beat enemies to make hearts drop. Touch a heart to heal. Every 5 enemies beaten, the guests cheer and your sword hits harder for a few seconds.",
+    "The host calls time at 4 minutes. Whoever gets furthest wins the centrepiece."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#e8b4c8",
+    "cape": "#c0392b"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Sir Pompous the Unasked",
+    "intro": "HALT! Nobody invited me to give a speech, so nobody is getting married!"
+   },
+   "chapters": [
+    {
+     "title": "The Gatehouse",
+     "line": "The wedding starts soon and you are on the wrong side of the castle.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Banquet Hall",
+     "line": "Someone has to protect the cake. Sadly, it is you.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Rescue cake slices",
+      "color": "#f7a8c4",
+      "shape": "star"
+     }
+    },
+    {
+     "title": "The Tower",
+     "line": "A grumpy knight waits upstairs, holding a speech nobody wanted.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "archer",
+       "n": 1
+      },
+      {
+       "kind": "bomber",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 20,
+      "text": "Hold the stairs"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.vars.hearts = 0;\ngame.on('start', function () {\n  game.say('Storm the Castle', 'Reach the wedding!');\n});\ngame.on('kill', function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.hearts < 2 && game.rand(0, 1) < 0.3) {\n    game.item({ x: e.x, z: e.z, tag: 'heart', color: '#ff5d8f', shape: 'heart' });\n    game.vars.hearts = game.vars.hearts + 1;\n  }\n  if (game.vars.kills % 5 === 0) {\n    game.power(2, 8);\n    game.fx(e.x, e.z, '#ffd54a');\n    game.say('The guests cheer!', 'Your sword hits harder');\n  }\n});\ngame.on('pickup', function (e) {\n  if (e.tag === 'heart') {\n    game.vars.hearts = Math.max(0, game.vars.hearts - 1);\n    game.heal(Math.ceil(game.state.maxHp * 0.2));\n    game.fx(e.x, e.z, '#ff5d8f');\n  }\n});\ngame.on('chapter', function (i) {\n  game.vars.hearts = 0;\n  if (i === game.state.chapters - 1) {\n    game.say('Sir Pompous', 'Give him a bonk!');\n  }\n});\ngame.on('win', function () {\n  game.say('Love wins!', 'Return to your seat before the next course');\n});"
+  },
+  "art_change": "Pastel and wedding touches (bunting, flowers, hearts, cake) cannot be added. The closest built look is the forest theme in daylight in the castle scene, with no logos and no custom characters. The boss uses the standard boss model; his pompous personality comes only from his name and lines.",
+  "followed": [
+   {
+    "what": "Look: bright storybook castle, no gore, comic defeats",
+    "how": "Forest theme, castle scene, daylight for a bright, friendly look. No gore. Defeat texts are playful. Wedding decor is not available in the engine."
+   },
+   {
+    "what": "Story beats",
+    "how": "The three chapter lines are the prototype's: Gatehouse, Banquet Hall (protect the cake), Tower with the speech joke. The win text is the Love wins line."
+   },
+   {
+    "what": "Flow, with times",
+    "how": "Chapters are kept small (4 foes, 4 cake slices, a 20 s stand) so Chapters 1 to 3 and the boss should finish by about 205 s, leaving room before the 240 s cut-off."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list says 3 chapters, keyboard keys, one go, everyone starts at the beginning, and the centrepiece for whoever gets furthest."
+   },
+   {
+    "what": "Scoring and leaderboard",
+    "how": "The engine scores by enemies beaten and chapters cleared and posts a result only when the game ends. Ranking by boss damage and ties by time is not something the engine does. The host should read the furthest chapter from the result card."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "The engine shows its own result card and the Love wins message. A guest stopped at 240 s is not ended by the engine: the host must stop the turn, and that result may not post, so the host should note how far the guest got."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Kept small and gentle: the first chapter is only 4 basic enemies, hearts heal, and the cheer power-up helps weaker players."
+   },
+   {
+    "what": "Boss is not made to look like the best man",
+    "how": "The boss is Sir Pompous the Unasked, a pompous knight shown through his name and intro line only."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, keep, day",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "3 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, survive",
+    "by": "default"
+   },
+   {
+    "field": "script rule",
+    "value": "heart drops and 5-kill cheer power-up",
+    "by": "default"
+   },
+   {
+    "field": "time cut-off",
+    "value": "240 s, host stops play",
+    "by": "creator"
+   },
+   {
+    "field": "boss",
+    "value": "Sir Pompous the Unasked",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

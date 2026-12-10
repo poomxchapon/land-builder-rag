@@ -1,0 +1,59 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Port to Port",
+    "genre": "runner",
+    "pitch": "Steer through the ports of an 1840s voyage in their true order, dodging storm circles, and finish at the glowing harbour gate.",
+    "core_loop": "Steer with the arrow keys to the next port, pick a safe line past the storms, and if caught, restart from the last port reached.",
+    "why_it_fits": "It is the pitch as asked, with simple controls for children and a route that families can follow over the player's shoulder."
+   },
+   {
+    "title": "Short Passage or Safe Passage",
+    "genre": "runner",
+    "pitch": "The same voyage, but some legs offer a short gap between storms or a longer way around them.",
+    "core_loop": "Look at the next leg, choose the risky short line or the safe long one, steer it, and reach the next port.",
+    "why_it_fits": "It gives a sense of the choices sailors faced, lets younger children play safe, and gives older ones a reason to chase the best time of the day."
+   },
+   {
+    "title": "Gathering Weather",
+    "genre": "runner",
+    "pitch": "The voyage starts in calm water and the storms grow larger and closer together with each port, ending in a tight run to the harbour gate.",
+    "core_loop": "Reach a port, read the harder water ahead, thread the storms, and recover from the last port after a mistake.",
+    "why_it_fits": "Danger builds steadily, so beginners get an easy start and spectators get a tense finish."
+   }
+  ],
+  "pick": 1,
+  "pick_why": "It keeps the ordered ports and storm setbacks while adding a real decision on each leg that suits ages 7 to 14. The safe way helps more visitors finish within three minutes, and the short way rewards skill. Its first leg should be calm so new players can learn the keys.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "A sword fight against one fixed boss has no voyage, ports or storms."
+   },
+   {
+    "genre": "tactics",
+    "why": "Guards on a puzzle board would lose the feeling of sailing, and puzzles can make the length of a turn hard to predict at a busy kiosk."
+   },
+   {
+    "genre": "custom",
+    "why": "The tool does not build other kinds of game, so free sailing with wind, trading or ship management is not available."
+   }
+  ],
+  "said_to_creator": "Please send the voyage you want shown: the ship or route, the ports in order, the dates, and a line about each port if you want text. I will not make up history for a museum exhibit, so a curator should also check the final wording. In this tool, the game is a route through checkpoints with hazard circles, so it will not simulate real sailing, wind or tides. Before we promise them to visitors, we need to confirm that the tool supports a three-minute ending, a best time that resets daily, and a ship and harbour gate appearance. Storm positions will be game design, not a record of real weather, and a small note on the kiosk could say so."
+ },
+ "r2": {
+  "prototype_md": "# Short Passage or Safe Passage: prototype decisions\n\n## 1. Look\n- A top-down painted sea chart with parchment colours, inked coastlines and a compass rose.\n- The player is a small sailing ship, large enough for onlookers to follow.\n- Storms are dark swirling circles with a clear pale edge, so the danger area is easy to read.\n- The next port flies a bright flag. The finish is a glowing harbour gate.\n- Large text and strong contrast. Storms differ from the sea by shape and brightness, not only colour.\n\n## 2. Story beats\nThe route below is a placeholder for an 1840s passage to Australia. The museum should replace or confirm it against the voyage it wants to tell.\n1. Leave Plymouth: \"Your voyage begins. Watch the skies.\"\n2. Reach Madeira: \"Fresh water and fruit aboard.\"\n3. Reach Cape Verde: \"The heat rises as you head south.\"\n4. Reach Cape Town: \"Repairs made. Rough southern seas lie ahead.\"\n5. Reach Hobart: \"One last leg. Hold your course.\"\n6. Enter the harbour gate at Sydney: \"Safe harbour!\"\n\n## 3. Flow and target times\nThe whole go is capped at 180 seconds. These are targets to test, not measured times.\n\n| Part | Storms | Choice | Target time |\n|---|---|---|---|\n| Title and rules | 0 | none | 10 s |\n| Leg 1, to Madeira | 1 | none, learn to steer | 15 s |\n| Leg 2, to Cape Verde | 2 | first short or safe choice | 25 s |\n| Leg 3, to Cape Town | 3 | short gap or wide way round | 30 s |\n| Leg 4, to Hobart | 4 | tightest gap, longest detour | 35 s |\n| Leg 5, to the gate | 3 | one last gamble | 25 s |\n\nThat totals 140 seconds, leaving 40 seconds for setbacks.\n\nEvery choice leg has a wide route that a 7-year-old can manage, and a narrow gap that is visibly shorter.\n\n## 4. Rules the player reads\n- Steer with the arrow keys.\n- Visit each port in order.\n- Touch a storm and you go back to your last port.\n- Short way: quick but risky. Long way: slower but safer.\n- Reach the glowing gate within 3 minutes.\n\n## 5. Scoring\n- No points. The only measure is voyage time, for completed voyages.\n- The best time of the day is shown on the title and end screens.\n- Setbacks carry no extra penalty beyond the time lost.\n\n## 6. What happens at the end\n- **Arrived:** the gate glows and the screen shows your time and the best of the day.\n- **Time up:** \"Night falls. You reached [last port]. A fine effort, sailor.\" The wording stays kind.\n- Both screens invite the next sailor and should return to the title for the next go.\n- To check in the build: the automatic return to the title, and how the best time is cleared each day.\n\n## 7. Playtest questions\n1. Can a 7-year-old finish within 3 minutes using the safe routes?\n2. Do players notice there are two ways before they set off?\n3. Does the short way save enough time to be worth the risk?\n4. Is being sent back on leg 4 exciting or discouraging?\n5. Can families watching tell where the ship should go next?\n6. Do the port messages get read, or are they too long?\n7. Do the arrow keys feel comfortable on the kiosk keyboard?",
+  "plan": {
+   "units": 4,
+   "hazards": 13,
+   "time_limit_s": 180,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've planned a voyage with 4 ports of call, a glowing harbour gate at the end, 13 storms and a 3 minute limit. The first leg teaches steering, and the other four offer a risky short way or a safer long way. The route from Plymouth to Sydney is my placeholder, so please have someone at the museum confirm or replace it. In the build, we should also check that the kiosk returns to the title by itself and that the best time clears each day."
+ },
+ "r3": {
+  "build_md": "1. **Game:** genre \"runner\", PC keyboard, one player. 4 port checkpoints in fixed order, 13 storm circles, 1 finishing gate, 180 s limit.\n2. **Chart:** 1600 x 900 units, top-down, whole chart on screen with no scrolling. x runs right and y runs down. Parchment sea, inked coastlines (decoration only, no collision), compass rose.\n3. **Ship:** arrow keys, 8 directions, diagonals no faster than straight. Speed 45 units/s, instant stop on release, collision radius 12, drawn about 48 long. The ship's centre stays at least 12 inside the chart edges.\n4. **Ports (x, y), arrival radius 35:** Start Plymouth (150,120). 1 Madeira (150,420). 2 Cape Verde (250,750). 3 Cape Town (750,750). 4 Hobart (1350,750). Gate at Sydney (1350,150), radius 45. Only the next target flies the bright flag or glows.\n5. **Storm rule:** only the current leg's storms are visible and dangerous. They appear on reaching a port and do not move; the swirl is animation only. This keeps one leg's storms from closing another leg's route.\n6. **Setback:** if the ship's circle touches a storm, return to the last port (Plymouth on leg 1). Show \"Blown back!\" for 1 s with controls locked. The clock keeps running.\n7. **Leg 1 storm (x, y, radius):** (190,270,50). Steer left around it.\n8. **Leg 2 storms:** (90,618,75), (291,557,55). Short: straight through an 80-unit gap. Safe: east, by way of (420,500).\n9. **Leg 3 storms:** (500,845,60), (500,655,60), (500,545,60). Short: straight through a 70-unit gap. Safe: north, by way of (500,420).\n10. **Leg 4 storms:** (1050,838,60), (1050,662,60), (1050,552,60), (1050,442,60). Short: straight through a 56-unit gap. Safe: north, by way of (1050,300).\n11. **Leg 5 storms:** (1480,450,100), (1260,450,60), (1150,450,60). Short: straight through a 60-unit gap. Safe: west, by way of (1030,450).\n12. **Route hints:** on legs 2 to 5, draw two faint dotted lines through the points above, labelled \"Short: risky\" and \"Long: safer\". They are guides only.\n13. **Sailing time estimates (calculated, not played):** about 52 s on the short lines and 82 s on the safe ones. The short way saves about 5, 7, 11 and 6 s on legs 2 to 5.\n14. **Storm look:** dark swirl with a pale edge 4 units wide, drawn exactly at the collision radius.\n15. **Port messages:** large banner for 3 s, no pause, placed clear of the ship and storms.\n   - Start: \"Your voyage begins. Watch the skies.\"\n   - Madeira: \"Fresh water and fruit aboard.\"\n   - Cape Verde: \"The heat rises as you head south.\"\n   - Cape Town: \"Repairs made. Rough southern seas lie ahead.\"\n   - Hobart: \"One last leg. Hold your course.\"\n   - Gate: \"Safe harbour!\"\n16. **Title screen:** the five rules from the prototype in large text, best time of the day, \"Press Space to set sail\". The 180 s clock starts on that press.\n17. **HUD:** time remaining and next port name, in large high-contrast text.\n18. **End screens:** Arrived shows voyage time and best of the day. Time up shows \"Night falls. You reached [last port]. A fine effort, sailor.\" using Plymouth if no port was reached. Both add \"Next sailor, step up!\" and return to the title after 10 s.\n19. **Walk-aways:** the 180 s limit ends an abandoned voyage, and the end screen then returns to the title by itself.\n20. **Best time:** completed voyages only, stored on the kiosk with the date, cleared when the date changes.\n21. **Test before opening:** each safe and short route can be sailed with arrow keys; a child of 7 finishes in time; the automatic return works; the best time survives a restart and clears the next day.\n22. **Museum to confirm:** the port list and messages are a placeholder 1840s passage to Australia. The chart positions are schematic, not geographic.",
+  "said_to_creator": "I've written the build plan with positions for every port and storm. One change to check: only the storms for the current leg appear, so each short and safe route stays clear and easy for families to read. The sailing times are calculated and still need testing with children. Please also have the museum confirm the ports and messages against the voyage it wants to tell."
+ }
+}

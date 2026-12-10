@@ -1,0 +1,39 @@
+{
+ "game": "cafe-floor-patrol",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 2,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "900-second cutoff and automatic best-result saving; built-in Monday reset; seven to eight puzzles; one-square-per-beat player movement; capture ending a puzzle attempt; far-rank goals and timed opening; prescribed layouts and offset guard rhythms; invented scoring.",
+   "why": "Wishes 10, 11 and 16 are promised without supported mechanisms. The setting, audience and chess theme fit, but removing incompatible movement, objectives, scoring and session rules leaves a substantially incomplete playable design."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 9,
+   "truth": 4,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The alternative's eight-minute cutoff; slot-end termination and best-result saving in build step 17; changing from rook to bishop within board 2; prescribed wider patrols.",
+   "why": "Six comparable boards, ordered targets, legal guard beats, hearts and actual leaderboard ranking closely serve the cafe's competitive puzzle brief. Wish 10 is explicitly reframed as a booking containing attempts; Monday resets are assigned outside the game. However, step 17 promises wish 11 despite the earlier explanation that slot-end saving is unavailable. Board 2 also needs one piece selected."
+  },
+  "build": "B",
+  "why": "B preserves substantially more of the requested experience within the engine. Remove its contradictory slot-end saving promise and select one piece for board 2."
+ }
+}

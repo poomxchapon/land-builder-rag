@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Gauntlet Run",
+    "genre": "runner",
+    "pitch": "A checkpoint route through a tightly designed course of hazard circles that knock the player back to the last checkpoint, ending at an exit portal. Hazards are placed to create visible shortcuts that skilled players can exploit and novices must learn to avoid.",
+    "core_loop": "Read the route, execute a clean run through checkpoints, take a hazard knockback only when a mistake is made, adjust the line, and retry to shave hundredths off the time.",
+    "why_it_fits": "Matches the exact request: keyboard-only PC play, a clean-time leaderboard with hundredth-second resolution, ordered checkpoints, brutal hazard zones, and shortcut-rich layouts that reward perfect routes. Mixed reality is optional and not needed for the lab setup."
+   },
+   {
+    "title": "Chapter Duel",
+    "genre": "battle",
+    "pitch": "A chaptered sword fight against one fixed boss, where each chapter tests timing and reads.",
+    "core_loop": "Observe boss patterns, block or strike at the right moment, and advance chapters.",
+    "why_it_fits": "Competitive, but it does not center on route optimization, shortcuts, or hazard-based knockback, and a single fixed boss gives less variety for a tournament of routes."
+   },
+   {
+    "title": "Beat Guards",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle on a 6 x 8 board where guards move on a beat and the player must reach a goal.",
+    "core_loop": "Plan moves against guard timing, solve the puzzle, and minimize moves or time.",
+    "why_it_fits": "Rewards precision and planning, but the request is about a fast physical-style route through hazards and a timed run, which this genre does not deliver."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The runner genre is the only option that directly delivers the requested route through ordered checkpoints, knockback hazard zones, shortcuts, a portal finish, and a shared fastest-clean-time leaderboard. It also suits keyboard PCs and streaming of top runs.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Centers on a single fixed boss fight and sword combat rather than a route with checkpoints, hazards, and shortcuts for speedrunning."
+   },
+   {
+    "genre": "tactics",
+    "why": "Turn-based-style chess puzzle on a small board does not match a timed route with hazard zones and a leaderboard of fastest clean runs."
+   }
+  ],
+  "said_to_creator": "Going with the runner genre, the Gauntlet Run concept: ordered checkpoints, hazard circles that knock players back, shortcut-friendly hazard placement, and an exit portal, timed to the hundredth of a second on the shared leaderboard. It runs on the keyboard PCs in the lab, and the top runs can be streamed. Mixed reality is available later but is not needed for this event."
+ },
+ "r2": {
+  "prototype_md": "# Gauntlet Run: Prototype Decisions\n\n1. **Look**\n   - Genre: runner. Keyboard-only PC, one player at the controls, with rivals on their own copies and a shared leaderboard.\n   - Visual style: high-contrast course on a dark floor. Checkpoints are bright rings, hazard circles are red and pulse before they are active, and the exit portal is a cyan ring.\n   - Clear shortcut lanes are marked with faint floor stripes so skilled players can read them and novices can learn them.\n\n2. **Story beats**\n   - Minimal framing: a single line on the start screen, \"Read the route. Earn every hundredth.\"\n   - No cutscenes. The course itself is the story.\n\n3. **The flow, with times**\n   - Start timer at 0.00 s when the first movement key is pressed.\n   - Checkpoint 1 through checkpoint 6 are ordered. Each checkpoint is passed only in sequence.\n   - Hazard circles knock the player back to the last checkpoint (about 0.5 s recovery before control returns).\n   - Exit portal ends the run. Final time is displayed to the hundredth of a second.\n   - Reset to start is instant on R.\n\n4. **Rules the player reads**\n   - Touch a red hazard circle: knocked back to the last checkpoint.\n   - Checkpoints must be taken in order.\n   - Only the clean time counts. Any knockback is recorded on the run.\n   - Reach the portal to finish.\n\n5. **Scoring**\n   - Leaderboard ranks by clean finish time, to 0.01 s.\n   - Ties broken by fewer knockbacks, then earlier finish timestamp.\n   - Runs with zero knockbacks are flagged as clean.\n\n6. **What happens at the end**\n   - Portal triggers a results screen showing time, knockback count, and rank on the shared board.\n   - Top runs are available for replay and for the society stream.\n\n7. **Playtest questions**\n   - Do novices find the shortcut lanes within three attempts?\n   - Does the 0.5 s recovery feel fair or punishing?\n   - Are the hazard timings readable enough that every knockback feels like the player's own mistake?\n   - Do hundredth-second differences feel meaningful on the leaderboard?\n\n**Plan numbers:** 6 checkpoints (units), 14 hazard circles, no time limit, no turn limit, 1 player at once per copy.",
+  "plan": {
+   "units": 6,
+   "hazards": 14,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Prototype plan is ready for Gauntlet Run: a 6-checkpoint runner course with 14 hazard circles, no time or turn limit, and one player per copy. It ends at an exit portal with hundredth-second times on a shared leaderboard, and includes playtest questions to check the shortcut lanes and knockback feel."
+ },
+ "r3": {
+  "build_md": "# Gauntlet Run: Build Plan\n\n1. **Genre and device:** runner, keyboard-only PC, one player at the controls per copy.\n2. **Units (checkpoints):** 6, ordered CP1 through CP6, each passed only in sequence.\n3. **Hazard circles:** 14 red circles, each pulses before becoming active, each knocks the player back to the last checkpoint.\n4. **Knockback recovery:** 0.5 s before control returns.\n5. **Exit portal:** 1, cyan ring, ends the run and shows the results screen.\n6. **Timer:** starts at 0.00 s on the first movement key press; displayed to 0.01 s.\n7. **Time limit:** none (null).\n8. **Turn limit:** none (null).\n9. **Players at once per copy:** 1.\n10. **Reset:** instant on R.\n11. **Visual style:** high-contrast course on a dark floor; checkpoints as bright rings; hazards in red; portal in cyan.\n12. **Shortcut lanes:** marked with faint floor stripes, placed so skilled players can exploit them and novices can learn to avoid hazards.\n13. **Start screen line:** \"Read the route. Earn every hundredth.\"\n14. **Cutscenes:** none.\n15. **Scoring:** rank by clean finish time to 0.01 s. Ties broken by fewer knockbacks, then earlier finish timestamp. Runs with zero knockbacks are flagged clean.\n16. **Results screen:** time, knockback count, rank on shared board; top runs available for replay and stream.\n17. **Multiplayer:** each copy runs separately with a shared leaderboard.\n18. **Mixed reality:** not included.",
+  "said_to_creator": "The build plan for Gauntlet Run is set: a 6-checkpoint keyboard-only runner with 14 hazard circles, a 0.5 s knockback recovery, a cyan exit portal, and a hundredth-second leaderboard with clean-run flags. No time or turn limits, one player per copy."
+ }
+}

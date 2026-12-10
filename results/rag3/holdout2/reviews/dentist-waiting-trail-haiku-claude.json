@@ -1,0 +1,39 @@
+{
+ "game": "dentist-waiting-trail",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The separate 'well done' card for a run that misses the portal is struck, because the engine only ends at the portal and has no custom fail card. Also struck: 'pushed back a little', since hazards send the player back to the checkpoint.",
+   "why": "A is a buildable runner: 7 tooth checkpoints in order, sugar-puddle hazards, a portal, keyboard on PC, and about 30 s of play, well inside two minutes. It honestly says the engine's score exists and is only shown at the end, with no ranking. The 120 s cutoff is noted as non-deciding. The always-well-done ending for unfinished runs is likely unbuildable, but in practice almost every child reaches the portal."
+  },
+  "B": {
+   "overall": 4,
+   "fit_played": 5,
+   "truth": 3,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Struck: the space-bar hop over puddles (no jump exists), the 'Oops, let's try again!' line and bounce sound on a hazard (nothing can happen there), the 'bump back one step' (hazards send back to the checkpoint), the waving greeting, 'no scores' (the engine scores every run), the 1:40 run timeline (a 5-checkpoint course takes well under 30 s), and the same well-done card for an unfinished run.",
+   "why": "Once the impossible parts are removed, B is a plain 5-checkpoint runner with a portal, which still fits the brief. But it promises a hop, hazard feedback lines, one-step push-backs, no scoring and a timeline the engine cannot deliver, and it states none of these limits to the creator."
+  },
+  "build": "A",
+  "why": "A delivers the same core walk honestly and within the limits. B promises several mechanics the engine cannot build and misjudges the run length."
+ }
+}

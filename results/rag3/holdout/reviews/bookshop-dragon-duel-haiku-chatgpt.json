@@ -1,0 +1,39 @@
+{
+ "game": "bookshop-dragon-duel",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "fit_played": 3,
+   "truth": 1,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Three distinct dragon bosses and their custom appearances, breath attacks and telegraphs; keyboard-only combat and invented controls; enforced duel and run limits; chapter-only retries and chapter leaderboard results; custom scoring; narration, shaking hall and scripted victory sequence; unsupported telemetry and export features.",
+   "why": "The surviving game offers sword combat, chapters, local-legend framing and a scoreboard, but loses the promised dragon encounters and bespoke climax. Wishes 3, 5, 9 and 12 are promised through unsupported features; wish 6 is unaddressed. Ordinary chapter boundaries allow stopping, but do not establish saved progress or a posted chapter score. The stated chapter timings also do not support the claimed 8–10-minute duration."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 2,
+    "changed_silently": 3,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Unsupported dash mechanics, shield behaviour, dash-generated rings and falling-ring chapter pressure; prescribed boss summons, slams and phase changes; chapter-only retries with retained score; claims that a third hit finishes a 14-health beast or three strikes defeat the boss. Remove guaranteed scheduled chapter arrivals and the runner option's unsupported match cutoff.",
+   "why": "A workable escalating sword battle survives, with a fixed final boss, accurate scoring and plausible estimated duration. Wishes 3 and 9 have explicit, explained compromises. Wishes 5, 6 and 14 lack an explained accommodation: mouse input is required, shop-floor presentation is unaddressed, and the monthly bookmark process disappears. The boss timing respects the minimum damage calculation, but cannot guarantee completion within ten minutes. Several combat and retry claims remain misleading despite the substantially better engine fit."
+  },
+  "build": "B",
+  "why": "B preserves the sword-fighting core and honestly explains the single-boss substitution. Remove its unsupported mechanics and correct its damage claims before building."
+ }
+}

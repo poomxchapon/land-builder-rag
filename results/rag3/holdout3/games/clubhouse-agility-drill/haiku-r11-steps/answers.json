@@ -1,0 +1,134 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Walk Gauntlet (solo clock)",
+    "genre": "runner",
+    "pitch": "A single walker runs a 6-checkpoint route across the 12 x 8 m floor, weaving between hazard circles, with a 60 s cutoff and a fastest-time leaderboard.",
+    "core_loop": "Walk to each labelled checkpoint in order, swerve around hazards that send you back, reach the portal before the 60 s clock ends.",
+    "why_it_fits": "The brief asks for quick feet and a hard cutoff; a runner with a walking route and a clock matches the fastest-time leaderboard directly. Walking, not sprinting, is what the engine offers, so the course uses turns and tight hazard spacing to push quick footwork."
+   },
+   {
+    "title": "Chapter Duel (timed sword drill)",
+    "genre": "battle",
+    "pitch": "A sword battle in 3 chapters with grunts and shields, weaving and swinging on the floor, ending in a crowned boss.",
+    "core_loop": "Step out of enemy rings and swing to clear each chapter, then take down the boss.",
+    "why_it_fits": "Gives footwork through movement and swings, and the score rewards speed and health left. It is not a cutoff drill, so it tests a different skill from the brief's clock-based race.",
+    "_note": "Settles 'who is sharpest' by combat footwork rather than route time."
+   },
+   {
+    "title": "Board Relay (tactics clock)",
+    "genre": "tactics",
+    "pitch": "Three boards of 6 x 8 squares where the player moves a knight through targets while guards move every 3.5 s, with the total clock counting every board.",
+    "core_loop": "Clear each board's targets in order, avoiding guards, while the clock runs across boards.",
+    "why_it_fits": "Everyone plays the same boards, so times compare fairly. It breaks the assumption that the drill must be physical, but it fits the floor (3 x 3 m minimum for MR tactics) and the leaderboard."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The runner is the only option that matches the brief's core ask: footwork through ordered markers and swerving around zones, ending at a portal, with a 60 s fail cutoff and a fastest-time leaderboard. The player walks rather than sprints, so the course should lean on tight turns and hazard spacing for pressure.",
+  "said_to_creator": "In the runner the player walks: there is no jump, no sprint and no climb, so the drill is quick footwork at walking pace on the hard floor. The 60 s cap is enforced by the game, and the winner is decided by fastest time, but the three slowest will be ranked on the leaderboard; the drinks rule is yours to apply each week.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Not ruled out by the brief; kept as a second option that tests combat footwork instead of the route."
+   }
+  ],
+  "used": [
+   {
+    "decision": "Walking course with hazards and a 60 s cutoff",
+    "card": "rv-wish-jump-climb"
+   },
+   {
+    "decision": "Three options that differ on genre, goal and time",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Lighting not set: indoor hall, steady light",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Chapter duel timed as a battle option",
+    "card": "cs-fitness-challenge"
+   },
+   {
+    "decision": "Tactics relay as a comparable-times board drill",
+    "card": "cs-office-team-building"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Walk Gauntlet (solo clock): prototype\n\n## Look\n- Real room: 12 x 8 m cleared function room, hard laminate floor. Only the floor carries the course: pale lane markers, six lamp posts, five grey hazard stones, and a portal arch. Real walls and ceiling stay visible.\n- Scenery stands on the floor and is lower than the room. No fantasy skybox, no fake walls.\n- Palette: warm amber lamps on dark grey stones, so hazards read clearly under studio lighting.\n\n## Story beats\n- Intro card (3 sentences): \"The lamps are going out one by one. Walk the route before the dark reaches the orchard gate. Keep clear of the grey stones.\"\n- The story lives in the checkpoint labels, in order. There are no characters to talk to.\n\n## Coordinates (metres from centre; x -5.4 to 5.4, z -3.4 to 3.4)\n- Start: (-4.5, -2.5)\n- C1 (-4.0, 2.4) label: \"Reach the first lamp.\"\n- C2 (-1.6, 2.4) label: \"Cross the old bridge.\"\n- C3 (0.8, 0.0) label: \"Visit the chapel steps.\"\n- C4 (3.2, -2.0) label: \"Find the river stone.\"\n- C5 (1.4, -2.6) label: \"Pass the mill wheel.\"\n- C6 (-2.0, -1.0) label: \"Enter the orchard gate.\"\n- Portal (-4.6, 1.0) label: \"Reach the portal.\"\n\nLeg lengths: start to C1 4.9 m, C1 to C2 2.4 m, C2 to C3 3.4 m, C3 to C4 3.1 m, C4 to C5 1.9 m, C5 to C6 3.8 m, C6 to portal 3.3 m. Total about 23 m. Every leg is inside the 1.8 to 6 m spacing. The portal leg and most legs change direction, so the walk is a continuous series of turns.\n\n## Hazards (radius 0.6 m, centre at least 1.3 m from any stop)\n- H1 (-0.4, 1.2), on C2 to C3, blocks the lane mid-leg.\n- H2 (1.95, -0.96), on C3 to C4.\n- H3 (-0.23, -1.83), on C5 to C6.\n- H4 (-3.27, -0.02), on C6 to portal.\n- H5 (-4.32, -0.71), on start to C1, 1.8 m from start.\n- Hazards are 1.2 m or more apart from each other. The 1.2 m walking lane is blocked by each hazard, so the player must swerve.\n\n## Flow with times (clean run at about 0.7 m/s, estimate)\n1. 0-4 s: intro card.\n2. About 7 s: reach C1, first tone and label. Swerve past H5 on the way.\n3. About 10 s: reach C2.\n4. About 15 s: reach C3, past H1.\n5. About 20 s: reach C4, the best view across the floor. Key moment, at about 60% of the route, before the last third.\n6. About 22 s: reach C5, past H2.\n7. About 28 s: reach C6, past H3.\n8. About 33 s: portal, past H4. Score screen.\n\nA clean run takes about 33 s, so a 60 s clock leaves room for swerves and recovery. Slower players reach C4 and still meet the key moment.\n\n## Rules the player reads\n- Walk the route in order. You do not need to run.\n- Keep out of the grey stones. A stone sends you back and costs 25 points.\n- 60 seconds per go. If you have not reached the portal by then, the go ends as a fail and keeps the score you reached.\n\n## Scoring (engine)\n- 100 points per checkpoint reached (600 for six).\n- Minus 25 points per hazard hit.\n- Plus a bonus at the portal.\n- The board shows each finished go with its time and score.\n\n## End\n- Portal reached: score screen with time and checkpoints.\n- Time up: last card reads \"Time's up. You reached {n} of 6 lamps. Walk back with your helper.\" The score reached counts on the board.\n\n## Playtest questions\n- Do first-timers reach C4 before the 60 s cut-off?\n- Do the stones feel like swerves rather than dead ends?\n- Does the walking pace still push quick feet for players who want to run?\n- Is the story on the intro card and labels enough, or do players ask what the lamps are for?",
+  "plan": {
+   "units": 6,
+   "hazards": 5,
+   "time_limit_s": 60,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The player walks, not runs: there is no sprint, so the quick feet come from tight turns and five hazard stones spaced to force swerves. The engine ranks runs by score (100 per checkpoint, minus 25 per hazard hit, plus a portal bonus), not by pure fastest time, and a go cut off at 60 s is a fail that keeps its score. The board shows time and score, and the slowest-three drinks rule has to be run by you outside the game.",
+  "used": [
+   {
+    "decision": "The player walks the course; quick feet come from turns and hazard spacing, not sprinting",
+    "card": "rv-wish-jump-climb"
+   },
+   {
+    "decision": "Story is told on a short intro card and in the checkpoint labels, with no characters to talk to",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Checkpoint labels use arrival verbs (reach, cross, visit, find, pass, enter)",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Time-up ending: the score reached counts, a kind last card, and the key moment at C4 sits before the last third",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "MR key art stays on the floor; real walls and ceiling stay visible",
+    "card": "pt-ka-mr-no-fake-walls"
+   },
+   {
+    "decision": "Walking pace and 2 to 3 m spacing so mixed-fitness helpers and players can join",
+    "card": "pu-team-mixed-fitness"
+   },
+   {
+    "decision": "Flow runs straight route, hazard pairs, a view checkpoint, then a zig-zag to the portal",
+    "card": "pt-flow-runner-2min"
+   },
+   {
+    "decision": "Hazards placed 1.3 m or more from any stop and 1.2 m or more from each other, with 5 hazards and 6 stops in bounds",
+    "card": "engine limit: hazard clearance and floor bounds"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walker at a time, on the 12 x 8 m floor (x -5.4 to 5.4, z -3.4 to 3.4).\n2. Plan: units 6, hazards 5, time_limit_s 60, turn_limit_s null, players_at_once 1.\n3. Intro card: 3 sentences exactly as in the prototype, shown for about 4 s before the walk starts.\n4. Checkpoints in order with labels: C1 (-4.0, 2.4) \"Reach the first lamp.\"; C2 (-1.6, 2.4) \"Cross the old bridge.\"; C3 (0.8, 0.0) \"Visit the chapel steps.\"; C4 (3.2, -2.0) \"Find the river stone.\"; C5 (1.4, -2.6) \"Pass the mill wheel.\"; C6 (-2.0, -1.0) \"Enter the orchard gate.\"\n5. Start at (-4.5, -2.5). Portal at (-4.6, 1.0), label \"Reach the portal.\"\n6. Leg lengths to check in the layout: start to C1 4.9 m, C1 to C2 2.4 m, C2 to C3 3.4 m, C3 to C4 3.1 m, C4 to C5 1.9 m, C5 to C6 3.8 m, C6 to portal 3.3 m. All within 1.8 to 6 m. Total about 23 m.\n7. Hazards (radius 0.6 m, 0.7 m clearance from any stop): H1 (-0.4, 1.2); H2 (1.95, -0.96); H3 (-0.23, -1.83); H4 (-3.27, -0.02); H5 (-4.32, -0.71). Each hazard sends the walker back to the last checkpoint reached and costs 25 points.\n8. Hazards are at least 1.2 m apart and each blocks the 1.2 m walking lane, forcing a swerve.\n9. Scoring: 100 per checkpoint reached (max 600), minus 25 per hazard hit, plus a portal bonus. The leaderboard ranks fastest finish time; a run cut off at 60 s is a fail and shows the score reached.\n10. Time-out: at 60 s the run ends as a fail, the score reached counts on the board, and the last card reads \"Time's up. You reached {n} of 6 lamps. Walk back with your helper.\"\n11. Key moment: arriving at C4 (about 60% along the route, before the last third) with the full-floor view.\n12. Rules card: walk in order, no running needed, stones send you back for 25 points, 60 s per go and a time-out counts the score reached.\n13. Engine: no NPCs, no dialogue, no branching; labels and the intro card carry all story. Audio is only the short checkpoint tone.\n14. Floor scenery: lane markers, six lamp posts, five grey hazard stones, portal arch, all standing on the floor and below room height, no skybox or fake walls. Lamps amber, stones dark grey.\n15. Check every stop is at least 0.7 m clear of hazard edges and no stop sits in a corner without room for a helper.",
+  "said_to_creator": "This is a walking course with a 60 s clock, so a clean run takes about 33 s and slower players still reach the C4 key moment. Ranking is by fastest finish time as you asked; a cut-off run is a fail and shows the score it reached, so it does not win on distance. The engine scores 100 per checkpoint and takes 25 off per hazard hit, so a player who reached further can score lower than one who finished cleanly; the leaderboard uses finish time.",
+  "used": [
+   {
+    "decision": "Plan: 6 units, 5 hazards, 60 s time limit, null turn limit, 1 player",
+    "card": "[cs-time-limit-range]"
+   },
+   {
+    "decision": "Course size and checkpoint count and spacing fit the 12 x 8 m floor",
+    "card": "[gn-runner-checkpoints-by-size]"
+   },
+   {
+    "decision": "Time-out ending: score counts, kind last card, key moment at C4 before last third",
+    "card": "[rv-race-not-finished]"
+   },
+   {
+    "decision": "Clean run about 33 s, well under the 60 s clock; ranking by finish time, score shown but not deciding",
+    "card": "[rv-furthest-at-cutoff]"
+   },
+   {
+    "decision": "Story only on intro card and checkpoint labels, no NPCs",
+    "card": "[cs-npc-dialogue-wish]"
+   },
+   {
+    "decision": "Hazards, stops and portal coordinates and leg lengths taken from the approved prototype and engine limits",
+    "card": "none"
+   }
+  ]
+ }
+}

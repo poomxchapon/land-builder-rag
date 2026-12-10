@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Guard Rhythm Lab",
+    "genre": "tactics",
+    "pitch": "Five boards for the lecture projector. Each board adds one idea: a rook with one guard, then a bishop, then tables that block lines, then cracked squares, then a queen with the most targets. Guards sweep on a steady beat, so the room can spot the pattern and call the safe path.",
+    "core_loop": "Read where the guards will be on each beat, pick the next target in order, click a square, adapt. The class shouts moves, the lecturer decides and clicks. Finish all boards, then compare time and hits on the leaderboard.",
+    "why_it_fits": "Settles 'guards patrol in a fixed rhythm' as a beat the whole room can count aloud. Same boards for every player, so students can compare lines later. Solo at the controls with 180 watching and calling."
+   },
+   {
+    "title": "Search Strategies Showdown",
+    "genre": "tactics",
+    "pitch": "Three to four boards that are the same kind of problem but reward different thinking: a no-guard board of targets in order for pure route planning, a board with tables that force detours, then a guard board where timing matters. The lecturer frames each as a search idea such as trying all paths versus pruning.",
+    "core_loop": "Class proposes lines, the lecturer tests one live, hits and mistakes show the cost of a bad branch, and the group backtracks and tries another. Shorter session with room for discussion between boards.",
+    "why_it_fits": "Settles 'search algorithms' as a teaching frame on top of the puzzle rather than only a game. Differs from option 1 in goal structure (one demand per board, few guards) and in time: fewer boards, more talk, a 5 to 6 minute play with discussion."
+   },
+   {
+    "title": "Dash to the Portal (assumption test)",
+    "genre": "runner",
+    "pitch": "A short keyboard walk through ordered checkpoints with hazard circles, ending at a portal. Students call out which way to step around hazards.",
+    "core_loop": "Walk to each checkpoint in order, avoid hazard circles, reach the portal. A clean run takes under 45 seconds.",
+    "why_it_fits": "Tests the assumption that the puzzle must be chess-like. It cannot deliver chess moves, a guard rhythm to reason about, or a fewest-moves ranking, so it is here to be compared, not picked."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps everything the lecturer asked for: chess-style pieces, guards on a fixed beat, boards solvable in 10 to 15 moves, a shared same-board leaderboard, and a clear 'aha' as the pattern emerges. Five boards fit the 8 minute slot (about 45 s to 2 min each on PC) and each adds one new idea.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "A sword fight has no board, no guard rhythm to reason about and no safe-path search, so it cannot carry the lecture's puzzle idea."
+   }
+  ],
+  "said_to_creator": "1) The leaderboard cannot rank by fewest moves: it ranks by boards cleared, then by time, where each guard hit adds 5 s. Moves still show on screen, so students can compare their lines verbally, and every player gets the same boards. 2) The engine places pieces itself, so I cannot fix a board to be solved in exactly 10 to 15 moves or set a move limit. I will keep boards small in targets (2 to 4) so they land near that range, and we should confirm in a playtest. Also, on PC the boards are played with the mouse, which suits the projector.",
+  "used": [
+   {
+    "decision": "Tactics genre with 5 boards for an 8 minute lecture slot",
+    "card": "gn-tactics-board-count"
+   },
+   {
+    "decision": "One new piece or rule per board, with guards no faster than 3 s",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Each board raises one demand (guards, then tables, then cracked squares)",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "decision": "Three options that differ on goal structure and time, one breaking the assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Threatened squares readable on the shared screen so the audience can follow and call moves",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Leaderboard ranks by boards cleared then time, not fewest moves; moves cannot be fixed or limited",
+    "card": "Engine limits: tactics"
+   },
+   {
+    "decision": "Solo play with the room watching and calling hints",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Runner option excluded from pick because it has no chess moves or guard beat",
+    "card": "Engine limits: runner"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "1. Look\n- Dark, high-contrast board on a projector: light and dark squares with a large clear grid, big piece, numbered targets in bright gold, guard-attacked squares tinted red and shown one beat ahead so 180 people can read them from the back. Tables are chunky brown blocks. Cracked squares have visible white fracture lines. Large current-target number at the top of the screen.\n2. Story beats (one line per board)\n- Board 1, Rook: 'One guard, one rhythm. Count it out loud.'\n- Board 2, Bishop: 'Diagonals only. The guard still keeps time.'\n- Board 3, Rook with tables: 'Tables block the lines. Search around them.'\n- Board 4, Bishop with cracks: 'Cracked floor. Some squares are gone for good.'\n- Board 5, Queen: 'Everything at once. Most targets, most guards.'\n3. Flow with times (guide for the 480 s slot, no engine limit)\n- 0:00 rules card, 30 s: how the piece moves, ordered targets, guard beat.\n- 0:30 Board 1, about 60 s: 2 targets, 1 guard.\n- 1:30 Board 2, about 80 s: 3 targets, 1 guard.\n- 2:50 Board 3, about 100 s: 4 targets, 2 guards, 2 tables.\n- 4:30 Board 4, about 110 s: 4 targets, 2 guards, 2 tables, 3 cracks.\n- 6:20 Board 5, about 90 s: 6 targets, 4 guards, 3 tables, 4 cracks.\n- 7:50 Final time, hits, leaderboard.\nAll guards move every 3.5 s on every board (gentlest beat, easiest to count aloud). Difficulty rises with counts and piece, not speed.\n4. Rules the player reads\n- You are the chess piece. Click a square to move as that piece moves.\n- Capture the numbered targets in order, 1, 2, 3 and so on.\n- Tables block lines. Cracked squares cannot be entered.\n- Guards step every 3.5 seconds. Never end a move on a square a guard attacks.\n- Each hit costs 5 seconds and one of 3 hearts. The clock counts up and there is no time limit.\n- Every player gets the same boards.\n5. Scoring\n- Ranking: boards cleared first, then time, with 5 s added per hit. Hits are shown at the end. The engine does not rank by move count; move count is shown on the board for class discussion only if the engine displays it, otherwise the lecturer counts on the projector.\n6. Ending\n- Win: all 5 boards cleared, show final time, hits and leaderboard rank.\n- Loss: all 3 hearts gone, show the board reached. Nothing in the engine stops the run at 8 minutes, so the lecturer simply stops at the slot end and the screen shows boards cleared so far.\n7. Playtest questions\n- Does the one-beat-ahead red tint let the back row predict the next guard square?\n- Do boards average 10 to 15 moves, and does the whole set fit in 8 minutes with shouting?\n- Is 3.5 s enough time for the room to agree on a move without hearts being lost?\n- Do students notice the guard pattern by board 2?",
+  "plan": {
+   "units": 5,
+   "hazards": 10,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The engine ranks by boards cleared, then time with 5 s added per hit, not by fewest moves as you asked. It shows hits and time, so students compare those. It also cannot fix a move count or exact squares, so 10 to 15 moves per board is a target I steer with target counts, not a guarantee; check it in a test run. The leaderboard is local to each downloaded copy, so students compare lines against their own copy, with the same five boards for everyone.",
+  "used": [
+   {
+    "decision": "Five boards, each adding one idea (rook, bishop, tables, cracks, queen)",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Difficulty from counts and piece, never a fast beat; all guards at 3.5 s",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Board 1 has 1 guard (limit is 2) and board 5 uses the top of the ranges",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Boards are generated and proven solvable by the engine; no exact squares promised",
+    "card": "gn-prove-tactics-boards-solvable"
+   },
+   {
+    "decision": "Threatened squares and current target large and readable for the audience",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Leaderboard by boards cleared then time, 5 s per hit; told the creator it differs from fewest moves",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Flow paced across 480 s with one new idea per board and no clock end",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Mouse clicks on PC, 3 hearts, no time limit, same boards for all",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Game: genre tactics, solo, 1 player at once, PC with mouse (click a square), shown on the lecture projector. Title: Guard Rhythm Lab. No time limit, no turn limit. The 480 s slot is a content guide only.\n2. Boards: 5 boards, each 6 x 8, same for every player. Piece, targets, guards, tables, cracks:\n   - Board 1: rook, 2 targets, 1 guard, 0 tables, 0 cracks. Story: 'One guard, one rhythm. Count it out loud.'\n   - Board 2: bishop, 3 targets, 1 guard, 0 tables, 0 cracks. Story: 'Diagonals only. The guard still keeps time.'\n   - Board 3: rook, 4 targets, 2 guards, 2 tables, 0 cracks. Story: 'Tables block the lines. Search around them.'\n   - Board 4: bishop, 4 targets, 2 guards, 2 tables, 3 cracks. Story: 'Cracked floor. Some squares are gone for good.'\n   - Board 5: queen, 6 targets, 4 guards, 3 tables, 4 cracks. Story: 'Everything at once. Most targets, most guards.'\n3. Totals: 5 units, 10 guards (hazards) across the set. Guard ramp 1, 1, 2, 2, 4.\n4. Beat: every guard on every board steps every 3.5 s, the gentlest the engine allows. Difficulty rises through piece, target, guard, table and crack counts, never speed.\n5. Look: dark high-contrast board, big grid, big piece, gold numbered targets, guard-attacked squares tinted red and shown one beat ahead, chunky brown tables, white fracture lines on cracks, large current-target number at the top.\n6. Rules card (about 30 s): click a square to move as the piece moves; capture targets in order; tables block lines; cracked squares cannot be entered; never end a move on a guard-attacked square; each hit costs 5 s and 1 of 3 hearts; the clock counts up.\n7. Flow guide: 0:00 rules card, 0:30 board 1 (about 60 s), 1:30 board 2 (about 80 s), 2:50 board 3 (about 100 s), 4:30 board 4 (about 110 s), 6:20 board 5 (about 90 s), 7:50 final time, hits and leaderboard.\n8. Scoring: leaderboard ranks boards cleared first, then time with 5 s added per hit. Hits are shown at the end. Move count is not a ranking value.\n9. Ending: win after all 5 boards, showing final time, hits and rank. Loss when all 3 hearts are gone, showing the board reached. The lecturer stops by hand at the slot end.\n10. Playtest: can the back row read the one-beat-ahead tint; does the set fit 8 minutes with shouting; is 3.5 s enough for the room to agree; do students see the guard pattern by board 2.",
+  "said_to_creator": "1. The leaderboard cannot rank by fewest moves. The engine ranks by boards cleared, then time with 5 s added per hit, and shows hits at the end. If you want to compare move counts, count them on the projector during the lecture.\n2. The engine builds and proves each board solvable from the counts, so I cannot fix square positions or guarantee 10 to 15 moves per board. Counts are set so the boards should land near that range, and the playtest will check it.",
+  "used": [
+   {
+    "decision": "Guard counts 1, 1, 2, 2, 4 with 1 guard on board 1",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Beat 3.5 s on every board, no faster",
+    "card": "gn-tactics-beat-by-audience"
+   },
+   {
+    "decision": "Beat kept inside the 1.5 to 3.5 s engine range, difficulty from counts",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Piece sequence rook, bishop, rook, bishop, queen, with one new idea per board and a story line each",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "No exact squares or move limits promised, engine proves solvability",
+    "card": "gn-prove-tactics-boards-solvable"
+   },
+   {
+    "decision": "Difficulty expressed through counts and piece, not hand-placed traps",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Ranking by boards cleared then time plus 5 s per hit, not fewest moves",
+    "card": "engine limits"
+   },
+   {
+    "decision": "No time limit, 480 s used only as a content guide",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Order of events: rules card, boards, final time and leaderboard",
+    "card": "pt-flow-tactics-8min"
+   }
+  ]
+ }
+}

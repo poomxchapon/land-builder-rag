@@ -1,0 +1,39 @@
+{
+ "game": "g1-coop-pc-mobile",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 8,
+   "fit": 9,
+   "brief": 8,
+   "coherence": 7,
+   "buildable": 9,
+   "fit_why": "The Walker describes the glyph symbols aloud while the Cartographer rotates a 3 x 3 wall block or seals a door against a Shade. The challenge ramps clearly: the flood speeds up from 1 row every 10 s to every 6 s, Shades go from 0 to 5, and each room adds one new tool. The shared second breath keeps failure fair. All of this is real-time online co-op, as the creator asked.",
+   "strength": "Information asymmetry, with a server that filters state per role, gives real fellowship and keeps phone and PC players equal. It also stays robust to network delay.",
+   "weakness": "The flood rate does not fit the timers. At 6 s per row, a 9-row room floods in about 54 s, which is far below room 6's 150 s limit, so the time limits and flood speed are not reconciled."
+  },
+  "B": {
+   "overall": 5,
+   "players": 7,
+   "fit": 4,
+   "brief": 3,
+   "coherence": 6,
+   "buildable": 8,
+   "fit_why": "Players lock in secret simultaneous moves on a 6 x 8 grid and pass a stolen object when adjacent. A thief can also stand on a plate to hold a door. However, decision 4 removes all real-time pressure, which contradicts the creator's 'real time' answer. The ramp from 1 to 3 guards is gentle.",
+   "strength": "Its 'one turn per beat' design is tolerant of lag and makes phone and PC play truly equal. The hot-seat-first build order is smart.",
+   "weakness": "It quietly drops the requested real-time co-op without telling the creator. Story and fantasy are reduced to one line per room. It also cites an unexplained '12 minutes' figure and has an alarm rule in room 5 that is murky."
+  },
+  "build": "A",
+  "why": "A delivers what was asked: real-time online co-op that hits challenge, fellowship, fantasy and story, with a clear networked build plan. B changes the core brief to turn-based play without flagging it."
+ }
+}

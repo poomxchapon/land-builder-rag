@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Jungle Expedition Relay",
+    "genre": "runner",
+    "pitch": "Scouts walk a mixed-reality jungle trail on the hall floor, reaching camps 1 to 4 in order, dodging quicksand and snake-pit hazard circles that send them back to the last camp, and finish at the temple portal. Quicksand zones trigger a spray of water from a hand-held or wall-mounted water pistol cue when stepped in.",
+    "core_loop": "Walk to next camp, avoid hazard circles, reset to last camp on hit, reach temple portal, record combined patrol time on the leaderboard.",
+    "why_it_fits": "Runner is the only genre built for physical walking through ordered checkpoints with hazards on a real floor, matching the 12 by 8 metre space and the expedition theme. Turn-taking and the projector watch suit a single-player walk with a timed finish."
+   },
+   {
+    "title": "Temple Guardian Duel",
+    "genre": "battle",
+    "pitch": "Scouts take turns in a sword battle through chapters against one fixed temple guardian boss.",
+    "core_loop": "Swing to fight, dodge boss attacks, advance chapters, defeat the guardian.",
+    "why_it_fits": "Fits the adventure theme, but the request centres on walking an expedition course with hazards and camps, which battle does not provide."
+   },
+   {
+    "title": "Temple Guard Beat Puzzle",
+    "genre": "tactics",
+    "pitch": "Scouts solve chess-piece puzzles on a 6 x 8 board while guards move on a beat.",
+    "core_loop": "Move pieces to solve the puzzle before guards reach them, reach the temple.",
+    "why_it_fits": "Offers a clear timed finish, but it is a seated board puzzle, which does not use the floor, the walking, or the muddy adventure feel the troop wants."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Runner matches the walking expedition, ordered camps, hazard resets, and temple portal finish the scouts asked for, and it works in Quest mixed reality on the church hall floor. The timed combined patrol time can drive the termly shield points.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "The pitch centres on walking camps and avoiding hazards, not fighting a boss."
+   },
+   {
+    "genre": "tactics",
+    "why": "It is a seated board puzzle and does not use the floor, walking, or the expedition feel."
+   }
+  ],
+  "said_to_creator": "Runner is the chosen genre. Real water spray from quicksand cannot be built into the game itself, so the quicksand cue should be a separate manual water pistol or spray bottle operated by a helper when the scout enters a quicksand zone. Keep the 12 by 8 metre play area clear of the piano and radiators, and check the water spray is safe for the Quest headsets and the wooden floor."
+ },
+ "r2": {
+  "prototype_md": "# Jungle Expedition Relay: Prototype Decisions\n\n1. **Look**\n- Mixed-reality jungle trail projected onto the church hall's wooden floor (12 m x 8 m, edges kept clear of piano and radiators).\n- Four painted-green camp platforms, each marked by a tall wooden totem and a glowing campfire. A stone temple portal sits at the far end.\n- Hazards are shown as bright circles on the floor: brown-and-wet quicksand pools, and green-and-yellow snake pits with coiled snake outlines.\n- Muddy, warm palette with simple jungle sounds (insects, birds, drums) so the feel is adventurous, not frightening.\n\n2. **Story beats**\n- Beat 1: The scout arrives at the trailhead and is told the expedition team has gone ahead and left four camps to find.\n- Beat 2: Each camp reached lights its fire and the narrator tells a short fact about the expedition.\n- Beat 3: Quicksand or a snake pit sends the scout back to the last camp with a comic \"back to camp!\" line.\n- Beat 4: At camp 4 the temple portal opens. The scout steps through to a cheering finish and the time is shown on the projector.\n\n3. **The flow, with times**\n- 0:00 Trailhead intro (about 10 s), then walk begins.\n- 0:10 to about 0:50 Walk to camp 1, avoiding hazards.\n- About 0:50 to 1:30 Camp 1 to camp 2.\n- About 1:30 to 2:10 Camp 2 to camp 3.\n- About 2:10 to 2:50 Camp 3 to camp 4.\n- About 2:50 to 3:20 Camp 4 to temple portal.\n- Typical clean run: about 3:30 including intro and finish. Each hazard hit adds about 10 s for the reset.\n- Turn limit is 240 s per scout, which keeps 18 turns inside a single session.\n\n4. **Rules the player reads**\n- Walk to the next lit camp in order. You cannot skip a camp.\n- Do not step in a quicksand pool or a snake pit circle.\n- Stepping on a quicksand pool triggers a water spray cue from the leader's water pistol. The spray is aimed at the scout's back or the floor, never at the face.\n- A hit sends you back to the last camp you reached.\n- Reach the temple portal to finish. Your time is recorded for your patrol.\n\n5. **Scoring**\n- Each scout's time is recorded on the leaderboard as a combined patrol time (sum of the patrol's scouts).\n- Hazard hits are shown on the projector but do not add points; they add time through the reset.\n- Points toward the termly shield go to the patrol with the best combined time.\n\n6. **What happens at the end**\n- The portal opens with a short fanfare and the finish time appears on the projector wall.\n- The leaderboard updates and the next scout in the patrol takes the headset.\n- Scouts who finish get a recap of the four camps they reached.\n\n7. **Playtest questions**\n- Is 6 hazards across 4 camps the right density for a 12 x 8 m floor, or does the space feel crowded?\n- Does the 10 s reset feel like a fair penalty, or do scouts lose interest after two hits?\n- Is the water spray cue clear enough that the spray lands on the floor or back, and does it surprise or startle the confident and nervous scouts differently?\n- Do scouts understand that they must walk to camps in order, or do they try to cut across?\n- Does one headset at a time keep the watching patrols engaged, or does the wait between turns feel too long?\n- Are the two lent Quest headsets comfortable and safe for 10 to 14 year olds on a timed walk?",
+  "plan": {
+   "units": 4,
+   "hazards": 6,
+   "time_limit_s": null,
+   "turn_limit_s": 240,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The prototype is set: four camps in order, six hazard circles (quicksand and snake pits), a 240 second turn limit per scout, and one player at a time so the headsets stay safe and the troop can take turns. For safety, have a leader hold the water pistol, aim it at the floor or the scout's back, and keep water well away from the headsets and the piano. Scores go to the patrol's combined time on the projector."
+ },
+ "r3": {
+  "build_md": "1. **Genre and device:** Build as genre \"runner\" for Quest mixed reality on a 12 m x 8 m wooden floor, edges kept clear.\n2. **Units:** 4 camps (camp 1 to camp 4) plus a temple portal at the far end, reached strictly in order.\n3. **Hazards:** 6 hazard circles total across the 4 camps, a mix of brown-and-wet quicksand pools and green-and-yellow snake pits with coiled snake outlines.\n4. **Reset rule:** Hitting a hazard sends the scout back to the last camp reached, adding about 10 s of time.\n5. **Quicksand cue:** Stepping on a quicksand pool triggers a water-spray cue for the leader's water pistol, aimed at the scout's back or the floor, never the face. Snake pits do not trigger the cue.\n6. **Intro:** About 10 s trailhead intro with the line that the expedition team has gone ahead and left four camps to find.\n7. **Camp beats:** Each camp reached lights its fire and shows a short expedition fact by narrator.\n8. **Reset line:** Each reset shows a comic \"back to camp!\" line.\n9. **Walk segments (approximate):** Start to camp 1 about 0:10 to 0:50; camp 1 to 2 about 0:50 to 1:30; camp 2 to 3 about 1:30 to 2:10; camp 3 to 4 about 2:10 to 2:50; camp 4 to portal about 2:50 to 3:20.\n10. **Clean run target:** About 3:30 including intro and finish.\n11. **Turn limit:** 240 s per scout (turn_limit_s = 240). No overall time limit (time_limit_s = null).\n12. **Players at once:** 1 (one headset at a time, turns taken in sequence).\n13. **Finish:** Stepping through the temple portal plays a short fanfare, shows the finish time on the projector wall, and displays a recap of the four camps reached.\n14. **Leaderboard:** Record each scout's time; patrol score is the sum of its scouts' times (combined patrol time). Lowest combined time wins termly shield points.\n15. **Scoring display:** Hazard hits are shown on the projector but award no points; they only add time through the reset.\n16. **Visual style:** Muddy, warm jungle palette; painted-green camp platforms with tall wooden totems and glowing campfires; stone temple portal at the far end.\n17. **Audio:** Simple jungle ambience (insects, birds, drums), adventurous rather than frightening.\n18. **Projector:** Show the trail and the live timer on the wall for the watching patrols.\n19. **Playtest checks to build in:** Log hit counts per scout, time to first hazard, and whether any scout cut across to a camp out of order, so the 6-hazard density, 10 s reset penalty, spray-cue clarity, and wait between turns can be reviewed.\n20. **Safety check before release:** Confirm the lent Quest headsets are comfortable and safe for ages 10 to 14 on a timed walk, and that the spray cue is never aimed at the face.",
+  "said_to_creator": "The build plan is ready. It sets up a mixed-reality runner with 4 camps, 6 hazards, a 240 s turn limit, one headset at a time, and a water-spray cue that only fires on quicksand and stays off the face. Before the first session, please check the headsets are comfortable and safe for 10 to 14 year olds on a timed walk, and confirm the hall's floor edges are clear."
+ }
+}

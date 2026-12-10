@@ -1,0 +1,170 @@
+{
+ "options": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-race-small-room",
+    "via": "rule: said \"race\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "un-conflict-race-in-small-room",
+    "via": "rule: said \"race\"",
+    "rests_on": "named"
+   },
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: said \"jump\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "un-default-lighting",
+    "via": "rule: time_of_day unknown",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-keep-mr-sword-combat-grounded-and",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "rv-wish-jump-climb",
+    "via": "rule: said \"jump\"",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-haunted-night-teens",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-vague-space-game",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "sp-create-mr-scares-without-provoking-a",
+    "via": "dense",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-fortal-court-race-6",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-own-cell-per-racer",
+    "via": "dense",
+    "rests_on": "session"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator wrote \"Go with Stopwatch Route\": is it right that nothing on a clock can end a run early?"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "the creator wrote \"Go with Stopwatch Route\": is it right that nothing on a clock can end a run early?"
+   }
+  ]
+ },
+ "build": {
+  "base": "90364ec",
+  "cards": [
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "gn-runner-checkpoints-by-size",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-hazard-on-spawn",
+    "via": "rule: the option text says \"hazard\"",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-route-crowded-corner",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-single-headset-short-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-fortal-court-race-6",
+    "via": "dense",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": [
+   {
+    "id": "rv-race-not-finished",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: the plan has time limit 90 s, but the creator's words suggest no cutoff (\"Go with Stopwatch Route\"). Do not pick one silently: say what is assumed and let the creator decide"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "ask": [
+     "timing"
+    ],
+    "note": "two sources disagree: the plan has time limit 90 s, but the creator's words suggest no cutoff (\"Go with Stopwatch Route\"). Do not pick one silently: say what is assumed and let the creator decide"
+   }
+  ]
+ }
+}

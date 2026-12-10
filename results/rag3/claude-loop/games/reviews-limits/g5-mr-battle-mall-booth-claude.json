@@ -1,0 +1,51 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "claude",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "players": 7,
+   "fit": 7,
+   "brief": 9,
+   "coherence": 8,
+   "buildable": 8,
+   "fit_why": "Players swing a chili blade at grunts and step out of red rain rings, then face the Smoke King. Pacing check: 3 short chapters with few enemies aim to bring the boss by about 1:05, leaving 30 to 40 s for the 48-health fight before staff stop it at 2:00.",
+   "strength": "States plainly and correctly that a stopped fight posts no score, and ties the prize and the sign to finished fights.",
+   "weakness": "The 15 s look-around onboarding eats time a first-timer needs. The option table also claims a 120 s runner limit the engine does not list."
+  },
+  "B": {
+   "overall": 3,
+   "players": 7,
+   "fit": 6,
+   "brief": 6,
+   "coherence": 5,
+   "buildable": 2,
+   "fit_why": "Players swing at mask ghosts and hit the Yak's glowing belly after its slam. Pacing check: timed stages at 20 s and 45 s end the run at 90 s, but the engine has none of this.",
+   "strength": "Strong booth thinking: a centre mat, spawns facing away from the crowd, a spare headset for faster swaps and a staff spotter.",
+   "weakness": "Invents nearly everything: its own enemies and boss, a custom scoring system, clock-driven stages, a 90 s auto-end and no fail state. None of it can be built with the battle engine."
+  },
+  "C": {
+   "overall": 6,
+   "players": 7,
+   "fit": 6,
+   "brief": 6,
+   "coherence": 5,
+   "buildable": 8,
+   "fit_why": "Players cut grunts, collect 3 chilies under rain rings and fight a shield before the Smoke King. Pacing check: the boss arrives at about 1:25 and is meant to fall by 1:45, which is only 20 s for 48 health.",
+   "strength": "Buildable battle plan that keeps the beast out, with a clear reason based on the size of the fighting area.",
+   "weakness": "Calls 'no score if stopped' unknown when the engine says it posts nothing. Adding the shield and the third chili makes the boss timing even less realistic."
+  },
+  "build": "A",
+  "why": "A is buildable within the engine and tells the creator the truth about stopped fights and the age limit. Its timing gives first-timers a realistic chance to finish the boss inside the two-minute slot."
+ }
+}

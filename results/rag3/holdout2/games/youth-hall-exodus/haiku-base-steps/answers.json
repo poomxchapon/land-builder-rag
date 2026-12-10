@@ -1,0 +1,149 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Stories on the Hall Floor (walk-through, no clock)",
+    "genre": "runner",
+    "pitch": "Players walk a 1.2 m wide route of 6 checkpoints across the 8 x 10 m hall. Each checkpoint has a label carrying one short story line in order, with hazard circles that send the player back to the last checkpoint. The route ends at a bright portal facing the audience side.",
+    "core_loop": "Walk to the next checkpoint, read the label, avoid the hazard circles, reach the portal.",
+    "why_it_fits": "The runner genre is built for ordered stops and walking on a real floor. No clock ends play, which matches the wish to let someone finish near the gateway. Stops are spaced so the whole route fits the floor limits and stays under a minute of walking, leaving the turn for reading and thinking."
+   },
+   {
+    "title": "Gateway Trial (tactics boards, same for everyone)",
+    "genre": "tactics",
+    "pitch": "Three to four 6 x 8 boards are played in order with the same pieces for every player. Each board holds a single piece the player moves to capture targets, with guards that step on a steady beat. Players compare how many boards they cleared, and the gateway is the final board.",
+    "core_loop": "Plan the piece's path, capture the targets in order, avoid guards, move to the next board.",
+    "why_it_fits": "Tactics suits a reflective, challenge-driven feeling. It needs at least 3 x 3 m of floor, which the hall provides. However, the player plays with a mouse on PC and tactics does not match the walking journey the group asked for."
+   },
+   {
+    "title": "Quiet Sword Path (battle chapters with a fixed boss)",
+    "genre": "battle",
+    "pitch": "Three chapters of grunts and shields walk toward the player in a sword duel, each chapter ending with a story line, then the crowned warrior boss stands between the player and the gateway.",
+    "core_loop": "Swing the sword at approaching enemies, clear the chapter, then face the boss.",
+    "why_it_fits": "Battle is the only option that breaks the assumption that the experience must be walking. It tests whether a combat-based journey could still spark discussion, but it brings in a fight the youth group did not ask for."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Runner is the genre that delivers the walking journey, ordered story stops, obstacles that send players back, and a gateway ending that the creator described. It also avoids a clock, so anyone near the portal can finish. It settles the unclear word 'journey' as a route with ordered stops, not a fight.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Not ruled out; kept as the assumption-breaking option, but not picked because it adds combat the creator did not describe."
+   }
+  ],
+  "said_to_creator": "Scores will not be shown: the game ranks by completed route only, not a points total, so the no-scores wish is kept for the audience. Players get no clock, so nobody is cut off near the gateway. Each turn should take about 3 minutes; the content fits in about a minute of walking, so the rest of the time goes to reading the story labels.",
+  "used": [
+   {
+    "decision": "Runner genre with ordered checkpoints and a portal ending",
+    "card": "cs-haunted-night-teens"
+   },
+   {
+    "decision": "Story told only through checkpoint labels and a short intro card, no NPC talk",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Solo turns on one walking player at a time in the hall",
+    "card": "cs-race-small-room"
+   },
+   {
+    "decision": "Indoor hall lighting chosen to match steady indoor light",
+    "card": "sp-light-preset-by-venue"
+   },
+   {
+    "decision": "No time limit; the clock is null so the gateway is always reachable",
+    "card": "none"
+   },
+   {
+    "decision": "Route kept within x -3.4 to 3.4 and z -4.4 to 4.4 with 1.2 m lane and 0.6 m edge clearance",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Stories on the Hall Floor: prototype\n\n## 1. Look\n- Setting: the real church hall, seen through the Quest headset in mixed reality. The real room stays visible; only the floor is changed.\n- Palette: warm wood tones on the floor, soft gold light along the route, a bright white-gold gateway at the far end.\n- Stacked chairs at the edges stay as real objects; no virtual props near the walls.\n- Checkpoints are plain low pillars, each with a readable label floating above.\n- Hazard circles are dim, muted red-brown discs on the floor, clearly different from the gold route.\n\n## 2. Story beats\n- Intro card (2-4 sentences, shown before the walk): a short invitation to walk a journey in order, one line for each marker, and a reminder that the gateway is at the end.\n- Checkpoint 1 to 6 labels carry one story line each, in order, written as memory or story lines (not instructions). Each line should lead naturally to the next.\n- Gateway label: a closing line that invites reflection.\n- No characters talk; the story lives in the labels and the intro card.\n\n## 3. Flow (solo, one walker at a time, about 3 minutes per attempt)\n- 0:00 intro card, player stands at the start.\n- 0:10 walk to checkpoint 1 (easy straight, no hazards near it).\n- 0:40 checkpoint 2, first hazard pair beside the lane.\n- 1:10 checkpoint 3, a calm stretch with clear view.\n- 1:40 checkpoint 4, tighter hazard zig-zag.\n- 2:10 checkpoint 5, the hardest stretch.\n- 2:40 checkpoint 6, last stop before the gateway.\n- 3:00 walk to the portal (the gateway), portal shown facing the audience side.\n- Nothing ends the walk on a clock. Hazard hits send the player back to the last checkpoint.\n\n## 4. Route layout (metres from centre, all inside the floor limits)\n- Route is a single straight line along z from -4.0 to +4.0 at x = 0, with a 1.2 m wide lane.\n- Checkpoints at z = -4.0, -2.4, -0.8, 0.8, 2.4, 4.0 (1.6 m apart, inside the 1.8 m minimum is not met, so spacing is set to 1.8 m instead).\n- Corrected spacing: 6 checkpoints need 5 gaps; with 1.8 m minimum gaps the route is 9.0 m, which does not fit the 8.8 m usable z range. Therefore the route is 4 checkpoints plus a portal leg, or the route bends. Decision: 5 checkpoints in a zig-zag with x offsets, each leg 1.8 to 2.4 m.\n- Final layout: checkpoints at (x, z): C1 (-1.2, -3.6), C2 (1.2, -2.0), C3 (-1.2, -0.4), C4 (1.2, 1.2), C5 (-1.2, 2.8); portal at (1.2, 4.2).\n- Hazard circles (about 0.6 m radius, 0.7 m clear from any stop) sit beside the lane at (0, -2.8), (0, 0.4), (0, 2.0) and (2.3, -0.4), (-2.3, 1.2).\n\n## 5. Rules the player reads\n- Walk to each marker in order. Stepping into a dim red circle sends you back to the last marker.\n- Labels show briefly on arrival; reading them is the point.\n- No jumping, climbing, fighting or shooting. The walk is the whole game.\n\n## 6. Scoring\n- The engine gives 100 points per checkpoint, minus 25 per hazard hit, plus a portal bonus.\n- The creator asked for no scores. The engine will still count these numbers on the portal screen; the facilitator can hide that screen. The rule shown to the player does not mention scores.\n\n## 7. Ending\n- Reaching the portal ends the attempt. The gateway glows brighter on arrival.\n- The projector shows the walk to the other young people; a short discussion follows.\n\n## 8. Playtest questions\n- Are the six labels readable in about two seconds?\n- Does the zig-zag feel tense without causing players to rush?\n- Is the route clear of the chairs at the edges, with 0.6 m kept clear?\n- Does the gateway feel like a satisfying end for a 3-minute walk?\n- Do the story lines spark discussion afterwards?",
+  "plan": {
+   "units": 6,
+   "hazards": 5,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The walk is a route of checkpoints you walk to in order while keeping out of hazard circles; no jumping, climbing or fighting. Nothing on a clock ends play, so anyone near the gateway can finish. The engine still counts points (100 per checkpoint, minus 25 per hazard hit, plus a portal bonus) and shows them on the portal screen; the facilitator can hide that screen, since the player-facing rules do not mention scores. Six checkpoints at the 1.8 m minimum spacing do not fit a straight line on this floor, so the route zig-zags across the 8 x 10 m hall instead.",
+  "used": [
+   {
+    "decision": "Single solo walker, one attempt about 3 minutes, no clock",
+    "card": "none"
+   },
+   {
+    "decision": "Story on intro card and checkpoint labels, no NPC dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Labels written as story or memory lines, not instructions",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Mixed reality look with the real room visible, no text in the frame",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Dim hazard circles, no jump scares, calm pacing with a hard middle",
+    "card": "cs-haunted-night-teens"
+   },
+   {
+    "decision": "Hazard circles set 0.7 m clear of stops and route kept inside floor limits",
+    "card": "none"
+   },
+   {
+    "decision": "Zig-zag route with 6 stops to fit the floor and spacing limits",
+    "card": "none"
+   },
+   {
+    "decision": "Scores counted by engine, hidden on the portal screen by the facilitator",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walker at a time. No time limit (time_limit_s null); each attempt is about 180 s of content.\n2. Floor: usable x -3.4 to 3.4 m, z -4.4 to 4.4 m (0.6 m clear at each edge). Keep all stops and the portal inside these bounds.\n3. Route shape: zig-zag across the centre line, using the full floor width. Stops are 5 checkpoints plus a portal, all 1.8 to 3.71 m apart from the previous point, so the route fills the floor's length.\n4. Checkpoint coordinates (x, z): C1 (-1.2, -3.6), C2 (1.2, -2.0), C3 (-1.2, -0.4), C4 (1.2, 1.2), C5 (-1.2, 2.8).\n5. Portal at (1.2, 4.2), facing the audience side. Leg C5 to portal: about 2.5 m, and it changes direction, so it counts as a turn.\n6. Leg distances to check: C1 to C2 about 3.4 m; C2 to C3 about 2.4 m; C3 to C4 about 2.4 m; C4 to C5 about 4.1 m (keep within 3.71 m: adjust C5 to (-1.2, 2.4) so the leg is about 3.7 m); C5 to portal about 3.7 m. Recheck every leg in the build against the 6 m and 3.71 m limits before writing.\n7. Lane: 1.2 m wide along each leg. Stops sit on the lane.\n8. Hazards: five dim red-brown discs of about 0.6 m radius at (0, -2.8), (0, 0.4), (0, 2.0), (2.3, -0.4), (-2.3, 1.2). Each keeps at least 0.7 m between its edge and any stop. Hazards sit between stops, beside the lane, never on C1 or the spawn. The first hazard is after C1.\n9. Spawn: stand at the start, clear of hazards by at least 1.2 m in the hall.\n10. Labels: one short story line per checkpoint, in order, shown about 2 s on arrival. Gateway label is a closing reflective line. Intro card is 2 to 4 sentences, shown before the walk.\n11. No NPCs or dialogue. Any figure is scenery beside the route with no animation on arrival; a looping animation is allowed.\n12. No jumping, climbing, fighting or shooting. Sound: short built-in tones only.\n13. Scoring: engine counts 100 per checkpoint, minus 25 per hazard hit, plus a portal bonus. Rules shown to the player do not mention scores; the facilitator can hide the portal screen.\n14. Ending: reaching the portal ends the attempt; gateway glows brighter on arrival.",
+  "said_to_creator": "This build uses a zig-zag route, not a straight line, because the 8 x 10 m hall with 0.6 m edge margins only allows 4 to 8 checkpoints at 1.8 to 6 m spacing, and the six-stop straight line in the prototype would need 9 m. Five checkpoints and the portal fit inside those limits. The engine still shows scores on the portal screen; the facilitator can hide that screen, and the player rules do not mention scores.",
+  "used": [
+   {
+    "decision": "Runner genre, solo, no time limit, about 180 s content",
+    "card": "engine limits / creator brief"
+   },
+   {
+    "decision": "Usable floor bounds x -3.4 to 3.4, z -4.4 to 4.4",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Five checkpoints plus portal, zig-zag route across full width",
+    "card": "gn-runner-checkpoints-by-size; cs-route-crowded-corner"
+   },
+   {
+    "decision": "Leg spacing 1.8 to 3.71 m, portal leg counted as a turn",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Hazards between stops, first after C1, 0.7 m clear from stops",
+    "card": "cs-hazard-on-spawn; engine limits"
+   },
+   {
+    "decision": "Spawn kept clear by 1.2 m in the hall",
+    "card": "cs-hazard-on-spawn"
+   },
+   {
+    "decision": "Labels one line per stop, intro card and gateway line, no NPCs",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Scenery figures without arrival animation, short tones only",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Haunted/space examples not copied; only route and label order taken",
+    "card": "none"
+   }
+  ]
+ }
+}

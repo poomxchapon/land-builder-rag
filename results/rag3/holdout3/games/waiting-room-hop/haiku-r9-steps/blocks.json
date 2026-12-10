@@ -1,0 +1,145 @@
+{
+ "options": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-options-list-more-than-you-keep",
+    "via": "rule: always",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-pc-classroom-lab",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-walk-in-casual-play-needs-instant",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "th-mda-submission",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "pu-family-pc-home",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "cs-pc-gamers",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pu-edu-age-bands",
+    "via": "dense",
+    "rests_on": "named"
+   },
+   {
+    "id": "th-sixty-second-party-round",
+    "via": "dense",
+    "rests_on": "document"
+   },
+   {
+    "id": "gn-battle-kids-ramp",
+    "via": "dense",
+    "rests_on": "advice"
+   }
+  ],
+  "open_questions": []
+ },
+ "prototype": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"If nobody presses anything for 30 seconds, it should go back to the start screen for the next child.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"If nobody presses anything for 30 seconds, it should go back to the start screen for the next child.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "cs-key-art-ui-text",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "st-label-safe-verbs",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-flow-runner-8min",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-sb-together-mode",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "pt-ka-two-player-race",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cu-space",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pu-measure-family-access",
+    "via": "dense",
+    "rests_on": "advice"
+   },
+   {
+    "id": "pt-flow-runner-2min",
+    "via": "flow template nearest to 3 min",
+    "rests_on": "engine"
+   }
+  ],
+  "open_questions": []
+ },
+ "build": {
+  "base": "829a3aa",
+  "cards": [
+   {
+    "id": "cs-time-limit-range",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "rv-race-not-finished",
+    "via": "rule: play can end before the finish (the creator said \"If nobody presses anything for 30 seconds, it should go back to the start screen for the next child.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "rv-furthest-at-cutoff",
+    "via": "rule: play can end before the finish (the creator said \"If nobody presses anything for 30 seconds, it should go back to the start screen for the next child.\")",
+    "rests_on": "session"
+   },
+   {
+    "id": "gn-runner-scoring",
+    "via": "rule: always",
+    "rests_on": "engine"
+   },
+   {
+    "id": "cs-pc-classroom-lab",
+    "via": "dense",
+    "rests_on": "engine"
+   },
+   {
+    "id": "th-mda-submission",
+    "via": "dense",
+    "rests_on": "named"
+   }
+  ],
+  "open_questions": []
+ }
+}

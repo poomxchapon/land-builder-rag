@@ -1,0 +1,157 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Star Hop to the Magic Door",
+    "genre": "runner",
+    "pitch": "Ava and Leo each take a 3-minute turn walking a small loop of 4 glowing stars in the living room, stepping around two tiny lava puddles, to reach a magic door that faces the sofa where the family watches.",
+    "core_loop": "Walk to star 1, 2, 3, 4 in order, steer around lava puddles (step back to the last star if touched), then walk through the door. Both twins play the same course, so it is identical for each. After the door the turn ends with the swap sound at 180 s at the latest. Scores are not shown to the kids.",
+    "why_it_fits": "Settles 'fair' as the same fixed route for both children, with no winner and no visible score. Settles 'walk from star to star' as 3 to 4 checkpoints on a 3.5 x 3 m floor with the sofa side kept clear. Turns with a 180 s cutoff stop the game running forever."
+   },
+   {
+    "title": "Lava Garden Take-Turns Trail",
+    "genre": "runner",
+    "pitch": "A gentler turn-taking walk with 3 stars and one lava puddle, where a parent stands by as a spotter on the sofa side and calls out hints, and the door opens at the end for both twins together to celebrate.",
+    "core_loop": "One twin walks 3 stars and one lava puddle to the door while the other and a parent watch and call hints. They swap when the tone sounds. With no clock pressure other than the 180 s cutoff, the walk is short and relaxed, and a parent can see the TV view.",
+    "why_it_fits": "Settles 'avoid lava' as a single small hazard for a first MR session at age 6 and puts the watching sibling in a helper role instead of a rival. It differs from option 1 in route shape (3 stops, 1 hazard) and in how others take part (a friend who watches and calls hints)."
+   },
+   {
+    "title": "Knight Puzzle on the Floor",
+    "genre": "tactics",
+    "pitch": "A chess-piece puzzle played on a 6 x 8 floor board, where the twins take turns moving a knight to capture stars while guards move on a beat.",
+    "core_loop": "Move the piece to capture targets in order while guards step every 3.5 s. The same boards for both children, with hits adding time and the clock counting up.",
+    "why_it_fits": "This tests the assumption that the game must be about walking around a room. It settles 'fair' as identical boards for both children. Squares would be only about 0.3 to 0.4 m, there is no time limit to end a turn, and it asks for planning that 6-year-olds may find hard, so it is here to test the idea and not to be picked."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Option 1 builds exactly what the twins' parent described: star to star, lava puddles, a magic door. It fits the 3.5 x 3 m floor, gives both children the same course, and ends each turn at 180 s. Option 2 is gentler but has less to do for a 6-year-old who wants to avoid lava.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "The creator did not want fighting, and the pitch is about walking and avoiding lava. A sword battle would also be cramped on 3.5 x 3 m and the kids already fight about everything."
+   }
+  ],
+  "said_to_creator": "Two points. First, the game cannot decide a winner as such: the engine posts a leaderboard time, so I will keep the result off the kids' screens and have both children simply reach the door; you can check the scores yourself on the TV. Second, the game stops at 180 s with a short tone, as you asked, but it cannot play a voice or music, so the swap signal is a built-in tone.",
+  "used": [
+   {
+    "decision": "Runner as the lead genre, loop route with 3 to 4 stars and 1 to 2 tiny hazards",
+    "card": "cs-living-room-family"
+   },
+   {
+    "decision": "Battle not offered, runner only on this floor, no beast",
+    "card": "gn-battle-mr-space-min"
+   },
+   {
+    "decision": "Three options chosen to differ by genre, route shape and way of playing with others, with one option breaking the walking assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Gentle, shared first MR session with the sofa kept outside the route and as the audience side",
+    "card": "sp-gentle-first-mr-for-young-child"
+   },
+   {
+    "decision": "Sofa side is the audience side and the portal faces it",
+    "card": "sp-venue-living-room"
+   },
+   {
+    "decision": "Default lighting for a lit living room, no theme conflict",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Story only on intro card and checkpoint labels, no talking characters",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Turn is 180 s and the game stops then",
+    "card": "none"
+   },
+   {
+    "decision": "Floor 3.5 x 3 m, checkpoints within x -1.15 to 1.15 and z -0.9 to 0.9",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Prototype: Star Hop to the Magic Door\n\n**Plan numbers:** 4 stars, 2 lava puddles, 1 player at once, 180 s cutoff per turn. Floor centre coordinates in metres (x, z). The sofa edge is at the +z side, and the 0.6 m edge margin stays clear.\n\n### 1. Look\n- Friendly toy-room mood in warm default light, nothing spooky. The real living room stays visible.\n- Stars are soft gold glowing discs on the floor.\n- Lava is two small flat orange-red glowing marks on solid ground, radius about 0.35 m. There is no pit or floor skin, so feet stay visible. The lane between them stays bare.\n- The magic door is a bright, simple arch with a pale blue glow. It stands at the sofa side so the family on the sofa sees the children arrive.\n- Key art: seen through a headset, a child walking a living room floor with four glowing gold stars and two flat orange lava marks, the real sofa in the background, and a glowing arched door. Only the floor is changed. No text, logos or interface.\n\n### 2. Story beats (intro card, 3 sentences)\nThe stars lost their way home. Hop from star to star and keep your toes out of the warm lava. The magic door will open for you.\n\nLabels are lines of story or arrival verbs only:\n1. Star 1 (-1.0, -0.8): \"The first star is awake.\"\n2. Star 2 (1.0, -0.8): \"Well done, the lava is behind you.\"\n3. Star 3 (1.0, 0.05): \"Reach for the next star, it is nearly bedtime.\"\n4. Star 4 (-1.0, 0.05): \"The door is glowing. Go and see.\"\n5. Door (-1.0, 0.9): the finish.\n\n### 3. Route and distances (from the coordinates)\n- Star 1 to Star 2: 2.00 m, heading along the back.\n- Star 2 to Star 3: 0.85 m, a turn of 90 degrees.\n- Star 3 to Star 4: 2.00 m, a turn of 90 degrees.\n- Star 4 to Door: 0.85 m, a turn of 90 degrees. The door is at the sofa side.\n- Straight-line total is 5.7 m, plus small detours.\n- Lava A at (0.0, -0.8) sits on the first leg. Walk round it through the gap to its north.\n- Lava B at (0.0, 0.05) sits on the third leg. Walk round it on the sofa side.\n- Each puddle is 1.0 m from the nearest star, so there are at least 0.3 m of bare floor between a puddle edge and any star.\n- Both children walk exactly the same course.\n\n### 4. Flow with times (a slow, careful 6-year-old)\n- 0:00 Intro card and first look at the room.\n- 0:15 Star 1.\n- 0:35 Lava A passed, Star 2.\n- 0:50 Star 3, the best view of the room.\n- 1:10 Lava B passed, Star 4.\n- 1:25 Door and finish.\n- The route is short, so most of a turn is looking around and trying again after a lava touch.\n- 3:00 is the latest the turn can end. The swap tone sounds then.\n\n### 5. Rules the player reads\n- Walk to the stars in order, 1 then 2 then 3 then 4.\n- Do not step in the lava. If you do, you go back to the last star you reached.\n- After star 4, walk into the door.\n- Each turn is 3 minutes at most. When you hear the sound, it is time to swap.\n\n### 6. Scoring\n- The engine gives 100 per star, minus 25 per lava touch, plus a door bonus. It is only for the grown-ups' eyes.\n- There is no winner and no leaderboard use. Both children play the same course.\n\n### 7. What happens at the end\n- If a child reaches the door, the last card says \"You made it to the magic door!\"\n- If time runs out, the card says \"Great walking, the stars will wait for your next go.\" The stars reached still count, and the parent helps them swap.\n\n### 8. Playtest questions\n- Do both twins find the door in well under 3 minutes? Is a turn too short or too long for what they enjoy?\n- Does the gap beside Lava A feel wide enough, or do they step in by accident?\n- Does anyone notice the end-card points, and does it start an argument?\n- Is the coffee-table-free floor really clear and the sofa side safe at the door?\n- Do the labels read well for a 6-year-old, or should a parent read them aloud?",
+  "plan": {
+   "units": 4,
+   "hazards": 2,
+   "time_limit_s": 180,
+   "turn_limit_s": 180,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a walking course in your living room: 4 stars, 2 flat lava marks and a magic door by the sofa, the same for Ava and Leo, so it is fair. Two honest points: the route is only about 6 m, so a child will likely reach the door in 1 to 2 minutes, and the 180 s limit is just a safety stop with the swap sound. The engine also works out a score (100 per star, minus 25 per lava touch, plus a door bonus) and I cannot promise to hide it, so the end card is worded kindly, with no winner named.",
+  "used": [
+   {
+    "decision": "Runner genre, 4 stars and 2 hazards on a loop route, door at the sofa side",
+    "card": "cs-living-room-family"
+   },
+   {
+    "decision": "Coordinates, leg lengths 0.85 to 2.0 m, hazard clearance of 0.3 m and 0.35 m radius, all inside the x and z ranges",
+    "card": "runner on this floor limit"
+   },
+   {
+    "decision": "Lava drawn as flat glowing marks on solid floor with a bare lane",
+    "card": "sp-floor-art-keeps-feet-visible"
+   },
+   {
+    "decision": "Labels use story lines and arrival verbs only",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Story told in a 3-sentence intro card and five short labels, no talking characters",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Kind time-out line, stars reached still count, the parent helps them swap",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Key art prompt describes one real-play frame ending with no text, logos or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "180 s cutoff per turn, no winner, same course for both children",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre runner, one player at a time, Quest 3 mixed reality, real room visible. Floor 3.5 x 3 m. Stop centres stay inside x -1.15 to 1.15 and z -0.9 to 0.9. The 0.6 m edge margin stays clear, and the sofa is on the +z side.\n2. Time limit 180 s per turn (3 min, the creator's number). Play stops at 180 s. The score reached counts, and the end card is the kind time-out line.\n3. Checkpoints in order, centre (x, z) in metres:\n   - Star 1 (-1.0, -0.8)\n   - Star 2 (1.0, -0.8)\n   - Star 3 (1.0, 0.05)\n   - Star 4 (-1.0, 0.05)\n   - Portal, the magic door (-1.0, 0.9), arch with pale blue glow, facing the sofa.\n4. Leg lengths: 2.00 m, 0.85 m, 2.00 m, 0.85 m, total 5.7 m before detours. Each leg is between 0.81 and 2.92 m. Turns are 90 degrees at Star 2, Star 3 and Star 4. No leg goes back on itself.\n5. Hazards: two flat orange-red lava circles, radius 0.35 m, on bare floor with no pit and no floor skin.\n   - Lava A (0.0, -0.8) on leg 1. It is 1.0 m from Star 1 and from Star 2, so 0.65 m of bare floor to each star (at least 0.3 m is required).\n   - Lava B (0.0, 0.5), moved from the prototype's (0.0, 0.05). It is about 1.10 m from Star 3, 1.12 m from Star 4 and 1.08 m from the door, so at least 0.7 m of bare floor to each.\n   - Bare gap between the two puddles at x = 0 is z -0.45 to 0.15, which is 0.6 m wide. Leg 1 and leg 3 both pass through it. The sofa-side strip south of Lava B stays bare too.\n   - A lava touch sends the player back to the last star reached (Star 1 at the start).\n6. Intro card (3 sentences): The stars lost their way home. Hop from star to star and keep your toes out of the warm lava. The magic door will open for you.\n7. Labels (story lines only, shown about 2 s):\n   - Star 1: The first star is awake.\n   - Star 2: Well done, the lava is behind you.\n   - Star 3: Reach for the next star, it is nearly bedtime.\n   - Star 4: The door is glowing. Go and see.\n   A grown-up reads the labels aloud, because 6-year-olds may not read them in 2 s. There are no characters who talk.\n8. Look: warm toy-room mood. Stars are soft gold discs. The door is a simple glowing arch. Key art shows only the floor changed, with no text, logos or interface.\n9. Rules the player reads: walk to the stars in order 1, 2, 3, 4. Do not step in the lava, or you go back to the last star. After star 4, walk into the door. A turn is 3 minutes at most, and when it stops it is time to swap.\n10. Ends: at the door the card says 'You made it to the magic door!' At 180 s the card says 'Great walking, the stars will wait for your next go.' Stars reached still count, and a grown-up helps the swap.\n11. Fairness: both twins play the identical course with no random changes and no winner. The leaderboard is not used. Grown-up tip: toss a coin for who starts and let the other start next time, because the second child has watched the first.\n12. Scoring is the engine's: 100 per star, minus 25 per lava touch, plus a door bonus. It is for the grown-ups only.\n13. Pace: walking 5.7 m at 0.5 to 1 m/s takes well under 30 s, so the rest of the turn is looking around and retrying after a lava touch. The timeline is not stretched to fill 180 s.\n14. Playtest: is the 0.6 m gap between puddles wide enough? Does anyone notice the score? Is the sofa side safe at the door? Is 3 minutes too long or too short?",
+  "said_to_creator": "1. I moved Lava B from (0, 0.05) to (0, 0.5). In the approved layout the two puddles left only a 0.15 m gap, and the wall margin is kept clear, so a 6-year-old had no real way past Lava A without touching lava. Now there is a 0.6 m bare gap between them, and the sofa side stays bare.\n2. The engine scores every go (100 per star, minus 25 per lava touch, plus a door bonus) and I cannot promise the end card hides it from the kids. No winner is declared and the leaderboard is not used. The swap cue is also only a short built-in tone plus the end card, so a grown-up should watch the 3 minutes and help them swap.",
+  "used": [
+   {
+    "decision": "4 stars and a portal, with legs of 0.85 to 2.00 m and 90 degree turns",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Keep to 3 to 4 checkpoints and no extra stops in a small room",
+    "card": "cs-too-many-checkpoints-small"
+   },
+   {
+    "decision": "Time limit 180 s equals one turn of 3 minutes",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Kind time-out card, and stars reached still count",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Story only on intro card and labels, no talking characters",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Moved Lava B to (0, 0.5) so the gap is 0.6 m and every puddle is at least 0.3 m from any stop",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Positions kept inside x -1.15 to 1.15 and z -0.9 to 0.9, with the 0.6 m margin clear",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Told the creator the engine score cannot be promised hidden, and the swap cue is a short tone",
+    "card": "Engine limits"
+   }
+  ]
+ }
+}

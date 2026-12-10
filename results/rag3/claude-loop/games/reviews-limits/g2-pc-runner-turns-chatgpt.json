@@ -1,0 +1,51 @@
+{
+ "game": "g2-pc-runner-turns",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "players": 7,
+   "fit": 4,
+   "brief": 4,
+   "coherence": 3,
+   "buildable": 5,
+   "fit_why": "Players reach signs in order and dodge reset hazards. Increasing hazard density adds pressure, but the longest clean route takes about 41 seconds, so a 90-second distance contest will usually end at the portal instead.",
+   "strength": "Provides a clear shared-screen handover and an escalating checkpoint course.",
+   "weakness": "Treats known speed and distance limits as unknown, then proposes adding hazards to guarantee a 90-second run. Its 'most signs wins' rule also conflicts with engine-score competition."
+  },
+  "B": {
+   "overall": 2,
+   "players": 7,
+   "fit": 3,
+   "brief": 3,
+   "coherence": 2,
+   "buildable": 1,
+   "fit_why": "Players are meant to jump rooftop gaps and sprint past hazards, closely matching the fantasy but requiring unsupported actions. Its pressure targets require reaching 420–600 metres in 90 seconds, impossible at the engine's 2.4 m/s speed.",
+   "strength": "The opponent marker and alternating turn advantage thoughtfully address competitive spectatorship and fairness.",
+   "weakness": "Requires 640-metre courses, 32 checkpoints, custom distance scoring, jumping, sprinting and moving hazards that the tool cannot supply."
+  },
+  "C": {
+   "overall": 7,
+   "players": 8,
+   "fit": 6,
+   "brief": 7,
+   "coherence": 6,
+   "buildable": 8,
+   "fit_why": "Players navigate ordered signs and avoid hazard circles to preserve score and finish quickly. The 41-second clean-run calculation correctly exposes the weak pressure of a 90-second cutoff; the proposed 40-second alternative restores cutoff pressure but still does not deliver distance scoring.",
+   "strength": "Uses the actual route and speed limits and plainly explains the change from furthest-distance competition to engine-score competition.",
+   "weakness": "Still labels the horn fit 'exact', requests an unsupported void crossing, and budgets 900 seconds of play despite expecting most runs to finish in 50–60 seconds."
+  },
+  "build": "C",
+  "why": "C offers the most feasible adaptation and makes the central compromise visible. It still needs the unsupported crossing removed and its timing and scoring explanations made consistent."
+ }
+}

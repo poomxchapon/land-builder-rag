@@ -1,0 +1,183 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Dragon King's Three Gates",
+  "description": "Two kids take turns on a sword quest through three gates to face Ember the Dragon King, in a sunset forest that grows in the living room.",
+  "game": {
+   "title": "The Dragon King's Three Gates",
+   "goal": "Open all three gates and beat Ember the Dragon King before your turn ends.",
+   "story": "Ember the Dragon King has shut three gates in the golden forest. Take up your sword, win past the little guards, find the lost dragon scales and face Ember himself. Each hero gets a turn of up to five minutes, then the headset passes to the next one.",
+   "rules": [
+    "Swing the right controller to hit enemies.",
+    "Step out of the red rings when they appear.",
+    "Take small steps. No running or jumping, and stay inside the play area.",
+    "Gate 2: step to the 3 dragon scales to collect them.",
+    "A golden star drops where an enemy falls. Step on it for a short sword boost and a bit of health. It fades after 10 seconds.",
+    "Beat Ember to win. If your health runs out, the game ends. If the referee passes the headset first, it counts as a brave turn."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "dusk",
+   "hero": {
+    "look": "knight",
+    "body": "#d9a441",
+    "cape": "#c4501f"
+   },
+   "speed": 0.8,
+   "boss": {
+    "name": "Ember the Dragon King",
+    "intro": "Ember wakes! Step out of the red rings and swing for the crown!"
+   },
+   "chapters": [
+    {
+     "title": "The Little Guards",
+     "line": "Ember the Dragon King has shut three gates. Take up your sword!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Lost Scales",
+     "line": "These scales fell from Ember's crown.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Collect dragon scales",
+      "color": "#ffb000",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Shield Gate",
+     "line": "Ember is just behind this gate.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.star = null;\ngame.on(\"kill\", function (e) {\n  if (game.vars.star) { return; }\n  var x = e.x;\n  var z = e.z;\n  if (x > 1.2) { x = 1.2; }\n  if (x < -1.2) { x = -1.2; }\n  if (z > 1.4) { z = 1.4; }\n  if (z < -1.4) { z = -1.4; }\n  game.vars.star = game.item({ x: x, z: z, tag: \"spark\", color: \"#ffc83d\", shape: \"star\" });\n  game.timer(10, \"spark\");\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag !== \"spark\") { return; }\n  game.vars.star = null;\n  game.power(1.5, 8);\n  game.heal(1);\n  game.fx(e.x, e.z, \"#ffc83d\");\n});\ngame.on(\"timer\", function (tag) {\n  if (tag !== \"spark\") { return; }\n  if (game.vars.star) {\n    game.remove(game.vars.star);\n    game.vars.star = null;\n  }\n});\n"
+  },
+  "art_change": "Warm sunset forest look: closest theme is forest with an orchard scene at dusk. Ember is a crowned warrior, not a winged dragon. No rain and no custom logo or palette inside the game.",
+  "followed": [
+   {
+    "what": "Look: warm sunset forest, no horror, no rain",
+    "how": "Forest theme, orchard scene, dusk light, no rain in any chapter. Gold and orange hero colours."
+   },
+   {
+    "what": "Ember is a large crowned warrior, not a winged dragon",
+    "how": "Boss is named Ember the Dragon King and uses the engine's fixed boss. The story calls him a king, not a flying dragon."
+   },
+   {
+    "what": "Gate 1, The Little Guards (clear): 2 grunts",
+    "how": "Chapter 1 has 2 grunts with a clear goal."
+   },
+   {
+    "what": "Gate 2, The Lost Scales (collect): 3 scales, 2 grunts",
+    "how": "Chapter 2 has a collect goal of 3 dragon scales with 2 grunts, and the line 'These scales fell from Ember's crown.'"
+   },
+   {
+    "what": "Gate 3, The Shield Gate (clear): 1 shield and 1 grunt",
+    "how": "Chapter 3 has 1 shield guard and 1 grunt with a clear goal."
+   },
+   {
+    "what": "Boss intro line",
+    "how": "Ember's intro is exactly the approved line."
+   },
+   {
+    "what": "Enemy speed 0.8 for both children",
+    "how": "Game speed is set to 0.8 and is the same for both children."
+   },
+   {
+    "what": "Flow and times: boss reached by about 2:30, down by 4:15",
+    "how": "Only 3 short chapters with 6 enemies in total, so Ember arrives early and the fight fits before about 255 s."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Rules list covers swinging, red rings, small steps, collecting scales and beating Ember. Health running out ends the game."
+   },
+   {
+    "what": "Stopped at 5:00 and no result posted",
+    "how": "The engine cannot stop at 300 s, so the referee passes the headset. The last rule says an unfinished turn counts as a brave turn."
+   },
+   {
+    "what": "Room and referee: clear 3 x 3.5 m",
+    "how": "Golden stars from the script are kept within 1.2 m and 1.4 m of the centre, away from the sofa and watcher."
+   },
+   {
+    "what": "Fair turns, no sibling winner",
+    "how": "Both children get identical chapters, speed and rules. No difficulty difference is written in."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "orchard at dusk",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "3 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "golden star drop gives a short sword boost",
+    "by": "default"
+   },
+   {
+    "field": "speed",
+    "value": "0.8",
+    "by": "prototype"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, gold and orange",
+    "by": "default"
+   },
+   {
+    "field": "turn end",
+    "value": "referee stops at 300 s",
+    "by": "creator"
+   },
+   {
+    "field": "boss",
+    "value": "Ember the Dragon King",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

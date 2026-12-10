@@ -1,0 +1,193 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Holloway Hill Trail",
+    "genre": "runner",
+    "pitch": "A walk up the old drove road to Holloway Hill, through eight labelled checkpoints of mist, bones and old wards, ending at the wyrm's portal. Hazard circles send you back to the last checkpoint.",
+    "core_loop": "Walk the route with W A S D, dodge the red hazard circles, reach each checkpoint in order and finish at the portal before the 600 s match clock runs out.",
+    "why_it_fits": "Runner is the one genre that is easy to pick up in a minute, suits a shop counter, and gives a clear route for a short story walk. Solo play on a single keyboard matches one player at the controls."
+   },
+   {
+    "title": "The Wyrm's Three Chapters",
+    "genre": "battle",
+    "pitch": "A sword fight up Holloway Hill in short chapters: grunts, then shields, then a mix with a beast, ending in a fight with the crowned wyrm.",
+    "core_loop": "Move with W A S D, aim with the mouse, left click to strike a three-hit combo, and clear each chapter's wave before the final boss.",
+    "why_it_fits": "Battle gives the heroic feel the owner asked for and a clear boss finale. The boss is one fixed fight, so the wyrm reads as the big ending the creator wants."
+   },
+   {
+    "title": "The Knight's Lair Boards",
+    "genre": "tactics",
+    "pitch": "A knight crosses castle boards to capture the wyrm's keepers in order while guards sweep the squares on a beat.",
+    "core_loop": "Click squares with the mouse to capture each target in order, avoiding guard lines on a 6 x 8 board, through several boards of rising difficulty.",
+    "why_it_fits": "Tactics makes a fair leaderboard because every player gets the same boards and is ranked by boards cleared, then time. It is a different kind of challenge from the other two."
+   }
+  ],
+  "pick": 1,
+  "pick_why": "The creator's main wish is a sword fight with three dragons ending in the wyrm, and battle is the only genre that builds that directly. Battle chapters can use escalating mixes of enemies so the finale feels big, and the leaderboard can rank by score.",
+  "ruled_out": [
+   {
+    "genre": "custom",
+    "why": "Only the three game kinds in this tool can be built, so a custom game cannot be offered."
+   }
+  ],
+  "said_to_creator": "The brief asks for three dragons, but the battle engine has one fixed boss, so the wyrm will be the single boss at the end and its mate and baby will be shown in the chapter story lines rather than as separate fights. The sword fight is kept, with a leaderboard of initials ranked by score.",
+  "used": [
+   {
+    "decision": "Offer three genres and pick battle for the sword fight and boss finale",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Battle chapters with escalating enemy mixes and a boss finale",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "decision": "Solo play, one player at the controls",
+    "card": "th-formal-players-objectives"
+   },
+   {
+    "decision": "Three to five battle chapters so the match stays within 10 minutes",
+    "card": "limit: battle 3 to 6 chapters, match 600 s"
+   },
+   {
+    "decision": "Boss only one fixed fight, so mate and baby appear as story lines, not separate fights",
+    "card": "limit: battle one boss at the end whose look and behaviour are fixed"
+   },
+   {
+    "decision": "Leaderboard ranks by score with speed and health bonus",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "decision": "Teach one verb per chapter, combo first then shields",
+    "card": "pt-flow-battle-3min-pc"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# The Wyrm's Three Chapters: prototype decisions\n\n1. **Look**: heroic fantasy low-poly, sharp angular facets, strong warm rim light, dramatic scale, epic adventure mood. The hill road is grey stone and dusk green; the wyrm is a crowned, large warrior-style boss, 2 to 3 times player height. No gore, no gritty realism. (Source: pt-style-heroic-fantasy.)\n\n2. **Story beats**: a short bookshop-legend intro card names the Wyrm of Holloway Hill. Chapter lines foreshadow the crowned wyrm, one line per chapter, read like a story by the fire.\n\n3. **Flow with times (about 6 to 7 minutes, under the 10 minute cap)**:\n   - 0:00 intro card and controls (WASD, mouse aim, left-click three-hit combo, Space or right-click dash).\n   - 0:20 Chapter 1, Grunts: 4 grunts. Teaches the three-hit combo. No beast.\n   - 1:30 Chapter 2, Shields: 4 shields that block from the front. Teaches the dash behind them.\n   - 2:45 Chapter 3, Mixed: grunts, shields and a first beast, up to 9 enemies, one kind at most 6. Dash leaves a red ring behind. Third hit finishes a beast.\n   - 4:00 Chapter 4, Rain: falling red warning rings over a mixed wave of up to 9 enemies. Rain is the pressure layer, not a new kind.\n   - 5:15 boss chapter, \"Face The Wyrm of Holloway Hill\", added by the engine. The boss adds 2 grunts every few seconds and slams red rings; it turns faster below half health.\n   - Ending: the boss goes down after at least 12 s of clean hits, realistically several times that.\n   - 6:30 results screen.\n\n   Chapter count is 4 plus the boss, inside the 3 to 6 limit. Each chapter has at most 9 enemies. The boss arrives at 5:15 and is down no earlier than 5:27, well inside the flow.\n\n4. **Rules the player reads**: WASD moves, mouse aims, left click swings a three-hit sword combo (third hit deals double damage and reaches further), Space or right click dashes and briefly dodges attacks. Clear each chapter's wave to advance. The hero has 10 health. The game has no time limit; a clock counts up for the leaderboard. Melee only.\n\n5. **Scoring**: grunt 50, shield 80, beast 400, boss 2000 per kill. 200 for each cleared chapter. On a win, a bonus for speed and health left. A result is posted to the leaderboard of initials only when the game ends.\n\n6. **Ending**: the Wyrm falls to the sword and the chapter ends on a big win screen with the leaderboard. A loss returns the player to the start of the current chapter with the score kept for the attempt.\n\n7. **Playtest questions**:\n   - Do first-time players find the three-hit combo in chapter 1 without help?\n   - Does the dash get used behind shields in chapter 2, or do players just stand and swing?\n   - Is chapter 4 rain too much for a 12-year-old, and does the boss feel big enough at 5:15?\n   - Do regulars chase the leaderboard, and how many attempts do they make in a session?\n   - Does the story intro card make the wyrm feel like the local legend?",
+  "plan": {
+   "units": 4,
+   "hazards": 1,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The engine is a melee sword battle with one fixed boss at the end, so the wyrm is the crowned warrior boss with the name and intro you set, not a flying dragon that breathes fire. The three dragons become one chapter-based story with the wyrm as the finale; its mate and baby are foreshadowed in the chapter lines rather than fought as separate bosses. The game has no time limit and the clock only counts up for the leaderboard, so a run ends only on win or loss. Each chapter is short, so a customer can stop after one.",
+  "used": [
+   {
+    "decision": "Battle genre, PC keyboard and mouse, one player at a time",
+    "card": "none"
+   },
+   {
+    "decision": "Look: heroic fantasy low-poly palette and boss scale",
+    "card": "pt-style-heroic-fantasy"
+   },
+   {
+    "decision": "Boss is the fixed crowned warrior, named and introduced by the design, no flying or fire",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Four chapters then the engine boss, with foreshadowing in chapter lines",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "decision": "Chapter mix: grunts, then shields, then mixed with a beast, then rain, each one new",
+    "card": "gn-escalate-chapters-before-the-boss"
+   },
+   {
+    "decision": "Teach the combo in chapter 1 and the dash in chapter 2, and the dash for the beast in chapter 3",
+    "card": "pt-flow-battle-3min-pc"
+   },
+   {
+    "decision": "Controls: WASD, mouse aim, three-hit combo, dash on Space or right click",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Flow timing for a 6 to 7 minute session",
+    "card": "pt-flow-battle-8min"
+   },
+   {
+    "decision": "Only the battle moves are promised; no magic, bows, blocking or jumping",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "No dragon or gore imagery; wyrm shown as a boss warrior",
+    "card": "pt-proto-genre-honesty"
+   },
+   {
+    "decision": "No time limit; the clock counts up for the leaderboard",
+    "card": "none"
+   },
+   {
+    "decision": "Scoring per kill, per cleared chapter and a speed and health bonus on win",
+    "card": "none"
+   },
+   {
+    "decision": "Mate and baby are not separate bosses; they appear only in chapter lines",
+    "card": "none"
+   },
+   {
+    "decision": "Chapter 1 has no beast and at most 9 enemies per chapter",
+    "card": "none"
+   },
+   {
+    "decision": "Boss arrives at 5:15 and is down no earlier than 5:27, inside the flow",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: battle, PC, solo, one player at the controls, keyboard and mouse (W A S D move, mouse aim, left click sword combo, Space or right click dash).\n2. Chapters: 4 chapters plus the engine-added boss chapter, inside the 3 to 6 limit.\n3. Chapter 1 'Grunts': 4 grunts only, goal clear. Teaches the three-hit combo. No beast. Chapter line hints at the wyrm.\n4. Chapter 2 'Shields': 4 shields, goal clear. Shields block from the front; teach the dash behind them. Chapter line foreshadows the crowned wyrm.\n5. Chapter 3 'Mixed': 3 grunts, 3 shields, 3 beast entries total 9 enemies, at most 6 of one kind (grunt 3, shield 3, beast 1 is 7 total; keep the beast count at 1). Lower total to 7 so the first beast is not overcrowded. Dash leaves a red ring. Third hit finishes the beast. Chapter line names the dash and the beast.\n6. Chapter 4 'Rain': mixed wave of 5 enemies (grunts and shields) with falling red warning rings; rain is a pressure layer, not a new kind. Goal clear. Chapter line sets up the boss.\n7. Boss chapter 'Face The Wyrm of Holloway Hill', engine-added at about 5:15. Boss name: 'The Wyrm of Holloway Hill'. Intro: 'The crowned wyrm wakes. Break its crown with three strikes.' Boss adds 2 grunts every few seconds, slams red rings, faster below half health.\n8. Boss timing: arrives about 5:15 and is down no earlier than 5:27 (12 s of clean hits minimum; realistically several times that).\n9. Player health 10. Grunt 3 hp, shield 5 hp, beast 14 hp, boss 48 hp. Sword hit does 1, third hit does 2.\n10. Scoring: grunt 50, shield 80, beast 400, boss 2000, 200 per cleared chapter, plus speed and health bonus on a win. Show the bonus rule in the rules screen.\n11. Rules screen: say the game has no time limit and a clock counts up; a loss returns to the start of the current chapter with the score kept for that attempt.\n12. Win screen: big victory with the wyrm falling, then leaderboard of initials. Result is posted to the leaderboard only when the game ends.\n13. Intro card: short bookshop-legend text naming the Wyrm of Holloway Hill, then controls.\n14. Look: heroic low-poly, grey stone hill road, dusk green, warm rim light, wyrm 2 to 3 times player height, crowned. No gore.\n15. Moves: no magic, bows, blocking or jumping. Melee only.\n16. Do not add new weapons between chapters.\n17. Playtest the three-hit combo in chapter 1 and the dash behind shields in chapter 2.",
+  "said_to_creator": "This is built as the sword battle you asked for: customers fight up Holloway Hill with a sword toward the Wyrm of Holloway Hill, in four chapters and then the wyrm itself. The engine allows only one fixed boss, so the wyrm is the single final fight; its mate and baby are not separate bosses in this build. The game has no time limit, so a clock counts up for the leaderboard instead of cutting play off. The score and the leaderboard post only when the game ends, and a loss returns the player to the start of the current chapter.",
+  "used": [
+   {
+    "decision": "Battle genre, PC, solo, WASD and mouse controls",
+    "card": "gn-battle-pc-controls"
+   },
+   {
+    "decision": "Chapter 1 grunts only, no beast",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Beast introduced in chapter 3 with dash ring and third-hit finish",
+    "card": "cs-beast-chapter-1"
+   },
+   {
+    "decision": "Chapter 3 total kept under nine with at most six of one kind",
+    "card": "gn-battle-pc-nine-cap"
+   },
+   {
+    "decision": "Chapter 4 rain layer over a mixed wave",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "decision": "Fixed boss named and introduced as the wyrm, foreshadowed in chapter lines",
+    "card": "gn-battle-boss-fixed"
+   },
+   {
+    "decision": "Narrative intro card and chapter lines",
+    "card": "cs-pc-fantasy-story"
+   },
+   {
+    "decision": "Speed and health bonus shown in rules",
+    "card": "gn-battle-gamers-ramp"
+   },
+   {
+    "decision": "Chapter count 4 plus boss within 3 to 6",
+    "card": "none"
+   },
+   {
+    "decision": "Boss down no earlier than 12 s after arrival",
+    "card": "none"
+   },
+   {
+    "decision": "No time limit, clock counts up",
+    "card": "none"
+   },
+   {
+    "decision": "Health and damage values per engine",
+    "card": "none"
+   }
+  ]
+ }
+}

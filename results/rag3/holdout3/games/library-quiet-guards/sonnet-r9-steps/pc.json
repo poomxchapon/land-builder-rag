@@ -1,0 +1,156 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Quiet Heist: Vault Floors",
+  "description": "A silent chess-piece heist across five vault boards, played with the mouse on library PCs.",
+  "game": {
+   "title": "Quiet Heist: Vault Floors",
+   "goal": "Capture the numbered targets in order on all 5 boards without being caught by the night watch.",
+   "story": "The vault of an old bank sleeps under a dim blue light. You are a master thief who moves like a chess piece, slipping past the night watch one square at a time. Take each treasure in order and reach the last one in the vault.",
+   "rules": [
+    "Move your piece as in real chess. Click a square to move.",
+    "Capture the numbered targets in order.",
+    "Never finish a move on a square the guards attack.",
+    "A hit costs a heart (you have 3) and adds 5 s to your time.",
+    "There is no time limit, but the clock counts up. Ranking is boards cleared first, then time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Slip in through the service door: first coins on the cellar floor.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "Cross the counting room while the night watch makes its rounds.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "Cracked tiles in the archive: tread with care.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 2,
+     "beat": 3,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Tables and shelves block the long hall.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 2.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The last treasure waits in the vault itself.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 4,
+     "beat": 2.5,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Dim blue-grey vault floor with warm gold numbered targets, soft red attacked squares, and a pip on each guard that fills before its step. All cues are visual so no sound is needed.",
+  "followed": [
+   {
+    "what": "Look: dim blue-grey vault, gold targets, red attacked squares, guard pips, no sound",
+    "how": "Art note keeps these visual cues; rules rely on nothing audible."
+   },
+   {
+    "what": "Story beats: one line per board, guards called the night watch",
+    "how": "Each of the 5 boards uses its beat line and the guards are named the night watch."
+   },
+   {
+    "what": "Flow: 5 boards, rook, rook, bishop, knight, queen, beats 3.5 to 2.5 s",
+    "how": "Board pieces, targets, guards, tables, cracks and beats match the prototype flow."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the prototype rules, with the ranking line added."
+   },
+   {
+    "what": "Scoring: boards cleared first, then time with 5 s per hit",
+    "how": "Stated in the rules and goal; this is the engine's ranking."
+   },
+   {
+    "what": "End: no result if hearts run out or logged out at 5pm",
+    "how": "The engine has no time limit. The 5pm log-out is the library's own cut-off, so turns should start at least 10 min before it."
+   },
+   {
+    "what": "Plan: 5 boards, no time limit, 1 player at once",
+    "how": "Exactly 5 boards, no time limit, solo turns on one PC."
+   },
+   {
+    "what": "Weekly first-name board in the corner",
+    "how": "The engine shows only its own ranking and has no weekly board. Library staff would post first names and results by hand."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 to 2.5 s",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, rook, bishop, knight, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks",
+    "value": "per board as in the flow",
+    "by": "prototype"
+   },
+   {
+    "field": "king on final board",
+    "value": "true",
+    "by": "default"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn",
+    "by": "default"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "engine"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time plus 5 s per hit",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

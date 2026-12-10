@@ -1,0 +1,187 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Chapter Sweep",
+  "description": "A friendly sword adventure for a whole class: one hero, four chapters and a crowned boss, played turn by turn on the whiteboard.",
+  "game": {
+   "title": "Chapter Sweep",
+   "goal": "Fight through the four chapters and break the golden crown of the Crowned Warrior before the bell. The whole class wins together.",
+   "story": "The Crown Hall is under watch. Clear the courtyard, cross the bridge and reach the gate. At the end waits the Crowned Warrior, and only a brave class can break the golden crown.",
+   "rules": [
+    "Move with W A S D, aim with the mouse and swing the sword with left click. Dash with Space or right click to dodge for a moment.",
+    "Hit three times in a row: the third hit is stronger and reaches further.",
+    "Defeat three foes in a row and your sword is stronger for a few seconds.",
+    "If your health gets low, the class cheers and gives you strength back (up to 3 times). Each cleared chapter also heals you a little.",
+    "The boss slams red rings and calls grunts, and gets faster when it is half beaten. Foes puff into sparkles when they fall.",
+    "There is no timer in the game. When the bell goes, the teacher ends the turn. The class wins together if the boss falls before the bell."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#9fb4c7",
+    "cape": "#2e8b57"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Crowned Warrior",
+    "intro": "The Crowned Warrior wakes. Break the golden crown!"
+   },
+   "chapters": [
+    {
+     "title": "The Courtyard",
+     "line": "Grunts are gathering. Strike three times in a row!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Bridge",
+     "line": "Shield-bearers block the front. Dash behind them with Space.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Collect the green banners",
+      "color": "#2e8b57",
+      "shape": "star"
+     }
+    },
+    {
+     "title": "The Gate",
+     "line": "A mixed crowd comes at you. Keep your combo going.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Hall",
+     "line": "The golden crown shines ahead. One last push.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.on('start', function () {\n  game.vars.streak = 0;\n  game.vars.rescues = 0;\n});\ngame.on('kill', function (e) {\n  game.vars.streak = game.vars.streak + 1;\n  if (game.vars.streak % 3 === 0) {\n    game.power(2, 6);\n    game.fx(e.x, e.z, '#ffd54a');\n    game.say('Combo cheer!', 'Three down! Your sword is stronger for a moment.');\n  }\n});\ngame.on('hurt', function (d) {\n  game.vars.streak = 0;\n  if (game.state.hp <= 3 && game.vars.rescues < 3) {\n    game.vars.rescues = game.vars.rescues + 1;\n    game.heal(4);\n    game.fx(game.state.player.x, game.state.player.z, '#ffffff');\n    game.say('The class cheers!', 'Your friends give you strength.');\n  }\n});\ngame.on('cleared', function (i) {\n  game.heal(3);\n});"
+  },
+  "art_change": "Pastel-bright look: the closest theme is forest with day light. No custom logo or mascot inside the game.",
+  "followed": [
+   {
+    "what": "Look: bright classroom-friendly fantasy courtyard",
+    "how": "Keep scene, forest theme (green light) and day light give a sunny stone courtyard readable on a whiteboard."
+   },
+   {
+    "what": "Hero: small armoured knight with one sword",
+    "how": "The hero look is knight with a green cape."
+   },
+   {
+    "what": "Four chapters then the Crowned Warrior",
+    "how": "Four chapters: Courtyard, Bridge, Gate, Hall, then the boss with the prototype's name and intro line."
+   },
+   {
+    "what": "Chapter 2 is a collect chapter with few enemies",
+    "how": "The Bridge collects 4 green banners with only 2 shield-bearers."
+   },
+   {
+    "what": "Chapter 3 mixed crowd of at most 6",
+    "how": "The Gate has 3 grunts and 3 shield-bearers, 6 in total."
+   },
+   {
+    "what": "Chapter 4 lightest clear chapter before the boss",
+    "how": "The Hall has 3 grunts and 1 shield-bearer."
+   },
+   {
+    "what": "No time limit, clock counts up",
+    "how": "The game has no timer. The teacher ends each turn at the bell, and a stopped turn posts nothing unless closed."
+   },
+   {
+    "what": "No gore, nothing scary, hard to lose",
+    "how": "Foes puff into sparkles. The class cheer heals the hero when health is low and each cleared chapter heals a little."
+   },
+   {
+    "what": "Class wins together if the boss falls before the bell",
+    "how": "Stated in the goal and rules as a class rule. The engine shows only score and chapter reached."
+   },
+   {
+    "what": "Handover at chapter boundaries",
+    "how": "Chapters are short so the next child can take over at a chapter start."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep, day",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "combo cheer and class rescue",
+    "by": "default"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, clear, clear",
+    "by": "prototype"
+   },
+   {
+    "field": "boss",
+    "value": "The Crowned Warrior",
+    "by": "prototype"
+   },
+   {
+    "field": "timer",
+    "value": "none, bell ends turn",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

@@ -1,0 +1,144 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Star Run: Planet Hop Time Trial",
+    "genre": "runner",
+    "pitch": "Each girl walks a zigzag route across the garage through 5 planet checkpoints, dodging drifting meteor hazards, to a glowing portal. The stopwatch runs, the 120 s cutoff ends a turn, and the fastest time on the leaderboard wins.",
+    "core_loop": "Walk to the next planet, step around meteor circles (a touch sends you back to the last checkpoint), reach the portal, post a time, hand over the headset. The other eight watch on the laptop and cheer.",
+    "why_it_fits": "This is the walk-to-checkpoints, avoid-hazards, portal, best-time game the brief describes. It settles 'compete for the best time' as a stopwatch on one identical course for everyone, which is fair to all nine girls. It is the only shape here that can enforce the 120 s limit."
+   },
+   {
+    "title": "Alien Boarding Party",
+    "genre": "battle",
+    "pitch": "Priya's friends take turns defending a space station with a glowing energy sword (right controller). They fight through 3 chapters of alien grunts and shields, then face the fixed crowned boss.",
+    "core_loop": "Swing at the aliens as they walk in, clear each chapter, face the boss, post a score. Turns pass the headset along while the rest watch.",
+    "why_it_fits": "The 6 x 4 m floor is enough for grunts, shields and one beast. It settles 'best' as score rather than speed, which is a different way to compete, and teens enjoy sword fights. Turn length can't be capped at 2 min, and it drops the avoid-hazards wish."
+   },
+   {
+    "title": "Space Station Chess Puzzle",
+    "genre": "tactics",
+    "pitch": "The player is a chess piece crossing 3 space-station boards with moving guards, capturing targets in order. Every girl gets the same boards, so watchers can call out hints from the laptop.",
+    "core_loop": "Plan a move, capture the targets in order, dodge guards on the beat, finish the boards. Leaderboard ranks by boards cleared, then time, with 5 s added per hit.",
+    "why_it_fits": "It breaks the assumption that the game must be about walking and speed: 'best time' becomes clever thinking, with the audience helping. It is a test option, not the recommended pick, because it drops the walking and hazard wish and has no 2 min cutoff."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Only the runner keeps everything Priya's mum asked for: walking checkpoints, hazards, a portal, a stopwatch leaderboard and a hard 120 s cap so nine turns fit before pizza at 7pm. Identical course and rules for every girl also keep it fair for the birthday girl.",
+  "ruled_out": [],
+  "said_to_creator": "1) I picked the walking runner because only it can stop a turn at 2 minutes; battle and tactics have no time limit, so nine turns could overrun the pizza deadline. Plan roughly 3 minutes per girl including headset handover, so about 30 minutes for all nine, and start well before 7pm. 2) A space theme wants darkness, but the garage light is steady and the headset needs enough light to track the floor, so I will choose lighting to match the real garage light and carry the space look in the models. Dimming the lights a little is fine if the passthrough still looks clear.",
+  "used": [
+   {
+    "decision": "Three options differing on genre, goal and time, with one that breaks the walking assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Single headset, nine girls taking turns on one course and comparing times",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Battle offered because 6 x 4 m is above the 3 x 3 m minimum and a beast fits",
+    "card": "gn-battle-mr-space-min"
+   },
+   {
+    "decision": "Sword instead of guns for the space battle option",
+    "card": "cs-vague-space-game"
+   },
+   {
+    "decision": "Lighting follows the real garage light, flagged against the space theme",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Runner cutoff of 120 s, 5 checkpoints within route limits, tactics boards and guard rules",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Star Run: Planet Hop Time Trial (prototype)\n\n## 1. Look\n- Mixed reality in the garage: the real walls, ceiling and the car-free space stay visible. Only the concrete floor changes, into a dark starfield with soft glowing planets standing on it, all lower than the room. No space skybox (the real room stays).\n- Palette: deep navy floor, violet and teal glow on checkpoints, warm orange meteors, a bright white-gold portal.\n- Checkpoints are 5 small planets. Hazards are 4 meteor circles. The portal is a swirling gate.\n\n## 2. Story (intro card, 3 sentences)\nThe stars are going out one by one. Hop across five planets before the signal fades. Slip through the portal to light the sky again.\n\n## 3. Course (metres from the floor centre, all inside the engine limits)\n- Start and Checkpoint 1: (-2.2, -1.0), label \"Reach the Moon\"\n- Checkpoint 2: (-1.0, 1.0), 2.33 m from 1, label \"Cross to Mars\"\n- Checkpoint 3: (0.2, -1.0), 2.33 m, label \"Pass the Ringed Planet\"\n- Checkpoint 4: (1.0, 1.0), 2.15 m, label \"Greet the Ice Moon\" (best view, at two thirds of the route)\n- Checkpoint 5: (2.2, -1.0), 2.33 m, label \"Find the Last Star\"\n- Portal: (2.2, 1.1), 2.1 m from 5\n- Meteors (0.45 m radius, fixed): (-1.6, 0.0), (-0.4, -0.1), (0.9, -0.2), (1.9, 0.3). Each is at least 0.85 m from every stop.\n- Route length about 11.2 m, a zigzag across the long side.\n\n## 4. Flow with times (one go)\n- 0:00 Helper puts the headset on the player, intro card.\n- 0:10 Walk to Checkpoint 1 and start.\n- 0:20 First meteor on the way to Mars.\n- 0:40 Checkpoint 3, meteors close together on the next leg.\n- 1:00 Checkpoint 4, the best view.\n- 1:15 Checkpoint 5, then the last meteor on the way to the portal.\n- 1:25 Portal, score card, headset handed on.\n- 2:00 Hard cutoff for anyone still walking.\n\n## 5. Rules the player reads\n1. Walk to the glowing planets in order.\n2. Stay out of the meteor circles. A touch sends you back to the last planet you reached.\n3. Reach the portal as fast as you can. Everyone walks the same course.\n4. You have 2 minutes. Play stops then.\n\n## 6. Scoring and winner\n- The leaderboard ranks by finish time, the fastest wins. Meteor hits cost time because you walk back.\n- The engine score (100 per planet, minus 25 per meteor hit, plus a portal bonus) is also shown. It does not decide the winner.\n- Anyone who does not finish is ranked after all finishers, by planets reached, then by the time at the last planet.\n- Ties at the same time: both share the place.\n\n## 7. End\n- Portal reached: a bright flash and the final score card.\n- Time out: a kind last card, \"You got to planet N. The stars are brighter for you!\" The helper walks them out.\n\n## 8. Fairness\n- One identical course, a drawn turn order, and the same short walk-through for each girl. The laptop screen is not shown to the player beforehand beyond the intro card, so nobody gets extra practice.\n\n## 9. Playtest questions\n- Does a clean run take under 40 s, so the whole party fits before 7pm (9 turns plus handovers)?\n- Do times spread enough to separate nine players, or do many tie?\n- Is the rug over the drain on the route or near a stop? Does anyone trip?\n- Can the helper stand safely beside the course and still see the laptop?",
+  "plan": {
+   "units": 5,
+   "hazards": 4,
+   "time_limit_s": 120,
+   "turn_limit_s": 120,
+   "players_at_once": 1
+  },
+  "said_to_creator": "1. The 120 s cutoff will rarely matter: this floor allows a route of about 11 m, so most girls will finish in well under a minute and the fastest time decides. I kept the cutoff plus a kind time-out card for anyone who stalls. I also made the meteors fixed circles, because the engine cannot make hazards drift.\n2. The leaderboard ranks by time (your rule). The engine's own score also shows hits, but it is not used to pick the winner. Please check where the rug over the drain sits, and I will keep stops and meteors clear of it.",
+  "used": [
+   {
+    "decision": "Intro card in 3 sentences and story carried by checkpoint labels, no NPC talk",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Only the floor changes, planets stand on the floor, real walls and ceiling stay visible",
+    "card": "pt-ka-mr-no-fake-walls"
+   },
+   {
+    "decision": "Time-out ending counts planets reached, kind last card, helper walks player out, best view at checkpoint 4 (two thirds)",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Winner by fastest time, with named order for non-finishers and ties",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Labels use arrival verbs: reach, cross, pass, greet, find",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "5 checkpoints, 4 fixed hazards, coordinates and spacing inside the floor limits, 0.85 m from stops to hazard centres",
+    "card": "runner on this floor limit"
+   },
+   {
+    "decision": "Flow runs about 85 s with a short 5-stop zigzag, 120 s cutoff",
+    "card": "pt-flow-runner-2min"
+   },
+   {
+    "decision": "Neon-dark space look on the floor, space theme from the idea of planets and meteors",
+    "card": "cs-vague-space-game"
+   },
+   {
+    "decision": "Hazards fixed rather than drifting, no music or sound design beyond tones",
+    "card": "runner engine limit"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre runner, play mode race, 1 player at the controls, 9 in the group taking turns, Quest 3 mixed reality in the garage (clear floor 6 x 4 m, usable centre range x -2.4 to 2.4, z -1.4 to 1.4).\n2. Plan: 5 checkpoints, 4 hazards, time_limit_s 120, turn_limit_s 120, players_at_once 1. The 120 s is one turn, not the whole party.\n3. Look: the real walls, ceiling and room stay visible. Only the floor is repainted as a deep navy starfield. Planets are low, soft glowing models standing on the floor, lower than eye height. No space skybox.\n4. Palette: navy floor, violet and teal glow on checkpoints, warm orange meteors, white-gold swirling portal.\n5. Intro card (3 sentences): The stars are going out one by one. Hop across five planets before the signal fades. Slip through the portal to light the sky again.\n6. Checkpoints in order, in metres from the floor centre, with labels shown about 2 s on arrival: CP1 (-2.2, -1.0) 'Reach the Moon'; CP2 (-1.0, 1.0) 'Cross to Mars'; CP3 (0.2, -1.0) 'Pass the Ringed Planet'; CP4 (1.0, 1.0) 'Greet the Ice Moon'; CP5 (2.2, -1.0) 'Find the Last Star'. The player starts at CP1.\n7. Leg lengths: CP1 to CP2 2.33 m, CP2 to CP3 2.33 m, CP3 to CP4 2.15 m, CP4 to CP5 2.33 m, CP5 to portal 2.1 m. All are inside the 1.2 to 4 m spacing. Route about 11.2 m, a zigzag across the long side with a turn at every stop.\n8. Portal at (2.2, 1.1), white-gold swirling gate, bright flash on arrival then the score card.\n9. Hazards: 4 fixed meteor circles, radius 0.45 m, at (-1.6, 0.0), (-0.4, -0.1), (0.9, -0.2), (1.9, 0.3). Each centre is at least 0.85 m from every stop (closest is M4 to the portal, 0.85 m), so the 0.4 m edge gap holds. M1 and M2 sit on the straight line of their legs, so the player must step around them. A touch sends the player back to the last checkpoint reached.\n10. Pace: at 0.5 to 1 m/s a clean run is about 15 to 30 s, so most players finish well inside 120 s. The 120 s is a hard cutoff for anyone lost or stuck, and play stops then.\n11. Time per turn for the party: about 30 to 60 s of play plus about 1 minute to hand over the headset and walk the helper through. Nine turns fit in roughly 20 minutes, well before 7pm.\n12. Winner: fastest finish time on the race leaderboard. Same time shares the place. The engine score (100 per checkpoint, minus 25 per hit, plus a portal bonus) is shown on the card but does not decide the winner.\n13. Players who do not finish rank after all finishers: more checkpoints reached first, then the earlier time at the last checkpoint reached. Their checkpoints and time at time-out still appear on the leaderboard.\n14. Time-out card: 'You got to planet N. The stars are brighter for you!' The helper walks them out of the course.\n15. Rules the player reads: 1. Walk to the glowing planets in order. 2. Stay out of the meteor circles. A touch sends you back to the last planet you reached. 3. Reach the portal as fast as you can. Everyone walks the same course. 4. You have 2 minutes. Play stops then.\n16. Best moment: CP4 'Greet the Ice Moon' is about 61 percent along the route, before the last third, so slow players still reach it.\n17. Fairness: one identical course, a drawn turn order, the same short walk-through for each girl, and the intro card is the only preview. No audio design beyond the engine's short tones.\n18. Party setup: place the rug over the drain outside the walking lanes (1.2 m wide) and tape its edges, or move it to the edge margin. The helper stands in the 0.6 m margin beside the course with a view of the laptop.\n19. Playtest checks: clean-run time, spread of times across nine players, rug and trip risk, helper position.",
+  "said_to_creator": "1. The meteors are fixed circles, not drifting ones: the engine only builds fixed hazards, so the 4 meteors stay in the same places for every girl, which also keeps the race fair.\n2. A clean walk is only about 15 to 30 seconds, not the 85 seconds in the earlier timeline, so the 2 minute limit is just a cutoff for anyone who gets lost and nine turns fit easily before pizza. The winner is the fastest time; the engine's points score is shown but does not decide it, so Priya has no special advantage.",
+  "used": [
+   {
+    "decision": "5 checkpoints spaced 2.1 to 2.33 m on a 2.8 m usable short side",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Hazard distance, lane width, coordinates inside x +/-2.4 and z +/-1.4",
+    "card": "Engine limits"
+   },
+   {
+    "decision": "Time limit 120 s as a single turn, not the whole party",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Story only on intro card and checkpoint labels, no dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Kind time-out card and non-finisher ranking kept on leaderboard",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Best view at CP4 before two thirds of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Tie rules and winner by time, not by engine score",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Realistic clean-run time of 15 to 30 s instead of stretched timeline",
+    "card": "Engine limits"
+   }
+  ]
+ }
+}

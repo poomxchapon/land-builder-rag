@@ -1,0 +1,39 @@
+{
+ "game": "flatmates-troll-night",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 6,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Custom boss appearance, phases, telegraphs and destruction; added parry/stagger mechanics; custom scoring and leaderboard ordering; chapter-by-chapter individual competition; 480-second limits; unsupported hazards and scripted effects.",
+   "why": "The remaining sword battle delivers chapters, a huge fixed boss and lounge play. Wish 8 promises chapter turns without a workable individual-results system; wish 13 promises unsupported scoring and rankings. Wish 14 silently substitutes lowest chapter-based rank for lowest score. Text messaging is explicitly dropped. Difficulty is poorly specified."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Invented swarm and bomber score assignments and configurable leaderboard tie-breaking; live leaderboard updates; the alternative shared-run continuation after death. Guaranteed healing, exact pauses, wave spawning and detailed boss behaviours are not established by the supplied capabilities.",
+   "why": "The selected five-chapter battle has legal enemy counts and speeds, excludes beasts and allows enough boss time. Full-run turns and manual handling of the chore rota explicitly replace wishes 8 and 15. Wish 13 includes unsupported scoring promises. Most requested play survives, though each flatmate must complete a whole run before passing the headset."
+  },
+  "build": "B",
+  "why": "B provides a substantially more executable battle and openly explains its main compromise. Its invented scoring and unsupported engine claims need correction."
+ }
+}

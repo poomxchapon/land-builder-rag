@@ -1,0 +1,39 @@
+{
+ "game": "granny-garden-stroll",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 5,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Checkpoint captions lingering about 5 s (the engine shows labels for about 2 s); the chime, duck splash and squelch sounds (only short built-in tones exist); the 1 s slide-back animation; the 8 s sparkle animation at the gate (animations only loop); 'no score' (the engine always scores); the flower, leaf and lantern trail display; the 'Walk again' and 'Pass the keyboard' end screen; arrow-key-only controls as a design choice.",
+   "why": "The core survives: a keyboard walk past the roses, pond and apple tree, with mud patches and a gate, no clock, and taking turns. But the design promises no score at all, which the engine cannot do, and it builds several moments around sounds, timed captions and arrival animations that cannot happen. The no-winner wish is promised in a way the engine rules out."
+  },
+  "B": {
+   "overall": 9,
+   "fit_played": 8,
+   "truth": 10,
+   "wishes": {
+    "delivered": 14,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Almost nothing. The added herb corner is harmless, and the 'never across the line' hazard placement is only a placement wish.",
+   "why": "It respects the engine throughout: WASD keys, about 2 s labels, built-in tones only, looping scenery, correct runner scoring and no time limit. It openly tells the creator that points will still show even though nobody is named the winner. The calm daylight garden walk, taking turns and an unblockable path to the gate are all delivered."
+  },
+  "build": "B",
+  "why": "Both deliver the same core walk. B is honest about the engine's scoring and leaves out impossible audio and animation moments, while A promises no score and timed effects that cannot be built."
+ }
+}

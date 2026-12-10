@@ -1,0 +1,39 @@
+{
+ "game": "scout-hall-quest",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 6,
+   "truth": 5,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Jungle ambience, drums and narrator voice (no audio but short tones). Campfires lighting on arrival (animations only loop). In-game trigger of a water-spray cue. The 240 s turn limit. The leaderboard summing patrol times automatically. The 3:30 timeline at about 40 s per leg (real walking is well under a minute).",
+   "why": "What remains is a buildable runner: 4 camps in order, quicksand and snake-pit circles that send scouts back, a temple portal, one scout at a time and the troop watching on the projector. The water spray is honestly handed to a helper with a water pistol and sensible safety advice. However, A promises automatic combined patrol scoring and audio and narration the engine cannot make. It gives no coordinates, the timeline is stretched, and the twist at the end is never designed."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 3,
+   "wishes": {
+    "delivered": 8,
+    "changed_and_said": 2,
+    "changed_silently": 4,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "18 scouts walking at once in race mode (only two headsets, and the creator asked for turns). The 0.97 x 1.6 m cells. Five camps 1.8 to 2.5 m apart inside a 1.6 m cell. A straight line of about 11.5 m with 5 stops, which breaks the 4-stop limit of 4.25 m. The scoring scheme of -25 per hit, which is not the engine's.",
+   "why": "B misreads the brief as 18 players at once and forces the whole route into a 1.6 m cell. Its geometry contradicts itself, so the route cannot be laid out as written. The water spray is dropped without a word, and one-at-a-time turns are replaced with a race the scouts did not ask for. B does honestly say that patrol totals must be added by hand, but little of a playable layout remains."
+  },
+  "build": "A",
+  "why": "A is a coherent runner that honours the turn-taking, camps, hazards, portal and water-spray wish, apart from fixable overpromises on audio and scoring. B's layout is impossible and it overturns the creator's turn-taking request."
+ }
+}

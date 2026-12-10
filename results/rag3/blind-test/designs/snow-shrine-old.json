@@ -1,0 +1,654 @@
+{
+ "id": "snow-shrine",
+ "set": "battle",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 37.966,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 14679,
+    "output": 3530,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-fantasy-story",
+    "gn-cross-example-one-world",
+    "th-mda-submission",
+    "cs-pc-gamers",
+    "st-feel-submission-words",
+    "th-formal-players-objectives",
+    "cs-npc-dialogue-wish",
+    "th-replay-varied-stages",
+    "st-goal-label-agree"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 27.979,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15995,
+    "output": 2946,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-pc-fantasy-story",
+    "st-example-runner-en",
+    "st-feel-submission-words",
+    "pt-logline-formula",
+    "pt-flow-runner-8min",
+    "cu-fit-runner-routes",
+    "pt-style-storybook",
+    "gn-runner-checkpoint-labels",
+    "st-last-label-is-ending"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 37.979,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 17087,
+    "output": 4102,
+    "thinking": 0
+   },
+   "rag": [
+    "st-example-runner-en",
+    "st-feel-submission-words",
+    "st-goal-label-agree",
+    "th-mda-submission",
+    "cu-fit-runner-routes",
+    "cs-pc-fantasy-story"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "The Keeper's Last Round",
+    "pitch": "Take a slow walk back up to the snow shrine you once guarded. Relight its four lanterns, one memory at a time, and come home to a glowing gate.",
+    "core_loop": "Walk to the next marked place, read its short line, see the next part of the shrine, walk on.",
+    "mechanics": "A walking course with 8 checkpoints in order: 4 are lanterns to relight and 4 are quiet stops between them that tell the guardian's story (the old gate, the worn boots, the frozen pond, the bell). Reaching a place is the whole action, so there is nothing to time or aim. There are no hazards and no time limit. The walk ends at a portal shaped as the shrine gate. The intro card tells the story and the rules explain each key in plain words.",
+    "feelings": [
+     "narrative",
+     "submission"
+    ],
+    "feelings_how": "The order of the labels tells the return home, and with no hazards and no clock nothing can go wrong.",
+    "environment_fit": "Played on a computer, so the whole snow shrine can fill the screen. One wide loop keeps the shrine in view as a landmark. It avoids narrow paths and sharp turns.",
+    "players_fit": "Adults new to action games only need to walk and look. The rules explain each step, and stopping to rest costs nothing.",
+    "theme": "Snow shrine on a hillside: pines, stone steps, a frozen pond, four stone lanterns, an old bell and a wooden gate",
+    "lighting": "evening",
+    "route": "A wide loop up around the shrine that returns to the gate where the walk began",
+    "risks": [
+     "Walking and turning the view on a computer may still be new to some players, so the first stretch must be straight and wide.",
+     "With no danger at all, 8 minutes relies on the scenery and story lines. A quick walker may finish early."
+    ],
+    "axes": {
+     "aesthetic": "submission",
+     "loop": "tour",
+     "social": "solo",
+     "route": "loop"
+    },
+    "spectator_view": "No spectators are planned. Anyone nearby would see a calm walk through a snowy shrine on the screen.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Calm and warm, but walking is the only thing to do for the 8 minutes.",
+     "mr_fit": "Read as fit to the PC platform: walking with WASD works well, and only the controls need learning.",
+     "players_fit": "Forgiving, slow and easy to explain, as the constraints ask.",
+     "buildability": "Uses only checkpoints, labels, scenery and a portal."
+    },
+    "confidence": "high",
+    "genre": "runner",
+    "why": "The brief asks for a story told slowly and forgivingly to people new to action games. A walk with no hazards and no clock removes every way to fail, and the checkpoint labels carry the guardian's memories. Four of the eight stops are the four lanterns, so the goal and the story agree.",
+    "sources": [
+     "th-mda-submission",
+     "st-feel-submission-words",
+     "cs-npc-dialogue-wish",
+     "th-replay-varied-stages",
+     "st-goal-label-agree"
+    ]
+   },
+   {
+    "title": "Four Lights Against Winter",
+    "pitch": "The old guardian takes up the sword once more. Learn one action at a time as you bring back four lights, then send the long winter away.",
+    "core_loop": "Read what to do, try that one action, relight the lantern, rest before the next.",
+    "mechanics": "A sword game with 4 chapters, one per lantern, then the boss. The theme is ice and the scene is the ruined keep at dusk. Chapter 1 (collect): walk and gather embers. Chapter 2 (clear): swing the sword at 2 basic enemies. Chapter 3 (capture): stand by the lantern while 2 basic enemies come. Chapter 4 (clear): 3 basic enemies, with the dash explained first. Each chapter's story line names its action. Only basic enemies appear and there is no falling rain of warning rings. The boss, the Long Winter, is kept as gentle as the engine allows. There is no time limit.",
+    "feelings": [
+     "narrative",
+     "submission"
+    ],
+    "feelings_how": "Each chapter line continues the guardian's return, and small numbers of basic enemies keep the pressure low.",
+    "environment_fit": "Played on a computer in third person, so the guardian and the space around them stay in view. It avoids crowds of enemies and busy screens.",
+    "players_fit": "New players meet one action per chapter: walk, swing, hold a place, dash. This option asks the most of their hands.",
+    "theme": "Ice battle theme in a ruined keep at dusk, standing in for the snow shrine",
+    "lighting": "evening",
+    "route": "A central courtyard with the action coming back to it in every chapter",
+    "risks": [
+     "A boss with its own moves always ends this kind of game, which works against a relaxing feeling.",
+     "Dodging and timing are new skills for these players. The kit has no shrine scene, so the ruined keep has to play that part."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "story",
+     "social": "solo",
+     "route": "hub"
+    },
+    "spectator_view": "No spectators are planned. Anyone nearby would see the guardian, the enemies and the red warning rings on the screen.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 2,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "The most active option, with a new action in each chapter and a clear ending.",
+     "mr_fit": "Read as fit to the PC platform: third person with mouse and keyboard is what this engine is made for.",
+     "players_fit": "The players are new to action games, and the boss needs dodging.",
+     "buildability": "Uses standard goals and basic enemies, but the ruined keep is only close to a shrine."
+    },
+    "confidence": "medium",
+    "genre": "battle",
+    "why": "Being a guardian again is strongest when the player holds the sword, and four chapters map cleanly onto four lanterns. Teaching one action per chapter answers the request to explain everything. It is the least calm option because the boss cannot be removed.",
+    "sources": [
+     "th-mda-submission",
+     "cs-pc-fantasy-story",
+     "th-replay-varied-stages",
+     "st-goal-label-agree"
+    ]
+   },
+   {
+    "title": "The Quiet Stones",
+    "pitch": "The shrine floor is a board of old stones, and you are the piece that moves on it. Think as long as you like and find the way to each of four lanterns.",
+    "core_loop": "Look at where your piece can go, choose a stone, reach the marked places in order, light the lantern.",
+    "mechanics": "A chess-piece board game with 4 boards, one per lantern. The player is a rook on board 1, a bishop on board 2, a queen on board 3 and a knight on board 4. Each board has 2 targets in order: first an ember, then the lantern. There are no guards and no cracked squares, so nothing chases the player. Each board's story line explains how that piece moves in plain words, for example 'straight along a row or column'. There is no time limit.",
+    "feelings": [
+     "narrative",
+     "submission"
+    ],
+    "feelings_how": "Each board's line tells one of the guardian's memories, and without guards the player can pause and think freely.",
+    "environment_fit": "Played on a computer, where the whole 6 x 8 board fits on one screen. It avoids camera work and anything that needs quick hands.",
+    "players_fit": "Nothing needs fast reactions, and no chess knowledge is assumed because every move is explained.",
+    "theme": "A quiet snow shrine told through the board stories, on the kit's own board",
+    "lighting": "evening",
+    "route": "Zigzag steps across each board, from one target to the next",
+    "risks": [
+     "The knight's jump on board 4 can confuse someone who has never played chess.",
+     "The board keeps the kit's own look, so the snow shrine lives mostly in the story lines. Four boards without guards may be over before 8 minutes."
+    ],
+    "axes": {
+     "aesthetic": "narrative",
+     "loop": "explore",
+     "social": "solo",
+     "route": "zigzag"
+    },
+    "spectator_view": "No spectators are planned. Anyone nearby would see the whole board and could think along with the player.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Pleasant small puzzles, but with no guards there is little tension.",
+     "mr_fit": "Read as fit to the PC platform: the whole board is on one screen and needs no camera control.",
+     "players_fit": "Slow and forgiving, though piece moves are new to those who do not play chess.",
+     "buildability": "Simple boards that the code proves solvable, but the snow shrine cannot be modelled on them."
+    },
+    "confidence": "medium",
+    "genre": "tactics",
+    "why": "Thinking in your own time suits people who are new to action games. Removing guards keeps it calm, and changing the piece on each board gives variety without speed. Four boards match the four lanterns, with one short story line for each.",
+    "sources": [
+     "th-mda-submission",
+     "cs-pc-fantasy-story",
+     "th-replay-varied-stages",
+     "st-goal-label-agree"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "The Keeper's Last Round fits best because players new to action games can follow the whole story just by walking, with nothing to fail and every action explained."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "The Keeper's Last Round",
+  "logline": "You are a retired guardian, walking one last slow loop through a snow shrine to relight its 4 lanterns, remembering a little more at each of 8 stops.",
+  "pillars": [
+   "Nothing can go wrong: no danger, no clock, no hurry",
+   "Every stop tells one piece of the guardian's homecoming",
+   "Every action is explained in plain words before it is needed"
+  ],
+  "art": {
+   "style": "Storybook low-poly 3D, flat shaded, soft snow and warm lantern colours",
+   "mood": "Calm, tender and a little nostalgic, like coming home on a winter evening",
+   "prompt_style": "storybook low-poly 3D, flat shaded facets, soft pastel snow colours, warm amber lantern light, calm winter evening mood",
+   "palette": [
+    "#e8eef5",
+    "#a9bcd6",
+    "#5b6f94",
+    "#3f5a4c",
+    "#f2b45c",
+    "#9c4f3d"
+   ],
+   "palette_names": [
+    "Fresh snow",
+    "Evening blue",
+    "Dusk shadow",
+    "Pine green",
+    "Lantern amber",
+    "Gate wood"
+   ]
+  },
+  "key_art": {
+   "caption": "The last lantern stands ahead, and beyond it the wooden gate leads home.",
+   "prompt": "Third-person view from behind and slightly above an older guardian in a heavy winter cloak, walking a wide snowy path on a gentle hillside. Ahead stands a stone lantern with warm amber light, and beyond it a wooden shrine gate with a softly glowing portal inside. Low-poly pines, stone steps, a frozen pond and an old bell to the side, soft blue winter evening sky, storybook low-poly 3D, flat shaded facets, calm mood, no text"
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Back at the old gate",
+    "caption": "The intro card invites you to take one slow walk around the shrine you once guarded, and says the gate will take you home. The first path is straight and wide. Stops 1 and 2: \"Greet the old gate\" and \"Light the first lantern\".",
+    "player_does": "Reads the card and the key guide, then walks straight ahead to the first two stops."
+   },
+   {
+    "beat": "middle",
+    "title": "Boots and still water",
+    "caption": "The path bends gently uphill past things you left behind. Stops 3 to 6: \"Find your worn boots\", \"Light the second lantern\", \"Rest by the pond\" and \"Light the third lantern\".",
+    "player_does": "Follows the wide loop from stop to stop, resting and looking around for as long as they like."
+   },
+   {
+    "beat": "climax",
+    "title": "The bell at the top",
+    "caption": "At the highest-feeling part of the walk the old bell stands against the evening sky, with the whole shrine in view. Stop 7: \"Remember the bell\". The memory you came back for is here.",
+    "player_does": "Walks up to the bell, stops, and looks back over the pond and the path already walked."
+   },
+   {
+    "beat": "end",
+    "title": "The round is complete",
+    "caption": "The final label closes the story. Stop 8: \"Light the last lantern home\". The gate portal waits just beyond, back where the walk began.",
+    "player_does": "Walks to the fourth lantern, then through the gate to finish."
+   }
+  ],
+  "hud": [
+   "The label of the current stop, in a few plain words",
+   "Stops visited, shown as a count out of 8",
+   "Goal line: relight 4 lanterns, then walk home through the gate"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "The intro card tells the story. The rules explain each key: W, A, S and D to walk, the mouse to look around."
+   },
+   {
+    "t": "0:40",
+    "what": "A straight, wide first stretch to stop 1, the old gate, then stop 2, the first lantern."
+   },
+   {
+    "t": "2:00",
+    "what": "A gentle bend to stop 3, the worn boots, and stop 4, the second lantern."
+   },
+   {
+    "t": "3:40",
+    "what": "The quiet middle: stop 5, the frozen pond, then stop 6, the third lantern. Resting costs nothing."
+   },
+   {
+    "t": "5:30",
+    "what": "The climax: stop 7, the old bell, with a view over the whole shrine."
+   },
+   {
+    "t": "6:50",
+    "what": "Stop 8, the last lantern, whose label is the story's ending."
+   },
+   {
+    "t": "7:30",
+    "what": "Walk through the glowing gate. The walk ends at about 8:00, sooner or later at the player's own pace."
+   }
+  ],
+  "sketch": {
+   "shape": "route",
+   "path": [
+    [
+     0.5,
+     0.92
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.28,
+     0.72
+    ],
+    [
+     0.15,
+     0.55
+    ],
+    [
+     0.17,
+     0.33
+    ],
+    [
+     0.35,
+     0.17
+    ],
+    [
+     0.6,
+     0.15
+    ],
+    [
+     0.82,
+     0.3
+    ],
+    [
+     0.83,
+     0.58
+    ],
+    [
+     0.62,
+     0.88
+    ]
+   ],
+   "zones": [
+    {
+     "name": "Start of the walk",
+     "x": 0.5,
+     "y": 0.92,
+     "r": 0.05,
+     "kind": "start"
+    },
+    {
+     "name": "1 Greet the old gate",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "2 Light the first lantern",
+     "x": 0.28,
+     "y": 0.72,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "3 Find your worn boots",
+     "x": 0.15,
+     "y": 0.55,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "4 Light the second lantern",
+     "x": 0.17,
+     "y": 0.33,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "5 Rest by the pond",
+     "x": 0.35,
+     "y": 0.17,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "6 Light the third lantern",
+     "x": 0.6,
+     "y": 0.15,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "7 Remember the bell",
+     "x": 0.82,
+     "y": 0.3,
+     "r": 0.06,
+     "kind": "story"
+    },
+    {
+     "name": "8 Light the last lantern home",
+     "x": 0.83,
+     "y": 0.58,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Gate portal home",
+     "x": 0.62,
+     "y": 0.88,
+     "r": 0.06,
+     "kind": "goal"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a player aged 50 or over who is new to action games walk the first stretch using only the written key guide?",
+   "Does the walk fill about 8 minutes at a relaxed pace, or do quick walkers finish much earlier?",
+   "After the last lantern, can the player retell the guardian's story in their own words?",
+   "Is the next stop always easy to find without feeling lost?"
+  ],
+  "decisions": [
+   {
+    "what": "Main story and goal",
+    "choice": "A retired guardian relights four lanterns at a snow shrine",
+    "by": "creator",
+    "quote": "relight four lanterns"
+   },
+   {
+    "what": "Danger and time pressure",
+    "choice": "No hazards and no time limit; resting costs nothing",
+    "by": "option"
+   },
+   {
+    "what": "Number and kind of stops",
+    "choice": "8 stops: 4 lanterns and 4 quiet memories (gate, boots, pond, bell)",
+    "by": "option"
+   },
+   {
+    "what": "How actions are explained",
+    "choice": "The intro rules explain each key in plain words, and each stop has a short label",
+    "by": "creator",
+    "quote": "explain every action"
+   },
+   {
+    "what": "Session length",
+    "choice": "Paced for about 8 minutes of slow walking. With no clock, the real length depends on the player",
+    "by": "default"
+   },
+   {
+    "what": "Stop labels",
+    "choice": "Short, verb-first labels that name something the scenery shows",
+    "by": "card",
+    "card": "gn-runner-checkpoint-labels"
+   },
+   {
+    "what": "How the story ends",
+    "choice": "The last label, \"Light the last lantern home\", is the ending, and the intro card says the gate takes you home",
+    "by": "card",
+    "card": "st-last-label-is-ending"
+   },
+   {
+    "what": "Look and colours",
+    "choice": "Storybook low-poly, adapted to soft snow blues and lantern amber for the evening light",
+    "by": "card",
+    "card": "pt-style-storybook"
+   },
+   {
+    "what": "Climax moment",
+    "choice": "A quiet view at the bell instead of a challenge",
+    "by": "default"
+   },
+   {
+    "what": "What lighting a lantern means in play",
+    "choice": "Walking up to a lantern counts as relighting it: no button, no carrying. The flame itself is fixed scenery, so it does not change on arrival; the label tells the moment",
+    "by": "engine"
+   },
+   {
+    "what": "Order of the stops",
+    "choice": "The stops count only in order, and the gate finishes the walk after stop 8",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "solo",
+  "plan": {
+   "units": 8,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "evening",
+   "players_at_once": 1
+  },
+  "feelings": [
+   {
+    "feeling": "narrative",
+    "beat": "climax",
+    "how": "The bell brings back the memory the guardian returned for, after the gate, the boots and the pond have led up to it."
+   },
+   {
+    "feeling": "submission",
+    "beat": "middle",
+    "how": "A wide, gentle path past a frozen pond, with no danger and no clock, lets the player wander and rest freely."
+   },
+   {
+    "feeling": "narrative",
+    "beat": "end",
+    "how": "The last lantern's label closes the homecoming, and the gate returns the guardian to where the walk began."
+   }
+  ]
+ },
+ "build": {
+  "name": "The Keeper's Last Round",
+  "description": "A calm, unhurried walk around a snow shrine, relighting 4 lanterns over 8 stops.",
+  "game": {
+   "title": "The Keeper's Last Round",
+   "goal": "Relight 4 lanterns, then walk home through the gate.",
+   "story": "You guarded this snow shrine for many years, and now you have come back. Its 4 lanterns are waiting for you along one wide path. Take a slow walk past the old gate, your worn boots, the frozen pond and the bell, remembering a little at each. When the last lantern is lit, the gate will take you home.",
+   "rules": [
+    "To walk, hold a key: W goes forward, S goes back, A goes left and D goes right. Let go to stop.",
+    "To look around, move the mouse slowly left or right.",
+    "Visit the 8 stops in order. The label tells you which stop is next.",
+    "To visit a stop, walk up to it. There is nothing to press.",
+    "To light a lantern, just walk up to it. Its flame already glows, and the label tells you the moment.",
+    "Rest whenever you like. Nothing can go wrong, and there is no time limit.",
+    "After stop 8, walk through the glowing gate to finish."
+   ],
+   "timeLimit": null
+  },
+  "lighting": "evening",
+  "spectator_plan": "No spectators are planned, as this is a solo walk on a computer. Anyone nearby can simply enjoy the snowy shrine on the screen.",
+  "layout_brief": "PLATFORM AND MOOD: a runner for a computer, played with WASD and the mouse by one adult aged 50 or over who is new to action games. It is not MR: there is no real room and no spectator side, so the snow ground and scenery fill the whole view. Calm, tender, a little nostalgic. Lighting preset: evening. No void floor. 8 checkpoints, 0 hazards, no time limit. Pace: about 8 minutes of slow walking with rests.\n\nLOOK: storybook low-poly, flat shaded. Fresh snow #e8eef5 on the ground, evening blue #a9bcd6 on ice and distant snow, dusk shadow #5b6f94 on stone, pine green #3f5a4c on trees, lantern amber #f2b45c only on flames and the finish gate, gate wood #9c4f3d on gates and bell frame.\n\nSIZE AND AXES: ground 60 x 60 m, centre (0,0), x to the east, z to the south, edges at -30 and +30. Positions come from the approved sketch: x = (sketch x - 0.5) x 60, z = (sketch y - 0.5) x 60. If the land must be smaller, scale every position equally and keep the path at least 3 m wide. Keep all walking ground flat: no steps or ledges to climb. Height is suggested only by scenery outside the path.\n\nROUTE: one wide clockwise loop, 4 m wide, about 132 m in total (7.2 + 14.1 + 12.8 + 13.2 + 14.5 + 15.1 + 16.0 + 16.8 + 22.0, rounded). Round every turn into a gentle bend. Spawn at (0, 25.2), facing north toward stop 1.\n\nCHECKPOINTS IN ORDER (exact label, position, scenery). Put each touch point on the path centre and its prop beside the path, at least 2.5 m from the centre line:\n1. \"Greet the old gate\" at (0, 18). Two weathered wooden gate posts with a beam, centred on the path and open 6 m wide, so the first stretch from spawn is straight and 5 m wide.\n2. \"Light the first lantern\" at (-13.2, 13.2). Stone lantern about 1.6 m tall on the outer (west) side, amber flame.\n3. \"Find your worn boots\" at (-21, 3). A pair of old boots on a low flat stone, about 0.5 m high, on the outer (west) side with a small pine behind. If no boots model exists, build them from simple shapes.\n4. \"Light the second lantern\" at (-19.8, -10.2). Matching stone lantern on the outer (west) side.\n5. \"Rest by the pond\" at (-9, -19.8). Frozen pond about 10 x 7 m on the inner side, centred near (-5, -11), flat pale ice, with a bench facing it at the outer edge of the path.\n6. \"Light the third lantern\" at (6, -21). Matching stone lantern on the outer (north) side.\n7. \"Remember the bell\" at (19.2, -12). THE CLIMAX: an old bell in a wooden frame about 3 m tall on the outer (east) side, against the evening sky. Widen the path here to a 6 m resting place. Looking west and south-west, the player sees the pond and the path already walked, so keep that view open.\n8. \"Light the last lantern home\" at (19.8, 4.8). Matching stone lantern on the outer (east) side. This label is the ending of the story.\nPORTAL: at (7.2, 22.8), after stop 8, a wooden shrine gate with a soft amber glow, about 4 m wide and 4 m tall, turned to face the player arriving from the north-east. It stands 7.6 m from spawn, so the walk ends where it began. The stretch from stop 8 is 22 m: keep it wide, with the gate in view all the way.\n\nHAZARDS: 0. Place no red circles and nothing that looks like danger, not even on the pond ice.\n\nHERO PIECES: the small shrine hall near (4, 0), about 6 x 5 m and 4 m tall, the landmark seen from the loop; the bell; the glowing gate; the 4 matching lanterns. All 4 flames are fixed scenery, alight from the start, and do not change on arrival. Use exactly 4 stone lanterns in the whole land so the count is clear.\n\nVIGNETTES AND BACKDROP: snowy pines in loose groups outside the loop, 5 m or more from the path centre, taller to the north to suggest the hillside. A few short decorative stone steps belong only at the shrine hall, off the path. Low snow mounds fill gaps. No people, creatures or other characters.\n\nKEEP CLEAR: the full path width, 1.5 m around every touch point, the straight line from spawn to stop 1, the bell's view to the pond, and the approach to the portal. Inside the loop use only the hall, the pond and low mounds, so landmarks stay visible. Keep solid scenery at least 2 m from the ground edge and away from where a player could get caught.\n\nFROM THE SPAWN: the player sees a broad straight snow path to the old gate, with the shrine hall behind it and dark pines under an evening sky. The glowing gate is close by on the right, showing where the walk will end.\n\nTEXT: nothing the player reads mentions scoring, ranking, hurry or danger.",
+  "followed": [
+   {
+    "what": "Main story and goal",
+    "how": "The story and goal send the retired guardian to relight exactly 4 lanterns at the snow shrine."
+   },
+   {
+    "what": "Danger and time pressure",
+    "how": "0 hazards, time limit null, and a rule saying rest is free and nothing can go wrong."
+   },
+   {
+    "what": "Number and kind of stops",
+    "how": "8 checkpoints: lanterns at 2, 4, 6 and 8; gate, boots, pond and bell at 1, 3, 5 and 7."
+   },
+   {
+    "what": "How actions are explained",
+    "how": "The rules explain each key, the mouse and how to visit a stop, and every stop has a short label."
+   },
+   {
+    "what": "Session length",
+    "how": "A loop of about 132 m with resting places, paced for about 8 minutes with no clock."
+   },
+   {
+    "what": "Stop labels",
+    "how": "All 8 approved verb-first labels are kept word for word, each beside the thing it names."
+   },
+   {
+    "what": "How the story ends",
+    "how": "Stop 8 is \"Light the last lantern home\", and the intro card says the gate will take you home."
+   },
+   {
+    "what": "Look and colours",
+    "how": "Storybook low-poly in the approved six colours, with amber kept for flames and the finish gate."
+   },
+   {
+    "what": "Climax moment",
+    "how": "Stop 7 has a wide resting place at the bell with an open view back over the pond and path."
+   },
+   {
+    "what": "What lighting a lantern means in play",
+    "how": "Walking up is enough. A rule says the flame already glows, and the layout keeps flames fixed."
+   },
+   {
+    "what": "Order of the stops",
+    "how": "A rule says to visit the 8 stops in order, and the gate finishes the walk after stop 8."
+   }
+  ],
+  "counts": {
+   "checkpoints": 8,
+   "hazards": 0
+  },
+  "sources": [
+   {
+    "field": "timeLimit",
+    "value": "null",
+    "by": "prototype"
+   },
+   {
+    "field": "lighting",
+    "value": "evening",
+    "by": "prototype"
+   },
+   {
+    "field": "checkpoints",
+    "value": "8",
+    "by": "prototype"
+   },
+   {
+    "field": "hazards",
+    "value": "0",
+    "by": "prototype"
+   },
+   {
+    "field": "story wording",
+    "value": "inviting, calm words",
+    "by": "card",
+    "card": "st-feel-submission-words"
+   },
+   {
+    "field": "lantern count",
+    "value": "4 in story, goal and labels",
+    "by": "card",
+    "card": "st-goal-label-agree"
+   },
+   {
+    "field": "ground size",
+    "value": "60 x 60 m",
+    "by": "default"
+   },
+   {
+    "field": "path width",
+    "value": "4 m, wider at stops 1 and 7",
+    "by": "default"
+   },
+   {
+    "field": "shrine hall",
+    "value": "landmark inside the loop",
+    "by": "default"
+   },
+   {
+    "field": "stop order",
+    "value": "in order, then the gate",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

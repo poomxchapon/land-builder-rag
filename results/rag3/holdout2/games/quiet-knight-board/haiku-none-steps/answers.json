@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Quiet Board Walk",
+    "genre": "runner",
+    "pitch": "The player walks a 4 by 4 metre floor as a chess piece through a short sequence of ordered checkpoints. Hazard circles mark spots that gently send the player back to the last checkpoint, with no penalty beyond a calm reset.",
+    "core_loop": "Step to the next checkpoint, read the visible hazard pattern, move around it, reach the portal. Hazards are fixed and telegraphed, so the route is always learnable.",
+    "why_it_fits": "Runner uses real floor walking in Quest mixed reality, so the room stays visible and the player feels grounded. Fixed hazards and a fixed order suit a group that values predictability. No timer means nothing cuts a player off."
+   },
+   {
+    "title": "Chapter Duel",
+    "genre": "battle",
+    "pitch": "The player fights a single fixed boss through calm, chaptered sword exchanges.",
+    "core_loop": "Observe the boss attack, respond with a parry or dodge, advance a chapter.",
+    "why_it_fits": "Fixed boss and chapters are predictable, but combat relies on quick reactions and sword swings across a room. That risks physical intensity and a sense of threat that conflicts with the calm, in-control feeling the group wants."
+   },
+   {
+    "title": "Rhythm Guard Board",
+    "genre": "tactics",
+    "pitch": "The player moves a chess piece across a 6 by 8 board while guards advance on a steady beat, avoiding their reach.",
+    "core_loop": "Wait for the beat, read the guard positions, step to a safe square, repeat until the portal square is reached.",
+    "why_it_fits": "Chess suits several members, and a regular beat makes guard movement predictable. However, a 6 by 8 board on a floor and a moving beat add timing pressure, and the group asked for no countdowns or sudden pressure."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Quiet Board Walk is the best match. Runner in mixed reality keeps the player aware of the room and grounded on the floor. Fixed, telegraphed hazards in a set order deliver the predictability the group needs. Having no timer and only gentle resets avoids sudden endings, and the checkpoint progression can give the quiet pride and control the group wants. Turn-taking among eight players fits a sequence that can be paused between runs.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Sword combat involves quick reactions and physical swings, which conflict with the calm, low-intensity experience the group needs and could cause distress."
+   },
+   {
+    "genre": "tactics",
+    "why": "The beat-driven guard movement adds timing pressure that could feel like a countdown, and the group specifically asked to avoid sudden pressure. The chess interest is still served better by the runner's piece-walking framing."
+   }
+  ],
+  "said_to_creator": "Option 1 is chosen. Because the runner genre has a portal ending and checkpoint resets rather than a fixed clock, every session can be paused or stopped by a player at any time with no forced ending. Please confirm that the hazard resets stay gentle and that no on-screen timers or public rankings are shown, since the group asked for none of those. Leaderboards are available in the tool for races, so please leave them off or hidden for this group."
+ },
+ "r2": {
+  "prototype_md": "# Quiet Board Walk: Prototype Decisions\n\n1. **Look**\n- A calm, low-saturation chessboard-inspired floor overlay on a 4 x 4 metre area, with soft grey and cream tiles.\n- The player's chess piece (a simple knight-shaped marker) glows gently in a warm, steady colour.\n- Checkpoints are shown as soft pale rings. The portal is a quiet, slowly breathing light.\n- Hazard circles are clearly outlined in a muted amber with a faint, unchanging edge so they are easy to read and never flash.\n- No sudden motion, no sharp sounds, no particle bursts.\n\n2. **Story beats**\n- There is no narrative pressure. A single short line of text appears on the first start: \"Walk your piece to the light.\"\n- Each checkpoint reached gives a soft tone and a faint ring fill, with no speech.\n- The portal completion shows a calm message: \"Route complete.\" No fanfare.\n\n3. **The flow, with times**\n- Start screen: the player sees the floor and the piece, with no countdown (0 s).\n- Intro hint: about 5 s, then it fades on its own.\n- Route traversal: the player walks from the start to checkpoint 1, then 2, then 3, ending at the portal. No time limit on any step.\n- Hazard reset: if the player steps into a hazard circle, the piece pauses for about 2 s, then gently returns to the last checkpoint with a soft fade.\n- Between players: a 10 s pause with a plain \"Next player\" prompt, which the player can skip at any time.\n- Route completion: the portal stays lit until the player chooses to leave. Nothing ends the session automatically.\n\n4. **The rules the player reads**\n- Walk to each ring in order.\n- Avoid the amber circles. Touching one returns you to the last ring, with no penalty.\n- Hazards never move. Their pattern is shown from the start.\n- Take your time. Nothing counts down.\n\n5. **Scoring**\n- No score, no leaderboard, no ranking shown to anyone.\n- The only record is a private count of completed routes per player, visible only to that player, and it can be turned off.\n\n6. **What happens at the end**\n- The player completes the route and the portal glows. They can choose to repeat the route, switch player, or exit calmly.\n- The session never ends on its own. No timers, no sudden cut-offs.\n\n7. **Playtest questions**\n- Can players read the hazard pattern from the start without help?\n- Do the amber circles feel clear without feeling alarming?\n- Does the gentle reset feel calm, or does it feel like a setback?\n- Is the \"Next player\" pause comfortable, or does it need to be longer or skippable?\n- Do players want to watch on a tablet, and does watching feel respectful?\n- Is the route length right for a single session in a 4 x 4 metre room?",
+  "plan": {
+   "units": 3,
+   "hazards": 4,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've written the prototype decisions for Quiet Board Walk. The plan uses 3 ordered checkpoints, 4 fixed hazard circles, no time limit and no turn limit, and one player at a time. Hazards never move and touching one only returns the piece gently to the last checkpoint. There is no score, no public ranking, and nothing ends the session on its own. The playtest questions focus on whether the hazard pattern is readable and whether the reset feels calm to your group."
+ },
+ "r3": {
+  "build_md": "1. Genre: runner. Platform: Quest mixed reality, with PC keyboard fallback.\n2. Floor area: 4 x 4 metres, soft grey and cream chessboard-style overlay, low saturation.\n3. Route: 3 ordered checkpoints (rings), then 1 portal, in fixed sequence.\n4. Hazards: exactly 4 amber circles, fixed positions, never moving, shown from start with a faint unchanging outline. No flashing.\n5. Player piece: knight-shaped marker with a gentle steady warm glow.\n6. Hazard reset: on contact, pause piece for 2 s, then soft fade back to last checkpoint. No penalty counter.\n7. Intro hint: text \"Walk your piece to the light.\" shown for 5 s, then fades out on its own.\n8. Checkpoint reached: soft tone and faint ring fill. No speech.\n9. Portal: slow breathing light. On completion show \"Route complete.\" No fanfare.\n10. Timers: none. time_limit_s and turn_limit_s are null. No automatic session end.\n11. Players at once: 1. Between players: 10 s pause with plain \"Next player\" prompt, skippable at any time.\n12. Ending choices: repeat route, switch player, or exit calmly. Portal stays lit until player chooses.\n13. Scoring: none shown. Optional private per-player count of completed routes, visible only to that player, toggleable off.\n14. Leaderboard: none. No public ranking.\n15. Audio/visual: no sudden motion, no sharp sounds, no particle bursts.\n16. Tablet spectator view: optional, read-only, no ranking shown.",
+  "said_to_creator": "The build plan is ready for Quiet Board Walk. It sets up a calm runner with 3 checkpoints, 4 fixed amber hazards, a 2 s gentle reset, and no timers or automatic endings. Players can skip the 10 s pause between turns, and no public ranking is shown."
+ }
+}

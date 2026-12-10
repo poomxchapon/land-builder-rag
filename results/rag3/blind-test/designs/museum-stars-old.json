@@ -1,0 +1,808 @@
+{
+ "id": "museum-stars",
+ "set": "fortal",
+ "arm": "old",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 42.998,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 15687,
+    "output": 4380,
+    "thinking": 0
+   },
+   "rag": [
+    "un-use-desired-feelings-to-choose-the",
+    "th-target-feelings-guide-design-options",
+    "pu-museum-companion",
+    "pu-party-birthday-star",
+    "cs-office-team-building",
+    "pu-edu-solar-system",
+    "th-ask-for-feelings-as-playable-verbs",
+    "cs-couple-date",
+    "un-question-feelings-plain"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 65.508,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.plan.time_limit_s: a experience game has no time limit (its clock counts up for the leaderboard): set it to null and do not promise a countdown"
+    ]
+   ],
+   "usage": {
+    "input": 38116,
+    "output": 7213,
+    "thinking": 0
+   },
+   "rag": [
+    "pt-pillars-by-feeling",
+    "pt-pal-forest-spirits",
+    "pt-pal-music-stage",
+    "pu-fact-check-learning-content-and-its",
+    "sp-tracked-player-loss-recovery",
+    "th-party-game-seconds-to-understand",
+    "pu-edu-debrief",
+    "sp-colour-contrast",
+    "un-use-desired-feelings-to-choose-the"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 168.492,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: script"
+    ]
+   ],
+   "usage": {
+    "input": 50506,
+    "output": 20216,
+    "thinking": 0
+   },
+   "rag": [
+    "sp-tracked-player-loss-recovery",
+    "pu-fact-check-learning-content-and-its",
+    "sp-colour-contrast",
+    "un-use-desired-feelings-to-choose-the",
+    "pu-play-first-then-choose-a-creative",
+    "sp-players-seniors"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Colours of the Lost Map",
+    "pitch": "The old star map has lost its stars, and each piece glows blue, white, yellow or red. Four visitors search the floor together, carry the pieces home and discover what a star's colour really means.",
+    "core_loop": "Find a glowing star piece, look at its colour, carry it to the matching part of the central map, then watch that part light up.",
+    "mechanics": "Experience, two stages in 420 s: 10 s countdown, stage 1 of 170 s, 20 s break, stage 2 of 170 s, 50 s results. Stage 1: pieces rest at waist height at four search spots, with enough for everyone, and players place them in four colour zones on the map. Stage 2: the map asks for an order from coolest to hottest (red, yellow, white, blue). Each player carries one colour and the group agrees on the order by talking. A piece set in the wrong place drifts gently back to its search spot. The last goal is to gather on the finished map, where the one fact appears: blue stars are hotter than red stars. A stage also ends when its time is up, so nobody gets stuck. Results give every player a kind title, with the MVP shown as 'Guiding Light'.",
+    "feelings": [
+     "discovery",
+     "fellowship"
+    ],
+    "feelings_how": "Discovery comes from finding the pieces and working out the colour rule; fellowship comes from agreeing on the order and gathering on the map together.",
+    "environment_fit": "The map sits in the middle of the 15 x 8 m field with four search spots around it, all at least 1 m from the edge and 1.5 m apart. The real hall stays visible, and steady indoor light keeps the four colours readable. Nothing is placed overhead.",
+    "players_fit": "Pick up, carry and place is easy for ages 12 to 70 and for first-timers. Four players and four colours mean everyone always has a job, and a shape on each colour helps colour-blind visitors.",
+    "theme": "Antique star chart: deep blue floor, gold lines, brass stands, glowing star pieces",
+    "lighting": "night",
+    "route": "Hub: from the central map out to four search spots and back, at walking pace",
+    "risks": [
+     "The centre can get busy when four people place pieces at once; the four zones must be well spread.",
+     "A group that already knows the colour fact may solve stage 2 quickly."
+    ],
+    "axes": {
+     "aesthetic": "discovery",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Visitors at the side see four people fan out, carry things carefully to the centre, discuss an order and finally stand together. They can encourage the group, and talk afterwards about what it learned.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Finding and sorting is satisfying, but the puzzle is light for a 7 min session.",
+     "mr_fit": "The hub uses the whole 15 x 8 m floor, though the centre may get crowded.",
+     "players_fit": "One simple action and four equal jobs suit ages 12 to 70 and four at once.",
+     "buildability": "It needs only find, carry, place and gather, which an experience supports directly."
+    },
+    "confidence": "high",
+    "genre": "experience",
+    "why": "The brief asks to bring pieces to the right place, and here the right place is itself the lesson: colour shows how hot a star is. Learning by doing keeps it calm, and shared sorting gives four visitors a reason to talk.",
+    "sources": [
+     "un-use-desired-feelings-to-choose-the",
+     "th-target-feelings-guide-design-options",
+     "pu-museum-companion"
+    ]
+   },
+   {
+    "title": "The Orion Walk",
+    "pitch": "Orion looks flat in the sky, but it is not. Rebuild it as a giant model on the floor, walk among its stars, then stand together at 'Earth' and see the familiar shape appear.",
+    "core_loop": "Explore the ring for a star piece, carry it to the stand at its true place in the model, and walk on to see how the pattern changes.",
+    "mechanics": "Experience, two stages in 420 s: 10 s countdown, stage 1 of 170 s, 20 s break, stage 2 of 170 s, 50 s results. Stage 1: players find pieces for four bright stars of Orion (Betelgeuse, Bellatrix, Rigel, Saiph) and set them on stands. Stage 2: they bring the three belt stars (Alnitak, Alnilam, Mintaka) and a map lens, one piece for each player, then gather on the Earth spot where the lines join into the pattern. The one fact: the stars of a constellation can lie at very different distances from us. The intro says the model is not to scale. Wrong placements drift back softly, and every player receives a title, with the MVP shown as 'Pathfinder'.",
+    "feelings": [
+     "fellowship",
+     "discovery"
+    ],
+    "feelings_how": "Fellowship peaks when all four stand at Earth and share the reveal; discovery comes from walking inside a pattern people usually see only from afar.",
+    "environment_fit": "The 15 m length gives the model real depth, which a screen cannot offer. Stands are kept at least 1.5 m apart and 1 m from the edge, with stars at chest height. The real room stays visible around the model, and steady light suits slow looking.",
+    "players_fit": "Slow walking suits newcomers and older visitors, each player has a piece to carry in both stages, and teenagers get a surprising spatial idea.",
+    "theme": "Quiet observatory: midnight blue floor, silver paths, round stone stands, warm star lights",
+    "lighting": "evening",
+    "route": "One gentle loop around the model that ends at the shared Earth spot",
+    "risks": [
+     "The reveal depends on viewing position: four people at one spot see slightly different angles, so the lines need to be forgiving.",
+     "The distances cannot be to scale on 15 m, so the intro must say so clearly."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "explore",
+     "social": "together",
+     "route": "loop"
+    },
+    "spectator_view": "People at the side see the group stroll in a circle, point things out and come together for one shared pause at the end. They can greet the group as it finishes and ask what it saw.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 3
+    },
+    "scores_why": {
+     "fun": "The final reveal is memorable, but the first minutes are quiet.",
+     "mr_fit": "Walking around a model in depth is something only a real floor and headset can give.",
+     "players_fit": "Calm and easy to do, though the depth idea needs a clear hint for some visitors.",
+     "buildability": "Carry and gather are simple, but lining up the pattern needs careful tuning and testing."
+    },
+    "confidence": "medium",
+    "genre": "experience",
+    "why": "It turns the large floor into the lesson, so visitors discover with their own legs that a constellation has depth. The shared Earth spot gives the group one clear moment together, which serves both feelings of the brief.",
+    "sources": [
+     "pu-edu-solar-system",
+     "th-ask-for-feelings-as-playable-verbs",
+     "cs-office-team-building"
+    ]
+   },
+   {
+    "title": "Keepers of the Star Map",
+    "pitch": "Slow dust clouds are drifting over the museum's star map. Four keepers carry the stars home, sweep the dust aside and help each other until the map shines again.",
+    "core_loop": "Fetch a star piece from the far side, carry it back to the map while teammates clear slow dust clouds, then swap jobs.",
+    "mechanics": "Co-op game in phases, 420 s: 10 s countdown, phase 1 of 90 s, 15 s break, phase 2 of 100 s, 15 s break, a 130 s boss, 60 s results. Two players fetch pieces and two clear dust, and they may swap at any time. Clouds come from outside the field, at least 4 m from anyone, after a warning, and fade after 2-3 touches of a light wand. Phase 2 adds more clouds, never faster ones. The boss is one great slow cloud over the map: players bring the last pieces to its edge to thin it out. A keeper covered in dust rests until a teammate stands beside them, and there is no game over. The one fact, shown when the map is clear: stars are born inside clouds of gas and dust. Everyone receives a title, with the MVP shown as 'Star Keeper'.",
+    "feelings": [
+     "fellowship",
+     "discovery"
+    ],
+    "feelings_how": "Fellowship comes from fetching and clearing for each other; discovery comes when the dust turns out to be the kind of place where stars are born.",
+    "environment_fit": "The map lies at one end of the 15 m field and the pieces at the other, so carrying uses the full length. Clouds drift in from beyond the edges at waist to chest height, the real walls stay visible and the indoor light keeps soft clouds readable.",
+    "players_fit": "Four players split into two pairs with jobs that need each other. It is the most active option but stays at walking pace, and clouds that are slow suit visitors with little headset practice.",
+    "theme": "Soft nebula: violet floor, pastel clouds, brass star map, gold star pieces",
+    "lighting": "studio",
+    "route": "Out and back along the 15 m length, between the star pieces and the map",
+    "risks": [
+     "Clouds coming in may feel less calm than the brief asks, so they need to be few and gentle.",
+     "First-timers must learn both carrying and clearing in the short practice."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "story",
+     "social": "together",
+     "route": "out-and-back"
+    },
+    "spectator_view": "People at the side see carriers crossing the floor, teammates waving clouds aside and one player walking over to help another. They can cheer softly when the group gathers at the map.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "It has the most variety and teamwork, with a clear ending.",
+     "mr_fit": "It uses the full 15 m length, but the traffic is mostly along one line.",
+     "players_fit": "Pair jobs suit four at once, but foes stretch the calm wish and the 12 to 70 range.",
+     "buildability": "Foes, carrying, reviving and a boss are standard, but gentle pacing needs tuning."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "Some groups enjoy calm more when there is something to look after, and this makes teamwork necessary at every moment. The ending changes how visitors see the dust: it first seems a nuisance, then they learn that stars are born in such clouds.",
+    "sources": [
+     "un-use-desired-feelings-to-choose-the",
+     "cs-office-team-building",
+     "th-ask-for-feelings-as-playable-verbs"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Colours of the Lost Map fits best because placing each piece correctly teaches the star fact itself, calmly, with an equal job for all four visitors."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Colours of the Lost Map",
+  "logline": "You are four star-map keepers who find glowing star pieces, carry them home together and discover what a star's colour really tells you.",
+  "pillars": [
+   "Every piece carried home reveals more of the map",
+   "Four people, four colours: the order is agreed by talking",
+   "No rush and no way to lose: a wrong place only means try again"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: an antique star chart in deep blue and gold on the real floor",
+   "mood": "Calm, curious and quietly wondrous",
+   "prompt_style": "stylized low-poly 3D, flat shaded, antique star chart floor in deep blue with thin gold lines, brass stands, softly glowing star pieces, calm museum mood",
+   "palette": [
+    "#14264f",
+    "#d9b45b",
+    "#5aa9ff",
+    "#f4f6ff",
+    "#ffd84a",
+    "#e8503a"
+   ],
+   "palette_names": [
+    "Chart blue",
+    "Brass gold",
+    "Blue star",
+    "White star",
+    "Yellow star",
+    "Red star"
+   ]
+  },
+  "key_art": {
+   "caption": "Four visitors bring four colours home to the lost star map.",
+   "prompt": "Eye-level view through a mixed reality headset in a real indoor hall with its walls and steady light visible; only the floor is changed into a deep blue antique star chart with thin gold lines. Four adults and teenagers wearing headsets stand calmly around a wide circular map, spaced well apart, each holding one softly glowing low-poly star piece at waist height: a red circle, a yellow triangle, a white square and a blue diamond. Four low brass stands wait in the distance. Other visitors watch from the side. Stylized low-poly flat shaded virtual objects, calm soft glow, no text, no logos, nothing overhead."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "The map has lost its stars",
+    "caption": "The floor becomes a dark blue chart with four empty zones, each marked with a colour and a shape. Four brass stands glow softly around it.",
+    "player_does": "Looks around, walks to a nearby stand and picks up a first star piece."
+   },
+   {
+    "beat": "middle",
+    "title": "Bring the colours home",
+    "caption": "Pieces are carried from the four stands to the matching zones. Each one that fits lights up more gold lines of the chart.",
+    "player_does": "Finds a piece, carries it at walking pace, places it in the zone with the same colour and shape, then goes back for another."
+   },
+   {
+    "beat": "climax",
+    "title": "From coolest to hottest",
+    "caption": "The four zones now form a path with only its two ends named: Coolest and Hottest. Each player has one colour, and the group must work out where each belongs. A piece in the wrong place drifts gently back to its stand.",
+    "player_does": "Takes one colour, talks with the others, places it and watches whether it stays."
+   },
+   {
+    "beat": "end",
+    "title": "What the colours tell us",
+    "caption": "The four stars shine together. Everyone gathers on the finished map, where one line appears: \"Blue stars have hotter surfaces than red stars.\" Every player then receives a kind title.",
+    "player_does": "Stands with the others on the map, reads the fact and sees their title."
+   }
+  ],
+  "hud": [
+   "One short line saying what to do next",
+   "Map progress shown as lit stars on the floor",
+   "A gentle glow on stands that still hold pieces"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "After practice, staff press Start: a calm 10 s get-ready moment."
+   },
+   {
+    "t": "0:10",
+    "what": "Stage 1 (up to 170 s): find 12 pieces at four stands and carry them to the four matching zones. The group moves on when all are home, or when the stage reaches its length."
+   },
+   {
+    "t": "3:00",
+    "what": "Break (20 s): the map glows, players rest, and the next goal is shown in one line."
+   },
+   {
+    "t": "3:20",
+    "what": "Stage 2 (up to 170 s): each player takes one colour, and the group agrees on the order from coolest to hottest. A gentle hint comes after 90 s."
+   },
+   {
+    "t": "5:40",
+    "what": "Around this time the order is complete: the group gathers on the map and the fact appears."
+   },
+   {
+    "t": "6:10",
+    "what": "Results (50 s): the fact is shown again, even if the order was not finished, and everyone receives a title."
+   },
+   {
+    "t": "7:00",
+    "what": "Session ends. Headsets come off, then an optional 3 min talk with the watchers: what happened, why that order, and where is it true in the sky?"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Start line",
+     "x": 0.5,
+     "y": 0.86,
+     "r": 0.04,
+     "kind": "start"
+    },
+    {
+     "name": "Star map: four colour zones and gather circle",
+     "x": 0.5,
+     "y": 0.46,
+     "r": 0.17,
+     "kind": "goal"
+    },
+    {
+     "name": "Search stand, upper left",
+     "x": 0.17,
+     "y": 0.23,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Search stand, upper right",
+     "x": 0.83,
+     "y": 0.23,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Search stand, lower left",
+     "x": 0.17,
+     "y": 0.77,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Search stand, lower right",
+     "x": 0.83,
+     "y": 0.77,
+     "r": 0.05,
+     "kind": "story"
+    },
+    {
+     "name": "Other visitors, outside the field",
+     "x": 0.5,
+     "y": 0.97,
+     "r": 0.03,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can a first-time headset user, including someone near 70, pick up and place a piece within 30 s without staff help?",
+   "Do all four players talk about the order in stage 2, or does one person decide?",
+   "Can four people place pieces around the map without crowding each other?",
+   "Afterwards, can players say in their own words that blue stars have hotter surfaces than red stars?"
+  ],
+  "decisions": [
+   {
+    "what": "Main action",
+    "choice": "Carry star pieces to the right zone of the map",
+    "by": "creator",
+    "quote": "bringing pieces to the right place"
+   },
+   {
+    "what": "The one fact",
+    "choice": "Blue stars have hotter surfaces than red stars. It appears after the group has worked out the order, and again at the results.",
+    "by": "option"
+   },
+   {
+    "what": "Calm play",
+    "choice": "Walking pace, no hazards, no foes, no losing. Wrong pieces return gently, players read only kind words, and no clock is shown.",
+    "by": "default"
+   },
+   {
+    "what": "Session shape",
+    "choice": "10 s get-ready, 170 s stage, 20 s break, 170 s stage, 50 s results: 420 s in all",
+    "by": "option"
+   },
+   {
+    "what": "Climax moment",
+    "choice": "Four players, four colours and one shared order from coolest to hottest",
+    "by": "option"
+   },
+   {
+    "what": "Number of pieces",
+    "choice": "12 in stage 1 (three per colour) and 4 in stage 2 (one each)",
+    "by": "default"
+   },
+   {
+    "what": "Colour-blind support and hints",
+    "choice": "Circle for red, triangle for yellow, square for white, diamond for blue. The shapes give no clue to the order. After 90 s in stage 2 a gentle hint shows the coolest colour.",
+    "by": "default"
+   },
+   {
+    "what": "Readable colours",
+    "choice": "Deep blue floor with bright pieces, so nothing red or orange lies under the markers",
+    "by": "card",
+    "card": "sp-colour-contrast"
+   },
+   {
+    "what": "Checking the science",
+    "choice": "An astronomer or educator reviews the fact, the colour order and all wording before the final version",
+    "by": "card",
+    "card": "pu-fact-check-learning-content-and-its"
+   },
+   {
+    "what": "Talk after play",
+    "choice": "An optional 3 min talk after the headsets come off, outside the 7 min session",
+    "by": "card",
+    "card": "pu-edu-debrief"
+   },
+   {
+    "what": "End of a stage",
+    "choice": "A stage ends when its goal is met or it reaches its set length, so nobody gets stuck. There is no overall time limit to beat. Everyone receives a title.",
+    "by": "engine"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 2,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "night",
+   "players_at_once": 4
+  },
+  "feelings": [
+   {
+    "feeling": "discovery",
+    "beat": "climax",
+    "how": "By trying and watching which pieces stay, the group works out that colour shows how hot a star's surface is."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "Each player holds one colour, so the order is worked out by talking and placing together."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "end",
+    "how": "Everyone stands together on the finished map and each person receives a kind title."
+   }
+  ]
+ },
+ "build": {
+  "name": "Colours of the Lost Map",
+  "description": "A calm seven-minute walk for four visitors who carry star pieces home and discover what a star's colour reveals.",
+  "game": {
+   "title": "Colours of the Lost Map",
+   "goal": "Bring the star pieces home, then find their order from coolest to hottest together.",
+   "story": "The old star map has lost its stars. Its pieces wait in four glowing search spots, in red, yellow, white and blue. You are the four keepers of the map: carry the pieces home, talk together, and discover what a star's colour really tells you.",
+   "rules": [
+    "Walk to a search spot and pick up one star piece at a time.",
+    "First, carry each piece to the place with the same colour and shape.",
+    "Next, put one piece of each colour in order from coolest to hottest. Talk it over together.",
+    "A piece in the wrong place drifts back to a search spot. Just try again.",
+    "When all four stars shine, gather in the gold circle to read what the map has to tell.",
+    "Always walk. There is no hurry and no way to lose."
+   ]
+  },
+  "gdd": {
+   "pitch": "Four museum visitors rebuild a lost star map by carrying pieces to the right place, and discover together that a star's colour shows how hot its surface is.",
+   "players": "Museum visitors aged 12 to 70, four at once. Some have tried VR. The only action is to walk, pick up, carry and place.",
+   "space": "The 15 x 8 m field stays clear, with old stones around it at night. Four map stations form an arc at (-3, 1.6), (-1.3, -1.6), (1.3, -1.6) and (3, 1.6), at least 2.6 m apart. Four gold search spots are at (±5.2, ±2.2), with pieces at least 1 m inside the edge. Players start along z = 0. The gather circle is at (0, 0.4) with a 1.6 m radius. No foes enter the field.",
+   "core_loop": "Find a star piece, look at its colour and shape, carry it to a place on the map, and watch whether it stays and lights up.",
+   "session_flow": "Wait, 60 s: practise with four pieces that any map place accepts, until staff press Start. Countdown, 10 s: calm get-ready moment. Stage 1, up to 170 s: carry 12 pieces, three per colour, to the places with matching colour and shape. Break, 20 s: rest and read the next goal. Stage 2, up to 170 s: agree on the order of four pieces from coolest to hottest, with a hint after 90 s. Once the order is right, gather in the gold circle and read the fact. The stage closes 8 s after the fact appears. If the group has not gathered after 25 s, the fact appears anyway. Results, 50 s: the fact again and a kind title for everyone. The full length is 420 s, and stages may end early.",
+   "roles": "Stage 1: everyone searches and carries, and can call out where a colour belongs. Stage 2: four players look after one colour each, and no one can complete the order without agreeing where the others belong. With fewer players, each carries more pieces. With five or six, the extra players advise on the order and join the gathering.",
+   "scoring": "The engine silently keeps one team total and a record of what each player did. Nothing players read in this design mentions it. Pieces brought home feed the found titles, stars set in order feed the hit titles (there are no foes), and gathering feeds the help titles. The MVP is shown kindly as Guiding Light and every player receives a title.",
+   "safety": "Walking pace only, no foes, hazards, running, flashes or shaking. Nothing is at head height and the floor stays solid. Stations and search spots are well apart and inside the 1 m edge margin. Anyone unsteady can take part from the side by helping to discuss the order.",
+   "staff": "Staff run practice and press Start, and can skip, end or reset with a hold to confirm. They see every headset, help a stuck player by pointing at the hint line, and stop the group if a headset loses tracking. After the headsets come off, they may lead an optional 3 min talk: what happened, why that order, and where is it true in the sky?",
+   "spectators": "Other visitors stand outside the field along the near side. They see four people fan out, carry pieces to the middle, discuss an order and gather together. They can encourage the group and join the talk afterwards.",
+   "test_plan": "Bot test: the session reaches results with 1, 4 and 6 players, wrong pieces always return, both goals can fill, and leftover pieces are cleared between stages. First real test: can a 12-year-old and a 70-year-old read the labels and shapes? Does the centre stay uncrowded? Does the group talk in stage 2? Can they say the fact in their own words? Check that the engine shows no clock or points to players. An astronomer or educator reviews the fact, colour order and wording before the final version.",
+   "standard": [
+    {
+     "rule": "space-venue",
+     "how": "Four players walk the fixed 15 x 8 m field with their own legs."
+    },
+    {
+     "rule": "space-clear-lines",
+     "how": "Map stations, spawn line and search spots are at least 1.5 m apart, and nothing to reach is within 1 m of the edge."
+    },
+    {
+     "rule": "space-safe-spawns",
+     "how": "The game has no foes, so nothing ever appears behind or rushes toward a player."
+    },
+    {
+     "rule": "space-safe-landing",
+     "how": "Nothing flies. A wrong piece simply reappears at a search spot."
+    },
+    {
+     "rule": "comfort-no-shake-flash",
+     "how": "Only small rings and sparks at the stations mark progress. There is no shake or full-view flash."
+    },
+    {
+     "rule": "comfort-no-run",
+     "how": "Every task is done at walking pace and the rules ask players to walk."
+    },
+    {
+     "rule": "game-phases",
+     "how": "Wait, 10 s countdown, stage, 20 s break, harder stage, 50 s results. An experience has no boss."
+    },
+    {
+     "rule": "game-no-game-over",
+     "how": "Nobody can go down or lose. An unfinished stage simply moves on."
+    },
+    {
+     "rule": "game-team-score",
+     "how": "One silent team total, the MVP shown as Guiding Light, and a title for every player."
+    },
+    {
+     "rule": "game-roles",
+     "how": "In stage 2 each of four players looks after one colour, and the order needs all four."
+    },
+    {
+     "rule": "exp-group-moves-on",
+     "how": "A stage ends when its goal is met or its time is up, and most players gather at the end."
+    },
+    {
+     "rule": "exp-enough-for-all",
+     "how": "Stage 1 has 12 pieces and stage 2 has one piece for each of the four players, with a clear line of what to do next."
+    },
+    {
+     "rule": "staff-page",
+     "how": "Staff start, skip, end and reset from their page, with hold to confirm."
+    },
+    {
+     "rule": "ui-hold-to-confirm",
+     "how": "Skip, end and reset are only on the staff page and need a 1 s hold."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "Bots can finish using only carrying, stations and zones."
+    },
+    {
+     "rule": "session-length",
+     "how": "Countdown to results is 420 s, with two stages of up to 170 s."
+    }
+   ]
+  },
+  "config": {
+   "type": "experience",
+   "scene": "ruins",
+   "light": "night",
+   "players": 4,
+   "phases": [
+    {
+     "id": "practice",
+     "title": "Practice",
+     "kind": "wait",
+     "seconds": 60,
+     "line": "Walk to a gold search spot, pick up a piece and carry it to any place on the map."
+    },
+    {
+     "id": "ready",
+     "title": "Get Ready",
+     "kind": "countdown",
+     "seconds": 10,
+     "line": "Take a calm breath. The map is waking up."
+    },
+    {
+     "id": "stage1",
+     "title": "Bring the Colours Home",
+     "kind": "play",
+     "seconds": 170,
+     "line": "Carry each piece to the place with the same colour and shape.",
+     "goal": {
+      "type": "count",
+      "n": 12,
+      "text": "Bring the star pieces home"
+     }
+    },
+    {
+     "id": "rest",
+     "title": "The Map Glows",
+     "kind": "break",
+     "seconds": 20,
+     "line": "Rest a moment. Next: put the stars in order from coolest to hottest."
+    },
+    {
+     "id": "stage2",
+     "title": "From Coolest to Hottest",
+     "kind": "play",
+     "seconds": 170,
+     "line": "Take one colour each. Talk together: which star is coolest, and which is hottest?",
+     "goal": {
+      "type": "count",
+      "n": 5,
+      "text": "Find the order, then gather"
+     }
+    },
+    {
+     "id": "finish",
+     "title": "What the Colours Tell Us",
+     "kind": "results",
+     "seconds": 50,
+     "line": "Blue stars have hotter surfaces than red stars."
+    }
+   ],
+   "foes": [],
+   "items": [
+    {
+     "id": "red",
+     "name": "Red circle star piece",
+     "shape": "orb",
+     "color": "#e8503a"
+    },
+    {
+     "id": "yellow",
+     "name": "Yellow pointed star piece",
+     "shape": "star",
+     "color": "#ffd84a"
+    },
+    {
+     "id": "white",
+     "name": "White square star piece",
+     "shape": "crate",
+     "color": "#f4f6ff"
+    },
+    {
+     "id": "blue",
+     "name": "Blue diamond star piece",
+     "shape": "gem",
+     "color": "#5aa9ff"
+    }
+   ],
+   "stations": [
+    {
+     "id": "place_a",
+     "name": "Map place, left",
+     "look": "table",
+     "x": -3,
+     "z": 1.6
+    },
+    {
+     "id": "place_b",
+     "name": "Map place, upper left",
+     "look": "table",
+     "x": -1.3,
+     "z": -1.6
+    },
+    {
+     "id": "place_c",
+     "name": "Map place, upper right",
+     "look": "table",
+     "x": 1.3,
+     "z": -1.6
+    },
+    {
+     "id": "place_d",
+     "name": "Map place, right",
+     "look": "table",
+     "x": 3,
+     "z": 1.6
+    }
+   ],
+   "titles": [
+    {
+     "name": "Star Finder",
+     "stat": "found"
+    },
+    {
+     "name": "Careful Carrier",
+     "stat": "found"
+    },
+    {
+     "name": "Keeper of the Circle",
+     "stat": "help"
+    },
+    {
+     "name": "Good Companion",
+     "stat": "help"
+    },
+    {
+     "name": "Reader of Colours",
+     "stat": "hit"
+    }
+   ],
+   "script": "var FACT = 'Blue stars have hotter surfaces than red stars.';\nvar COL = {red:'#e8503a', yellow:'#ffd84a', white:'#f4f6ff', blue:'#5aa9ff'};\nvar LAB = {red:'Red circle', yellow:'Yellow pointed star', white:'White square', blue:'Blue diamond'};\nvar KINDS = ['red','yellow','white','blue'];\nvar OFF = {red:[-0.6,-0.5], yellow:[0.6,-0.5], white:[-0.6,0.5], blue:[0.6,0.5]};\nvar SP = {ul:[-5.2,-2.2], ur:[5.2,-2.2], ll:[-5.2,2.2], lr:[5.2,2.2]};\nvar SPK = ['ul','ur','ll','lr'];\nvar PL = {place_a:[-3,1.6], place_b:[-1.3,-1.6], place_c:[1.3,-1.6], place_d:[3,1.6]};\nvar PK = ['place_a','place_b','place_c','place_d'];\nvar NEAR = {place_a:'ll', place_b:'ul', place_c:'ur', place_d:'lr'};\nvar ONE = {place_a:'white', place_b:'red', place_c:'blue', place_d:'yellow'};\nvar TWO = {place_a:'red', place_b:'yellow', place_c:'white', place_d:'blue'};\nvar START1 = {ul:['red','yellow','white'], ur:['yellow','white','blue'], ll:['white','blue','red'], lr:['blue','red','yellow']};\nvar START2 = {ul:['blue'], ur:['red'], ll:['white'], lr:['yellow']};\nvar stage = 0, begun = false, live = {}, home = {}, miss = {}, zones = {}, got = {}, done = 0;\nvar gathering = false, shown = false;\nfunction drop(id) { if (zones[id]) { game.remove(id); delete zones[id]; } }\nfunction ring(id, x, z, r, color, label) {\n  drop(id);\n  game.zone(id, {x:x, z:z, r:r, color:color, label:label});\n  zones[id] = true;\n}\nfunction put(kind, spot, n) {\n  var s = SP[spot], o = OFF[kind];\n  var id = game.item(kind, {x:s[0] + o[0] + game.rand(-0.15, 0.15), z:s[1] + o[1] + game.rand(-0.15, 0.15)});\n  if (id) { live[id] = true; home[id] = spot; miss[id] = n; }\n}\nfunction clear() {\n  var ps = game.players(), i, k;\n  for (i = 0; i < ps.length; i++) { if (game.carry(ps[i].id)) { game.take(ps[i].id); } }\n  for (k in live) { game.remove(k); }\n  live = {}; home = {}; miss = {};\n  for (k in zones) { game.remove(k); }\n  zones = {}; got = {}; done = 0; gathering = false; shown = false;\n}\nfunction spots(list) {\n  var i, j, s;\n  for (i = 0; i < 4; i++) {\n    s = SPK[i];\n    ring('spot_' + s, SP[s][0], SP[s][1], 1.1, '#d9b45b', 'Search spot');\n    for (j = 0; j < list[s].length; j++) { put(list[s][j], s, 0); }\n  }\n}\nfunction place(id, color, label) { ring('z_' + id, PL[id][0], PL[id][1], 0.8, color, label); }\nfunction practice() { clear(); stage = 0; spots(START2); }\nfunction right(kind) {\n  var map = stage === 1 ? ONE : TWO, i;\n  for (i = 0; i < 4; i++) { if (map[PK[i]] === kind) { return PK[i]; } }\n  return PK[0];\n}\nfunction fact() {\n  if (shown) { return; }\n  shown = true;\n  game.say(FACT);\n  game.hud('next', 'Read what the map tells you');\n  game.timer(8, 'close');\n}\ngame.on('start', function () { if (!begun) { practice(); } });\ngame.on('phase', function (e) {\n  var i;\n  if (e.kind === 'wait') { practice(); return; }\n  begun = true; clear(); stage = 0;\n  if (e.id === 'stage1') {\n    stage = 1;\n    for (i = 0; i < 4; i++) { got[ONE[PK[i]]] = 0; place(PK[i], COL[ONE[PK[i]]], LAB[ONE[PK[i]]]); }\n    spots(START1);\n    game.hud('next', 'Match each piece by colour and shape');\n  } else if (e.id === 'stage2') {\n    stage = 2;\n    place('place_a', '#d9b45b', 'Coolest'); place('place_b', '#d9b45b', '?');\n    place('place_c', '#d9b45b', '?'); place('place_d', '#d9b45b', 'Hottest');\n    spots(START2);\n    game.hud('next', 'Agree on the order: coolest to hottest');\n    game.timer(90, 'hint');\n  } else if (e.kind === 'results') { game.hud('next', FACT); }\n  else { game.hud('next', e.kind === 'break' ? 'Next: coolest to hottest' : 'Get ready to explore'); }\n});\ngame.on('pickup', function (e) { delete live[e.item]; });\ngame.on('deliver', function (e) {\n  var spot = home[e.item] || 'ul', n = (miss[e.item] || 0) + 1, p = PL[e.station];\n  delete live[e.item];\n  if (stage === 0) {\n    if (!begun) { game.say('Well carried! Try another if you like.'); put(e.kind, spot, 0); }\n    return;\n  }\n  if (!p || right(e.kind) !== e.station) {\n    if (n >= 3) { spot = NEAR[right(e.kind)]; }\n    put(e.kind, spot, n);\n    game.say('That piece drifts back to a search spot. Try another place.');\n    return;\n  }\n  game.fx('ring', {x:p[0], z:p[1]});\n  done++;\n  game.score(e.player, 10, stage === 1 ? 'found' : 'hit');\n  if (stage === 1) {\n    got[e.kind]++;\n    place(e.station, COL[e.kind], LAB[e.kind] + ': ' + got[e.kind] + ' of 3 home');\n  } else {\n    place(e.station, COL[e.kind], LAB[e.kind] + ' shines');\n    if (done === 4) {\n      var k;\n      for (k in zones) { game.remove(k); }\n      zones = {}; gathering = true;\n      ring('gather', 0, 0.4, 1.6, '#d9b45b', 'Gather here');\n      game.say('The four stars shine. Gather together in the gold circle.');\n      game.hud('next', 'Gather in the gold circle');\n      game.timer(25, 'late');\n    }\n  }\n  game.goal(1);\n});\ngame.on('tick', function () {\n  if (stage !== 2 || !gathering || shown) { return; }\n  var ps = game.players(), inside = [], i, dx, dz;\n  for (i = 0; i < ps.length; i++) {\n    dx = ps[i].x; dz = ps[i].z - 0.4;\n    if (dx * dx + dz * dz <= 2.56) { inside.push(ps[i].id); }\n  }\n  if (ps.length && inside.length >= Math.floor(ps.length / 2) + 1) {\n    for (i = 0; i < inside.length; i++) { game.score(inside[i], 10, 'help'); }\n    for (i = 0; i < 4; i++) { game.fx('spark', {x:PL[PK[i]][0], z:PL[PK[i]][1]}); }\n    fact();\n  }\n});\ngame.on('timer', function (e) {\n  if (stage !== 2) { return; }\n  if (e.tag === 'hint' && !gathering) { game.say('A gentle hint: red is the coolest of these four colours.'); }\n  if (e.tag === 'late' && gathering) { fact(); }\n  if (e.tag === 'close' && shown) { game.goal(1); }\n});\ngame.on('results', function (e) {\n  var ps = game.players(), i;\n  game.say(FACT);\n  for (i = 0; i < ps.length; i++) {\n    if (e && ps[i].id === e.mvp) { game.hud('guide', 'Guiding Light: ' + ps[i].name); }\n  }\n});"
+  },
+  "followed": [
+   {
+    "what": "Main action",
+    "how": "Players pick up star pieces and carry them to stations on the map. The deliver rule checks the right place."
+   },
+   {
+    "what": "The one fact",
+    "how": "The exact line appears after the group completes the order and gathers (or after 25 s of waiting), and again at the results."
+   },
+   {
+    "what": "Calm play",
+    "how": "No foes, hazards or losing, and only kind words. Wrong pieces return to a search spot. The script shows no clock; the play test checks that the engine panel shows none either."
+   },
+   {
+    "what": "Session shape",
+    "how": "Phases are 10, 170, 20, 170 and 50 s: 420 s from countdown to results."
+   },
+   {
+    "what": "Climax moment",
+    "how": "Stage 2 gives four pieces, one per player, and one shared order with only Coolest and Hottest named."
+   },
+   {
+    "what": "Number of pieces",
+    "how": "The script places 12 pieces in stage 1, three per colour, and 4 in stage 2, one each."
+   },
+   {
+    "what": "Colour-blind support and hints",
+    "how": "Red is a round orb, white a square crate and blue a diamond gem. The engine has no triangle, so yellow is a pointed star. Labels name each shape in stage 1, and the 90 s hint names the coolest colour."
+   },
+   {
+    "what": "Readable colours",
+    "how": "Night light with bright pieces and gold markers. The engine draws the field floor, so the deep blue chart and gold lines are carried by the light and the marked circles. Contrast is checked in the first play test."
+   },
+   {
+    "what": "Checking the science",
+    "how": "The test plan requires an astronomer or educator to review the fact, the order and all wording before the final version."
+   },
+   {
+    "what": "Talk after play",
+    "how": "Staff may lead an optional 3 min talk after the headsets come off, outside the 7 min session."
+   },
+   {
+    "what": "End of a stage",
+    "how": "Each stage ends when its count goal is met or after 170 s, with no overall limit to beat, and everyone receives a title."
+   },
+   {
+    "what": "Search stands (sketch)",
+    "how": "The four stands keep their sketch corners, as gold circles on the floor. Engine stations would use up a carried piece, so brass stand models are not used there."
+   }
+  ],
+  "sources": [
+   {
+    "field": "phases",
+    "value": "10, 170, 20, 170, 50 s",
+    "by": "prototype"
+   },
+   {
+    "field": "script",
+    "value": "match, order, gather, hint at 90 s",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "12 then 4",
+    "by": "prototype"
+   },
+   {
+    "field": "players",
+    "value": "4 together",
+    "by": "creator"
+   },
+   {
+    "field": "scene",
+    "value": "ruins",
+    "by": "default"
+   },
+   {
+    "field": "light",
+    "value": "night",
+    "by": "prototype"
+   },
+   {
+    "field": "readable colours",
+    "value": "bright on dark",
+    "by": "card",
+    "card": "sp-colour-contrast"
+   },
+   {
+    "field": "science review",
+    "value": "expert checks wording",
+    "by": "card",
+    "card": "pu-fact-check-learning-content-and-its"
+   },
+   {
+    "field": "script fallbacks",
+    "value": "3 misses: nearer spot; gather 25 s, fact 8 s",
+    "by": "default"
+   },
+   {
+    "field": "practice wait",
+    "value": "60 s",
+    "by": "default"
+   }
+  ]
+ },
+ "tries": 1
+}

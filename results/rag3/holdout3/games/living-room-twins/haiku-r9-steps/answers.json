@@ -1,0 +1,189 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Star Path",
+    "genre": "runner",
+    "pitch": "Ava or Leo walks a short lane of 3 to 4 star checkpoints across the living room, steps around small lava puddles, and reaches a magic door on the sofa side.",
+    "core_loop": "Walk to the next star, avoid the lava circles (a hit sends you back to the last star), reach the door. Turns are 3 minutes; the session ends when the time sound plays or the door is reached.",
+    "why_it_fits": "Fits a 3.5 x 3 m floor with a short loop; the walk is gentle and safe for a 6-year-old; both siblings can finish without any scoring pressure."
+   },
+   {
+    "title": "Lantern Trail",
+    "genre": "runner",
+    "pitch": "A slightly longer route of 4 stars with one lava puddle placed after the second star, so the path changes direction once before the door.",
+    "core_loop": "Walk the star route in order, avoid the lava puddles, carry the lantern journey to the portal. Each turn is 3 minutes and then the other sibling takes over.",
+    "why_it_fits": "Gives a different route shape with a single change of direction, which differs from Star Path in its turn and hazard placement while staying on the same walking genre."
+   },
+   {
+    "title": "Friendly Foes Chapter",
+    "genre": "battle",
+    "pitch": "A sword battle with grunts only, against a single gentle boss at the end, in a setting that reads as cosy toy-soldier play.",
+    "core_loop": "Clear grunts with sword swings, reach the boss, and win the fight. Clock counts up with no time limit.",
+    "why_it_fits": "Tests the brief's assumption that battle cannot work in a living room; the floor is 3.5 x 3 m and battle needs at least 3 x 3 m, so it is a valid but borderline test option, not a recommendation."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Star Path is the clearest fit for a shared living room and the brief's wish for a fair, short, cosy walk. It keeps both siblings able to reach the door, and the 3-minute turn respects the wish for a timed session.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "The brief's floor is 3.5 x 3 m, so tactics squares would be cramped at about 0.4 m each; the engine requires at least 3 x 3 m and the cramped result would be unfair for a 6-year-old."
+   },
+   {
+    "genre": "battle",
+    "why": "Battle is technically allowed at 3 x 3 m, but the floor only leaves about 2 m of fighting space and no beast is allowed, so it feels cramped and conflicts with the creator's wish for a gentle, fair game."
+   }
+  ],
+  "said_to_creator": "I picked Star Path as a short walking course with 3 to 4 stars and lava puddles, ending at a magic door. Each turn is 3 minutes and then a sound tells the twins to swap. Because you asked for no winner, the game will not show a score or ranking; both can reach the door. Lighting will use the default indoor preset to match your living room lights.",
+  "used": [
+   {
+    "decision": "Runner genre as the lead option for a living room floor",
+    "card": "cs-living-room-family"
+   },
+   {
+    "decision": "Gentle, shared first MR session with no scares",
+    "card": "sp-gentle-first-mr-for-young-child"
+   },
+   {
+    "decision": "Default indoor lighting matching living room lights",
+    "card": "sp-light-preset-by-venue"
+   },
+   {
+    "decision": "Three options chosen to differ in route shape and hazard placement",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Battle excluded because the floor is under 4 x 4 m and beast play is not possible",
+    "card": "gn-battle-mr-space-min"
+   },
+   {
+    "decision": "Tactics excluded because the floor is cramped for the board size",
+    "card": "gn-battle-mr-space-min"
+   },
+   {
+    "decision": "Route stop spacing kept within the 3 to 4 checkpoint limits on the 2.3 x 1.8 m walkable area",
+    "card": "none"
+   },
+   {
+    "decision": "No winner and no score shown, as the creator asked",
+    "card": "none"
+   },
+   {
+    "decision": "Session length set to 180 s with a timed sound to swap turns",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Star Path: prototype plan\n\n**Look**\n- Living room in mixed reality on the Quest 3. The real room stays visible; only the floor is changed.\n- Floor reads as solid: the walking lane is kept visually empty. Hazards are flat glowing ember marks on the floor, about 0.35 m radius, not a lava skin covering the floor.\n- Stars are small glowing star markers at the checkpoints; the magic door is a soft-lit arch placed on the sofa side of the route.\n- Warm, calm palette (deep amber, soft gold, dark blue floor glow). No scary effects.\n- Sofa is treated as an obstacle and kept outside the route.\n\n**Story beats**\n- Intro card (2 to 3 sentences): a magic door is waiting across the living room, and the stars will light the way. Avoid the lava puddles.\n- Checkpoint labels carry the story in order, using arrival verbs only (for example: \"Reach the first star\", \"Light the second star\", \"Pass the last star to find the door\").\n- No characters, no talking, no choices.\n\n**Flow (one turn, 180 s)**\n- 0:00 Intro card, player sees the route.\n- 0:10 Walk to checkpoint 1 (straight, no hazards).\n- 0:30 Hazard pair beside the lane.\n- 0:50 Checkpoint 2.\n- 1:10 Hazard circle that bends the lane.\n- 1:30 Checkpoint 3 with the best view of the door.\n- 1:50 Walk to the portal on the sofa side.\n- The run ends at the portal, or when the 180 s time sound plays.\n\nThe route has 3 to 4 checkpoints on a loop inside x -1.15 to 1.15 m and z -0.9 to 0.9 m, spaced 0.81 to 2.92 m apart, with a walking lane 1.2 m wide.\n\n**Rules the player reads**\n- Walk to each star in order.\n- Stay out of the lava circles. Touching one sends you back to the last star.\n- Reach the magic door to finish.\n- Each turn lasts 3 minutes. A sound tells you to swap.\n- Everyone keeps about 1.2 m apart when sharing the floor.\n\n**Scoring**\n- The engine scores 100 per checkpoint, minus 25 per hazard hit, plus a bonus at the portal.\n- The creator wants no visible winner. The kids see no score. The engine still records it, so the adult may view it.\n- Both players reaching the door is the success state. No winner is announced.\n\n**What happens at the end**\n- Reaching the portal: a warm final card says the door has opened for both players.\n- Time-out: a kind card says how far the player got (for example: \"You lit three stars. Your turn is done, well walked.\"). The helper walks them out. The score reached counts on the adult view.\n- The key moment (the portal glowing on the sofa side) comes before the last third of the route, so a slow player still sees it.\n\n**Playtest questions**\n- Can a 6-year-old see the ember marks clearly on the floor?\n- Does 3 minutes feel right for one walk through the route?\n- Do both siblings reach the door in a normal turn?\n- Does the sofa-side portal read well from the TV view?\n- Is the lane wide enough to walk without touching the sofa or coffee table?\n- Does sharing the floor stay calm with 1.2 m between them?",
+  "plan": {
+   "units": 3,
+   "hazards": 2,
+   "time_limit_s": 180,
+   "turn_limit_s": 180,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a runner, walking from star to star in order and keeping out of the lava circles to reach the magic door, as you asked. The engine's score takes 25 points off per lava hit and adds points per star, but the kids will see no score and no winner is announced; both reaching the door is the success. Each turn is 3 minutes and ends with a sound. The route fits your floor, with the sofa kept outside the walking lane.",
+  "used": [
+   {
+    "decision": "Runner genre with 3 checkpoints, walk in order, hazard circles send back, portal ends the run",
+    "card": "cs-living-room-family"
+   },
+   {
+    "decision": "Intro card carries the story; checkpoint labels use arrival verbs; no NPC dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Checkpoint labels are arrival verbs such as reach, light, pass",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Hazards as flat ember marks on solid floor, lane kept empty, no floor skin",
+    "card": "sp-floor-art-keeps-feet-visible"
+   },
+   {
+    "decision": "Route inside the floor limits, 3 checkpoints with 0.81 to 2.92 m spacing, lane 1.2 m, 0.6 m edge margin",
+    "card": "limit: runner on this floor"
+   },
+   {
+    "decision": "Time-out counts the score reached and a kind time-out line; key moment placed before last third",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Shared floor rule of about 1.2 m between players on a small floor",
+    "card": "rv-shared-route-spacing"
+   },
+   {
+    "decision": "Score kept from kids, no winner announced, both reaching the door is success",
+    "card": "none"
+   },
+   {
+    "decision": "Two-minute-style flow with about 20 s between checkpoints",
+    "card": "pt-flow-runner-2min"
+   },
+   {
+    "decision": "No intro-card scoring or tie-break needed since no winner is decided",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Warm calm palette and no scary effects for a 6-year-old",
+    "card": "cs-living-room-family"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner. Floor limits: x -1.15 to 1.15 m, z -0.9 to 0.9 m (0.6 m edge margin kept). Walking lane 1.2 m wide.\n2. Start point (not a stop): (-1.00, -0.70). The player walks in from here.\n3. Checkpoint 1: (-0.90, -0.60). Label: 'Reach the first star'. Distance from start: about 0.14 m, so the start leg is only a short step.\n4. Checkpoint 2: (0.00, 0.30). Label: 'Light the second star'. Distance from checkpoint 1: 1.27 m.\n5. Checkpoint 3: (0.90, -0.50). Label: 'Pass the last star to find the door'. Distance from checkpoint 2: 1.20 m.\n6. Magic door (portal): (1.00, 0.70), soft-lit arch on the sofa side (assumed to be the +x edge; confirm before build). Leg from checkpoint 3: 1.20 m, within the 0.81 to 2.92 m spacing. The route turns at checkpoint 3, which is allowed.\n7. Lava hazard A: circle, radius 0.35 m, centre (-0.80, 0.20). Beside the lane between checkpoints 1 and 2. Centre distance to checkpoint 1 is 0.81 m and to checkpoint 2 is 0.81 m, both above the 0.65 m needed for the 0.3 m clearance.\n8. Lava hazard B: circle, radius 0.35 m, centre (0.12, -0.48). Sits on the leg from checkpoint 2 to checkpoint 3 and bends the lane. Centre distance to checkpoint 2 is 0.78 m and to checkpoint 3 is 0.78 m.\n9. Total hazards: 2 (the plan's count). The prototype flow's hazard pair is shown as hazard A plus hazard B at the planned timings.\n10. Route length is about 4 m (start to door). Walking at 0.5 to 1 m/s takes under 10 s, so the rest of the 180 s turn is looking around and waiting for the next player.\n11. Time limit: timeLimit = 180 s, one turn. players_at_once = 1. Do not set null: the turn sound at 180 s is the session end.\n12. Floor clearance check: sofa and coffee table must stay outside the 1.2 m lane and the 0.6 m edge margin. Verify on the real floor during setup.\n13. Stop-to-stop spacing check: 0.81 to 1.27 m for all legs, inside the 4-stop limit of 0.97 m for a straight line; the route is not straight, so the limit is not triggered.\n14. Intro card (2 sentences): 'A magic door is waiting across the living room. Light the stars to show the way, and step around the lava puddles.'\n15. On-screen rules: walk to each star in order; touching a lava circle sends you back to the last star; reach the magic door to finish; the turn ends at the door or at 180 s; the score reached at time-out counts.\n16. Scoring (engine, hidden from the kids): 100 per checkpoint, minus 25 per lava hit, plus a bonus at the door. The adult view can show it. No winner is announced; both players reaching the door is the success state.\n17. Portal glow is a looping scenery animation visible from the start, so the key moment is seen early, well before the last third of the route.\n18. Arrival at each star: engine shows its label for about 2 s, adds points, plays a short tone. No other event is triggered there.\n19. Portal end card: 'The door has opened for you both.'\n20. Time-out card: 'You lit N stars. Your turn is done, well walked.' N is the number of stars reached. The helper walks the player out.\n21. Audio: built-in tones only (arrival tone and the 180 s turn-swap tone). No music, no voice.\n22. Players: one at a time, taking turns; the second player walks the same route on their turn, and players keep about 1.2 m apart on the shared floor.",
+  "said_to_creator": "The plan sets 2 lava circles, so the prototype's hazard pair and the bending circle are built as 2 hazards: one beside the lane and one that bends it. The route uses 3 stars, the number the plan fixes, and the sofa side is assumed to be the +x edge, so confirm it before build. The score is recorded and shown only in the adult view, no winner is announced, and both reaching the door is the success state, as you asked.",
+  "used": [
+   {
+    "decision": "3 checkpoints on a loop-free route inside the floor limits",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Small room: 3 to 6 checkpoints, not 8 or more",
+    "card": "cs-too-many-checkpoints-small"
+   },
+   {
+    "decision": "Checkpoint spacing between 0.81 and 1.27 m, within engine limits",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "timeLimit 180 seconds, one turn, not minutes and not null",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "Story on the intro card and checkpoint labels only, no NPCs or dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Score at time-out counts; kind time-out card; helper walks player out",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Portal glow visible from the start, before the last third of the route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "No furthest-at-cutoff winner rule; no winner announced",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Hazard clearance 0.65 m centre-to-stop so the 0.3 m edge gap holds, radius 0.35 m",
+    "card": "none"
+   },
+   {
+    "decision": "Sofa side portal placed at (1.00, 0.70), +x edge assumed",
+    "card": "none"
+   },
+   {
+    "decision": "Two lava circles instead of three, to match the plan's hazards count",
+    "card": "none"
+   },
+   {
+    "decision": "Built-in tones only for arrival and turn-swap; no music or voice",
+    "card": "none"
+   }
+  ]
+ }
+}

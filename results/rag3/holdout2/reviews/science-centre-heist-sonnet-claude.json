@@ -1,0 +1,39 @@
+{
+ "game": "science-centre-heist",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 3,
+   "fit_played": 3,
+   "truth": 4,
+   "wishes": {
+    "delivered": 7,
+    "changed_and_said": 7,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "The 480 s engine time limit with a time-out alarm and automatic reset. The zigzag checkpoint layout, since stops must lie in one straight line. The custom alarm rule (arrow, highlight, paused progress, other circles not retriggering). Checkpoint bright, dim and tick states. A portal that appears only after checkpoint 5. The private 4 x 5 m coordinate system, which goes past the runner's x range. The claim that tactics cannot be played in Quest mixed reality.",
+   "why": "A rejects tactics on a false limit: tactics does run in Quest mixed reality and needs only 3 x 3 m. It therefore drops chess movement and ticking guards, the heart of the pitch, for a runner. That runner's layout breaks the straight-line stop rule and adds behaviours the engine cannot produce. What is left is a short hazard walk lasting under a minute, with chess only as theme. The changes are mostly stated, but for a wrong reason, and the build plan still writes in an 8 minute engine limit with an automatic alarm and reset."
+  },
+  "B": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 9,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 5,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The fixed 0.75 m square size, since the engine sizes the floor. The assumed 'stand on a square for a moment' move input, which is unconfirmed. The minor claim that only a walking course can have a time limit.",
+   "why": "B uses tactics in mixed reality as the creator asked, and every board setting stays within the limits. Guards move at 3.5 s on all boards, board 1 has only 1 guard, and difficulty rises by piece, guard count, tables and cracked squares rather than a faster beat. It is honest that the 8 minute alarm, reset and badge are staff jobs, that the daily reset and foyer screen need checking, and that the boards are seen in the headset, not projected. The pace plan fits inside 8 minutes and comes with good playtest questions."
+  },
+  "build": "B",
+  "why": "B delivers the creator's core idea, chess-piece moves past ticking guards on the real floor, within the engine's limits and states every change honestly. A wrongly rules out tactics and offers a much weaker walk that does not fit the limits."
+ }
+}

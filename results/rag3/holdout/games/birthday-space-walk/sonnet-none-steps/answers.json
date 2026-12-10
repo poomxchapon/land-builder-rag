@@ -1,0 +1,55 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Arlo's Planet Hop",
+    "genre": "runner",
+    "pitch": "A cheerful space explorer walks from planet to planet, dodging space puddles and grumpy comets, until a glowing door opens with Happy Birthday Arlo.",
+    "core_loop": "Use the arrow keys to walk to the next planet checkpoint, steer around the hazard circles, and if you touch one, hop back to the last planet and try again with no limit and no clock.",
+    "why_it_fits": "It matches the pitch almost exactly: arrow keys, gentle hazards, unlimited retries, and a door at the end. Runs are easy to take in turns while friends watch on the TV."
+   },
+   {
+    "title": "Moon Rocket Chess Hop",
+    "genre": "tactics",
+    "pitch": "The explorer hops like a chess piece across starry boards, slipping past sleepy comets that drift on a beat.",
+    "core_loop": "Pick a move on a 6 x 8 board, watch where the comets will drift next, and reach the glowing door square.",
+    "why_it_fits": "It can be calm and untimed, but planning chess-style moves is harder for 6 to 8 year olds and is less like walking from planet to planet."
+   },
+   {
+    "title": "Comet Parade Walk",
+    "genre": "runner",
+    "pitch": "A short, sparkly party version where each friend walks a brief trail past a few big, slow-to-learn puddles to the birthday door.",
+    "core_loop": "Walk through a few planets with wide safe paths, reach the door, get a cheer, and pass the laptop to the next child.",
+    "why_it_fits": "Short turns keep six or seven children from waiting too long, though Arlo may finish it quickly when playing alone."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the game you described. Keeping the route fairly short, with roomy paths and checkpoints at each planet, makes it work both for Arlo on his own and for party turns.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "A sword fight against a boss is the opposite of your wish for nothing scary and no monsters."
+   },
+   {
+    "genre": "custom",
+    "why": "The tool does not build other kinds of game, and the walking game already covers what you asked for."
+   }
+  ],
+  "said_to_creator": "The planet walk fits well: arrow keys, no timer, and as many tries as he likes. One child plays at a time while the others watch, and there is no need for a winner or leaderboard. Hazards work as circles that send the explorer back to a checkpoint, so we can dress them as space puddles or grumpy comets. I have not yet confirmed that the tool can show your own words, Happy Birthday Arlo, on the ending screen, or play a cheer, so please treat those as wishes to check before the party."
+ },
+ "r2": {
+  "prototype_md": "# Arlo's Planet Hop: prototype decisions\n\n## 1. Look\n- Bright cartoon space: a deep blue and purple sky (not black), with lots of twinkly stars.\n- The player is a small, round space explorer with a big helmet.\n- Six planet checkpoints, each with its own colour and feature so they are easy to name: red, orange, blue, green, a ringed yellow one and a pink one.\n- Eight hazard circles: five purple space puddles and three grumpy comets. The comets pout and frown, with no teeth or claws.\n- The end is a large glowing door (the portal) with sparkles around it.\n- Planets and hazards differ in size and shape as well as colour, and the next planet glows.\n\n## 2. Story beats\n1. \"Explorer, the glowing door is waiting! Hop from planet to planet to reach it.\"\n2. Planets 1 and 2: an easy start with wide paths.\n3. Planets 3 and 4: the puddles appear in pairs.\n4. Planets 5 and 6: the grumpy comets join in.\n5. The door: \"You made it! Happy Birthday Arlo!\"\n\n## 3. Flow with times\nThese times are estimates to check in playtesting. There is no clock in the game.\n\n| Part | What happens | Estimated time |\n|---|---|---|\n| Start | Read the rules aloud, try the arrow keys | 15 s |\n| Planets 1 and 2 | No hazard before planet 1, one puddle before planet 2 | 20 s |\n| Planets 3 and 4 | Two puddles on each stretch | 35 s |\n| Planets 5 and 6 | One comet before planet 5, one comet before planet 6 | 30 s |\n| Door | One last comet with plenty of room, then the cheer | 20 s |\n\nOne turn is about 2 minutes. Seven children (Arlo and six friends) need about 15 minutes, including swapping seats.\n\n## 4. Rules the player reads\n- Use the arrow keys to walk.\n- Visit the glowing planet next.\n- Puddles and comets send you back to your last planet.\n- Try as many times as you like!\n\n## 5. Scoring\nNone. No points, no timer, no count of retries, no leaderboard and no winner.\n\n## 6. What happens at the end\nThe explorer reaches the glowing door and the screen says \"Hooray! You made it! Happy Birthday Arlo!\" Every child gets the same cheer. Then the next child starts again from the beginning. The friends watching can clap and cheer too.\n\n## 7. Playtest questions\n- Can Arlo finish without an adult helping?\n- Are the gaps around hazards wide enough for a 6 year old using arrow keys?\n- Does going back to the last planet feel fine, or does any stretch make him upset?\n- Is it clear which planet comes next?\n- Do the comets look grumpy and funny, not scary?\n- Can children watching on the TV see the explorer and hazards from the sofa?\n- Does one turn stay near 2 minutes, so nobody waits too long?",
+  "plan": {
+   "units": 6,
+   "hazards": 8,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "I've planned Arlo's Planet Hop with 6 planets, 5 space puddles, 3 grumpy comets and a glowing door that says Happy Birthday Arlo. There is no timer, score or winner, and he can retry as often as he likes. I estimate about 2 minutes per turn, or about 15 minutes for all seven children. Before the party, let Arlo try it once to check the gaps are wide enough, and test that your laptop shows properly on the TV."
+ },
+ "r3": {
+  "build_md": "# Arlo's Planet Hop: build plan\n\nAll sizes and speeds are starting values to tune in playtesting. Units are metres on a flat play field, with x running left to right and y running bottom to top.\n\n1. **Genre and device:** runner, PC keyboard (arrow keys only), one player at a time, shown on the laptop and mirrored to the TV.\n2. **Field and camera:** 32 wide by 18 high (16:9). A fixed camera shows the whole field, with no scrolling.\n3. **Explorer:** small round body with a big helmet, drawn 1.4 across, collision radius 0.5. Speed is 3 per second. It stops as soon as the keys are released. Diagonals move at the same speed. It cannot leave the field.\n4. **Start:** position (2, 3).\n5. **Planet checkpoints, in order** (touch radius 1.4, only the next one counts and it glows and pulses):\n   1. Red with craters, (7, 4)\n   2. Orange with stripes, (13, 3.5)\n   3. Blue with swirls, (20, 5)\n   4. Green with leafy patches, (27, 4)\n   5. Yellow with a ring, (27, 12)\n   6. Pink with heart spots, (18, 13)\n6. **Portal:** a large glowing door with sparkles at (4, 13), touch radius 1.5. It opens only after planet 6.\n7. **Hazards (8, all still):** puddles are flat wavy purple blobs. Comets are round with a tail and a pouty frown, with no teeth or claws. The hit circle is the radius given, and the art is never smaller than it.\n\n| # | Type | Stretch | Position | Radius |\n|---|---|---|---|---|\n| H1 | Puddle | planet 1 to 2 | (10, 4.8) | 0.9 |\n| H2 | Puddle | planet 2 to 3 | (15.5, 5) | 0.9 |\n| H3 | Puddle | planet 2 to 3 | (17.5, 3.3) | 0.9 |\n| H4 | Puddle | planet 3 to 4 | (22.5, 3.5) | 0.9 |\n| H5 | Puddle | planet 3 to 4 | (24.7, 5.5) | 0.9 |\n| H6 | Comet | planet 4 to 5 | (27, 8) | 1.0 |\n| H7 | Comet | planet 5 to 6 | (22.5, 12.5) | 1.0 |\n| H8 | Comet | planet 6 to door | (11, 13) | 1.0 |\n\n8. **Fairness check:** every hazard is clear of every planet's touch circle, so nobody returns into danger. Each stretch must leave a path at least 2.5 wide around its hazards. Recheck this if anything is moved or resized.\n9. **On a hit:** a soft boing and a sparkle, then the explorer reappears at the last planet touched (or the start) within 1 second. Visited planets stay visited. Retries are unlimited and not counted. Ignore arrow input until the explorer reappears, and require a fresh key press so a held key does not walk straight back in.\n10. **On reaching a planet:** a happy chime and a burst of stars, then the glow moves to the next one. After planet 6 the door lights up.\n11. **No clock or score:** no time limit, turn limit, points, retry count or leaderboard.\n12. **Screen text:**\n    - Start: \"Explorer, the glowing door is waiting! Hop from planet to planet to reach it.\"\n    - Rules: \"Use the arrow keys to walk. Visit the glowing planet next. Puddles and comets send you back to your last planet. Try as many times as you like!\"\n    - End: \"Hooray! You made it! Happy Birthday Arlo!\"\n13. **Turns:** pressing any arrow key starts from the start screen. The end screen shows confetti and a cheer for at least 5 seconds, then offers \"Next explorer: press Space\", which resets everything.\n14. **Look and sound:** deep blue to purple sky with twinkling stars, bright cartoon colours, cheerful sounds only. Text is at least 5% of screen height so it can be read from the sofa.\n15. **Playtest:** time one turn (aim for about 2 minutes, including reading the rules and any retries). Walking the route without mistakes takes well under 1 minute. Check that Arlo can finish alone, the gaps feel wide enough, the comets look funny and the TV view is clear.",
+  "said_to_creator": "I've written the build plan for Arlo's Planet Hop: six planets, five puddles, three grumpy comets and the glowing door with his birthday message. There's no clock or score, and a bump just pops him back to the last planet. The hazards stay still to keep it gentle. The sizes and speed are starting guesses, so let Arlo try it before the party. A clean walk is under a minute, so seven turns may go quicker than the 15 minutes estimated. Apart from the arrow keys, someone presses Space to start the next child's turn."
+ }
+}

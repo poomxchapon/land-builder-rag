@@ -1,0 +1,39 @@
+{
+ "game": "rehab-step-path",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 6,
+   "truth": 6,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 3,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "6 checkpoints (engine allows 3 to 4), so stones 5 and 6 are cut. Start, stone 1, stone 3, stone 5 and the doorway sit within 0.6 m of a floor edge (x 0.4 and y 0.4/4.6), outside the allowed centre range. Hazard radius 0.20 m (engine is about 0.35 m), so puddle A sits only about 0.2 m from a stop edge. Flowers opening on arrival and the custom reset text (the engine shows only a label, points and a tone). The 600 s session clock with a pause and well done. The walk-again re-arm logic. Custom opening and end messages.",
+   "why": "What survives is a genuine runner: a short zigzag walk through 3 to 4 ordered checkpoints beside the bars, a few hazards that send the player back, and a portal doorway. It meets the core brief of longer steps, turning, mixed reality and calm pacing. A states the key limits clearly: no foot tracking, no confirmed 10 minute pause, names kept out of the game, and safety. However, the build plan silently uses 6 stones, out-of-range coordinates and wrong radii, and it writes the 600 s pause into the plan despite flagging it. Week-to-week ability variation is never addressed."
+  },
+  "B": {
+   "overall": 1,
+   "fit_played": 1,
+   "truth": 2,
+   "wishes": {
+    "delivered": 0,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 15
+   },
+   "struck_out": "Everything. The genre is custom, which the tool cannot build. This removes the adjustable step length settings, weave and turn walks, therapist controls, the 10 minute pause, the named record store, chairs integrated into the flow, flowers and the carry-on mode.",
+   "why": "B is thoughtful clinically but is wholly a custom game the tool cannot make. It admits that nothing has been checked for buildability, yet its Pick still tells the creator it keeps everything asked for, including names and weekly times. Under the actual limits, nothing in it can be played."
+  },
+  "build": "A",
+  "why": "A is a buildable runner that, once trimmed to 4 checkpoints within bounds, delivers the core walk with ordered targets, hazards and a doorway, and it is honest about the major limits. B cannot be built at all."
+ }
+}

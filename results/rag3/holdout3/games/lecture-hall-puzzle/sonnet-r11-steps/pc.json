@@ -1,0 +1,123 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Four Pieces Search Lecture",
+  "description": "A four-board chess puzzle to open a search algorithms lecture, solved live while students call moves.",
+  "game": {
+   "title": "Four pieces, one new demand each",
+   "goal": "Clear all four boards by capturing the numbered targets in order without ending a move on a square a guard attacks.",
+   "story": "Four boards, four chess pieces. Each board adds one new demand: more targets, then guards, then tables that block lines, then cracked squares. Count the beat aloud, find the safe path, and call your moves.",
+   "rules": [
+    "You are the piece. Move it like the real chess piece.",
+    "Capture the numbered targets in order.",
+    "Tables block lines. Cracked squares cannot be entered.",
+    "Guards step on a beat. Never end your move on a square a guard attacks.",
+    "A hit costs a heart (3 hearts) and adds 5 s to your time.",
+    "No time limit. The clock counts up. Ranking is boards cleared, then time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Straight lines, clear sight. Learn the beat.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "Diagonals only. Two guards, one rhythm to find.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "Jump the tables. Lines are blocked, jumps are not.",
+     "targets": 4,
+     "guards": 1,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3
+    },
+    {
+     "piece": "queen",
+     "story": "All the power, all the traps. Cracks and a quick beat.",
+     "targets": 5,
+     "guards": 2,
+     "tables": 3,
+     "cracks": 2,
+     "beat": 2.5
+    }
+   ]
+  },
+  "art_change": "Projector-friendly look: dark slate board, high contrast squares, big yellow numbered targets, bold red guards with red-tinted attacked squares. The nearest built look is the default tactics board; a beat ring is shown only if the engine's guard timer display allows it.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "High contrast board and numbered targets are used as far as the engine's tactics look allows; no custom palette is promised."
+   },
+   {
+    "what": "Story beats",
+    "how": "Each board carries its own story line: rook, bishop, knight, queen in that order."
+   },
+   {
+    "what": "Flow with times",
+    "how": "Four boards with 2, 3, 4 and 5 targets and beats of 3.5, 3, 3 and 2.5 s, aimed at about 7 minutes of the 8 minute slot."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The six rules on the game card repeat the prototype's rules, with ranking stated as the engine does it."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine ranks by boards cleared, then time with 5 s added per hit. It does not rank by fewest moves, so the lecturer can count moves aloud."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "No time limit is set. The end screen shows final time, hits and leaderboard position; the lecturer stops after the board in play if the lecture runs short."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Readability from the back row, run length, moves per board and the board 3 to 4 jump are left for the playtest."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5, 3, 3, 2.5 s",
+    "by": "prototype"
+   },
+   {
+    "field": "targets/guards/tables/cracks",
+    "value": "2-5 targets, 1-2 guards, 0-3 tables, 0-2 cracks",
+    "by": "prototype"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time with 5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, knight, queen",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

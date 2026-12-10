@@ -1,0 +1,230 @@
+{
+ "step": "pc_tactics",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 6 boards but the approved prototype says 12: keep 12"
+  ],
+  [
+   "the plan has 6 boards but the approved prototype says 12: keep 12"
+  ],
+  [
+   "$.config.boards: allows at most 6 items, has 12"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "The Tournament Gauntlet",
+  "description": "Twelve guarded chess boards on a 10 minute clock: steer a rook or knight past patrolling guards and clear as many as you can.",
+  "game": {
+   "title": "The Tournament Gauntlet",
+   "goal": "Capture every target in order on each board and clear as many boards as you can before the leader calls time.",
+   "story": "The club trophy is locked at the top of the tower. Twelve guarded halls stand in the way, from the sunny Courtyard to the tight Tower. Plan your moves, watch the guards' beat, and climb as high as you can.",
+   "rules": [
+    "Capture the glowing targets in order to clear a board.",
+    "Your piece moves like a real rook or knight.",
+    "Guards step on a beat, a few seconds apart, and they keep stepping while you think. Watch the faint path and arrow to see where each goes next.",
+    "If a guard catches you, or you move onto or through a guard, the board restarts and 5 seconds are added to your time.",
+    "Ranking is boards cleared first, then time. The leader stops play at 10 minutes and the board freezes where it is.",
+    "Controls: arrow keys to choose a square, Enter to move, R to restart the board."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The Courtyard gate: one guard walks the wall. Learn how the rook and the beat work.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "The Courtyard stables: hop over the tables and past one patrolling guard.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 2,
+     "cracks": 0,
+     "beat": 3.4
+    },
+    {
+     "piece": "rook",
+     "story": "The Courtyard well: two guards share the yard, so timing starts to matter.",
+     "targets": 2,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.3
+    },
+    {
+     "piece": "knight",
+     "story": "The Corridors begin: two guards pace a long hall and the knight must pick its hops.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.1
+    },
+    {
+     "piece": "rook",
+     "story": "The Corridors turn: wait for the right beat before sliding along the hall.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "The Corridors end: three guards cross paths near cracked floor.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 2.9
+    },
+    {
+     "piece": "rook",
+     "story": "The Great Hall doors: three patrols cross, so plan several moves ahead.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.7
+    },
+    {
+     "piece": "knight",
+     "story": "The Great Hall feast: tables everywhere and three guards on crossing paths.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 2,
+     "beat": 2.6
+    },
+    {
+     "piece": "knight",
+     "story": "The Great Hall balcony: four guards and a tight path of cracked squares.",
+     "targets": 4,
+     "guards": 4,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.5
+    },
+    {
+     "piece": "knight",
+     "story": "The Tower stairs: four guards and a quick beat. Only a clear plan gets through.",
+     "targets": 4,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 2,
+     "beat": 2.3
+    },
+    {
+     "piece": "rook",
+     "story": "The Tower library: four guards sweep the shelves and every move must count.",
+     "targets": 4,
+     "guards": 4,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 2.1
+    },
+    {
+     "piece": "knight",
+     "story": "The Tower top: the trophy king waits behind the fastest guards. A puzzle for the strongest player.",
+     "targets": 4,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 3,
+     "beat": 2,
+     "king": true
+    }
+   ]
+  },
+  "art_change": "Cream and dark green board, gold player piece and dark red guards, as in the prototype. The engine's own board colours may differ slightly.",
+  "followed": [
+   {
+    "what": "Twelve boards in four groups (Courtyard, Corridors, Great Hall, Tower)",
+    "how": "All 12 boards are kept as the approved prototype says, three per area with difficulty climbing. Note: the tactics engine's schema normally accepts at most 6 boards, so the build may need to split these into two linked games of 6 if 12 is refused."
+   },
+   {
+    "what": "Guards on each board, up to 5 on the last boards",
+    "how": "The engine allows at most 4 guards per board, so guards go 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4. Boards 11 and 12 get their extra difficulty from faster beats, tables and cracks instead of a fifth guard."
+   },
+   {
+    "what": "Guards move only when the player moves",
+    "how": "Not possible in the engine: guards step on a beat. Beats get faster from 3.5 s to 2 s and the rules say so plainly."
+   },
+   {
+    "what": "Ranking by boards cleared, then fewer moves",
+    "how": "The engine ranks by boards cleared, then time, with 5 s added per hit. The rules state this, so move counts will not break ties."
+   },
+   {
+    "what": "10 minute clock, board freezes at 10:00",
+    "how": "The engine has no time limit and its clock counts up, so the leader stops each player at 10:00. A stopped player sees the boards cleared so far, and the unfinished board does not count."
+   },
+   {
+    "what": "Piece variety: rook and knight",
+    "how": "Boards use only rooks and knights, in the prototype's order except boards 9 to 12, which follow its table as closely as the engine allows."
+   },
+   {
+    "what": "Look: cream and dark green board, gold piece, dark red guards, faint patrol paths",
+    "how": "Kept as the art direction. Guard paths and the next-step arrow are the engine's own display."
+   },
+   {
+    "what": "Solo play, one device each, results compared afterwards",
+    "how": "Each child plays their own turn on one of four laptops, and the leader compares results by hand. There is no online leaderboard."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "12 (prototype plan)",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "1 to 4 (max 4)",
+    "by": "engine"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s down to 2 s",
+    "by": "default"
+   },
+   {
+    "field": "targets",
+    "value": "2 to 4 per board",
+    "by": "default"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "0 to 4 tables, 0 to 3 cracks",
+    "by": "default"
+   },
+   {
+    "field": "pieces",
+    "value": "rook and knight",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "600 s, stopped by the leader",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards, then time (+5 s per hit)",
+    "by": "engine"
+   },
+   {
+    "field": "final board king",
+    "value": "true",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 12,
+ "config_units": 12
+}

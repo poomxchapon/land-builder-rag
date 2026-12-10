@@ -1,0 +1,175 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Chapter Road",
+  "description": "A scout takes a six-minute turn fighting three chapters and a crowned troll in the hall, while the troop cheers.",
+  "game": {
+   "title": "Chapter Road",
+   "goal": "Fight through three chapters and break the Crowned Troll's crown.",
+   "story": "The camping badge is earned, and now the Chapter Road opens in the middle of the scout hall. Fight through the gate, the shield wall and the troll's bridge. At the end waits the Crowned Troll. The troop is cheering from the benches, so make them proud.",
+   "rules": [
+    "Swing the right controller to attack. A fast swing hits harder.",
+    "Step out of the red rings. Walk, do not run.",
+    "Stand your ground: enemies walk in to you.",
+    "Every 5th enemy you beat gives Camp Spirit: your sword hits harder for 8 seconds.",
+    "If staff stop your turn at 6 minutes, your score is shown. It counts for the leaderboard only if the troll has fallen.",
+    "Cheer your scout on!"
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Crowned Troll",
+    "intro": "The road ends at the troll's bridge. Break the crown!"
+   },
+   "chapters": [
+    {
+     "title": "The Road Gate",
+     "line": "Grunts march in from the edges of the road. Hold the gate!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Shield Wall",
+     "line": "Ember stones light the way to the troll.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Collect ember stones",
+      "color": "#ff8c1a",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Troll's Bridge",
+     "line": "A beast charges across the bridge. Survive until the troll appears!",
+     "foes": [
+      {
+       "kind": "beast",
+       "n": 1
+      },
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "survive",
+      "seconds": 40,
+      "text": "Survive the bridge"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.on(\"kill\", function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.kills % 5 === 0) {\n    game.power(1.5, 8);\n    game.fx(e.x, e.z, \"#ffb347\");\n    game.say(\"Camp Spirit!\", \"Your sword glows for 8 seconds.\");\n  }\n});\ngame.on(\"chapter\", function (i) {\n  if (i === game.state.chapters - 1) {\n    game.say(\"The Crowned Troll\", \"Break the crown!\");\n  }\n});"
+  },
+  "art_change": "Closest look: dark theme and keep scene at dusk for the stone-road and torch glow. The engine cannot show the real scout hall as scenery beyond passthrough, grey floor tiles, or a troll silhouette at the edge, and no logo is added.",
+  "followed": [
+   {
+    "what": "Players: one scout per turn, about 360 s, the rest cheer",
+    "how": "Play mode is one player at a time; the plan has one walking player and the rules tell the troop to cheer."
+   },
+   {
+    "what": "Look: stone road, torch glow, crowd behind the player",
+    "how": "Dark theme, keep scene and dusk light give the stone and torch feel; the crowd stays on the benches outside the floor."
+   },
+   {
+    "what": "Chapter 1 The Road Gate, clear",
+    "how": "3 grunts, goal clear, no beast."
+   },
+   {
+    "what": "Chapter 2 The Shield Wall, collect three ember stones",
+    "how": "3 grunts and 1 shield; collect goal of 3 orange gems called ember stones, with the foreshadowing line."
+   },
+   {
+    "what": "Chapter 3 The Troll's Bridge, survive 40 s",
+    "how": "A beast and 3 grunts, survive 40 seconds."
+   },
+   {
+    "what": "Boss: The Crowned Troll with its intro line",
+    "how": "Boss name and intro used word for word."
+   },
+   {
+    "what": "Flow and end by about 305 s",
+    "how": "Three short chapters then the boss, so a normal run ends well before the 360 s stop; staff stop the turn and the score shows."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the sword, red rings, stand your ground and cheer lines, with no dash or run."
+   },
+   {
+    "what": "Scoring and unfinished runs",
+    "how": "Engine scoring from kills and cleared chapters; the rules say a stopped run counts only if the troll fell."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "dark",
+    "by": "default"
+   },
+   {
+    "field": "scene",
+    "value": "keep",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "3 plus boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "Camp Spirit every 5 kills",
+    "by": "default"
+   },
+   {
+    "field": "enemies per chapter",
+    "value": "max 4, within the MR limit of 6",
+    "by": "engine"
+   },
+   {
+    "field": "turn end",
+    "value": "staff stop at 360 s",
+    "by": "creator"
+   },
+   {
+    "field": "boss",
+    "value": "The Crowned Troll",
+    "by": "prototype"
+   },
+   {
+    "field": "hero look",
+    "value": "knight",
+    "by": "default"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

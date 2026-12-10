@@ -1,0 +1,158 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Open-plan tour",
+    "genre": "runner",
+    "pitch": "Buyers follow glowing points around the empty living area. Four labelled checkpoints show off the windows, the kitchen end, the oak floor and the balcony door, then a portal ends the walk. One hazard circle labelled 'high energy bills' sends the player back to the last checkpoint.",
+    "core_loop": "Walk to the next checkpoint in order. Touch a hazard and return to the last checkpoint. Reach the portal to finish.",
+    "why_it_fits": "A runner needs no clock, so the route ends on its own within about 3 minutes even if buyers wander. The route fits the 4.8 by 3.8 m safe area inside the 0.6 m edge clearance. The first checkpoint is close and in plain view, with no hazard before checkpoint 2."
+   },
+   {
+    "title": "Sunlit loop with a turn clock",
+    "genre": "runner",
+    "pitch": "The same flat, but the route loops back past the start. Each player's run has a 60 s limit, shown as a countdown, and the points from the checkpoints go on a leaderboard for the open day.",
+    "core_loop": "Collect checkpoints in order within 60 s. Points add up on the board. A hazard sends the player back and costs time.",
+    "why_it_fits": "It tests whether a visible clock and a score make buyers keen to try again. It differs from the tour on time (a 60 s limit against no clock) and on goal (points against a finish). Scores add pressure, so it is kept as a fallback for a second visit."
+   },
+   {
+    "title": "Estate puzzle board",
+    "genre": "tactics",
+    "pitch": "Buyers move a knight across a 6 by 8 board to capture targets in order while guards move every 3.5 s. The idea is a chess puzzle about the flat's rooms, played on a tablet at the desk.",
+    "core_loop": "Plan a path with the knight, capture the targets in order, and avoid the guards on each board.",
+    "why_it_fits": "It would test whether a seated puzzle works better than walking, but it drops the walk through the flat that the creator asked for, so it is not picked."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The open-plan tour is the only option that keeps the walk through the empty flat. A runner needs no clock, so it ends on its own inside about 3 minutes, and it suits first-time headset users at an open day.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Sword combat and a fixed crowned boss clash with the light, airy and aspirational feel the creator wants for buyers who are often using a headset for the first time."
+   }
+  ],
+  "said_to_creator": "The floor is 6 by 5 m, but the safe walking area is about 4.8 by 3.8 m because of the 0.6 m edge clearance. The engine runs one walker at a time, so couples take turns, and the 3-minute length covers all their turns together. The only story is on the intro card and the checkpoint labels, since there is no speech or music.",
+  "used": [
+   {
+    "decision": "Pick a runner with a walk through the flat and a portal at the end",
+    "card": "cs-first-time-vr-expo"
+   },
+   {
+    "decision": "First checkpoint close and in plain view; no hazard before checkpoint 2",
+    "card": "sp-players-first-time-vr"
+   },
+   {
+    "decision": "Story carried by the intro card and checkpoint labels, not by talking characters",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Steady indoor light matching the show flat",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Gentle start with no score pressure in the main option",
+    "card": "sp-gentle-first-time-public-mr-defaults"
+   },
+   {
+    "decision": "Three options chosen from a longer list, differing on genre, goal and time",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Battle ruled out because sword combat clashes with the light, airy tone",
+    "card": "none"
+   },
+   {
+    "decision": "Route kept within the 180 s match length, with a solo walker and turn handovers",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Prototype: Open-plan tour (runner, solo, MR)\n\n**Look.** Seen through the Quest headset with the real room visible; only the floor is changed. Bright, steady indoor light, soft warm-white and pale oak tones. Glowing checkpoint points are small, clean discs at about floor level, easy to read against the new oak. No neon, no flashing, no dark or night effects. Hazard circles are a muted amber ring, clearly different from the checkpoints but not alarming.\n\n**Story beats.** Intro card (3 sentences): \"Welcome to the show flat. Follow the lights to see each room.\" Checkpoint labels, in order:\n1. \"Find the big windows.\" (near the entrance, in plain view, no hazard before checkpoint 2)\n2. \"See the kitchen end.\"\n3. \"Feel the solid oak floor.\"\n4. \"Visit the balcony door.\"\nThen the portal: \"Step through to finish the tour.\"\n\nLabels use arrival verbs only (find, see, visit). Nothing asks the player to touch or pick anything up.\n\n**Flow with times (about 180 s total match, one player at a time).**\n- 0:00 to 0:20 intro card and a still start. The player looks around, no hazard, no task.\n- 0:20 to 0:40 walk straight to checkpoint 1 (the first stop is close and visible).\n- 0:40 to 1:10 walk to checkpoint 2 with one hazard pair on the route, kept well clear of the lane.\n- 1:10 to 1:30 rest stretch: walk to checkpoint 3 along the open oak floor, no hazards.\n- 1:30 to 2:20 walk to checkpoint 4 at the balcony door, with a second hazard placed off the direct line.\n- 2:20 to 2:50 leg to the portal, with a gentle turn, then the portal.\n- 2:50 to 3:00 results card.\n\nThe match is about 180 s, so timing has slack for handover between buyers. Any single run is one turn and is not limited by a clock.\n\n**Layout (metres from centre, inside x -2.4 to 2.4, z -1.9 to 1.9, with 0.6 m edge clearance).** Stops run in a gentle line about 1.8 to 2.0 m apart, kept within the safe area. The route is a single open path with a 1.2 m walking lane, and no stop sits in a corner. Spectators and furniture stay outside the lane, along a safe wall.\n\n**Rules the player reads.** \"Walk to each light in order. Touch an amber ring and you return to the last light. Reach the portal to finish.\" This states what the game does: the engine returns the player to the last checkpoint.\n\n**Scoring.** A point on each checkpoint reached. No time bonus, no leaderboard, no score pressure. The hazard \"high energy bills\" sends the player back to the last checkpoint and is shown as a gentle, slightly ironic note on the results card, not as a penalty that feels punishing.\n\n**What happens at the end.** Reaching the portal shows the results card (checkpoints seen), then the next buyer takes over. A run also ends on its own if the buyer wanders off the route, because the run is bounded by the four stops and the portal, so the walk always finishes within about 3 minutes.\n\n**Playtest questions.**\n1. Did the buyer stand still long enough to look around before the first task?\n2. Did the labels make each room feel worth seeing?\n3. Did the hazard read as a fun point about bills, or as confusing?\n4. Did the buyer stay inside the lane, and did any spectator end up on the route?\n5. Did the full walk finish within about 3 minutes?",
+  "plan": {
+   "units": 4,
+   "hazards": 2,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This is a walking tour, so buyers walk between checkpoints in order and keep out of hazard circles; there is no jumping, climbing, fighting or shooting. The floor is 4.8 by 3.8 m inside the edge clearance, so the route uses four checkpoints and one player at a time. I kept the first checkpoint close and in plain view, with no hazard before checkpoint 2, and added a still opening so first-time headset users can look around. The 'high energy bills' hazard is shown as a light, ironic note on the results card rather than a harsh penalty, and the labels are arrival lines so nothing asks a buyer to do something the headset cannot do.",
+  "used": [
+   {
+    "decision": "Walk-only route, hazards send player back to last checkpoint, no jump or fight",
+    "card": "none"
+   },
+   {
+    "decision": "Still 15-20 s opening before first task, no hazards early",
+    "card": "pt-flow-mr-first-time"
+   },
+   {
+    "decision": "Labels use arrival verbs (find, see, visit), no hand or speech verbs",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "No NPCs; story on intro card and checkpoint labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "One player at a time, first step obvious and safe, lane and edge clearance kept, spectators outside route, no scares or score pressure",
+    "card": "sp-gentle-first-time-public-mr-defaults"
+   },
+   {
+    "decision": "Four checkpoints with a rest stretch at mid-session and hazards in the middle and late acts",
+    "card": "pt-flow-runner-8min"
+   },
+   {
+    "decision": "Steady indoor light, no neon or flashing",
+    "card": "sp-create-mr-scares-without-provoking-a"
+   },
+   {
+    "decision": "Stops spaced within engine limits, open sightlines to next checkpoint",
+    "card": "pu-calm-tour-route"
+   },
+   {
+    "decision": "Key art prompt avoided; no text or UI in the prototype visuals",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Stop spacing and lane width fixed to engine limits (1.2 m lane, 0.6 m edge, max 2.04 m between stops in a 4-stop line)",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walker at a time, Quest mixed reality on the show flat floor.\n2. Floor: usable area x from -2.4 to 2.4 m and z from -1.9 to 1.9 m (0.6 m edge clearance kept).\n3. Checkpoints: 4 labelled stops in order, plus the portal. Stop 1 about 2.0 m ahead of spawn in plain view near the entrance, with no hazard before checkpoint 2. Stops run in one gentle straight line 1.8 to 2.0 m apart, none in a corner. Stop 4 is at the balcony door.\n4. Stop labels, in order: 'Find the big windows.', 'See the kitchen end.', 'Feel the solid oak floor.', 'Visit the balcony door.'. Portal label: 'Step through to finish the tour.'\n5. Hazards: 2 amber rings, about 0.45 m radius, each with at least 0.4 m clear to every stop edge. Hazard 1 sits between stops 2 and 3, beside the straight line. Hazard 2 sits between stops 3 and 4, off the direct line. Label on hazard 1 and its results-card note: 'high energy bills'. Hazard 2 uses the same label.\n6. Lane: a single open 1.2 m walking lane along the route. Keep spectators and furniture outside it along a safe wall.\n7. Route length: under 20 m total, so the walk finishes well within about 3 minutes. Final leg to the portal has one gentle turn.\n8. Timing: intro card 0 to 20 s (2 sentences: 'Welcome to the show flat. Follow the lights to see each room.'), then walk. No clock ends the run: time_limit_s is null, turn_limit_s is null.\n9. Scoring: 100 per checkpoint, minus 25 per hazard hit, plus a portal bonus, as the engine shows. No time bonus or leaderboard.\n10. Results card: checkpoints seen, and a gentle note on any hazard hit.\n11. Rules card read by the player: 'Walk to each light in order. Touch an amber ring and you return to the last light. Reach the portal to finish.'\n12. Plan values: units 4, hazards 2, time_limit_s null, turn_limit_s null, players_at_once 1.\n13. Lighting: steady indoor warm-white and pale oak tones, no flashing, no dark effects.",
+  "said_to_creator": "The walk is a solo runner with 4 checkpoints, 2 amber hazards and a portal, as you asked. Nothing on a clock ends a run, so a buyer who wanders off route is still brought back to the last light and the walk finishes on its own within about 3 minutes. The engine's score is 100 per checkpoint, minus 25 per hazard hit, plus a portal bonus, and the results card will show that.",
+  "used": [
+   {
+    "decision": "Four checkpoints in one straight line, 1.8 to 2.0 m apart, inside the usable floor",
+    "card": "[gn-runner-checkpoints-by-size]"
+   },
+   {
+    "decision": "First checkpoint 2 m ahead in plain view, no hazard before checkpoint 2",
+    "card": "[sp-players-first-time-vr]"
+   },
+   {
+    "decision": "Hazards placed between stops beside the line, with gaps to every stop and none at spawn",
+    "card": "[cs-hazard-on-spawn]"
+   },
+   {
+    "decision": "Gentle indoor lighting, single 1.2 m lane, spectators kept outside the route, no punishing hazards",
+    "card": "[sp-gentle-first-time-public-mr-defaults]"
+   },
+   {
+    "decision": "Story carried by the intro card and checkpoint labels, no NPC dialogue",
+    "card": "[cs-npc-dialogue-wish]"
+   },
+   {
+    "decision": "Small room held to 4 stops, not more",
+    "card": "[cs-too-many-checkpoints-small]"
+   },
+   {
+    "decision": "Solo, one walker, no clock, route under 20 m",
+    "card": "none"
+   }
+  ]
+ },
+ "repaired": false
+}

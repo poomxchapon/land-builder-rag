@@ -1,0 +1,141 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Weekly Ladder: Rook to Queen",
+  "description": "A weekly chess puzzle ladder for a town club: six boards, one piece per board, guards that step on a steady beat.",
+  "game": {
+   "title": "Weekly Ladder: Rook to Queen",
+   "goal": "Clear as many of the six boards as you can, capturing each board's numbered targets in order, before the 10 minute mark.",
+   "story": "Every week the club sets a new ladder of six boards. You climb it as a rook, a knight, a bishop and finally a queen, slipping past guards who step on a steady beat. Plan each route, keep your hearts, and bring your result to Thursday's meeting.",
+   "rules": [
+    "Move your piece like real chess. Click a square to move.",
+    "Capture the numbered targets in order.",
+    "Never end a move on a square a guard attacks.",
+    "Guards step every 3.5 s on boards 1-2 and every 3.0 s after that.",
+    "A hit costs a heart and adds 5 s. You have 3 hearts.",
+    "The clock counts up. At 10:00 stop and note your boards cleared and the clock. Boards not cleared count as unsolved."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Warm-up on open lines.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "rook",
+     "story": "Tables block your lines, so find the way around.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "knight",
+     "story": "Jump over trouble. A new piece, so only two guards.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "bishop",
+     "story": "One colour only, so plan your order with care.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3
+    },
+    {
+     "piece": "queen",
+     "story": "All lines are open to you, and so are the dangers.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 3
+    },
+    {
+     "piece": "queen",
+     "story": "The summit. Read the board, then commit.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3
+    }
+   ]
+  },
+  "art_change": "Plain wooden board in calm cream and green with dark piece shapes. No flashy effects, no screen shake, no loud sounds. Current target and guard-attacked squares are outlined in clear high-contrast colours, with large readable text.",
+  "followed": [
+   {
+    "what": "Look: plain wooden board, calm cream and green, no flashy effects, large text",
+    "how": "Set through art_change; the engine keeps outlines for targets and attacked squares."
+   },
+   {
+    "what": "Story beats: six boards with the listed pieces, targets, guards, tables, cracks and beats",
+    "how": "The six boards copy the prototype's numbers exactly, with one short mood line each."
+   },
+   {
+    "what": "Flow with times: one attempt of 600 s, rules card first, aim to finish board 6 by about 510 s",
+    "how": "Six boards fit the plan. The rules tell players to stop at 10:00 because the engine cannot end the game itself."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the beats, the hearts, the 5 s per hit and the count-up clock."
+   },
+   {
+    "what": "Scoring: boards cleared, then total time with 5 s per hit; fewest moves not counted",
+    "how": "The engine ranks this way. The club's fewest-moves tiebreak is not counted by the engine, so members count moves by hand."
+   },
+   {
+    "what": "End: no engine time limit; a stopped member notes boards cleared and the clock",
+    "how": "The final rule says to stop at 10:00 and note the result. Cleared boards count if posted at Thursday, and unfinished boards count as unsolved."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Board 3 keeps two guards and every board after board 2 uses a 3.0 s beat, so playtests can check fairness and planning comfort."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on boards 1-2, 3.0 s after",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks, targets",
+    "value": "per board as approved",
+    "by": "prototype"
+   },
+   {
+    "field": "time cutoff",
+    "value": "600 s, stopped by the player",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time plus 5 s per hit",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

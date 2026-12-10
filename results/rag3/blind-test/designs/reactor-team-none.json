@@ -1,0 +1,833 @@
+{
+ "id": "reactor-team",
+ "set": "fortal",
+ "arm": "none",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 47.642,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 13300,
+    "output": 4557,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 67.753,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.decisions[1].card: a decision made from a card needs the card id from the design knowledge list, \"game-roles\" is not in it",
+     "$.decisions[4].card: a decision made from a card needs the card id from the design knowledge list, \"game-difficulty-by-count\" is not in it",
+     "$.plan.time_limit_s: a mr_game game has no time limit (its clock counts up for the leaderboard): set it to null and do not promise a countdown"
+    ]
+   ],
+   "usage": {
+    "input": 33476,
+    "output": 7773,
+    "thinking": 0
+   },
+   "rag": []
+  },
+  {
+   "phase": "build",
+   "elapsed": 180.608,
+   "attempts": 2,
+   "problems": [
+    [
+     "the plan has 4 play phases but the approved prototype says 3: keep 3",
+     "$.sources: say where each key value came from (by: creator, prototype, card, default, engine). Missing: script"
+    ]
+   ],
+   "usage": {
+    "input": 48432,
+    "output": 21609,
+    "thinking": 0
+   },
+   "rag": []
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Core Meltdown: Six Hands",
+    "pitch": "The reactor stands in the middle of the field and gets hotter every minute. Six of you carry, guard and fit cooling parts as drones close in from all sides, until the Overseer drone comes for the core itself.",
+    "core_loop": "Fetch a part, walk it to the core under guard, fit it, knock down drones, revive a teammate, change job.",
+    "mechanics": "Co-op action game with a central core, four coolant sockets around it and four part depots, all at least 1 m inside the field edge and 1.5 m apart. A carrier cannot strike, so guards must clear the way. Jobs are open: 2 carriers, 2 guards, 1 fitter at the sockets and 1 floater who revives and fills gaps, and anyone can change at any time. Timing: countdown 10 s, three phases of 120 s with a 20 s break after each, boss 140 s, results 30 s (600 s in total). Phase 1 uses one part type, phase 2 asks for parts in colour order, phase 3 asks for two different parts fitted together by two players. Pressure comes from more drones and more things to juggle, never faster drones; they go down in 2-3 hits. Boss: the Overseer is open to hits only while two sockets are kept cool. Heat that gets too high costs team score, and there is no game over. If the whole team is down, everyone gets up after 10 s. Scales from 1 to 6 players; for one player, pair tasks become single tasks.",
+    "feelings": [
+     "challenge",
+     "fellowship"
+    ],
+    "feelings_how": "Challenge comes from juggling heat, part order and drones at once; fellowship comes from carriers who cannot defend themselves and guards who cannot cool the core alone.",
+    "environment_fit": "The core at the centre of the 15 x 8 m field leaves walking space on every side. The usable 13 x 6 m inside the edge holds the depots and sockets. Drones enter from outside the field with a warning, and the steady indoor light keeps the four part colours readable. It avoids low light and anything that makes people hurry past walking pace.",
+    "players_fit": "Regular XR players aged 18 to 30 can handle several duties at once, and six open jobs with free swapping keep everyone busy.",
+    "theme": "Low-poly industrial reactor hall: steel, coolant pipes, warm core, cyan coolant parts",
+    "lighting": "studio",
+    "route": "Hub and spokes: short carries between the depots and the central core",
+    "risks": [
+     "Six people meeting at the core can crowd it, so the four sockets must sit on different sides and the fitter's spot needs playtesting.",
+     "A strong group may settle into fixed jobs; the phase changes must push them to swap."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "escape",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Friends see people carrying with both attention and care, others stepping in front to guard them, and everyone converging on the centre for the boss. They can cheer and call out who needs help from the side.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 4,
+     "players_fit": 5,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Carrying, guarding and cooling all depend on each other and build to a boss finish.",
+     "mr_fit": "Short walks suit the 15 x 8 m field, but the core can get crowded with 6.",
+     "players_fit": "Regular players asked for demanding teamwork with no one idle.",
+     "buildability": "Uses the standard parts of the genre: foes, carrying, stations, revive and a boss; the two-part fitting is extra."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "This is the most direct reading of the concept: cool a reactor by carrying parts while drones interfere. Jobs that need each other serve fellowship, and rising load instead of faster drones serves challenge. The boss tied to the sockets gives the tense finish without a game over.",
+    "sources": [
+     "game-roles",
+     "game-phases",
+     "game-difficulty-by-count",
+     "game-no-game-over",
+     "space-clear-lines"
+    ]
+   },
+   {
+    "title": "Coolant Line",
+    "pitch": "The crew splits in two: one side loads coolant cells, the other cools the reactor, and everything passes over one line. Drones attack both sides, and at every break the two crews swap.",
+    "core_loop": "Load a cell, carry it to the handover line, the other crew collects it and slots it in, the empty cell comes back.",
+    "mechanics": "Co-op action game on a field divided across its 15 m length into a supply half and a reactor half, with three handover pads along the middle. Each crew of 3 has a loader or fitter, a carrier and a guard. Cells pass between crews only by setting them down on a pad for the other crew to pick up; nothing is thrown. Empty cells must come back, so both directions stay busy. Timing: countdown 10 s, four phases of 90 s with a 15 s break after each, boss 140 s, results 30 s (600 s in total). Crews swap halves in the first three breaks. Each phase adds one thing: more drones, cells with matching pad colours, a pad that closes for a while, then all of these together. Boss: the Siphon drone drains the pads, and the two crews must fill all three pads within the same short window to open it to hits. Missed windows cost team score only. If the whole team is down, all get up after 10 s. With fewer players the pads reduce, and a solo player walks the whole chain.",
+    "feelings": [
+     "fellowship",
+     "challenge"
+    ],
+    "feelings_how": "Fellowship is built into the line, because neither crew can finish anything alone; challenge is keeping both directions flowing as drones and rules pile up.",
+    "environment_fit": "The long 15 m side becomes two facing halves with parallel lanes, with pads at least 1.5 m apart and nothing within 1 m of the edge. Each crew mostly stays in its own half, so there are fewer crossings. The steady indoor light keeps pad colours clear, and drones enter from outside the field after a warning.",
+    "players_fit": "Exactly 3 and 3 for a group of 6, with experienced players able to coordinate by voice in the real room.",
+    "theme": "Low-poly coolant plant: white and teal supply side, orange reactor side, a bright dividing line on the floor",
+    "lighting": "studio",
+    "route": "Three parallel lanes that meet at handover pads on the middle line",
+    "risks": [
+     "If one crew falls behind, the other waits at the line; guard work and returning empties must fill that gap.",
+     "Odd numbers or fewer than 4 players weaken the two-crew idea."
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "collect",
+     "social": "together",
+     "route": "lanes"
+    },
+    "spectator_view": "From the long side, friends see two crews meeting at the middle line and swapping ends at the breaks. They can back one crew, then cheer both when the final pads must be filled together.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Strong cooperation rhythm, but a slow crew can make the other wait.",
+     "mr_fit": "Two halves and parallel lanes on the 15 m length mean fewer crossing paths.",
+     "players_fit": "Fits 6 as 3 and 3, but idle time is a danger against the creator's rule.",
+     "buildability": "Carrying, zones, foes and a boss are standard; the swap and closing pads add rules."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "It puts the whole teamwork challenge into one clear spot: the handover. Swapping halves lets everyone play both sides, and the two-way flow of full and empty cells gives each crew constant work. The finish needs both crews in the same moment, so it is tense and shared.",
+    "sources": [
+     "game-roles",
+     "game-phases",
+     "game-team-score",
+     "game-scale-by-players",
+     "space-clear-lines"
+    ]
+   },
+   {
+    "title": "Shutdown Protocol",
+    "pitch": "The reactor must be shut down system by system, from one end of the field to the other. Six technicians find the parts, pin the patrol drones in place and bring each system online together before its clock runs out.",
+    "core_loop": "Find the parts, hold a drone-lock pad so teammates can pass, carry and fit, then gather to open the next system.",
+    "mechanics": "Co-op experience with no fighting, in three stages of 180 s: countdown 10 s, stage 180 s, break 10 s, stage 180 s, break 10 s, stage 180 s, results 30 s (600 s in total). Stage 1, Pumps: find and fit six parts, one per player. Stage 2, Valves: patrol drones block the crossings, and a player standing on a lock pad holds a drone still while others carry parts through, so three hold and three carry, then change over. Stage 3, Core: the final parts go in by a set order with a changing pattern of blocked crossings, and at the end all players gather in the marked core zone for the last seal. A stage ends when its goal is met or its time is up, and the group always moves on. Drones never strike anyone; they block paths and make a carrier's part return to its rack. Unfinished parts lower the team score. Every stage scales its parts and pads to 1-6 players, and shows the next step on the floor.",
+    "feelings": [
+     "challenge",
+     "fellowship"
+    ],
+    "feelings_how": "Challenge is working out the order and timing as a group; fellowship is trusting a teammate to hold the pad while you cross.",
+    "environment_fit": "The three systems follow one another along the 15 m length, each about 4 m wide, so the group travels through the real room as if moving through the plant. Routes zig-zag across the 8 m width with 1.5 m clear lines, staying 1 m inside the edge. Steady indoor light suits readable floor hints.",
+    "players_fit": "Adults who are used to XR can handle the changing order, and each person has a part or a pad in every stage.",
+    "theme": "Low-poly control plant: graphite and pale blue, moving from pump room to valve hall to glowing core",
+    "lighting": "studio",
+    "route": "Zig-zag across the width, moving from one end of the field to the other",
+    "risks": [
+     "Without fighting or a boss, it may feel less intense for experienced players who want high pressure.",
+     "Holding a pad can feel passive, so holds must be short and change over often."
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "story",
+     "social": "together",
+     "route": "zigzag"
+    },
+    "spectator_view": "Friends watch the group travel the length of the field, some standing firm on pads while others weave through, and see all six gather at the far end for the final seal. They can cheer and count down with the team.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Satisfying planning, but lower intensity than the action options.",
+     "mr_fit": "Moves the group clearly along the 15 m length at walking pace, though each stage area is compact for 6.",
+     "players_fit": "Everyone has a task, but drone holding may feel slow to regular players.",
+     "buildability": "Built from find, carry, stand-in-zone and gather goals with no combat or boss."
+    },
+    "confidence": "medium",
+    "genre": "experience",
+    "why": "It offers a real alternative in which teamwork and timing carry the difficulty instead of fighting. Splitting each stage between holders and carriers makes every player necessary, and the closing group seal under the clock delivers the tense finish. It is the calmest of the three and the simplest to build.",
+    "sources": [
+     "exp-group-moves-on",
+     "exp-enough-for-all",
+     "session-length",
+     "space-clear-lines",
+     "comfort-no-run"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Core Meltdown: Six Hands fits best because its open, interdependent jobs give all six players constant work and its boss tied to the core delivers the tense finish you asked for."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Core Meltdown: Six Hands",
+  "logline": "You are a six-person reactor crew: carry cooling parts to an overheating core, guard the teammates whose hands are full, and keep the sockets cool long enough to bring down the Overseer drone.",
+  "pillars": [
+   "Hands full means help needed: a carrier cannot strike, so every delivery takes teamwork",
+   "More to juggle, never faster: pressure comes from more drones and trickier parts, always at walking pace",
+   "Six useful jobs at every moment: carry, guard, fit and revive, with free swapping"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded: industrial reactor hall with steel plates, coolant pipes and a warm glowing core",
+   "mood": "Focused and tense, with cool parts against growing heat",
+   "prompt_style": "stylized low-poly 3D, flat shaded, industrial reactor, brushed steel floor plates, coolant pipes, warm orange core, cyan coolant parts, clean steady studio light, tense cooperative mood",
+   "palette": [
+    "#2f3a45",
+    "#8fa1b0",
+    "#ff7a2f",
+    "#2fd6e8",
+    "#f5c842",
+    "#9b6bff"
+   ],
+   "palette_names": [
+    "Dark steel",
+    "Light steel",
+    "Core heat orange",
+    "Coolant cyan",
+    "Part yellow",
+    "Part violet"
+   ]
+  },
+  "key_art": {
+   "caption": "Two sockets are cold, the Overseer is open: one team carries, one team strikes.",
+   "prompt": "View through a mixed reality headset at eye level in a real indoor hall, real walls and steady indoor light visible, only the floor replaced by low-poly steel reactor plates with coolant pipes. In the centre a waist-high glowing orange reactor core with four coolant sockets standing on its four sides, two of them filled and glowing cyan. A large angular low-poly drone hovers at chest height above the core, its armour panels open. Two players in headsets walk toward the core carrying cyan and yellow cooling parts in both hands, two others step in front to strike small drones, one fits a part at a socket, one stands beside a downed teammate to help. Friends watch from the side of the field. Flat shaded, stylized, tense but readable."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "First parts, first drones",
+    "caption": "Phase 1. The core hums warm in the middle of the field. All four depots hold the same cyan part, and a few drones come in from outside the field after a warning. The team learns the basic rule: hands full, no striking.",
+    "player_does": "Takes a cyan part from a depot, walks it to a free socket and fits it, while a teammate clears the drones in the way."
+   },
+   {
+    "beat": "middle",
+    "title": "Order, then pairs",
+    "caption": "Phase 2 lights the sockets in a colour order, so the team must call the next part. Phase 3 asks for two different parts fitted together by two players at one socket, with more drones around them. The breaks are the moment to swap jobs.",
+    "player_does": "Calls the next colour, carries the right part, then times a two-person fitting with a partner while the guards hold the space around them."
+   },
+   {
+    "beat": "climax",
+    "title": "The Overseer comes for the core",
+    "caption": "The boss drone enters from outside the field and settles above the core. Its armour opens only while two sockets are kept cool, and the sockets warm up again, so nobody can stop supplying them.",
+    "player_does": "Keeps two sockets cooled with fresh parts, strikes the Overseer when its armour opens, guards the carriers and stands beside downed teammates to revive them."
+   },
+   {
+    "beat": "end",
+    "title": "Core report",
+    "caption": "The Overseer falls or the boss phase ends, and the session goes to results: one team score, an MVP and a title for each of the six players, drawn from what they did.",
+    "player_does": "Lowers the hands, sees the team score and their own title, and compares it with the crew and the friends at the side."
+   }
+  ],
+  "hud": [
+   "Core heat gauge on the core itself",
+   "Next part colour and shape shown at each socket",
+   "Phase name",
+   "Team score",
+   "Marker over a downed teammate",
+   "Overseer strength during the boss"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Start signal of 10 s, after staff press Start at the end of the practice wait"
+   },
+   {
+    "t": "0:10",
+    "what": "Phase 1 (120 s): one part type, few drones. Break of 20 s from 2:10"
+   },
+   {
+    "t": "2:30",
+    "what": "Phase 2 (120 s): parts in colour order, more drones. Break of 20 s from 4:30"
+   },
+   {
+    "t": "4:50",
+    "what": "Phase 3 (120 s): two different parts fitted together by two players, most drones. Break of 20 s from 6:50"
+   },
+   {
+    "t": "7:10",
+    "what": "Boss (up to 140 s): the Overseer is open to hits only while two sockets are kept cool"
+   },
+   {
+    "t": "9:30",
+    "what": "Results (30 s): team score, MVP and a title for every player"
+   },
+   {
+    "t": "10:00",
+    "what": "Session ends"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Reactor core and Overseer",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.05,
+     "kind": "boss"
+    },
+    {
+     "name": "Socket north",
+     "x": 0.5,
+     "y": 0.29,
+     "r": 0.03,
+     "kind": "goal"
+    },
+    {
+     "name": "Socket east",
+     "x": 0.62,
+     "y": 0.5,
+     "r": 0.03,
+     "kind": "goal"
+    },
+    {
+     "name": "Socket south",
+     "x": 0.5,
+     "y": 0.71,
+     "r": 0.03,
+     "kind": "goal"
+    },
+    {
+     "name": "Socket west",
+     "x": 0.38,
+     "y": 0.5,
+     "r": 0.03,
+     "kind": "goal"
+    },
+    {
+     "name": "Depot A and start spot",
+     "x": 0.16,
+     "y": 0.25,
+     "r": 0.04,
+     "kind": "start"
+    },
+    {
+     "name": "Depot B and start spot",
+     "x": 0.84,
+     "y": 0.25,
+     "r": 0.04,
+     "kind": "start"
+    },
+    {
+     "name": "Depot C and start spot",
+     "x": 0.16,
+     "y": 0.75,
+     "r": 0.04,
+     "kind": "start"
+    },
+    {
+     "name": "Depot D and start spot",
+     "x": 0.84,
+     "y": 0.75,
+     "r": 0.04,
+     "kind": "start"
+    },
+    {
+     "name": "Friends watching",
+     "x": 0.5,
+     "y": 0.97,
+     "r": 0.03,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "With six players, do people crowd or bump near the four sockets, above all in the two-person fitting and the boss?",
+   "Is any player without something useful to do for more than 10 s?",
+   "Do teams swap jobs when a phase changes, or do strong groups stay in fixed roles?",
+   "Does the boss feel tense when there is no game over, and can a regular team beat it within its 140 s phase?"
+  ],
+  "decisions": [
+   {
+    "what": "Core idea",
+    "choice": "Carry cooling parts to the reactor while drones interfere",
+    "by": "creator",
+    "quote": "a team cools a reactor by carrying parts while drones get in the way"
+   },
+   {
+    "what": "Everyone busy",
+    "choice": "Jobs that need each other: 2 carriers, 2 guards, 1 fitter, 1 floater who revives, with free swapping at any time",
+    "by": "option"
+   },
+   {
+    "what": "Six on the field at once",
+    "choice": "All six play together, sharing four sockets on four sides of the core and four depots near the corners",
+    "by": "creator",
+    "quote": "6 at once",
+    "conflict": "Six people converging on one core can crowd it. Neighbouring sockets are about 2.5 m apart, but two-person fitting still needs a playtest. A safer alternative is to allow only one pair fitting at a time. Keep free fitting?"
+   },
+   {
+    "what": "Tense finish",
+    "choice": "The Overseer is open only while two sockets are kept cool, in a boss phase of at most 140 s",
+    "by": "creator",
+    "quote": "a tense finish",
+    "conflict": "The field standard has no game over, so the tension comes from the rising heat, the boss and the score, not from losing. If the boss phase ends first, the session goes to results with a lower score."
+   },
+   {
+    "what": "How it gets harder",
+    "choice": "More drones and more to juggle: one part type, then colour order, then pairs. Drones never get faster and go down in 2-3 hits",
+    "by": "option"
+   },
+   {
+    "what": "Session timing",
+    "choice": "Start signal 10 s, three phases of 120 s with a 20 s break after each, boss 140 s, results 30 s: 600 s in total. The game itself has no time limit setting",
+    "by": "option"
+   },
+   {
+    "what": "Colour and shape of parts",
+    "choice": "Cyan, yellow, violet and light steel parts, each with its own shape so colour is never the only clue",
+    "by": "default"
+   },
+   {
+    "what": "Where friends stand",
+    "choice": "Along one long side of the field, outside it; they can cheer and call out who needs help",
+    "by": "default"
+   },
+   {
+    "what": "Rules you will feel",
+    "choice": "A downed player is revived by a teammate standing next to them; if all are down, everyone gets up after 10 s. Drones appear outside the field, at least 4 m away, after a 1.2 s warning",
+    "by": "engine"
+   },
+   {
+    "what": "Fewer players",
+    "choice": "Drone numbers and boss strength scale from 1 to 6 players; for one player, pair tasks become single tasks and, as our assumption, the boss needs one cool socket",
+    "by": "default"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 3,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "studio",
+   "players_at_once": 6
+  },
+  "feelings": [
+   {
+    "feeling": "challenge",
+    "beat": "climax",
+    "how": "The team must hold two sockets cool, clear drones and hit the Overseer in its open moments, all while the sockets keep warming up."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "middle",
+    "how": "Carriers cannot defend themselves and paired parts need two players together, so every delivery depends on someone else."
+   }
+  ]
+ },
+ "build": {
+  "name": "Core Meltdown: Six Hands",
+  "description": "A 10-minute co-op field game for six: carry cooling parts to an overheating reactor core, guard whoever has full hands, and bring down the Overseer drone.",
+  "game": {
+   "title": "Core Meltdown: Six Hands",
+   "goal": "Fit cooling parts into the four sockets, keep the core heat low and defeat the Overseer drone together.",
+   "story": "The reactor in the middle of the field gets hotter every minute, and drones are closing in from all sides. You are its crew of six: some carry, some guard, some fit, some revive. Keep the sockets cool, because the Overseer is coming for the core itself.",
+   "rules": [
+    "Walk into a part to pick it up, then walk it into a socket to fit it. You carry one part at a time.",
+    "Hands full, no striking: if you knock down a drone while carrying, your part goes back to its depot.",
+    "Phase 1: any cyan part cools any socket.",
+    "Phase 2: fit parts in the colour order shown. A wrong part goes back to its depot.",
+    "Phase 3: two players bring two different parts to the same socket within 15 seconds.",
+    "Boss: any part cools a socket. Cool two sockets to draw the Overseer in, then keep two cool or the core heats up twice as fast.",
+    "At 100% heat the team loses points, but there is no game over.",
+    "Stand next to a downed teammate to revive them. If everyone is down, all get up after 10 seconds. Walk, never run."
+   ]
+  },
+  "gdd": {
+   "pitch": "A six-person reactor crew cools an overheating core by carrying parts through drones. A carrier should not strike, so every delivery needs a guard. The work grows from one part, to a colour order, to paired fitting, and ends with the Overseer drone coming for the core.",
+   "players": "Experienced XR players aged 18 to 30, six at once and playing together. The session also works with 1 to 5: the engine scales drones and boss strength, and a solo player fits single parts in phase 3 and needs one cool socket in the boss phase.",
+   "space": "Happitat MR field, 15 x 8 m. The core stands at (0, 0). Sockets stand north (0, -2.6), east (2.8, 0), south (0, 2.6) and west (-2.8, 0): 2.6 to 2.8 m from the core and about 3.8 m from their neighbours, a little wider than the sketch to ease crowding. Four depots near the corners are floor spots, not stations, with two parts each at x = 4.9 and 6.4 on either side and z = -2 or 2, so parts are 1.5 m apart and at least 1.1 m from the edge. Players start along z = 0. Drones come from outside the field. Short walking lines run from each depot to its two nearest sockets without crossing the core.",
+   "core_loop": "Fetch a part, walk it to a socket under guard, fit it, knock down drones, revive a teammate, change job.",
+   "session_flow": "Wait (60 s, outside the session time): practise carrying cyan parts; staff press Start. Countdown (10 s). First shift (240 s, one engine phase holding the prototype's phases 1 and 2): Phase 1, one cyan part type, few drones (110 s); a 20 s pause inside the shift with no parts, no new drones and no heating, to swap jobs; Phase 2, colour order with more drones (110 s), where the panel shows the part wanted now and the one after it. Break (30 s). Second shift (120 s): Phase 3, two different parts from two players at one socket, with the most drones. Break (30 s). Boss (up to 140 s): cool two sockets to draw in the Overseer, then strike it while keeping two cool. If two are not cool after 60 s, it arrives anyway. Results (30 s): team score, MVP and titles. Countdown to results is 600 s, or less if the Overseer falls early.",
+   "roles": "Suggested start: 2 carriers, 2 guards, 1 fitter who stays near the sockets and calls or completes the next fitting, and 1 floater who revives and fills gaps. No job is locked and anyone can swap at any time. Carriers need guards, guards cannot cool the core with their strikes, and phase 3 needs two people at each fitting.",
+   "scoring": "One team score. A correct fitting gives 10 points (stat found). A completed pair gives 10 to each of the two players: found for the second, help for the first. Defeats and revives are counted by the engine. Each 10 s spent at 100% heat costs the team 10 points. Results show the MVP and a title for every player from the help, found and hit stats.",
+   "safety": "Drones appear outside the field, at least 4 m from players, after a 1.2 s warning. Every drone has the same slow speed, so walking pace is enough. Nothing is thrown at head height, and there is no shake and no full-view flash. Sockets sit on four sides of the core to spread people out, and everything players reach is at least 1 m inside the edge. Pair fitting allows 15 s so that nobody hurries. Staff watch crowding at the sockets.",
+   "staff": "From the staff page, staff press Start after practice and can skip, end or reset with a 1 s hold. They see every headset, help a stuck player from beside the field, and remind players to walk.",
+   "spectators": "Friends stand along one long side, outside the field. They see carriers walking with care, guards stepping in front, pairs meeting at a socket and everyone converging for the boss. They can cheer and call out who needs help.",
+   "test_plan": "The bot test must run from start to results without help, with 1 and 6 players: parts return to their depots after every delivery, the first shift changes from one part to colour order by itself, all three fitting rules run without errors, and the Overseer arrives. The first play test with six should answer: do two people fit comfortably at one socket while others pass? Does everyone stay busy in phase 2? Is the pause inside the first shift clear? Do players understand that a carrier should not strike? Does cooling two sockets make the finish tense, and is 140 s enough?",
+   "standard": [
+    {
+     "rule": "space-venue",
+     "how": "Designed for the 15 x 8 m Happitat field and six walking players."
+    },
+    {
+     "rule": "space-clear-lines",
+     "how": "Stations are at least 2.6 m apart, parts 1.5 m apart, and everything is at least 1 m inside the edge."
+    },
+    {
+     "rule": "space-safe-spawns",
+     "how": "All drones and the Overseer are sent by the engine, outside the field, 4 m or more away, after a 1.2 s warning."
+    },
+    {
+     "rule": "space-safe-landing",
+     "how": "Nothing is thrown or dropped; parts appear only at their depot spots."
+    },
+    {
+     "rule": "comfort-no-shake-flash",
+     "how": "Effects are small rings at the sockets, with no shake or flash."
+    },
+    {
+     "rule": "comfort-no-run",
+     "how": "Carries are short, all drones share one slow speed, and pair fitting has a 15 s window."
+    },
+    {
+     "rule": "ui-hold-to-confirm",
+     "how": "Skip, end and reset on the staff page need a 1 s hold."
+    },
+    {
+     "rule": "game-phases",
+     "how": "Wait, 10 s countdown, two shifts holding three harder steps, breaks, boss, results."
+    },
+    {
+     "rule": "game-no-game-over",
+     "how": "Full heat only costs score; downed players are revived by a teammate or all get up after 10 s."
+    },
+    {
+     "rule": "game-difficulty-by-count",
+     "how": "More drones and harder fitting rules each step; drones take 2 or 3 hits and never speed up."
+    },
+    {
+     "rule": "game-scale-by-players",
+     "how": "The engine scales foes and boss; the script scales heat and makes pair tasks and the two-socket task single for one player."
+    },
+    {
+     "rule": "game-team-score",
+     "how": "One team score, an MVP and a title for every player."
+    },
+    {
+     "rule": "game-roles",
+     "how": "Carry, guard, fit and revive depend on each other, with free swapping."
+    },
+    {
+     "rule": "staff-page",
+     "how": "Staff start, skip, end and reset from the staff page and see every headset."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "Every phase can end by its timer, so bots can always reach results."
+    },
+    {
+     "rule": "session-length",
+     "how": "Countdown to results is 600 s, within the 15 min limit."
+    }
+   ]
+  },
+  "config": {
+   "type": "game",
+   "scene": "lab",
+   "light": "day",
+   "players": 6,
+   "phases": [
+    {
+     "id": "ready",
+     "title": "Crew Practice",
+     "kind": "wait",
+     "seconds": 60,
+     "line": "Practise: carry a cyan part to any socket. Staff press Start when the crew is ready."
+    },
+    {
+     "id": "signal",
+     "title": "Start Signal",
+     "kind": "countdown",
+     "seconds": 10,
+     "line": "Choose a first job: carry, guard, fit or revive."
+    },
+    {
+     "id": "shift1",
+     "title": "One Part, Then Colour Order",
+     "kind": "play",
+     "seconds": 240,
+     "line": "Phase 1: any cyan part cools any socket. Hands full, no striking!"
+    },
+    {
+     "id": "break1",
+     "title": "Swap Jobs",
+     "kind": "break",
+     "seconds": 30,
+     "line": "Find a partner. Next: two parts, two people."
+    },
+    {
+     "id": "shift2",
+     "title": "Two Parts, Two People",
+     "kind": "play",
+     "seconds": 120,
+     "line": "Phase 3: two players, two different parts, one socket."
+    },
+    {
+     "id": "break2",
+     "title": "Last Breath",
+     "kind": "break",
+     "seconds": 30,
+     "line": "Get ready. The Overseer is coming for the core."
+    },
+    {
+     "id": "overseer",
+     "title": "The Overseer",
+     "kind": "boss",
+     "seconds": 140,
+     "line": "Cool two sockets to draw out the Overseer. Any part fits!"
+    },
+    {
+     "id": "report",
+     "title": "Core Report",
+     "kind": "results",
+     "seconds": 30,
+     "line": "Shift over. Here is your core report."
+    }
+   ],
+   "foes": [
+    {
+     "id": "scout",
+     "name": "Scout Drone",
+     "look": "robot",
+     "hits": 2,
+     "speed": 0.7
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy Drone",
+     "look": "robot",
+     "hits": 3,
+     "speed": 0.7
+    }
+   ],
+   "boss": {
+    "name": "The Overseer",
+    "look": "robot",
+    "hits": 24,
+    "intro": "The Overseer has come for the core. Strike it, and keep two sockets cool!"
+   },
+   "items": [
+    {
+     "id": "cyan",
+     "name": "Cyan Orb",
+     "shape": "orb",
+     "color": "#2fd6e8"
+    },
+    {
+     "id": "yellow",
+     "name": "Yellow Star",
+     "shape": "star",
+     "color": "#f5c842"
+    },
+    {
+     "id": "violet",
+     "name": "Violet Gem",
+     "shape": "gem",
+     "color": "#9b6bff"
+    },
+    {
+     "id": "steel",
+     "name": "Steel Crate",
+     "shape": "crate",
+     "color": "#8fa1b0"
+    }
+   ],
+   "stations": [
+    {
+     "id": "north",
+     "name": "North Socket",
+     "look": "tower",
+     "x": 0,
+     "z": -2.6
+    },
+    {
+     "id": "east",
+     "name": "East Socket",
+     "look": "tower",
+     "x": 2.8,
+     "z": 0
+    },
+    {
+     "id": "south",
+     "name": "South Socket",
+     "look": "tower",
+     "x": 0,
+     "z": 2.6
+    },
+    {
+     "id": "west",
+     "name": "West Socket",
+     "look": "tower",
+     "x": -2.8,
+     "z": 0
+    },
+    {
+     "id": "core",
+     "name": "Reactor Core",
+     "look": "core",
+     "x": 0,
+     "z": 0
+    }
+   ],
+   "titles": [
+    {
+     "name": "Steady Lifeline",
+     "stat": "help"
+    },
+    {
+     "name": "Perfect Partner",
+     "stat": "help"
+    },
+    {
+     "name": "Coolest Hands",
+     "stat": "found"
+    },
+    {
+     "name": "Parts Express",
+     "stat": "found"
+    },
+    {
+     "name": "Drone Stopper",
+     "stat": "hit"
+    },
+    {
+     "name": "Core Guardian",
+     "stat": "hit"
+    }
+   ],
+   "script": "var S = {north:{x:0,z:-2.6}, east:{x:2.8,z:0}, south:{x:0,z:2.6}, west:{x:-2.8,z:0}};\nvar IDS = ['north','east','south','west'];\nvar KINDS = ['cyan','yellow','violet','steel'];\nvar NAMES = {cyan:'Cyan Orb', yellow:'Yellow Star', violet:'Violet Gem', steel:'Steel Crate'};\nvar V = {stage:'', kind:'wait', heat:20, cool:{}, first:{}, label:{}, slots:[], order:0, wave:0, hot:0, hudT:0, age:0, bossIn:false};\nfunction count() { return Math.max(1, game.players().length); }\nfunction need() { return count() < 2 ? 1 : 2; }\nfunction active() { return (V.kind === 'play' || V.kind === 'boss') && V.stage !== 'rest'; }\nfunction clearParts() {\n game.players().forEach(function (p) { if (game.carry(p.id)) game.take(p.id); });\n V.slots.forEach(function (s) { game.remove(s.item); });\n V.slots = [];\n}\nfunction layParts(mixed) {\n clearParts();\n [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function (d, i) {\n  [4.9, 6.4].forEach(function (x) {\n   var s = {x: d[0] * x, z: d[1] * 2, kind: mixed ? KINDS[i] : 'cyan', out: false};\n   s.item = game.item(s.kind, {x: s.x, z: s.z});\n   V.slots.push(s);\n  });\n });\n}\nfunction giveBack(item, kind) {\n var f = null;\n V.slots.forEach(function (s) { if (s.item === item) f = s; });\n if (!f) V.slots.forEach(function (s) { if (!f && s.out && s.kind === kind) f = s; });\n if (!f) return;\n f.out = false;\n f.item = game.item(f.kind, {x: f.x, z: f.z});\n}\nfunction want(n) { return NAMES[KINDS[(V.order + n) % 4]]; }\nfunction showSockets() {\n IDS.forEach(function (s) {\n  var cold = V.cool[s] > 0;\n  var text = cold ? 'Cool' : 'Any part';\n  if (V.stage === 'one') text = cold ? 'Cool' : NAMES.cyan;\n  if (V.stage === 'order') text = 'Next: ' + want(0);\n  if (V.stage === 'rest') text = 'Swap jobs';\n  if (V.stage === 'pairs' && count() > 1) text = V.first[s] ? NAMES[V.first[s].kind] + ' + 1 other' : (cold ? 'Cool' : 'Two parts');\n  var key = text + cold;\n  if (V.label[s] === key) return;\n  if (V.label[s]) game.remove('z_' + s);\n  V.label[s] = key;\n  game.zone('z_' + s, {x: S[s].x, z: S[s].z, r: 0.8, color: cold ? '#2fd6e8' : '#ff7a2f', label: text});\n });\n}\nfunction fit(player, s) {\n V.cool[s] = 30;\n V.heat = Math.max(0, V.heat - 6);\n game.score(player, 10, 'found');\n game.fx('ring', S[s]);\n}\nfunction setStage(id) { V.stage = id; V.cool = {}; V.first = {}; V.wave = 8; }\ngame.on('start', function () { if (!V.slots.length) layParts(false); showSockets(); });\ngame.on('phase', function (e) {\n setStage(e.id === 'shift1' ? 'one' : e.id === 'shift2' ? 'pairs' : e.id);\n V.kind = e.kind; V.age = 0; V.bossIn = false;\n if (e.kind === 'wait' || e.kind === 'countdown') { V.heat = 20; V.hot = 0; V.order = 0; }\n if (e.kind === 'wait' || V.stage === 'one') layParts(false);\n else if (e.kind === 'play' || e.kind === 'boss') layParts(true);\n else { clearParts(); game.hud('next', ''); }\n showSockets();\n});\ngame.on('pickup', function (e) { V.slots.forEach(function (s) { if (s.item === e.item) s.out = true; }); });\ngame.on('deliver', function (e) {\n var s = e.station;\n giveBack(e.item, e.kind);\n if (!S[s]) { game.say('Parts go into the four sockets.'); return; }\n if (V.kind === 'wait') game.fx('ring', S[s]);\n if (!active()) return;\n if (V.stage === 'order') {\n  if (e.kind !== KINDS[V.order % 4]) { game.say('Wrong part. Next: ' + want(0)); return; }\n  V.order++; fit(e.player, s);\n } else if (V.stage === 'pairs' && count() > 1) {\n  var f = V.first[s];\n  if (!f) V.first[s] = {player: e.player, kind: e.kind, left: 15};\n  else if (f.kind === e.kind || f.player === e.player) game.say('Needs a different part from a second player.');\n  else { game.score(f.player, 10, 'help'); V.first[s] = null; fit(e.player, s); }\n } else fit(e.player, s);\n showSockets();\n});\ngame.on('defeat', function (e) {\n var k = e.by && active() ? game.carry(e.by) : null;\n if (!k) return;\n game.take(e.by);\n giveBack(null, k);\n game.say('Hands full, no striking! Part returned.');\n});\ngame.on('down', function () { game.say('Teammate down! Stand next to them.'); });\ngame.on('tick', function (e) {\n V.age += e.dt;\n if (V.stage === 'one' && V.age >= 110) { setStage('rest'); clearParts(); showSockets(); game.say('Swap jobs. Next: parts in colour order.'); }\n if (V.stage === 'rest' && V.age >= 130) { setStage('order'); layParts(true); showSockets(); game.say('Phase 2: fit the part shown!'); }\n if (!active()) return;\n V.wave -= e.dt; V.hudT -= e.dt;\n var n = 0;\n IDS.forEach(function (s) {\n  if (V.cool[s] > 0) { V.cool[s] -= e.dt; n++; }\n  var f = V.first[s];\n  if (f) { f.left -= e.dt; if (f.left <= 0) V.first[s] = null; }\n });\n var rate = 0.6 + count() / 10;\n if (V.kind === 'boss' && n < need()) rate *= 2;\n V.heat = Math.max(0, Math.min(100, V.heat + e.dt * (rate - 0.5 * n)));\n V.hot = V.heat >= 100 ? V.hot + e.dt : 0;\n if (V.hot >= 10) { V.hot = 0; game.score('team', -10); game.say('Core too hot! Team loses 10 points.'); }\n if (V.wave <= 0) {\n  V.wave = 14;\n  game.foe('scout', {n: V.stage === 'order' || V.stage === 'pairs' ? 3 : 2});\n  if (V.stage === 'pairs') game.foe('heavy', {n: 1});\n }\n if (V.kind === 'boss' && !V.bossIn && (n >= need() || V.age >= 60)) { V.bossIn = true; game.boss(); }\n if (V.hudT > 0) return;\n V.hudT = 1;\n game.hud('heat', 'Core heat ' + Math.round(V.heat) + '%');\n game.hud('cool', 'Cool sockets ' + n);\n if (V.stage === 'order') game.hud('next', 'Now: ' + want(0) + '. Then: ' + want(1));\n showSockets();\n});"
+  },
+  "followed": [
+   {
+    "what": "Core idea",
+    "how": "Players carry parts from four depots to four sockets around the reactor core while scout and heavy drones interfere."
+   },
+   {
+    "what": "Everyone busy",
+    "how": "The GDD roles suggest 2 carriers, 2 guards, 1 fitter and 1 floater with free swapping. The engine has no strike lock, so a carrier who knocks down a drone loses the part to its depot."
+   },
+   {
+    "what": "Six on the field at once",
+    "how": "players is 6, with four sockets on four sides and eight parts. Free fitting is kept; neighbouring sockets are about 3.8 m apart to ease the crowding warning, and the play test checks it."
+   },
+   {
+    "what": "Tense finish",
+    "how": "The boss phase is at most 140 s. The engine cannot open and close boss armour, so two cool sockets draw the Overseer in, and fewer than two cool makes heat rise twice as fast. It arrives anyway after 60 s. Once in, it can always be hit."
+   },
+   {
+    "what": "How it gets harder",
+    "how": "Cyan parts only, then colour order, then pairs, with 2, 3 and 4 drones per wave before scaling. Every drone has speed 0.7 and takes 2 or 3 hits."
+   },
+   {
+    "what": "Session timing",
+    "how": "Changed: plan.units 3 counts play and boss phases together, so phases 1 and 2 share one 240 s shift (110 s, 20 s pause, 110 s) instead of 120 s each, and the two other breaks are 30 s instead of 20 s. 10 + 240 + 30 + 120 + 30 + 140 + 30 = 600 s, with no separate time limit."
+   },
+   {
+    "what": "Colour and shape of parts",
+    "how": "Cyan orb, yellow star, violet gem and light steel crate, named by both colour and shape."
+   },
+   {
+    "what": "Where friends stand",
+    "how": "Along one long side, outside the field, cheering and calling out who needs help."
+   },
+   {
+    "what": "Rules you will feel",
+    "how": "Revive by standing next to a teammate, all up after 10 s, and safe drone spawns are left to the engine and told in the rules and GDD."
+   },
+   {
+    "what": "Fewer players",
+    "how": "The engine scales drones and boss. The script makes pairs single and the boss need one cool socket for one player."
+   }
+  ],
+  "sources": [
+   {
+    "field": "phases",
+    "value": "2 shifts + boss = 3 units, 600 s",
+    "by": "prototype"
+   },
+   {
+    "field": "phase merge and 30 s breaks",
+    "value": "110 + 20 + 110 s in shift 1",
+    "by": "default"
+   },
+   {
+    "field": "players",
+    "value": "6",
+    "by": "creator"
+   },
+   {
+    "field": "script",
+    "value": "one part, colour order, pairs, boss sockets",
+    "by": "prototype"
+   },
+   {
+    "field": "boss gate and carrier strike rule",
+    "value": "60 s fallback; part returns to depot",
+    "by": "default"
+   },
+   {
+    "field": "heat and cooling numbers",
+    "value": "30 s cooling, 15 s pair window",
+    "by": "default"
+   },
+   {
+    "field": "station positions",
+    "value": "sockets 2.6 to 2.8 m from core",
+    "by": "default"
+   },
+   {
+    "field": "foes",
+    "value": "2-3 hits, same speed",
+    "by": "prototype"
+   },
+   {
+    "field": "scene and light",
+    "value": "lab, day (closest to reactor, studio)",
+    "by": "default"
+   },
+   {
+    "field": "safe spawns and revive",
+    "value": "4 m, 1.2 s, 10 s",
+    "by": "engine"
+   }
+  ]
+ },
+ "tries": 1
+}

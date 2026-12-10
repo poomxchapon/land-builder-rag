@@ -1,0 +1,165 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Glow Friends Straight Walk",
+    "genre": "runner",
+    "pitch": "A straight row of three glowing friends leads the child across the playroom to a magic door. Each friend is a still scenery model with a short label such as 'Come and say hi', and one label invites a rest at a stop beside a real chair.",
+    "core_loop": "Walk to each glowing friend in order. A hazard circle, if any, sends the child back a step with a gentle label, never a failure sound. Reaching the portal ends the walk.",
+    "why_it_fits": "The walk is one straight line with no zigzag, which suits an unsteady walker. The time limit is null, so the child can stop and rest. The settles the unclear word 'walk': it means gentle steps along one line, not a race."
+   },
+   {
+    "title": "Out and Back Garden Path",
+    "genre": "runner",
+    "pitch": "The portal sits behind the last friend, so the child walks out to a garden, turns around and walks back to the magic door.",
+    "core_loop": "Walk out past two friends, turn at the far stop, and walk back to the portal. A rest stop sits in the middle of the walk.",
+    "why_it_fits": "It gives a satisfying loop, but the turn is a full 180 degrees and the whole walk back is a second pass. It settles the unclear word 'route' by making the way home part of the play, but it has a sharp turn that an unsteady child must plan around with the helper beside them."
+   },
+   {
+    "title": "Friendly Grumble Battle",
+    "genre": "battle",
+    "pitch": "A calm sword battle against slow grunt scenery models in a single chapter, ending with a clear goal of clearing the room.",
+    "core_loop": "Swing the sword at slow enemies until the goal is met. The child stays mostly in place and swings.",
+    "why_it_fits": "It settles the unclear word 'brave' by making bravery a fight, which breaks the assumption that the game must be walking. It is not picked because swinging a sword with a drip on a wheeled stand is risky and the brief asks for walking."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "Option 1 keeps the walk straight and short, has no clock, and lets a helper walk beside the child outside the lane. Option 2 adds a full turn that is risky for an unsteady walker. Option 3 is a fight, which the brief does not ask for and which is unsafe with drips.",
+  "ruled_out": [
+   {
+    "genre": "tactics",
+    "why": "The brief asks for walking to a magic door. Tactics is a seated board puzzle with moving guards, so it would not get the children walking."
+   }
+  ],
+  "said_to_creator": "Children under 10 cannot use a Quest headset under Meta's minimum age, so please check the ages before the sessions. For those under 10, a PC version with an adult beside them or a watching role for them would be safer. The game has no time limit, and a real chair will be placed beside the rest stop outside the play area. Please try the helper's path in the room before any child plays, because nothing in the engine measures it.",
+  "used": [
+   {
+    "decision": "Runner genre with a straight line, no zigzag, for an unsteady walker",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Helper walks beside the child outside the walking lane and never crosses a stop",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Rest stop in the middle of the route with a real chair beside it",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Time limit null so nothing cuts the child off",
+    "card": "none"
+   },
+   {
+    "decision": "Quest age floor of 10 with adult supervision or PC for younger children",
+    "card": "sp-quest-minimum-age-10"
+   },
+   {
+    "decision": "Story on the intro card and checkpoint labels, no dialogue",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Friendly bright theme with no jump scares, and indoor default lighting",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Three options that differ in route shape and goal, with one breaking the walking assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Stops spaced within the 3 stop limit of 2.36 m and the 1.2 m lane on a 3.8 m wide floor",
+    "card": "none"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Prototype: Glow Friends Straight Walk\n\n1. **Look**: A bright, calm playroom seen through the headset with the real room visible and only the floor changed. Three soft glowing friend figures stand in one straight line on the vinyl floor, with a magic door at the far end. Warm daylight, pastel colours, no sharp shadows. Scenery models are still; only gentle glow pulses. Real chair placed just outside the play area beside the second friend.\n\n2. **Story beats**: The intro card (2-4 sentences) says the friends are waiting across the playroom and the magic door opens when everyone has said hello. Checkpoint labels carry the story: 'Come and say hi' (friend 1), 'Rest here a while, the chair is yours' (friend 2, rest stop, middle of route), 'Nearly there, the door is glowing' (friend 3). Final: the portal opens.\n\n3. **Flow with times**: Start (0:00) intro card, about 10 s. Walk to friend 1 (about 0:15). Walk to friend 2 (about 0:35), rest stop beside the real chair, unlimited time. Walk to friend 3 (about 0:55). Walk to the portal (about 1:10). Walk pace 0.5 to 1 m/s is assumed, not measured. Total play is unlimited; the session ends when the play specialist stops it.\n\n4. **Rules the player reads**: Walk to each glowing friend in order. Stay out of the hazard circles if any appear. A stop means you have arrived; no action is needed. Nothing ends the walk on a clock.\n\n5. **Scoring**: 100 points per checkpoint reached, minus 25 per hazard hit, plus a bonus at the portal. The engine shows these points, but no fail state exists. No hazards are placed, so score is only checkpoint points and the portal bonus.\n\n6. **What happens at the end**: Reaching the portal ends the walk with a short tone and a warm closing label. No failure sound is played anywhere. The play specialist stops the session when the child is tired.\n\n7. **Playtest questions**: Can the child reach friend 1 without a helper's guidance? Does the rest stop feel like a welcome pause, not a failure? Is the helper's path beside the child clear of the walking lane? Do the labels appear long enough for a slow reader? Try the helper's path in the room before play, because the engine does not measure it.\n\n**Floor and geometry**: Three stops in a straight line along x = -1.2, 0, 1.2 at z = 0 (2.4 m total spacing, within the 2.36 m per-gap limit for 3 stops, so spacing is 1.2 m each). Portal at x = 1.9, z = 0 (0.7 m beyond the last stop, within limits). No hazards. Helper walks on the z = 1.0 side, outside the walking lane, never crossing the route.",
+  "plan": {
+   "units": 3,
+   "hazards": 0,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The walk is a straight line with no turns, which suits an unsteady walker. Time limit is null, so nothing ends the walk on a clock. The engine scores 100 per checkpoint and a portal bonus, with no failure state; there are no hazards in this plan because a hazard would send the child back and you asked that being sent back never feel like failing. Place a real chair just outside the play area beside friend 2, and have the helper walk on the side of the route, not across it. Please try the helper's path in the room before the first child.",
+  "used": [
+   {
+    "decision": "Straight three-stop line with no turns",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Rest stop as a story checkpoint with a real chair beside it, placed in the middle of the route",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "timeLimit null, no clock ending the walk",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Helper walks outside the walking lane, never crossing the route",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Labels use arrival verbs ('say hi', 'rest here') or story lines, no hand or speech verbs",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "No NPC dialogue, story carried by intro card and labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "No hazards, gentle first round",
+    "card": "th-first-vr-short-round-simplicity"
+   },
+   {
+    "decision": "Stops spaced 1.2 m apart within the 3-stop engine limit",
+    "card": "none"
+   },
+   {
+    "decision": "Portal placed 0.7 m beyond the last stop, inside the floor limit",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, solo, one walker at a time, on the 5 x 4 m ward playroom floor (usable x -1.9 to 1.9, z -1.4 to 1.4).\n2. Time limit: null. Nothing on a clock ends or cuts off the walk; the session ends when the play specialist stops it.\n3. Checkpoints: 3 glowing friend scenery models in one straight line on z = 0 at x = -1.2, 0 and 1.2 (1.2 m spacing, within the 1.2 to 2.36 m limit for 3 stops in a line).\n4. Labels: friend 1 'Come and say hi'; friend 2 'Rest here a while, the chair is yours' (rest stop); friend 3 'Nearly there, the door is glowing'. Each label stays on screen about 2 s as the engine allows, so keep each label short.\n5. Rest stop: friend 2 only. Place a real chair just outside the play area beside that stop, on the z = 1.0 side. No other stop may invite sitting.\n6. Portal: magic door at x = 1.9, z = 0, 0.7 m beyond friend 3, inside the 1.9 m limit and the 1.2 to 4 m gap rule for the final leg. The final leg is straight, so it is not a turn.\n7. Hazards: none. Hazard count is 0; the score is only checkpoint points plus the portal bonus.\n8. Route shape: one straight line, zero sharp turns. Walk pace is slow, 0.5 to 1 m/s, and nothing in the build asks for running, jumping or looking up while walking.\n9. Helper: walks on the z = 1.0 side, outside the 1.2 m walking lane (z -0.6 to 0.6), beside or just behind the player, never crossing the route. Keep 30 to 60 cm of clear space beyond the boundary.\n10. Intro card: 2 to 4 sentences saying the friends wait across the playroom and the magic door opens when everyone has said hello. No dialogue or choices; the story lives on the intro card and the label order.\n11. Ending: on reaching the portal, play a short tone and show a warm closing label. No failure sound anywhere. Being sent back is not used because there are no hazards.\n12. Scoring display: 100 per checkpoint, portal bonus at the end. No fail state.\n13. Sound: short built-in tones only; no voice or music is designed in.\n14. Playtest before first use: walk the helper's path in the real room, check the labels can be read by a slow reader, and check the rest stop feels like a welcome pause.",
+  "said_to_creator": "The build follows your approved prototype: three glowing friends in one straight line with a magic door at the end, no time limit, and no hazards, so nothing can send a child back. The only open point was the final leg, which is straight, so it adds no turn. Please walk the helper's path beside the player in your playroom before the first session, because the engine does not measure it.",
+  "used": [
+   {
+    "decision": "No NPC dialogue; story on the intro card and labels",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "3 checkpoints at 1.2 m spacing on a small floor",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Single straight line, no zigzag, rest stop in the middle",
+    "card": "cs-route-crowded-corner"
+   },
+   {
+    "decision": "Straight route with zero sharp turns for an unsteady walker",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Helper on z = 1.0 side outside the lane, never crossing the route",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Rest stop at friend 2 with a real chair beside it; no sit label elsewhere; time limit null",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Friendly glowing scenery, bright soft light, no frightening imagery, slow pace",
+    "card": "cs-gentle-family-ghost-market-walk"
+   },
+   {
+    "decision": "Bright, friendly theme with no battle or chase",
+    "card": "cs-kindergarten"
+   },
+   {
+    "decision": "Stop spacing 1.2 m and portal at x 1.9 within the engine limits",
+    "card": "none"
+   }
+  ]
+ }
+}

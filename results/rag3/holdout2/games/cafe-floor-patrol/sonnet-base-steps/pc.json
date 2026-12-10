@@ -1,0 +1,180 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Monday Gambit",
+  "description": "Six boards on the cafe floor. Be the chess piece, take the targets in order, and slip past guards that step to a slow beat.",
+  "game": {
+   "title": "The Monday Gambit",
+   "goal": "Clear as many of the six boards as you can. Most boards cleared ranks first, then the lowest time.",
+   "story": "You are the house champion of the cafe. The stewards guard the cafe's seals, and each one steps to a slow, steady beat. Take the seals in order, read the watched squares, and set a line the regulars will want to beat before the board resets on Monday.",
+   "rules": [
+    "You are the chess piece. Move only the way it moves, by standing on a legal square for a moment.",
+    "Take the targets in number order.",
+    "Guards step on a beat. Do not finish your move on a square a guard attacks.",
+    "Tables block lines. Cracked squares are best avoided, so plan around them.",
+    "You have 3 hearts. Each hit adds 5 seconds to your time. When the hearts are gone, the run ends.",
+    "There is no time limit. Ranking is boards cleared first, then time including hit penalties. The leaderboard resets every Monday."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "Straight lines, watched halls.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "Stay on your colour and find the angle.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "Jump what others must walk around.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "The watch grows. Plan two leaps ahead.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 3,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "Every direction is open. So is every mistake.",
+     "targets": 5,
+     "guards": 3,
+     "tables": 3,
+     "cracks": 3,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The full house.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Daylight look: ivory and walnut squares, brass numbers on targets, deep red guards, a teal piece for the player, dark fracture lines on cracked squares. No logo or custom characters inside the game.",
+  "followed": [
+   {
+    "what": "Look: mixed reality on the cafe tiled floor, daylight, ivory and walnut board",
+    "how": "Daylight look kept and no night, spooky or neon theme. Only the floor becomes the board, and the 8-square side runs along the 5 m wall for squares of about 0.63 m."
+   },
+   {
+    "what": "Story beats: the house champion collects seals while stewards watch",
+    "how": "The intro story and the one story line per board follow the prototype table word for word."
+   },
+   {
+    "what": "Board table: pieces, targets, guards, tables, cracks and beat",
+    "how": "All six boards use the prototype numbers: rook, bishop, knight, knight, queen, queen with 3, 3, 4, 4, 5, 6 targets and guards 2, 2, 2, 3, 3, 4."
+   },
+   {
+    "what": "Difficulty rises through layout and piece, never through a faster beat",
+    "how": "Every board keeps the beat at 3.5 s, the slowest the engine allows, so MR walkers have time to step."
+   },
+   {
+    "what": "Plan numbers: 6 boards, 16 guards in total, no time limit, 1 player",
+    "how": "Six boards with 16 guards across them (2+2+2+3+3+4), no time limit, solo play, one player walking at once."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The seven prototype rules are merged into six lines. The ranking and hit penalty are stated as the engine does them."
+   },
+   {
+    "what": "Scoring: boards cleared first, then time with 5 s per hit",
+    "how": "This matches the engine ranking exactly. The creator's rule that the leaderboard resets every Monday is in the goal and the last rule, but the engine does not do the reset by itself, so staff must check it."
+   },
+   {
+    "what": "The end: a run ends at board 6 or when the hearts are gone",
+    "how": "Stated in the rules. Saving an unfinished run when the slot ends is not confirmed, so the plan keeps the staff paper note for runs still going at 14:00."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Kept for testing: run length, square readability at 0.63 m, whether board 6 is hard enough for board gamers, fairness of 3 hearts, replay value of identical boards, and what is kept when a slot ends."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces and targets",
+    "value": "rook, bishop, knight, knight, queen, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "guards, tables, cracks",
+    "value": "per prototype table",
+    "by": "prototype"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn on every board",
+    "by": "default"
+   },
+   {
+    "field": "king",
+    "value": "not used",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time, +5 s per hit",
+    "by": "engine"
+   },
+   {
+    "field": "lighting",
+    "value": "daylight, not night",
+    "by": "prototype"
+   },
+   {
+    "field": "players at once",
+    "value": "1",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

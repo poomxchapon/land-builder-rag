@@ -1,0 +1,197 @@
+{
+ "step": "pc_battle",
+ "attempts": 3,
+ "problems": [
+  [
+   "the plan has 3 chapters but the approved prototype says 0: keep 0"
+  ],
+  [
+   "the plan has 3 chapters but the approved prototype says 0: keep 0"
+  ],
+  [
+   "the plan has 3 chapters but the approved prototype says 0: keep 0"
+  ]
+ ],
+ "built": false,
+ "last": {
+  "name": "Sir Alfie Rides Out",
+  "description": "A friendly forest knight adventure: three short chapters, then the grumpy dragon king, with Biscuit the dog cheering Alfie on.",
+  "game": {
+   "title": "Sir Alfie Rides Out (Forest Chapters)",
+   "goal": "Clear the forest path, gather the golden acorns, break the shield wall and beat the grumpy dragon king.",
+   "story": "Sir Alfie is the last knight of the forest, and he sets out to win back the quiet woods. Bandits, stone guards and a grumpy dragon king stand in his way. His loyal dog Biscuit is never far behind, ready to help.",
+   "rules": [
+    "Move with W A S D and aim with the mouse. Left click swings the sword.",
+    "Hit three times in a row for a combo: the third hit does double damage and reaches further.",
+    "Dash with Space or right click to dodge attacks and step out of red rings.",
+    "Shield guards block hits from the front, so hit them from the side.",
+    "Every third foe you beat, Biscuit brings a heart. Grab it to heal and make your sword hit harder for a short while.",
+    "Score: grunt 50, shield 80, dragon king 2000, and 200 for each chapter cleared."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "orchard",
+   "light": "day",
+   "hero": {
+    "look": "knight",
+    "body": "#9aa7b5",
+    "cape": "#c0392b"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Grumpy Dragon King",
+    "intro": "The grumpy dragon king wakes from his nap. Strike with your third hit and show him who guards this forest."
+   },
+   "chapters": [
+    {
+     "title": "Sir Alfie Rides Out",
+     "line": "Bandits block the forest path. Swing your sword and clear the way, Sir Alfie.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Biscuit Finds the Trail",
+     "line": "Gather the three golden acorns. Take your time, brave knight, and rest your arms.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 3,
+      "text": "Gather golden acorns",
+      "color": "#d4a017",
+      "shape": "fruit"
+     }
+    },
+    {
+     "title": "The Shield Wall",
+     "line": "Stone guards lock shields at the gate. Hit them from the side. Biscuit is watching you.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.on(\"kill\", function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.kills % 3 === 0) {\n    game.item({ x: e.x, z: e.z, tag: \"biscuit\", color: \"#e8a85c\", shape: \"heart\" });\n    game.fx(e.x, e.z, \"#ffd54a\");\n    game.hud(\"Biscuit brought a heart! Grab it.\");\n  }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag === \"biscuit\") {\n    game.heal(1);\n    game.power(1.5, 8);\n    game.fx(e.x, e.z, \"#ffffff\");\n    game.say(\"Woof!\", \"Biscuit helps. Your sword hits harder.\");\n    game.hud(\"\");\n  }\n});\ngame.on(\"chapter\", function (i) {\n  game.vars.kills = 0;\n});\n"
+  },
+  "art_change": "Pastel-friendly forest look: green and gold daylight, orchard trees and grass. The dragon king uses the engine's crowned warrior model, so it does not fly or breathe fire. Biscuit as a visible dog model is not available in the engine: he appears only through the story lines and the heart he brings.",
+  "followed": [
+   {
+    "what": "Friendly forest look with green and gold light",
+    "how": "Forest theme, orchard scene (trees and grass) and day light."
+   },
+   {
+    "what": "Alfie is a small armoured knight with sword and shield",
+    "how": "Hero look is knight, with a red cape and steel body colours."
+   },
+   {
+    "what": "Dragon boss is a grumpy crowned warrior, no fire, no flight",
+    "how": "The boss is named The Grumpy Dragon King and uses the engine's boss, which only has walking attacks and a red ring."
+   },
+   {
+    "what": "Biscuit appears near chapter 3",
+    "how": "Biscuit is named in the chapter 3 line and brings hearts through the script. The engine cannot add a dog model, so he is not drawn."
+   },
+   {
+    "what": "Chapter 1: clear 3 grunts",
+    "how": "Chapter 1 is Sir Alfie Rides Out with 3 grunts and a clear goal."
+   },
+   {
+    "what": "Chapter 2: collect 3 acorns with few enemies",
+    "how": "Collect goal with 3 golden acorns and only 2 grunts, so his arms can rest."
+   },
+   {
+    "what": "Chapter 3: grunts and up to 5 shields",
+    "how": "3 grunts and 4 shields, clear goal. The line tells him to hit from the side."
+   },
+   {
+    "what": "Boss: Face the Dragon King",
+    "how": "Boss intro line copied from the prototype. The boss comes after the last chapter."
+   },
+   {
+    "what": "No time limit, the clock counts up",
+    "how": "No survive or timed goals; nothing ends play on a clock."
+   },
+   {
+    "what": "Gentle retry after a loss",
+    "how": "The engine decides what happens on a loss and ends the game with a result. The plan cannot promise a retry from the chapter start, so Biscuit's hearts and power-ups make losing less likely."
+   },
+   {
+    "what": "Scoring: kills, 200 per chapter, win bonus",
+    "how": "These are the engine's score rules and are listed in the rules."
+   },
+   {
+    "what": "Easy but not boring, simple keyboard play",
+    "how": "Short chapters with light early foes, normal hero speed, and a boss as the peak."
+   },
+   {
+    "what": "Plan units (chapter count)",
+    "how": "The prototype plan says 0 units, which is kept as its value. The engine cannot build fewer than 3 chapters, so the 3 story chapters in the prototype's story beats are only the engine's minimum and add nothing beyond them."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme",
+    "value": "forest",
+    "by": "prototype"
+   },
+   {
+    "field": "scene",
+    "value": "orchard",
+    "by": "default"
+   },
+   {
+    "field": "chapters",
+    "value": "prototype units 0; engine minimum of 3 is built",
+    "by": "engine"
+   },
+   {
+    "field": "script",
+    "value": "Biscuit brings a heart every 3 kills",
+    "by": "default"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, clear",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "speed",
+    "value": "1",
+    "by": "default"
+   },
+   {
+    "field": "scoring",
+    "value": "engine scores",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 0,
+ "config_units": 3
+}

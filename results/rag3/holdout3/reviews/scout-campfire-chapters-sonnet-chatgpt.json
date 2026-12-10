@@ -1,0 +1,39 @@
+{
+ "game": "scout-campfire-chapters",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "r9",
+  "B": "r11"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 7,
+   "truth": 4,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 2,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The build setting for 18 simultaneous players on one laptop. Only one Scout can control the game at a time.",
+   "why": "Delivers the forest sword adventure and one chapter per patrol, and explicitly reduces the requested ten-minute slots. However, ranking different chapters by health and time does not correct their unequal difficulty; ranking each patrol within its own chapter provides no comparison. Waiting until the current chapter ends also fails to guarantee the absolute 10pm stop. The simultaneous-play build setting contradicts the stated handover arrangement."
+  },
+  "B": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 7,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Any automatic enforcement implied by turn_limit_s 600; the leader must stop play manually.",
+   "why": "Explicitly replaces one chapter per patrol with a full adventure and replaces chapter performance with whole-run scoring. Equal content makes the competition substantially fairer, and the boss timeline respects its minimum defeat time. Ten-minute turns have a manual cutoff, but no schedule or absolute stopping rule guarantees lights out at 10pm. The stopped-run ranking also inconsistently includes kills in one place and omits them in another."
+  },
+  "build": "B",
+  "why": "B offers a workable, fairer competition and clearly explains its principal compromise. A preserves chapter handovers but leaves breakfast fairness unresolved."
+ }
+}

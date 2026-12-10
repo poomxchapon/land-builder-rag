@@ -1,0 +1,51 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "rag0",
+  "B": "none",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "players": 6,
+   "fit": 7,
+   "brief": 8,
+   "coherence": 6,
+   "buildable": 9,
+   "fit_why": "She walks to the water jar and pauses beside the chickens. No hazards or time limit keeps pressure low, and distinct garden objects provide gentle variety, but repeated zigzag turns undermine the calm physical experience.",
+   "strength": "Includes all five childhood memories using straightforward checkpoints and scenery.",
+   "weakness": "The selected 'loop' is actually a zigzag ending away from the start, with repeated direction changes for an unsteady walker."
+  },
+  "B": {
+   "overall": 4,
+   "players": 6,
+   "fit": 7,
+   "brief": 6,
+   "coherence": 5,
+   "buildable": 2,
+   "fit_why": "She approaches the jasmine and watches chicks emerge beside the hen. The varied surprises support quiet discovery, but compulsory animation waits and an eight-second reminder chime impose pacing on someone who wants to stop freely.",
+   "strength": "Seated headset familiarisation and distinct surprises give the first experience a thoughtful emotional progression.",
+   "weakness": "Depends on unsupported proximity warnings, dwell triggers, animated events and persistent post-portal scenery; its alternative tactics design also changes the specified board and controls."
+  },
+  "C": {
+   "overall": 8,
+   "players": 9,
+   "fit": 8,
+   "brief": 8,
+   "coherence": 8,
+   "buildable": 8,
+   "fit_why": "She walks straight to the water jar and pauses by jasmine and chickens before turning toward the gate. No hazards or time limit allows self-paced looking and remembering, while three distinct scenes provide modest variety with little walking.",
+   "strength": "A short route with one quarter turn and a planned companion path directly accommodates her unsteadiness.",
+   "weakness": "The timed garden reveal and delayed first checkpoint require features the tool does not establish; the intermediate 'rest' also provides no seat."
+  },
+  "build": "C",
+  "why": "Its short, mostly straight walk best balances the requested garden experience with her physical abilities. Replace the unsupported timed reveal with ordinary onboarding and verify the actual sofa approach before use."
+ }
+}

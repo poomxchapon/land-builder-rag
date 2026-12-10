@@ -1,0 +1,199 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Storm the Wedding Castle",
+  "description": "A silly, bloodless sword game for a wedding reception: five castle chapters and a pompous knight who objects to the marriage.",
+  "game": {
+   "title": "Storm the Wedding Castle",
+   "goal": "Fight through the gatecrashers and silence Sir Objectalot before the next course.",
+   "story": "Sir Objectalot has marched into the castle to object to the wedding, and his gatecrashers are trampling the feast. Grab your sword, save the rings, guard the cake and claim the bouquet spot. Then tell the pompous knight to sit down.",
+   "rules": [
+    "Move with W A S D, aim with the mouse, left click to swing. The third swing of a combo hits twice as hard.",
+    "Press Space or right click to dash out of trouble. A red circle on the floor means get out before it flashes.",
+    "Every 5th gatecrasher you beat gives you a strong sword for 8 seconds. A cake slice appears after each cleared chapter: touch it to heal and gain a few points.",
+    "One run each, starting at chapter 1. If your hero falls, your turn is over and the next guest steps up.",
+    "You have 4 minutes. Your helper keeps time and calls Time! because the game cannot stop itself. A run that is stopped still counts on the helper's card, but only a finished game (boss beaten or hero fallen) posts to the game's leaderboard.",
+    "Furthest wins the centrepiece. Beating the boss ranks above reaching it, and the faster finish ranks higher."
+   ]
+  },
+  "config": {
+   "theme": "forest",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight",
+    "body": "#e8a0b4",
+    "cape": "#f2c14e"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "Sir Objectalot",
+    "intro": "I OBJECT! Silence him before the next course!"
+   },
+   "chapters": [
+    {
+     "title": "Gatecrashers at the Gate",
+     "line": "Gatecrashers at the gate! Swing three times: the third is the big one.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 4
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Lost Rings",
+     "line": "Someone dropped the rings. All five, please!",
+     "foes": [
+      {
+       "kind": "swarm",
+       "n": 3
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 5,
+      "text": "Collect the rings",
+      "color": "#f2c14e",
+      "shape": "orb"
+     }
+    },
+    {
+     "title": "Shields at the Feast",
+     "line": "The uninvited have shields. Dash with Space and finish your combo.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 3
+      },
+      {
+       "kind": "grunt",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "Not the Cake!",
+     "line": "Not the cake! Anything but the cake!",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 30,
+      "text": "Protect the cake"
+     }
+    },
+    {
+     "title": "The Bouquet Spot",
+     "line": "Claim the bouquet spot. Sir Objectalot is clearing his throat...",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 2
+      },
+      {
+       "kind": "shield",
+       "n": 1
+      },
+      {
+       "kind": "archer",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "capture",
+      "seconds": 15,
+      "text": "Stand on the bouquet spot"
+     }
+    }
+   ],
+   "script": "game.vars.kills = 0;\ngame.on(\"start\", function () {\n  game.vars.kills = 0;\n});\ngame.on(\"kill\", function (e) {\n  game.vars.kills = game.vars.kills + 1;\n  if (game.vars.kills % 5 === 0) {\n    game.power(2, 8);\n    game.say(\"Cheers!\", \"Five gatecrashers down. Strong sword!\");\n    game.fx(e.x, e.z, \"#f2c14e\");\n  }\n});\ngame.on(\"cleared\", function (i) {\n  if (i < game.state.chapters - 1) {\n    game.item({ tag: \"cake\", color: \"#f4a6b8\", shape: \"heart\" });\n  }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag === \"cake\") {\n    game.heal(Math.round(game.state.maxHp * 0.3));\n    game.score(25);\n    game.fx(e.x, e.z, \"#f4a6b8\");\n    game.say(\"Cake slice\", \"Yum. You feel better.\");\n  }\n});"
+  },
+  "art_change": "Storybook castle gate in warm evening light with cream, rose and gold. No gore. The nearest engine look is the forest theme with a keep scene; the fox-and-ring crest cannot appear inside the game.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "Forest theme, keep scene, dusk light and a rose and gold hero. The fox crest and custom banners cannot be built, so the closest engine look is used."
+   },
+   {
+    "what": "Story beats and chapters",
+    "how": "Five chapters with the prototype's lines and goals (clear, collect 5, clear, defend 30 s, capture 15 s), then the boss Sir Objectalot. Per-chapter speeds are not settable, so one hero speed of 1.0 is used."
+   },
+   {
+    "what": "Flow of one turn",
+    "how": "The chapter order and sizes aim for the boss at about 2:20 and a strong win by 3:25. The helper calls Time! at 4:00."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats the controls, the combo, the dash, the red circles, one run each and the 4-minute limit."
+   },
+   {
+    "what": "Scoring and the winner",
+    "how": "The engine scores kills and chapters. The helper's card decides the centrepiece: boss beaten ranks above reached, faster finish wins, otherwise furthest chapter then earlier clock time."
+   },
+   {
+    "what": "What happens at the end",
+    "how": "A boss win or a fallen hero posts a result. A run stopped at 4:00 is not posted and counts only on the card, as the rules say."
+   },
+   {
+    "what": "Playtest questions",
+    "how": "Rings, cake and red circles are the main readable items on the TV. The script's cheers and cake slices are kept small so they do not hide them."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "forest, keep, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "5 then boss",
+    "by": "prototype"
+   },
+   {
+    "field": "script rule",
+    "value": "every 5th kill gives double sword damage for 8 s; cake slice heals after each cleared chapter",
+    "by": "default"
+   },
+   {
+    "field": "hero look",
+    "value": "knight, rose and gold",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none in engine, helper stops at 240 s",
+    "by": "creator"
+   },
+   {
+    "field": "leaderboard",
+    "value": "only finished games post",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

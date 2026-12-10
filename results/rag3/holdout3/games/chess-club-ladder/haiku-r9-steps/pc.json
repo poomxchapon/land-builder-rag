@@ -1,0 +1,151 @@
+{
+ "step": "pc_tactics",
+ "attempts": 2,
+ "problems": [
+  [
+   "$.game.rules: this genre has no time limit (the clock counts up for the leaderboard). Remove the number of seconds from the rules"
+  ]
+ ],
+ "built": true,
+ "result": {
+  "name": "Weekly Ladder",
+  "description": "A weekly solo chess puzzle ladder for a town chess club: five boards, guards that step on a beat, ranked by boards cleared then time.",
+  "game": {
+   "title": "Weekly Ladder: Solo Timed Boards",
+   "goal": "Capture the numbered targets in order on all five boards, as fast as you can with as few hits as you can.",
+   "story": "The club hall is open for the week's ladder. Five boards wait, from the open Club Hall to the Final Match. Guards patrol each one, so plan your capture order, keep clear of threatened squares and post your result at the Thursday meeting.",
+   "rules": [
+    "Click a square with the mouse to move your piece.",
+    "Capture the numbered targets in order: 1, then 2, then 3 and so on.",
+    "Never finish a move on a square a guard can capture. Each hit costs a heart and adds a time penalty.",
+    "Guards step on a steady, slow beat.",
+    "The clock counts up across all five boards. You have 3 hearts.",
+    "Ranking: boards cleared first, then total time. Moves are not counted. If club staff stop your run, the boards cleared so far still count and the result is marked as stopped."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The Club Hall: an open hall where straight lines are the lesson.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The Back Corridor: three targets, two guards, one table to plan around.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The Diagonal Gallery: diagonals only, and the first cracked square appears.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "The Knight's Stair: jumps over guards, two cracked squares.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "The Final Match: every line at once, the longest capture order, the most guards and cracks.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Five boards, one weekly set",
+    "how": "Five boards in the prototype's order: rook, rook, bishop, knight, queen."
+   },
+   {
+    "what": "Guards step every 3.5 s on every board",
+    "how": "Every board uses a beat of 3.5, the slowest the engine allows."
+   },
+   {
+    "what": "Difficulty rises only through targets, guards, tables, cracks and the piece",
+    "how": "Targets go 2, 3, 4, 4, 6; guards 1, 2, 2, 3, 4; tables 0, 1, 2, 2, 4; cracks 0, 0, 1, 2, 4."
+   },
+   {
+    "what": "Ranking by boards cleared, then time with 5 s per hit",
+    "how": "Stated in the rules without seconds; moves are not counted, so fewest moves is not ranked."
+   },
+   {
+    "what": "Stopped run at 600 s",
+    "how": "Staff stop the run; the rules say boards cleared so far still count and the result is marked as stopped."
+   },
+   {
+    "what": "Calm look with no flashes, particles or shake",
+    "how": "The engine keeps its standard look; the walnut and cream palette is a request the engine may only approximate."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "5",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, rook, bishop, knight, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "targets, guards, tables, cracks",
+    "value": "per board counts",
+    "by": "prototype"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn",
+    "by": "default"
+   },
+   {
+    "field": "king",
+    "value": "not used",
+    "by": "default"
+   },
+   {
+    "field": "ranking",
+    "value": "boards then time",
+    "by": "engine"
+   },
+   {
+    "field": "stop at 600 s",
+    "value": "staff stop",
+    "by": "creator"
+   }
+  ]
+ },
+ "plan_units": 5,
+ "config_units": 5
+}

@@ -1,0 +1,57 @@
+{
+ "game": "g3-mr-calm-walk-senior",
+ "w": "claude",
+ "files": {
+  "none": "haiku-no-rag.md",
+  "rag0": "haiku-rag-seq.md",
+  "ragF": "haiku-rag-seq3.md"
+ },
+ "arm": {
+  "A": "ragF",
+  "B": "none",
+  "C": "rag0"
+ },
+ "r": {
+  "A": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The 'about 4 minutes' walking estimate: the 2.43 m route takes seconds, and the rest is lingering. The chair 'beside S2' just outside the floor: S2 is near the centre, so the chair cannot be beside it. The 'gently curving' option wording, since the plan is straight.",
+   "why": "The straight diagonal route checks out: each gap is 0.81 m, within the limits, with no hazards and no turns. All five garden items appear, as labels or looping scenery. Points are still counted but hidden, and the design says so. Only small slips: the rest-chair placement, the jar label sits away from the jar model, and the duration is overstated."
+  },
+  "B": {
+   "overall": 3,
+   "fit_played": 4,
+   "truth": 3,
+   "wishes": {
+    "delivered": 9,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Five checkpoints (the maximum is 4). The S-curve, untested against the floor's spacing limits. Ambient sounds and the creaking swing (only short built-in tones exist). The bloom effect. Moving chicken hazards that shift away. The walking-speed cap. Passthrough opacity settings. The 5-minute timeline stretched over a route of a few metres. The end screen line and the gate rule timing as designed.",
+   "why": "Much of the plan uses features the engine does not have. It keeps hazards that send her back, which works against 'no rushing' for an unsteady first-timer, and it wrongly says the tool requires them. It uses morning light although she plays in the afternoon. The five garden beats and the five-minute paced flow cannot be built as described."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The claim of 'zero sharp turns': the portal leg from (0.9, 1.15) to (-0.5, 0.9) is a sharp turn of about 1.4 m. The helper and chair beside the corner stops, where there is no room. The 'sit by the swing' label, since no chair is there. The single-board tactics option (not picked). The wrong 2 to 2.9 m spacing in the options, corrected later.",
+   "why": "The four stops 0.97 m apart on the diagonal are valid, and the spacing correction is honestly explained to the creator. But both end stops sit in corners, which leaves no room beside them for the helper or a chair. The portal leg adds a sharp turn while the plan claims none, a silent cost for an unsteady walker. Otherwise it is calm, hazard-free and score-free."
+  },
+  "build": "A",
+  "why": "A delivers the calm, hazard-free, scoreless garden walk with valid geometry. It has no corner stops and no hidden turn, which is the safest route for an unsteady first-time headset user."
+ }
+}

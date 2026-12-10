@@ -1,0 +1,153 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Hall Dash: marker course",
+    "genre": "runner",
+    "pitch": "One student walks a course of 6 floor markers in order across the marked half of the hall, steering around 6 hazard zones that send them back to the last marker, and ends at a portal. The 120 s cutoff stops the turn, and the checkpoints reached still count.",
+    "core_loop": "Walk to the next marker, read its label, plan a path around the zones, keep moving with purpose, reach the portal before 120 s. Hazards send the walker back, so a clean line is faster than a rushed one. The route zigzags with markers 3 to 5 m apart so there are real turns, and the portal sits beside the waiting students so the finish is visible.",
+    "why_it_fits": "This is exactly what was asked for: ordered markers, zones that send you back, walking only. It settles 'zones that send them back' as hazard circles with a set-back rule, and 'urgent' as a hard 120 s clock plus a shared leaderboard (fastest finish, then most checkpoints). A turn is short, so 28 students rotate through easily."
+   },
+   {
+    "title": "Living Chess Floor",
+    "genre": "tactics",
+    "pitch": "The floor becomes a 6 x 8 chess board. The student walks as a chess piece, capturing targets in order while guards step on a 3.5 s beat. Every student gets the same boards, so classmates can compare lines.",
+    "core_loop": "Read the board, pick the capture order, step to the right square, dodge the guards' beat. A hit adds 5 s. Boards are ranked by boards cleared, then by time.",
+    "why_it_fits": "It settles 'urgent' as the guards' beat rather than a dash, so there is no running risk. It differs from the runner in genre, goal structure and time: the engine has no time limit, so the teacher would stop the 120 s turn by hand. Watchers can call hints from the wall."
+   },
+   {
+    "title": "Hall Guardian (breaks the 'walk a route' assumption)",
+    "genre": "battle",
+    "pitch": "The student stands in the middle of the area and fights waves of enemies in 3 chapters with a sword, ending against one boss. Enemies come to the player, so there is no route.",
+    "core_loop": "Swing the sword at approaching enemies, clear each chapter, face the boss. The clock counts up, and the score comes from kills and cleared chapters.",
+    "why_it_fits": "This tests whether the brief's 'markers in order' is the real need or only a way to get students moving with purpose. It settles 'urgent' as combat pressure, but sword swings are arm-heavy and invite lunging, which is a safety worry. It is not the pick, because it drops the markers-and-zones idea the creator asked for."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It is the only option that keeps the creator's main wish: walking through ordered markers and avoiding zones that send you back. It fits a 12 x 10 m floor, a 120 s turn and 28 students taking turns, and the engine has no sprint, so it suits the no-running rule.",
+  "ruled_out": [],
+  "said_to_creator": "1) The game cannot enforce walking. It has no sprint, but a student could still hurry in the real hall. Put a floor-edge rule and a helper at the portal, and keep the course turns gentle with markers 3 to 5 m apart. 2) The game ranks as you described (fastest finish, then most checkpoints), but I cannot confirm that it keeps a whole term of best times. Please keep your own written copy of each class's results. The hall's steady lights mean I will use a studio lighting preset, which matches the real light.",
+  "used": [
+   {
+    "decision": "Three options chosen from more shapes, differing on genre, goal and time, with one that breaks the assumption",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Sequential turns of 120 s on one headset with a shared leaderboard",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Studio lighting for a steadily lit sports hall",
+    "card": "sp-light-preset-by-venue"
+   },
+   {
+    "decision": "No lighting question was asked, because the venue answers it",
+    "card": "un-default-lighting"
+   },
+   {
+    "decision": "Watchers wait outside the play area, and the portal sits on the audience side",
+    "card": "pu-edu-class-rotation"
+   },
+   {
+    "decision": "Runner uses 6 checkpoints 3 to 5 m apart and 6 hazards, within 4 to 8 checkpoints, 1.8 to 6 m spacing and at most 12 hazards",
+    "card": "none"
+   },
+   {
+    "decision": "Tactics guard beat 3.5 s and no time limit in the engine",
+    "card": "none"
+   },
+   {
+    "decision": "Walking only, so no sprint, jump or chase moments",
+    "card": "sp-create-mr-scares-without-provoking-a"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Prototype: Hall Dash marker course\n\n**Setup.** One Quest headset in mixed reality, the 12 x 10 m marked area, spectators along one safe wall. Route 6 checkpoints, 6 hazard circles, portal. The route stays inside x -5.4 to 5.4 and z -4.4 to 4.4 (metres from the centre).\n\n### 1. Look\n- Bright sporty look with high-contrast colours that read under hall lights. Markers are glowing floor discs. Hazards are red-orange circles about 0.6 m in radius. The portal is a tall light arch.\n- The real hall stays visible and only the floor changes. Keep the walls and the 0.6 m edge clear.\n- Key art prompt: a first-person view through a headset of a wooden sports hall floor with the real hall visible, a glowing blue marker disc ahead, two orange hazard circles on the floor, and classmates cheering by the far wall in bright daylight from the hall windows; no text, logos or interface.\n\n### 2. Route (centre coordinates in metres, x then z)\n- Start beside marker 1.\n- M1 (-4.8, -3.6), label: \"Reach the baseline. Walk with purpose.\"\n- M2 (-1.8, -3.0), 3.1 m from M1, label: \"Cross the first gate.\"\n- M3 (-3.6, 0.0), 3.5 m on, label: \"Pass the far corner.\"\n- M4 (0.0, 0.6), 3.7 m on, label: \"See the whole hall from centre court.\" This is the best view and it falls at two thirds of the route or earlier.\n- M5 (3.0, -2.4), 4.2 m on, label: \"Enter the home stretch.\"\n- M6 (4.2, 1.8), 4.4 m on, label: \"Reach the last marker. The portal is close.\"\n- Portal (4.8, 3.8), 2.1 m from M6, on the side of the waiting students so the finish is visible.\n- Total route about 21 m, with turns at every marker.\n- Hazards (each at least 1.3 m from every stop):\n  - H1 (-3.3, -2.9) on the M1 to M2 leg.\n  - H2 (-2.7, -1.5) on the M2 to M3 leg.\n  - H3 (-1.8, 0.3) on the M3 to M4 leg.\n  - H4 (1.5, -0.9) on the M4 to M5 leg.\n  - H5 (3.6, -0.3) on the M5 to M6 leg.\n  - H6 (3.6, 3.2) beside the last leg to the portal.\n- Hazards sit on or beside the straight lines, so the walker has to step around them. The zigzag at M3 to M5 is the tightest.\n\n### 3. Flow with times\n- 0 s: the helper puts the headset on the student and the clock starts. A short view of the course.\n- 0 to 15 s: an easy leg to M1 and M2 with one hazard (H1).\n- 15 to 40 s: H2 and H3 teach the step-around, M3 turns the route.\n- 40 to 60 s: M4 at centre court, the best view, then the tight zigzag with H4 and H5.\n- 60 to 90 s: M6 and the last hazard H6, then the portal.\n- A brisk walk finishes in roughly 40 to 70 s. At 120 s play stops where the student is.\n\n### 4. Rules the player reads\n- Walk, never run. Reach the 6 markers in order.\n- Step around the red circles. If you touch one you go back to the last marker you reached.\n- Finish at the portal. Play stops at 120 s and the markers you reached still count.\n\n### 5. Scoring\n- The engine gives 100 per marker, minus 25 per hazard hit, plus a bonus at the portal.\n- Class ranking: fastest finish first, then most markers reached. The helper reads the time from the clock and the markers from the score. Tie-break: the earlier time at the last marker reached.\n\n### 6. End\n- Portal reached: the finish screen shows the score and the time.\n- Time-out at 120 s: the last card says kindly how far they got, for example \"Great effort, you reached marker 4.\" The helper walks them out and passes the headset on. The markers reached count.\n\n### 7. Playtest questions\n- Do students walk, or does the clock make them hurry? Do the hazards feel fair?\n- Does the headset pass on in under 30 s so 28 turns fit the lesson?\n- Can the waiting students see the portal and cheer? Are the 1.2 m lanes clear of walls and equipment?\n- Is 120 s too generous when a clean walk takes about 45 s?",
+  "plan": {
+   "units": 6,
+   "hazards": 6,
+   "time_limit_s": 120,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Two things differ from what you wanted. 1) The engine scores 100 per marker, minus 25 per hazard hit, plus a portal bonus, and it does not rank by fastest finish or keep a whole-term leaderboard. So the game will show the score, and you read the time from the clock and keep the term's best times in your own list, ranked by time then markers. 2) The route is about 21 m, so a brisk walk finishes in about 45 to 70 s and the 120 s cutoff will rarely bite; it only catches students who stall or take many hazard hits, and their markers still count.",
+  "used": [
+   {
+    "decision": "6 checkpoints, 6 hazards, spacing 3 to 4.4 m, all inside the floor limits and 1.3 m hazard clearance",
+    "card": "engine limits"
+   },
+   {
+    "decision": "Time-out keeps markers reached, with a kind last card and the helper walking the student out",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Best view at M4, before two thirds of the route, so slow students still meet it",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Named a tie-break and said the clean-run time is well under a turn, so the cutoff rarely bites",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Labels use arrival verbs only (reach, cross, pass, see, enter) and no body actions",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Key art prompt describes one headset view of the real hall with only the floor changed, ending with no text, logos or interface",
+    "card": "cs-key-art-ui-text"
+   },
+   {
+    "decision": "Walking only with a limit a brisk walk beats, effort from turns and step-arounds",
+    "card": "pu-fit-no-running-mr"
+   },
+   {
+    "decision": "Spectators watch from one safe wall and the portal sits beside them, so the queue can cheer",
+    "card": "cs-ninety-second-booth-with-queue"
+   },
+   {
+    "decision": "Flow order: easy first leg, first hazards, best view, tight zigzag, last marker, portal",
+    "card": "pt-flow-runner-2min"
+   },
+   {
+    "decision": "Told the creator the engine score differs from the fastest-time term leaderboard, so the teacher keeps times",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre runner, solo, one Quest headset in mixed reality. Area 12 x 10 m, spectators along one safe wall. Plan: units 6, hazards 6, time_limit_s 120, turn_limit_s null, players_at_once 1.\n2. Checkpoints (x, z in m), all inside x -5.4..5.4 and z -4.4..4.4: M1 (-4.8,-3.6); M2 (-1.8,-3.0) 3.1 m on; M3 (-3.6,0.0) 3.5 m; M4 (0.0,0.6) 3.7 m; M5 (3.0,-2.4) 4.2 m; M6 (4.2,1.8) 4.4 m. Every leg is inside 1.8 to 6 m. Labels as in the prototype.\n3. Portal (4.8,3.8), 2.1 m from M6, on the side of the waiting students. Total route about 21 m with a turn at every marker. M4 (the best view) is about 49 percent of the way along the route, before two thirds.\n4. Hazards, radius 0.6 m: H1 (-3.3,-2.9); H2 (-2.7,-1.5); H3 (-1.8,0.3); H4 (1.5,-0.9); H5 (3.6,-0.3); H6 (3.6,3.2). Each is at least 1.3 m from every stop (closest is H6 to the portal at 1.34 m). Touching one sends the walker back to the last marker reached. Lane width 1.2 m.\n5. Clock: 120 s, play stops where the student stands. A brisk walk of 21 m takes about 25 to 45 s; allow extra time for reading labels and stepping around circles, so a realistic turn is 40 to 70 s. The rest of the time is slack, not more route.\n6. Rules shown to the player: walk, never run; reach markers 1 to 6 in order; step around red circles or go back to the last marker; finish at the portal; at 120 s play stops and markers reached still count.\n7. Scoring (engine): 100 per marker, minus 25 per hazard hit, plus a portal bonus. The finish screen shows score and time.\n8. Time-out: the last card says kindly how far they got, for example 'Great effort, you reached marker 4.' The helper walks the student out and passes the headset on.\n9. Class ranking is done by the helper from the clock and the markers: fastest finish first, then most markers reached; tie-break is the earlier time at the last marker reached. Finishers always rank above non-finishers.\n10. Keep the real hall visible, walls and the 0.6 m edge clear, no running, no loud or chase effects. Bright high-contrast colours: blue marker discs, orange-red hazards, tall light arch portal.",
+  "said_to_creator": "Two things to know. 1) The game does not store results: it shows one score and one time per go, and the 'whole term's best times' leaderboard has to be kept by you or the helper (for example a sheet by the station) using fastest finish, then most markers, then the earlier time at the last marker. The engine score (100 per marker, minus 25 per hazard hit) is not the same as your ranking, so do not rank by score alone. 2) A brisk walk of the 21 m route should take well under a minute, so 120 s is generous on purpose: students never need to run, and slower walkers still reach the portal or most of the markers.",
+  "used": [
+   {
+    "decision": "Time limit 120 s, equal to one student's turn, turn_limit null",
+    "card": "cs-time-limit-range"
+   },
+   {
+    "decision": "6 checkpoints, legs 3.1 to 4.4 m, portal leg 2.1 m, all inside engine limits",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Kind time-out card, markers reached count, M4 key view at about 49 percent of route",
+    "card": "rv-race-not-finished"
+   },
+   {
+    "decision": "Named tie-break and ranking by time then markers, not by engine score; did not lengthen the course to force cutoffs because the creator ranks by fastest finish",
+    "card": "rv-furthest-at-cutoff"
+   },
+   {
+    "decision": "Walking only, generous 120 s clock, effort from turns and step-arounds",
+    "card": "pu-fit-no-running-mr"
+   },
+   {
+    "decision": "Spectators on one safe wall, calm cues, no chase effects",
+    "card": "sp-create-mr-scares-without-provoking-a"
+   },
+   {
+    "decision": "Checked every coordinate, spacing, hazard clearance of 1.3 m and floor bounds",
+    "card": "none"
+   }
+  ]
+ },
+ "repaired": false
+}

@@ -1,0 +1,126 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Vault Run",
+  "description": "A lobby puzzle teaser: slip chess pieces past beat-stepping guards to open the vault and win a clue for the real room.",
+  "game": {
+   "title": "The Vault Run",
+   "goal": "Get your piece to the vault square on all 3 boards before the 5 minutes run out.",
+   "story": "You have five minutes before the night shift returns. Slip through the corridor, the gallery and the vault, and read the guards' next steps together. Open the vault to find the clue for the real room.",
+   "rules": [
+    "Get your piece to the vault square on all 3 boards.",
+    "Arrow keys choose a square. Enter moves there.",
+    "Your piece moves like its chess namesake.",
+    "Guards take one step each time you move. If one catches you, the board restarts (press R to restart it yourself).",
+    "You have 5 minutes in total. When time is up, staff stop the game: the vault locks, a sad face shows, and no clue is given.",
+    "Only groups that clear all 3 boards go on the leaderboard, ranked by boards cleared, then time."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "The Corridor: you have five minutes before the night shift returns. Learn the guards' beat.",
+     "targets": 2,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5
+    },
+    {
+     "piece": "bishop",
+     "story": "The Gallery: plan around the crossing patrols.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3
+    },
+    {
+     "piece": "knight",
+     "story": "The Vault: time your jumps and take the clue.",
+     "targets": 3,
+     "guards": 4,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 2.5,
+     "king": true,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "Night vault look: dark slate boards, brass grid lines, gold player piece, cold red guards, large countdown that turns red in the last 60 seconds.",
+  "followed": [
+   {
+    "what": "Look: night vault, gold piece, red guards, big countdown",
+    "how": "Kept in art_change; guards' next steps are shown so the group can read them."
+   },
+   {
+    "what": "Story beats: Corridor (rook, 2 guards), Gallery (bishop, 3 guards), Vault (knight, 4 guards)",
+    "how": "Boards 1 to 3 use those pieces and guard counts, with one story line each."
+   },
+   {
+    "what": "Flow and times: 3 boards, 300 s total",
+    "how": "Beats slow to fast so board 1 is about 60 s, board 2 about 90 s and board 3 about 150 s. Staff must stop play at 300 s because the engine has no time limit; aim to finish by about 255 s."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "Rules list repeats the prototype, and states that staff stop the game at 5 minutes since the engine cannot."
+   },
+   {
+    "what": "Scoring: only finishers on the leaderboard, ranked by time",
+    "how": "The engine ranks boards cleared first, then time, with 5 s added per hit. So a catch adds 5 s, unlike the prototype's no-penalty rule."
+   },
+   {
+    "what": "End: win shows the clue; time out shows a sad face, no clue",
+    "how": "Staff stop the game at zero. A stopped group sees the sad face and its result does not count. The clue text is a placeholder."
+   },
+   {
+    "what": "Real door unlock",
+    "how": "Not built. The game cannot control door hardware, so staff open the door after the win screen."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s, 3 s, 2.5 s",
+    "by": "default"
+   },
+   {
+    "field": "guards",
+    "value": "2, 3, 4",
+    "by": "prototype"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, knight",
+    "by": "prototype"
+   },
+   {
+    "field": "tables, cracks, targets",
+    "value": "1/0/2, 1/1/3, 2/2/3",
+    "by": "default"
+   },
+   {
+    "field": "300 s cut-off",
+    "value": "staff stop play",
+    "by": "creator"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time, +5 s per hit",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 3,
+ "config_units": 3
+}

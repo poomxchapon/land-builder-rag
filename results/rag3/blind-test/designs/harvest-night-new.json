@@ -1,0 +1,833 @@
+{
+ "id": "harvest-night",
+ "set": "fortal",
+ "arm": "new",
+ "calls": [
+  {
+   "phase": "options",
+   "elapsed": 38.33,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 16187,
+    "output": 3253,
+    "thinking": 0
+   },
+   "rag": [
+    "gn-anchor-mr-sword-combat-to-the",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "cs-gentle-family-ghost-market-walk",
+    "un-audience-feelings-set-family-pace",
+    "th-mda-fellowship",
+    "un-example-full-vague-brief",
+    "un-conflict-scary-for-young-kids",
+    "gn-field-win-needs-team"
+   ]
+  },
+  {
+   "phase": "prototype",
+   "elapsed": 53.033,
+   "attempts": 2,
+   "problems": [
+    [
+     "$.plan.time_limit_s: a mr_game game has no time limit (its clock counts up for the leaderboard): set it to null and do not promise a countdown"
+    ]
+   ],
+   "usage": {
+    "input": 38189,
+    "output": 6093,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-key-art-ui-text",
+    "st-feel-fellowship-words",
+    "pt-style-spooky-cute",
+    "cu-thai-ghost-tone-scale",
+    "pt-pal-farm",
+    "gn-field-win-needs-team",
+    "un-audience-feelings-set-family-pace",
+    "st-voice-families",
+    "st-env-real-room-story"
+   ]
+  },
+  {
+   "phase": "build",
+   "elapsed": 75.538,
+   "attempts": 1,
+   "problems": [],
+   "usage": {
+    "input": 21335,
+    "output": 8551,
+    "thinking": 0
+   },
+   "rag": [
+    "cs-time-limit-range",
+    "st-feel-fellowship-words",
+    "sp-light-preset-by-venue",
+    "un-default-lighting",
+    "sp-use-short-solo-turns-for-a",
+    "sp-spec-cheering-hints"
+   ]
+  }
+ ],
+ "options": {
+  "options": [
+   {
+    "title": "Harvest Home Defenders",
+    "pitch": "Five farmhands carry pumpkins, corn and rice sheaves to the barn while cheeky, cute field ghosts drift in from the edges to snatch them back. Everyone has a job, and the harvest only makes it home if the team works together.",
+    "core_loop": "Pick up a crop, carry it to the right station, and bop away a sneaky ghost with your stick when one comes near the cart.",
+    "mechanics": "Fortal mr_game, about 8 min: practice wait, 5 s countdown, 6 phases of 45-70 s with short breaks, then a boss and results. Item kinds: pumpkin, corn, rice sheaf. Stations: barn (centre), drying rack (left), well (right), kept 1.5 m apart and over 1 m from the edge. Roles: carriers bring crops from the field rows, guards stand by the barn and bop ghosts (2 hits each), a fetcher fills the well bucket to wake the scarecrow. Later phases add more ghosts and more crop kinds at once, never faster ghosts. Boss: the Big Puffy Field Ghost floats in last and the team bops it while carriers keep the barn full. No game over: downed players get up after 10 s or sooner when a teammate stands beside them. One team score, an MVP and a title for everyone (Best Carrier, Barn Guardian, Well Hero).",
+    "feelings": [
+     "fellowship",
+     "fantasy"
+    ],
+    "feelings_how": "Separate stations in the same phase mean the team must split jobs and lean on each other, and everyone plays a village farmhand saving the harvest.",
+    "environment_fit": "Uses the 15 x 8 m field as a farmyard: the barn in the middle where watching families can see the crops arrive, field rows along the long sides, ghosts appearing beyond the field edge with a warning. Steady indoor light keeps the warm harvest colours readable; studio lighting style, nothing dark.",
+    "players_fit": "Children 9+ and their parents get simple tasks (pick up, walk, drop, swing). Ghosts are round, cute and slow, so first-time headset users are never startled.",
+    "theme": "Cosy farm at harvest time: barn, haystacks, pumpkins, corn, scarecrow, friendly round ghosts",
+    "lighting": "studio",
+    "route": "Hub: barn in the centre, crop rows and two side stations around it",
+    "risks": [
+     "Juggling carrying and bopping at once may confuse first-timers; staff should demo in the practice wait",
+     "Ghosts must stay cute; any dark look would break the 'not frightening' rule"
+    ],
+    "axes": {
+     "aesthetic": "fellowship",
+     "loop": "collect",
+     "social": "together",
+     "route": "hub"
+    },
+    "spectator_view": "Families see players walking crops to the centre and swinging at the edges, and can call out 'one by the barn!' from the side. The barn and the boss moment sit near the spectator side.",
+    "scores": {
+     "fun": 5,
+     "mr_fit": 5,
+     "players_fit": 4,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Carry plus defend gives every player a busy, shared goal with a clear climax.",
+     "mr_fit": "Built on the standard's carry, defend, revive and boss pattern for the 15 x 8 m field.",
+     "players_fit": "Simple jobs and cute foes fit 9+ first-timers, though the swing adds a little to learn.",
+     "buildability": "Uses 3 item kinds, 3 stations and 2 foe kinds, well within the engine limits."
+    },
+    "confidence": "high",
+    "genre": "mr_game",
+    "why": "It answers 'a team brings in a harvest before the ghosts take it back' almost literally, with a job for everyone. The difficulty grows by count only, so it stays gentle and not frightening.",
+    "sources": [
+     "gn-field-win-needs-team",
+     "cs-gentle-family-ghost-market-walk",
+     "un-default-lighting"
+    ]
+   },
+   {
+    "title": "The Lantern Harvest Walk",
+    "pitch": "The whole family moves through four farm stages: gather the crops, feed the hungry scarecrow, light the lanterns that send the sleepy ghosts home, and carry the last basket to the harvest feast.",
+    "core_loop": "Together, find and gather the items of the stage, bring them to its goal, then walk on as a group to the next stage.",
+    "mechanics": "Fortal experience, about 8 min: practice wait, countdown, 4 stages of about 100 s each, then results. Stage 1 'Find': pick crops hidden among haystacks (enough for all 5). Stage 2 'Feed': each player brings one crop to the scarecrow. Stage 3 'Unlock': light lanterns at 5 posts to send the ghosts home to sleep. Stage 4 'Gather': most players stand in the feast circle. Each stage ends when its goal is met or its time is up, with a clear hint of what to do next. No foes attack.",
+    "feelings": [
+     "fantasy",
+     "fellowship"
+    ],
+    "feelings_how": "Players are villagers in a gentle harvest tale, and the gather and lantern stages need the whole group at once.",
+    "environment_fit": "The group moves from one end of the 15 m field to the other, stage by stage, ending at the feast circle beside the watching families. Steady indoor light; warm lanterns read well without needing darkness.",
+    "players_fit": "Best for families where most have never worn a headset: no swinging, no pressure, every child has their own item and spot.",
+    "theme": "Lantern-lit farm festival: haystacks, scarecrow, lantern posts, sleepy cute ghosts, feast table",
+    "lighting": "evening",
+    "route": "Out-and-back: stages along the long side of the field, ending near the audience",
+    "risks": [
+     "Calm stages may feel slow for older kids who want action",
+     "Lantern glow is softer in steady indoor light"
+    ],
+    "axes": {
+     "aesthetic": "fantasy",
+     "loop": "story",
+     "social": "together",
+     "route": "out-and-back"
+    },
+    "spectator_view": "Families watch the group stroll from stage to stage, see children kneel to pick crops and the whole group gather in the final circle right in front of them, ready to cheer.",
+    "scores": {
+     "fun": 3,
+     "mr_fit": 5,
+     "players_fit": 5,
+     "buildability": 5
+    },
+    "scores_why": {
+     "fun": "Gentle and warm, but with less tension than the action option.",
+     "mr_fit": "Follows the experience pattern exactly with stages and a final gather.",
+     "players_fit": "Ideal for first-timers and 'not frightening'.",
+     "buildability": "Simple items and zones, 4 stages within limits."
+    },
+    "confidence": "medium",
+    "genre": "experience",
+    "why": "It keeps the harvest and ghost story but turns the ghosts into a problem to solve kindly, which strongly protects 'not frightening'. Every stage gives each of the 5 players their own task.",
+    "sources": [
+     "cs-gentle-family-ghost-market-walk",
+     "un-audience-feelings-set-family-pace",
+     "th-mda-fellowship"
+    ]
+   },
+   {
+    "title": "Scarecrow Station Rush",
+    "pitch": "Three farm stations each need a different crop at the same time while ghosts tug at the field, so the team must split into small crews and shout to each other to keep every station going.",
+    "core_loop": "Read which station is calling, fetch its crop from the far rows, and help a teammate back up when a ghost bumps them.",
+    "mechanics": "Fortal mr_game, about 8 min: practice, countdown, 5 phases of 60-75 s with breaks, then results with a short boss phase. Item kinds: pumpkin, corn, apple, water bucket. 4 stations spread to the four quarters of the field, each lighting up for its crop; several light up at once in later phases. Ghost kinds: small quick puffs that nudge carriers (2 hits) and a slow sheet ghost (3 hits). Revive by standing next to a teammate. Boss: the Ghost Mother, who makes all stations call at once. Team score, MVP and titles.",
+    "feelings": [
+     "fellowship",
+     "fantasy"
+    ],
+    "feelings_how": "Stations that call at the same time force the team to split and talk; each crew feels like the farm's rescue team.",
+    "environment_fit": "Spreads stations to the four corners (over 1 m in from the edges) so all 15 x 8 m is used and players stay well apart. Studio-style steady indoor light keeps colour-coded crops clear.",
+    "players_fit": "Good for families with older kids who like to organise; parents can lead one crew each.",
+    "theme": "Busy orchard farm with apple trees, pumpkin patches, scarecrow posts and puffy ghosts",
+    "lighting": "studio",
+    "route": "Zig-zag between four corner stations",
+    "risks": [
+     "Many calls at once could overwhelm first-time headset users",
+     "More walking between far stations; staff must keep crossing paths safe"
+    ],
+    "axes": {
+     "aesthetic": "challenge",
+     "loop": "race",
+     "social": "together",
+     "route": "zigzag"
+    },
+    "spectator_view": "Families see crews hurry (at walking pace) to opposite corners and can shout which station is calling, a fun job for the side.",
+    "scores": {
+     "fun": 4,
+     "mr_fit": 4,
+     "players_fit": 3,
+     "buildability": 4
+    },
+    "scores_why": {
+     "fun": "Juggling stations gives lively teamwork moments.",
+     "mr_fit": "Uses the whole field, but crossing paths need care.",
+     "players_fit": "Busier than ideal for many first-timers.",
+     "buildability": "4 items, 4 stations, 2 foe kinds, within limits."
+    },
+    "confidence": "medium",
+    "genre": "mr_game",
+    "why": "It leans hardest into 'everyone has a job' by making stations compete. It is a more hectic alternative for groups that want a busier game.",
+    "sources": [
+     "gn-field-win-needs-team",
+     "un-default-lighting"
+    ]
+   }
+  ],
+  "recommend": 0,
+  "recommend_why": "Harvest Home Defenders matches the concept directly, gives all five a job, and keeps the ghosts cute for first-time families."
+ },
+ "pick": 0,
+ "prototype": {
+  "title": "Harvest Home Defenders",
+  "logline": "You and your family are village farmhands who carry pumpkins, corn and rice sheaves to the barn while cute, cheeky field ghosts drift in to snatch them, and everyone has a job that keeps the harvest safe.",
+  "pillars": [
+   "Everyone has a job: carry, guard or fetch, and the team needs all three",
+   "Cosy, never scary: round smiling ghosts, warm harvest colours, walking pace only",
+   "Big moments in plain sight: crops arrive at the centre barn where families can cheer"
+  ],
+  "art": {
+   "style": "Stylized low-poly 3D, flat shaded, cosy harvest farmyard",
+   "mood": "Warm, playful and a little mischievous",
+   "prompt_style": "stylized low-poly flat-shaded cosy harvest farm, round friendly ghosts with big eyes, warm golden studio light, playful cheerful mood",
+   "palette": [
+    "#6cc04a",
+    "#b23a48",
+    "#f4d35e",
+    "#8ecae6",
+    "#ff00a8"
+   ],
+   "palette_names": [
+    "Grass green",
+    "Barn red",
+    "Hay yellow",
+    "Sky blue",
+    "Warning magenta"
+   ]
+  },
+  "key_art": {
+   "caption": "The barn fills up while a puffy little ghost sneaks towards the cart and a farmhand turns to bop it.",
+   "prompt": "First-person view through a mixed-reality headset in a real indoor hall with plain walls and families visible at the side; only the floor is replaced by a low-poly flat-shaded farmyard with grass, hay bales and a small red barn in the centre. A child's hands hold a big orange low-poly pumpkin at waist height, walking towards the barn, while a parent nearby raises a wooden stick towards a round, smiling white ghost with big surprised eyes floating near a corn cart. A wooden drying rack on the left and a stone well with a scarecrow on the right. Warm steady studio light, cheerful mood. No text, logos or interface."
+  },
+  "storyboard": [
+   {
+    "beat": "start",
+    "title": "Morning in the farmyard",
+    "caption": "The team stands on the farmyard floor; staff show how to pick up a crop and how to bop a ghost.",
+    "player_does": "Practise picking up a pumpkin, dropping it at the barn and swinging the stick, then pick a job."
+   },
+   {
+    "beat": "middle",
+    "title": "Busy harvest",
+    "caption": "Carriers bring corn to the drying rack and pumpkins to the barn while guards bop sneaky ghosts and the fetcher fills the well bucket.",
+    "player_does": "Walk crops to the right station, call out to teammates and bop ghosts near the cart (2 hits each)."
+   },
+   {
+    "beat": "climax",
+    "title": "The Big Puffy Field Ghost",
+    "caption": "A huge, puffy, giggling ghost floats in near the families' side; the woken scarecrow helps and the whole team works at once.",
+    "player_does": "Guards bop the boss together while carriers keep the barn full and downed friends are helped up."
+   },
+   {
+    "beat": "end",
+    "title": "Harvest home",
+    "caption": "The barn is full, the ghost floats away grinning, and every farmhand gets a title.",
+    "player_does": "See the team score, the MVP and their own title (Best Carrier, Barn Guardian, Well Hero) and wave to the families."
+   }
+  ],
+  "hud": [
+   "Team score",
+   "Phase number and elapsed time",
+   "Barn harvest meter",
+   "Your job and next station hint",
+   "Ghost warning arrows at the field edge"
+  ],
+  "flow": [
+   {
+    "t": "0:00",
+    "what": "Practice wait: staff demo pick up, drop and bop; players choose carrier, guard or fetcher; staff hold Start"
+   },
+   {
+    "t": "0:45",
+    "what": "5 s countdown"
+   },
+   {
+    "t": "0:50",
+    "what": "Phases 1-2 (about 50 s each, 10 s break): pumpkins to the barn, a few slow ghosts"
+   },
+   {
+    "t": "2:40",
+    "what": "Phases 3-4: corn to the drying rack added, the fetcher starts filling the well bucket, more ghosts"
+   },
+   {
+    "t": "4:30",
+    "what": "Phases 5-6: rice sheaves too, all three stations busy at once, the scarecrow wakes"
+   },
+   {
+    "t": "6:40",
+    "what": "Boss: the Big Puffy Field Ghost floats in near the spectator side; bop it while keeping the barn full"
+   },
+   {
+    "t": "7:30",
+    "what": "Results: team score, MVP and a title for every player"
+   }
+  ],
+  "sketch": {
+   "shape": "arena",
+   "zones": [
+    {
+     "name": "Start",
+     "x": 0.5,
+     "y": 0.65,
+     "r": 0.08,
+     "kind": "start"
+    },
+    {
+     "name": "Barn",
+     "x": 0.5,
+     "y": 0.45,
+     "r": 0.1,
+     "kind": "goal"
+    },
+    {
+     "name": "Drying rack",
+     "x": 0.22,
+     "y": 0.45,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Well and scarecrow",
+     "x": 0.78,
+     "y": 0.45,
+     "r": 0.08,
+     "kind": "story"
+    },
+    {
+     "name": "Crop rows",
+     "x": 0.5,
+     "y": 0.18,
+     "r": 0.12,
+     "kind": "story"
+    },
+    {
+     "name": "Big Puffy Field Ghost",
+     "x": 0.5,
+     "y": 0.82,
+     "r": 0.1,
+     "kind": "boss"
+    },
+    {
+     "name": "Watching families",
+     "x": 0.5,
+     "y": 0.97,
+     "r": 0.1,
+     "kind": "audience"
+    }
+   ]
+  },
+  "test_questions": [
+   "Can first-time 9-year-olds carry a crop and bop a ghost without getting confused about which hand does what?",
+   "Do all 5 players stay busy, or does one strong player end up doing every job?",
+   "Do the ghosts read as cute and funny to the youngest players, never frightening?",
+   "Does the 8-minute pace feel full without anyone wanting to run?"
+  ],
+  "decisions": [
+   {
+    "what": "Core idea",
+    "choice": "Bring the harvest to the barn while field ghosts try to take it",
+    "by": "creator",
+    "quote": "a team brings in a harvest before the ghosts of the field take it back"
+   },
+   {
+    "what": "Jobs",
+    "choice": "Carriers, guards and a fetcher, so every player has a job that needs the others",
+    "by": "creator",
+    "quote": "everyone has a job",
+    "conflict": "Card st-feel-fellowship-words warns against per-player roles, but the Fortal field standard supports roles and a team score, so the jobs stay."
+   },
+   {
+    "what": "Ghost tone",
+    "choice": "Round, smiling, slow ghosts; the boss giggles and floats away",
+    "by": "creator",
+    "quote": "not frightening"
+   },
+   {
+    "what": "Players and session",
+    "choice": "5 together, about 8 minutes from practice to results",
+    "by": "creator",
+    "quote": "5 at once"
+   },
+   {
+    "what": "Session shape",
+    "choice": "6 phases of about 50 s with 10 s breaks, then a boss, then results; no overall time limit, the clock counts up",
+    "by": "option"
+   },
+   {
+    "what": "Stations",
+    "choice": "Barn in the centre, drying rack left, well right, 1.5 m apart and over 1 m from the edge",
+    "by": "option"
+   },
+   {
+    "what": "Palette",
+    "choice": "Farm green, barn red, hay yellow, sky blue; magenta only for warnings",
+    "by": "card",
+    "card": "pt-pal-farm"
+   },
+   {
+    "what": "Getting harder",
+    "choice": "More ghosts and more crop kinds at once, never faster ghosts",
+    "by": "engine"
+   },
+   {
+    "what": "Downed players",
+    "choice": "No game over: up again after 10 s, sooner if a teammate stands beside them",
+    "by": "engine"
+   },
+   {
+    "what": "Room in the story",
+    "choice": "Intro card: the families at the side are the villagers waiting for the harvest",
+    "by": "card",
+    "card": "st-env-real-room-story"
+   }
+  ],
+  "play_mode": "together",
+  "plan": {
+   "units": 6,
+   "hazards": 0,
+   "time_limit_s": null,
+   "lighting": "studio",
+   "players_at_once": 5
+  },
+  "feelings": [
+   {
+    "feeling": "fellowship",
+    "beat": "climax",
+    "how": "Guards bop the big ghost while carriers keep the barn full and friends help each other up."
+   },
+   {
+    "feeling": "fantasy",
+    "beat": "start",
+    "how": "Players step into a farmyard as village farmhands with a stick and a basket, saving the harvest."
+   },
+   {
+    "feeling": "fellowship",
+    "beat": "end",
+    "how": "One team score and a title for every player, cheered by the watching families."
+   }
+  ]
+ },
+ "build": {
+  "name": "Harvest Home Defenders",
+  "description": "A cosy co-op harvest game for 5 farmhands on the Fortal MR field: carry crops to the barn while cute field ghosts try to snatch them back.",
+  "game": {
+   "title": "Harvest Home Defenders",
+   "goal": "Bring the harvest home together and send the cheeky field ghosts floating away.",
+   "story": "It is harvest day in the village, and the families at the side of the field are the villagers waiting for the crops. Cheeky, round field ghosts want the pumpkins, corn and rice back for themselves. Pick your job, carrier, guard or fetcher, and bring the harvest home before the Big Puffy Field Ghost floats in!",
+   "rules": [
+    "Pick up one crop at a time from the crop rows and walk it to the right place: pumpkins and rice sheaves to the barn, corn to the drying rack.",
+    "Guards stay near the barn and bop ghosts with the stick: 2 bops send a ghost away.",
+    "The fetcher brings water buckets to the well. 3 buckets wake the scarecrow, who helps the team.",
+    "Walk, never run. The ghosts are slow and friendly.",
+    "If a ghost reaches you, you sit down for a moment. Stand next to a teammate to help them up sooner, or everyone gets up after 10 seconds. There is no game over.",
+    "More ghosts and more kinds of crop come each round. The ghosts never get faster.",
+    "At the end the Big Puffy Field Ghost floats in: bop it together while carriers keep the barn full.",
+    "One team score. Everyone gets a title at the end, and the families can cheer you on!"
+   ]
+  },
+  "gdd": {
+   "pitch": "Five village farmhands carry pumpkins, corn and rice sheaves to the barn while round, giggling field ghosts drift in from the edges to snatch them. Every player has a job: carry, guard or fetch, and the harvest only makes it home if the team works together.",
+   "players": "Families with children aged 9 and up, 5 at once, most wearing a headset for the first time. Jobs: about 2 carriers, 2 guards and 1 fetcher, chosen in the practice wait; anyone can switch at any time. Works for 1 to 6 because the engine scales ghost numbers and boss strength.",
+   "space": "The 15 x 8 m Happitat field is a farmyard (x -7.5..7.5, z -4..4). Players start along z = 0. The barn stands in the centre at (0, -1), the drying rack on the left at (-4, -1), the well with the scarecrow on the right at (4, -1): 4 m apart and well over 1 m from every edge. Crops appear along the crop row at z -2.6 (1.4 m from the back edge), x -5 to 5. The front half of the field (z 0 to 3) stays an open walking area towards the spectator side at z +4. Ghosts come from beyond the field edges, placed and warned by the engine. Walking lines run front to back between the row and the three stations.",
+   "core_loop": "Pick up a crop in the crop row, walk it to the right station, deliver it for team points and fill the barn meter; guards bop ghosts that drift towards the barn, the fetcher carries water to the well.",
+   "session_flow": "Practice wait (60 s, staff demo pick up, drop and bop, players choose jobs, staff press Start) -> countdown 5 s -> Harvest 1 (65 s): pumpkins only, a few slow ghosts -> break 10 s -> Harvest 2 (60 s): corn to the drying rack added, the well bucket appears -> Harvest 3 (65 s): more ghosts, both crops -> break 10 s -> Harvest 4 (65 s): rice sheaves too, all three stations busy -> Harvest 5 (75 s): busiest round, the scarecrow can wake -> break 10 s -> Boss (90 s): the Big Puffy Field Ghost floats in on the families' side, guards bop it while carriers keep the barn full -> Results (25 s): team score, MVP, a title for everyone. Countdown to results is 480 s (8 min).",
+   "roles": "Carriers: walk crops from the crop row to the barn or drying rack. Guards: stand near the barn and bop ghosts (2 hits each). Fetcher: carries water buckets from the well spot to the well; 3 buckets wake the scarecrow for a team bonus. Anyone helps a sitting teammate up by standing beside them.",
+   "scoring": "One team score. Delivering a crop to the right station: +20 (found). Water to the well: +15 (help), waking the scarecrow +50 for the team. Defeated ghost: +10 (hit). Boss defeated: confetti and a team bonus by the engine. Results show the team score, the MVP and a title for every player: Best Carrier (found), Barn Guardian (hit), Well Hero (help), Helping Hand (help).",
+   "safety": "Ghosts spawn outside the field, at least 4 m from any player and never behind them, after a 1.2 s warning (engine). Ghosts are slow (0.6-0.7) and round and smiling; harder rounds add more ghosts, never faster ones. Walking pace only, nothing asks players to run or look up. Items sit on the floor or at stations at waist height, nothing flies at heads. No camera shake, no full-view flashes; confetti and sparks appear on the floor in front of players. Stations and crops stay over 1 m from the edges.",
+   "staff": "Two staff beside the field: fit headsets, run the practice wait demo (pick up a pumpkin, drop it in the barn, bop a ghost), help players pick jobs, then hold Start on the staff page. They watch every headset, guide a stuck player to the next station by voice, and use skip, end or reset (1 s hold) if needed.",
+   "spectators": "Families stand along the front long side (z +4) as the 'villagers'. They see players walk crops to the centre barn and swing at the edges, and can call out 'ghost by the barn!' or 'corn goes left!'. The boss floats in on their side, so the climax happens right in front of them, and they cheer the titles at results.",
+   "test_plan": "Bot test: bots play from wait to results with no errors; every phase ends by its timer; crops spawn and refill; deliveries to right and wrong stations work; the scarecrow wakes after 3 buckets; the boss phase spawns the boss. First real playtest with 2 families of first-timers (children 9+): do they understand carry vs bop after the 60 s demo, do jobs stay split or does everyone carry, is anyone startled by a ghost, does the session land at about 8 minutes, can spectators follow and cheer.",
+   "standard": [
+    {
+     "rule": "space-venue",
+     "how": "Played on the 15 x 8 m Happitat field by 5 players walking in passthrough."
+    },
+    {
+     "rule": "space-clear-lines",
+     "how": "Stations 4 m apart, crop row 1.4 m from the back edge, front half kept open for walking."
+    },
+    {
+     "rule": "space-safe-spawns",
+     "how": "Script only calls game.foe; the engine spawns ghosts outside the field, 4 m away, with a warning."
+    },
+    {
+     "rule": "space-safe-landing",
+     "how": "Crops and buckets appear on the floor or at stations, never thrown."
+    },
+    {
+     "rule": "comfort-no-shake-flash",
+     "how": "Only floor sparks, rings and confetti in front of players; no shake or flash."
+    },
+    {
+     "rule": "comfort-no-run",
+     "how": "Slow ghosts (0.6-0.7), crops refill steadily, nothing is timed so tightly that running helps."
+    },
+    {
+     "rule": "game-phases",
+     "how": "Wait, 5 s countdown, 5 harvest rounds with 3 breaks, boss, results."
+    },
+    {
+     "rule": "game-no-game-over",
+     "how": "Downed players get up after 10 s or sooner with a teammate beside them; the session always reaches results."
+    },
+    {
+     "rule": "game-difficulty-by-count",
+     "how": "Each round adds ghosts and crop kinds; ghosts go down in 2 hits and never speed up."
+    },
+    {
+     "rule": "game-scale-by-players",
+     "how": "Ghost numbers and boss hits scale with player count by the engine; crops refill for any group size."
+    },
+    {
+     "rule": "game-team-score",
+     "how": "One team score, an MVP and a title for every player at results."
+    },
+    {
+     "rule": "game-roles",
+     "how": "Carriers, guards and a fetcher, each with a different station and task."
+    },
+    {
+     "rule": "staff-page",
+     "how": "Staff hold Start after the practice demo and can skip, end or reset with a 1 s hold."
+    },
+    {
+     "rule": "qa-test-hook",
+     "how": "No count goals that could stall; every phase ends by timer so bots always reach results."
+    },
+    {
+     "rule": "session-length",
+     "how": "Countdown to results is 480 s, inside the 15 min limit."
+    }
+   ]
+  },
+  "config": {
+   "type": "game",
+   "scene": "grove",
+   "light": "day",
+   "players": 5,
+   "phases": [
+    {
+     "id": "practice",
+     "title": "Morning in the farmyard",
+     "kind": "wait",
+     "seconds": 60,
+     "line": "Practise: pick up a pumpkin, drop it in the barn, bop a ghost. Choose your job!"
+    },
+    {
+     "id": "count",
+     "title": "Ready, farmhands",
+     "kind": "countdown",
+     "seconds": 5,
+     "line": "The villagers are waiting. Here we go!"
+    },
+    {
+     "id": "harvest1",
+     "title": "Harvest 1: Pumpkins",
+     "kind": "play",
+     "seconds": 65,
+     "line": "Carry pumpkins to the barn. Guards, watch for ghosts!"
+    },
+    {
+     "id": "rest1",
+     "title": "Water break",
+     "kind": "break",
+     "seconds": 10,
+     "line": "Nice work! Corn is ripening..."
+    },
+    {
+     "id": "harvest2",
+     "title": "Harvest 2: Corn",
+     "kind": "play",
+     "seconds": 60,
+     "line": "Corn goes to the drying rack. Fetcher, fill the well!"
+    },
+    {
+     "id": "harvest3",
+     "title": "Harvest 3: Busy fields",
+     "kind": "play",
+     "seconds": 65,
+     "line": "More ghosts are drifting in. Keep the crops moving!"
+    },
+    {
+     "id": "rest2",
+     "title": "Shade break",
+     "kind": "break",
+     "seconds": 10,
+     "line": "The rice is ready next!"
+    },
+    {
+     "id": "harvest4",
+     "title": "Harvest 4: Rice sheaves",
+     "kind": "play",
+     "seconds": 65,
+     "line": "Rice sheaves go to the barn. All three stations are busy!"
+    },
+    {
+     "id": "harvest5",
+     "title": "Harvest 5: Last load",
+     "kind": "play",
+     "seconds": 75,
+     "line": "The last big load! Wake the scarecrow and fill the barn!"
+    },
+    {
+     "id": "rest3",
+     "title": "Something is giggling",
+     "kind": "break",
+     "seconds": 10,
+     "line": "Shh... something big and puffy is coming."
+    },
+    {
+     "id": "boss",
+     "title": "The Big Puffy Field Ghost",
+     "kind": "boss",
+     "seconds": 90,
+     "line": "Bop the Big Puffy Field Ghost together and keep the barn full!"
+    },
+    {
+     "id": "results",
+     "title": "Harvest home",
+     "kind": "results",
+     "seconds": 25,
+     "line": "The harvest is home! Wave to the villagers!"
+    }
+   ],
+   "foes": [
+    {
+     "id": "field_ghost",
+     "name": "Field Ghost",
+     "look": "ghost",
+     "hits": 2,
+     "speed": 0.7
+    },
+    {
+     "id": "puffling",
+     "name": "Puffling",
+     "look": "blob",
+     "hits": 2,
+     "speed": 0.6
+    }
+   ],
+   "boss": {
+    "name": "Big Puffy Field Ghost",
+    "look": "ghost",
+    "hits": 20,
+    "intro": "Hee hee! All those lovely pumpkins... can I have them? No? Catch me then!"
+   },
+   "items": [
+    {
+     "id": "pumpkin",
+     "name": "Pumpkin",
+     "shape": "fruit",
+     "color": "#f28c28"
+    },
+    {
+     "id": "corn",
+     "name": "Corn",
+     "shape": "fruit",
+     "color": "#f4d35e"
+    },
+    {
+     "id": "rice",
+     "name": "Rice sheaf",
+     "shape": "crate",
+     "color": "#d9b56a"
+    },
+    {
+     "id": "water",
+     "name": "Water bucket",
+     "shape": "potion",
+     "color": "#8ecae6"
+    }
+   ],
+   "stations": [
+    {
+     "id": "barn",
+     "name": "Barn",
+     "look": "chest",
+     "x": 0,
+     "z": -1
+    },
+    {
+     "id": "rack",
+     "name": "Drying rack",
+     "look": "table",
+     "x": -4,
+     "z": -1
+    },
+    {
+     "id": "well",
+     "name": "Well and scarecrow",
+     "look": "tower",
+     "x": 4,
+     "z": -1
+    }
+   ],
+   "titles": [
+    {
+     "name": "Best Carrier",
+     "stat": "found"
+    },
+    {
+     "name": "Barn Guardian",
+     "stat": "hit"
+    },
+    {
+     "name": "Well Hero",
+     "stat": "help"
+    },
+    {
+     "name": "Helping Hand",
+     "stat": "help"
+    }
+   ],
+   "script": "var V = game.vars;\nvar DEST = {pumpkin: 'barn', corn: 'rack', rice: 'barn', water: 'well'};\nfunction crop() {\n  var k = V.kinds[Math.floor(game.rand(0, V.kinds.length - 0.001))];\n  game.item(k, {x: game.rand(-5, 5), z: -2.6});\n  V.onField = V.onField + 1;\n}\nfunction bucket() {\n  if (!V.bucketOut) { game.item('water', {x: 5.5, z: 0.5}); V.bucketOut = true; }\n}\ngame.on('start', function () {\n  V.kinds = ['pumpkin']; V.ghosts = 1; V.acc = 0; V.gacc = 0;\n  V.harvest = 0; V.well = 0; V.awake = false; V.onField = 0; V.bucketOut = false; V.water = false;\n  game.hud('barn', 'Barn: 0 crops');\n});\ngame.on('phase', function (e) {\n  V.acc = 0; V.gacc = 0;\n  if (e.id === 'harvest1') { V.kinds = ['pumpkin']; V.ghosts = 1; }\n  if (e.id === 'harvest2') { V.kinds = ['pumpkin', 'corn']; V.ghosts = 1; V.water = true; }\n  if (e.id === 'harvest3') { V.kinds = ['pumpkin', 'corn']; V.ghosts = 2; }\n  if (e.id === 'harvest4') { V.kinds = ['pumpkin', 'corn', 'rice']; V.ghosts = 2; }\n  if (e.id === 'harvest5') { V.kinds = ['pumpkin', 'corn', 'rice']; V.ghosts = 3; }\n  if (e.kind === 'play' || e.kind === 'boss') {\n    var i;\n    for (i = 0; i < 3; i++) { if (V.onField < 6) { crop(); } }\n    if (V.water) { bucket(); }\n    game.foe('field_ghost', {n: V.ghosts});\n  }\n  if (e.kind === 'boss') { game.boss(); game.foe('puffling', {n: 1}); }\n  if (e.kind === 'break') { game.fx('ring', {x: 0, z: -1}); }\n});\ngame.on('tick', function (e) {\n  var s = game.state();\n  var k = null;\n  if (V.kinds) { k = s.phase; }\n  if (!k) { return; }\n  if (k.indexOf('harvest') !== 0 && k !== 'boss') { return; }\n  V.acc = V.acc + e.dt; V.gacc = V.gacc + e.dt;\n  if (V.acc >= 6) { V.acc = 0; if (V.onField < 6) { crop(); } if (V.water) { bucket(); } }\n  if (V.gacc >= 12) { V.gacc = 0; game.foe(k === 'harvest5' ? 'puffling' : 'field_ghost', {n: 1}); }\n});\ngame.on('pickup', function (e) {\n  if (e.kind === 'water') { V.bucketOut = false; game.hud('job', 'Take the water to the well'); return; }\n  if (V.onField > 0) { V.onField = V.onField - 1; }\n  game.hud('job', e.kind === 'corn' ? 'Corn goes to the drying rack' : 'Take it to the barn');\n});\ngame.on('deliver', function (e) {\n  if (DEST[e.kind] !== e.station) {\n    game.item(e.kind, {station: e.station});\n    game.say('Oops, wrong place! Pick it up and try the other station.');\n    return;\n  }\n  if (e.kind === 'water') {\n    V.well = V.well + 1;\n    game.score(e.player, 15, 'help');\n    game.fx('spark', {x: 4, z: -1});\n    if (V.well >= 3 && !V.awake) {\n      V.awake = true;\n      game.score('team', 50, 'help');\n      game.fx('burst', {x: 4, z: -1});\n      game.say('The scarecrow wakes up and waves at the ghosts! Team bonus!');\n    }\n    return;\n  }\n  V.harvest = V.harvest + 1;\n  game.score(e.player, 20, 'found');\n  game.fx('spark', {x: e.station === 'rack' ? -4 : 0, z: -1});\n  game.hud('barn', 'Barn: ' + V.harvest + ' crops');\n});\ngame.on('defeat', function (e) {\n  if (e.by) { game.score(e.by, 10, 'hit'); }\n  if (e.kind === 'boss') { game.fx('confetti', {x: 0, z: 2}); game.say('The Big Puffy Field Ghost floats away, grinning!'); }\n});\ngame.on('down', function (e) {\n  game.say('A farmhand sat down! Stand beside them to help them up.');\n});\ngame.on('results', function (e) {\n  game.say('Harvest home! ' + V.harvest + ' crops saved. Thank you, farmhands!');\n});"
+  },
+  "followed": [
+   {
+    "what": "Core idea",
+    "how": "Crops are carried to the barn and rack while ghosts come in from the edges; the story card says the ghosts want the harvest back."
+   },
+   {
+    "what": "Jobs",
+    "how": "Carrier, guard and fetcher are in the rules, GDD roles and script (crops, ghosts, water to the well). Conflict with st-feel-fellowship-words kept as the prototype decided: the Fortal standard supports roles and a team score."
+   },
+   {
+    "what": "Ghost tone",
+    "how": "Round ghost and blob looks at slow speeds 0.6-0.7; the boss giggles in its intro and floats away grinning in the script."
+   },
+   {
+    "what": "Players and session",
+    "how": "config.players is 5; countdown to results totals 480 s after a 60 s practice wait."
+   },
+   {
+    "what": "Session shape",
+    "how": "Plan units 6 kept as 5 harvest rounds plus the boss, with 3 short breaks (the engine's 12-phase cap allows no more), then results; no time limit, phases end by timer."
+   },
+   {
+    "what": "Stations",
+    "how": "Barn (0,-1), drying rack (-4,-1), well (4,-1): 4 m apart and over 1 m from the edges."
+   },
+   {
+    "what": "Palette",
+    "how": "Item colours use pumpkin orange, hay yellow and sky blue; the grove scene in daylight keeps it green and warm."
+   },
+   {
+    "what": "Getting harder",
+    "how": "Each round adds ghosts and crop kinds; ghost speed never changes."
+   },
+   {
+    "what": "Downed players",
+    "how": "Engine revive is kept; the script prompts teammates to stand beside a downed player, and a rule explains it."
+   },
+   {
+    "what": "Room in the story",
+    "how": "The intro story calls the watching families the villagers waiting for the harvest."
+   }
+  ],
+  "sources": [
+   {
+    "field": "phases",
+    "value": "5 harvests + boss, 480 s",
+    "by": "prototype"
+   },
+   {
+    "field": "session length",
+    "value": "480 s",
+    "by": "creator"
+   },
+   {
+    "field": "players",
+    "value": "5",
+    "by": "creator"
+   },
+   {
+    "field": "script rules",
+    "value": "crops, right station, water wakes scarecrow",
+    "by": "prototype"
+   },
+   {
+    "field": "wrong-station return",
+    "value": "item stays at station",
+    "by": "default"
+   },
+   {
+    "field": "scene and light",
+    "value": "grove, day",
+    "by": "card",
+    "card": "un-default-lighting"
+   },
+   {
+    "field": "foe speed and hits",
+    "value": "0.6-0.7, 2 hits",
+    "by": "engine"
+   },
+   {
+    "field": "boss hits",
+    "value": "20",
+    "by": "default"
+   },
+   {
+    "field": "titles",
+    "value": "Best Carrier, Barn Guardian, Well Hero, Helping Hand",
+    "by": "prototype"
+   },
+   {
+    "field": "spectator hints",
+    "value": "call out ghosts and stations",
+    "by": "card",
+    "card": "sp-spec-cheering-hints"
+   }
+  ]
+ },
+ "tries": 1
+}

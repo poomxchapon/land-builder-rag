@@ -1,0 +1,39 @@
+{
+ "game": "flatmates-troll-night",
+ "designer": "sonnet",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 9,
+   "fit_played": 9,
+   "truth": 10,
+   "wishes": {
+    "delivered": 13,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "None explicitly ruled out by the supplied limits.",
+   "why": "A buildable, escalating sword battle with valid chapter settings, no beasts, the fixed final boss and native scoring. It explicitly replaces one-chapter turns with full runs and automated texts with a manual rota. Its boss timeline respects the minimum kill duration. Longer individual turns are the main compromise."
+  },
+  "B": {
+   "overall": 4,
+   "fit_played": 6,
+   "truth": 3,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Saved individual progress across chapter swaps; guaranteed identical attack order; enforced fixed enemy direction and maximum dodge distance; 180-second turn limits and timeout elimination; configurable wind-ups, openings, feints, punishment rules, health resets and hit counts; prescribed boss reveal timing; custom timed messages and handoff flow; custom leaderboard ranking, excluded clock intervals and automatic collective loser announcement.",
+   "why": "The remaining sword battle can supply chapters, physical drama and the fixed boss, but much of its difficulty and competition design cannot be built. Wishes 8 and 13 are promised through unsupported chapter rotation and individual ranking mechanics. The prototype contradicts its earlier full-run compromise. It also unnecessarily casts doubt on Quest battle support and supplies no valid chapter enemy compositions or goals."
+  },
+  "build": "A",
+  "why": "A translates the brief into supported mechanics and clearly explains its two compromises. B relies heavily on unavailable combat, turn-management and scoring controls."
+ }
+}

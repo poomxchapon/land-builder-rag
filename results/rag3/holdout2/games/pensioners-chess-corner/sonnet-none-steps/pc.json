@@ -1,0 +1,157 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Long Diagonal",
+  "description": "Six quiet chess problems for the club: slip a knight, bishop or rook past the sentries to the far side of the board.",
+  "game": {
+   "title": "The Long Diagonal",
+   "goal": "Bring your piece to each marked square in order, past the sentries, and finish all six problems of the column.",
+   "story": "The tea is poured and the chess column awaits. Six problems, each a quiet puzzle in the manner of the newspaper. Your old friends the knight, bishop and rook must slip past the sentries, one careful move at a time. Take as long as you like.",
+   "rules": [
+    "Your piece moves as it does in chess.",
+    "Choose a square with the arrow keys, then press Enter to move.",
+    "Reach the marked squares in order to solve the problem.",
+    "The sentries step on a slow beat of about 3.5 seconds, and arrows show where each goes next.",
+    "If you end on a sentry's square, or a sentry steps onto yours, you are caught and try again.",
+    "Retries are unlimited. Take your time to plan between steps."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "knight",
+     "story": "The Knight Steps Out: one sentry patrols the board. Learn its beat.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The Bishop's Walk: one sentry watches. Use the long diagonals.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The Rook's Corridor: two sentries pace the lanes. Wait for a gap.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "The Knight Returns: two sentries patrol. Leap past them.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 1,
+     "cracks": 1,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The Bishop in Company: three sentries. Timing matters.",
+     "targets": 3,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 1,
+     "beat": 3.2,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The Long Diagonal: the finest problem of the column, three sentries and one great bishop move to finish.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "art_change": "The engine's own board and piece look will be used; the cream and deep green palette is the closest fit and exact colours are not guaranteed. No custom EXIT lettering or sentry shapes can be added.",
+  "followed": [
+   {
+    "what": "Look",
+    "how": "A single 6 x 8 board with traditional pieces; the closest engine look is used, and custom colours or shapes are not promised."
+   },
+   {
+    "what": "Story beats",
+    "how": "Six boards in the order of the prototype: Knight, Bishop, Rook, Knight, Bishop, Bishop, with one story line each."
+   },
+   {
+    "what": "Number of problems and sentries",
+    "how": "Six boards with 1, 1, 2, 2, 3 and 3 sentries, 12 in all, matching the plan."
+   },
+   {
+    "what": "No clock",
+    "how": "No time limit is set. The engine does move sentries on a slow beat of 3.0 to 3.5 seconds, so they do not wait while you think as the prototype hoped. The beat is the slowest the engine allows."
+   },
+   {
+    "what": "Scoring",
+    "how": "The engine ranks by boards cleared, then time with 5 s per hit. The prototype's moves-only scoring and par are not available, and the rules do not promise them."
+   },
+   {
+    "what": "Retries",
+    "how": "The rules say retries are unlimited, with no penalty promised beyond the engine's hit count."
+   },
+   {
+    "what": "Controls and rules",
+    "how": "Rules state arrow keys, Enter, catching and the sentry beat as the engine does them."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "guards",
+    "value": "1,1,2,2,3,3",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.0 to 3.5 s",
+    "by": "default"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "pieces",
+    "value": "knight, bishop, rook, knight, bishop, bishop",
+    "by": "prototype"
+   },
+   {
+    "field": "targets, tables, cracks",
+    "value": "2 to 4 targets, 0 to 2 tables and cracks",
+    "by": "default"
+   },
+   {
+    "field": "scoring",
+    "value": "engine ranking",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

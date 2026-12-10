@@ -1,0 +1,39 @@
+{
+ "game": "dance-studio-race",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 4,
+   "truth": 5,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 3,
+    "changed_silently": 0,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "10 marks (the engine allows 4 to 8); 0.2 m danger circles with 0.3 m gaps (the engine uses about 0.6 m radius, a 1.2 m lane and 0.7 m clearance from stops); the custom 3 x 8 course coordinate frame instead of centre-based x/z; the portal that opens only after mark 10 and the custom sent-back and timer behaviour; mark and portal radii",
+   "why": "The concept, the safety advice and the stated limits (no jumps, no music, mirror tracking) are strong. But the core course cannot be built as written. Ten marks exceed the cap, and a lane of tiny circles 0.3 m apart breaks the hazard size, lane width and clearance rules. Once those are struck, the engine would have to rebuild the layout, so the dancers would not get the designed zigzag weave. The two parallel lanes are a sensible floor split, and the design states its safety conditions."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 4,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "the 90 s game.timeLimit and the minus 25 point touch penalty (neither is confirmed by the engine); the claim that legs 4 to 8 each have a circle is slightly off but harmless",
+   "why": "Eight checkpoints sit within range, and every leg falls within 1.8 to 6 m with correctly computed distances. The circles sit at leg midpoints with at least 0.7 m clearance from stops, the portal leg follows the spacing rules, and the route is about 28 m. The design is honest about walking only, no jumps, no music, a stopwatch leaderboard separate from the game score, and one dancer at a time for safety. The two alternative genres are offered with their trade-offs stated. The weakness is a less dance-like weave than the pitch hoped for."
+  },
+  "build": "B",
+  "why": "B is buildable within the runner limits on this floor and tells the creator every change it makes. A's signature course of 10 marks and tiny, tightly packed circles breaks several engine limits."
+ }
+}

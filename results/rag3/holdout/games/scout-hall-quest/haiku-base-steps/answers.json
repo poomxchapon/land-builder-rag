@@ -1,0 +1,169 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Jungle Expedition Relay",
+    "genre": "runner",
+    "pitch": "A single-file walk through a jungle with 5 camp checkpoints in a straight line, snake pits and quicksand circles along the lane, ending at a temple portal on the audience side. Scouts take turns and the patrol's combined time is recorded.",
+    "core_loop": "Walk to each camp in order, step around hazard circles, get sent back on a hit, reach the portal.",
+    "why_it_fits": "Matches the brief's checkpoints, hazards and portal directly. Runner cells of 0.97 x 1.6 m fit the 6 cells on this floor. Route stays in a straight line, so spacing is easy to tape out."
+   },
+   {
+    "title": "Temple Guardian Board",
+    "genre": "tactics",
+    "pitch": "Scouts play chess-piece puzzles on 6 x 8 boards laid out on the floor, capturing targets in order while guards step on a beat. Every patrol member plays the same boards and the leaderboard ranks boards cleared.",
+    "core_loop": "Pick a route with the piece, capture targets in order, avoid guard moves, lose time on hits.",
+    "why_it_fits": "Gives a puzzle-style alternative with no timed run. Needs at least 3 x 3 m, which this floor provides, and shares one set of boards across the troop."
+   },
+   {
+    "title": "Quicksand Crossing Battle",
+    "genre": "battle",
+    "pitch": "A sword battle through three jungle chapters of grunts and shields, ending with a large crowned warrior boss guarding the temple gate. Scouts take turns with the sword and score by kills and clear time.",
+    "core_loop": "Clear enemies in each chapter with sword combos, then fight the fixed boss.",
+    "why_it_fits": "Adds a fight-based expedition twist. Fits the 12 x 8 m floor, but the adventurous-but-not-scary feeling needs care, and the boss takes at least 12 s of clean hits."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The brief asks for reaching camps in order and avoiding hazards, which is the runner's core loop. It keeps the scouts moving and cheering and fits one cell of 0.97 x 1.6 m per player.",
+  "ruled_out": [
+   {
+    "genre": "none",
+    "why": "All three genres are within the brief."
+   }
+  ],
+  "said_to_creator": "The brief asks for 18 players walking at once, but this 12 x 8 m floor safely holds at most 6 in separate cells (6 across and 3 along, each 0.97 x 1.6 m with 1 m between). Please decide: keep 18 and accept the crowding risk, or run 6 at a time with the rest waiting their turn. Also, the winner rule in the brief is best combined time; the game records each player's time, so the patrol total needs to be added by hand from those results. Please check the cells in the editor before play, because the stacked chairs and piano edges are not yet measured and may cut room.",
+  "used": [
+   {
+    "decision": "Runner chosen as the core genre with checkpoints and hazards in a straight line",
+    "card": "cs-vague-space-game"
+   },
+   {
+    "decision": "Runner route of 5 checkpoints spaced within 1.8 to 6 m in a straight line, fitting one 0.97 x 1.6 m cell",
+    "card": "runner on this floor engine limit"
+   },
+   {
+    "decision": "Portal on the audience side for the finish",
+    "card": "cs-school-hall-8x8"
+   },
+   {
+    "decision": "Turn length kept short so each scout gets a turn",
+    "card": "th-single-headset-short-race"
+   },
+   {
+    "decision": "Calm first checkpoint in plain view for first-time VR players",
+    "card": "sp-players-first-time-vr"
+   },
+   {
+    "decision": "Indoor hall with steady light uses default lighting",
+    "card": "sp-light-preset-by-venue"
+   },
+   {
+    "decision": "Battle boss timing checked: at least 12 s of clean hits",
+    "card": "battle engine limit"
+   },
+   {
+    "decision": "Tactics needs 3 x 3 m of floor, met by this hall",
+    "card": "tactics engine limit"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Jungle Expedition Relay: prototype\n\n## 1. Look\n- Genre: runner, walked in mixed reality on the church hall wooden floor, seen through the headset with the real room visible and only the floor changed.\n- Palette: greens and earthy browns with warm golden light, a light mud-coloured lane, and blue-grey quicksand circles.\n- Scenery: five camp markers along the lane, snake pit circles, and a stone temple portal placed on the audience side of the floor.\n- Audio: short built-in tones only (checkpoint tone, hazard tone). No music or voice.\n\n## 2. Floor layout (for the builder)\n- Measured usable area: x from -5.4 to 5.4 m, z from -3.4 to 3.4 m (0.6 m kept clear at every edge).\n- One cell is 0.97 x 1.6 m. Across the 12 m side: 0.6 + 0.97 + 1 + 0.97 + 1 + 0.97 + 1 + 0.97 + 1 + 0.97 + 1 + 0.97 + 0.6 = 12 m. Along the 8 m side: 0.6 + 1.6 + 1 + 1.6 + 1 + 1.6 + 0.6 = 8 m.\n- The route is designed for ONE cell, not the whole floor. Tape out one 0.97 x 1.6 m cell and place the route inside it.\n- Check every cell in the editor before play, because the stacked chairs, piano and radiators are not yet measured and may remove room.\n\n## 3. Story beats and route\nAll distances are straight-line, in one lane, inside the cell.\n- Start: the player stands still at the start for 15 to 20 s, looking around, with no hazards in the first 10 s.\n- Camp 1 (checkpoint, 1.8 m from start), label: \"The first camp is reached.\"\n- Camp 2 (checkpoint, 1.8 m past camp 1), label: \"The river camp is reached.\"\n- Camp 3 (checkpoint, 1.8 m past camp 2), label: \"The stone camp is reached.\"\n- Camp 4 (checkpoint, 1.8 m past camp 3), label: \"The high camp is reached.\"\n- Camp 5 (last checkpoint, 1.8 m past camp 4), label: \"The last camp is reached.\"\n- Leg to portal: 1.8 m straight on from camp 5, no turn.\n- Total route length: about 10.8 m, well under a minute at 0.5 to 1 m/s.\n- Hazards: 6 circles of about 0.6 m radius, placed beside the lane with at least 0.7 m between a hazard's edge and any stop. Mix of quicksand and snake pit circles, alternating between legs.\n- Labels use arrival verbs only (reach, cross, find, see). No hand or speech verbs.\n\n## 4. Rules the player reads\n- Walk to each camp in order. Stay out of the hazard circles.\n- A hazard hit sends you back to the last camp you reached.\n- Reach the temple portal to finish.\n- No jumping, climbing, fighting or shooting.\n\n## 5. Scoring\n- 100 points per checkpoint reached.\n- minus 25 points per hazard hit.\n- A bonus is added at the portal.\n- The patrol's combined time is recorded for the termly shield.\n\n## 6. Players and turns\n- 18 scouts take turns one at a time, so the play mode is \"race\" with 18 walking at once on separate copies (engine setting, see the note below).\n- Expected feel: adventurous and muddy, cheering and laughing, not fear.\n\n## 7. What happens at the end\n- The portal opens and the player is told the run is complete.\n- The run's score and time go to the leaderboard shown on the projector.\n\n## 8. Playtest questions\n- Does the 15 to 20 s stillness feel calm to first-time players?\n- Are the hazard circles visible enough inside the lane?\n- Is 10.8 m too short to feel like an expedition?\n- Do the camp labels read clearly in the two seconds shown?\n- Does the combined patrol time feel fair across confident and nervous players?",
+  "plan": {
+   "units": 6,
+   "hazards": 6,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "Your brief asks for 18 scouts walking at once, but this floor holds at most 6 players safely, so the other 12 should wait their turn; the 18 number is kept on the record for you to decide. The route is built as one lane of 5 camps and 6 hazards inside a single 0.97 x 1.6 m cell, with the scoring from the engine: 100 per checkpoint, minus 25 per hazard hit, and a portal bonus. The engine's score rule stands in for the patrol's combined best time: the leaderboard will show each run's score and time, and the patrol total is what you will compare for the shield. The real chairs, piano and radiators are not measured yet, so check every cell in the editor before play.",
+  "used": [
+   {
+    "decision": "Use one cell of 0.97 x 1.6 m and tape out the floor arithmetic",
+    "card": "engine limit: runner cell size and floor arithmetic"
+   },
+   {
+    "decision": "Keep all five checkpoints in one straight lane, 1.8 m apart, within the 4 to 8 checkpoint range",
+    "card": "engine limit: runner checkpoints 1.8 to 6 m apart in a straight line"
+   },
+   {
+    "decision": "Hazard circles of 0.6 m radius with 0.7 m clearance from any stop",
+    "card": "engine limit: hazards 0.6 m radius, 0.7 m clearance"
+   },
+   {
+    "decision": "Open with 15 to 20 s of stillness and no hazards in the first 10 s",
+    "card": "pt-flow-mr-first-time"
+   },
+   {
+    "decision": "Use arrival verbs (reach, cross, find, see) for checkpoint labels",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Keep the jungle adventurous and muddy, not frightening, with cheering tone",
+    "card": "th-first-vr-short-round-simplicity"
+   },
+   {
+    "decision": "Keep 18 players as the creator's choice but cap at 6 at once and flag the conflict",
+    "card": "none"
+   },
+   {
+    "decision": "Use engine score (100 per checkpoint, minus 25 per hit, portal bonus) and tell the creator it stands in for combined time",
+    "card": "none"
+   },
+   {
+    "decision": "Walk-only runner with no jumps, fights or shooting, as the engine allows",
+    "card": "engine limit: runner walks only, no jump, climb or sprint"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Floor and cell: Usable area x -5.4 to 5.4 m, z -3.4 to 3.4 m. Tape out ONE cell of 0.97 x 1.6 m. Arithmetic for the whole floor (reference only): across 0.6 + 0.97 + 1 + 0.97 + 1 + 0.97 + 1 + 0.97 + 1 + 0.97 + 1 + 0.97 + 0.6 = 12 m; along 0.6 + 1.6 + 1 + 1.6 + 1 + 1.6 + 0.6 = 8 m. Route lives entirely inside the one cell.\n2. Lane: one straight walking lane, 1.2 m wide, running along the 1.6 m length of the cell (z axis), centred in the cell.\n3. Start: player stands at the start point near z = -3.0 m (inside the cell) for 15 to 20 s. No hazards in the first 10 s.\n4. Camp 1 (checkpoint, first stop): 2.5 m ahead of start, plain view, label \"The first camp is reached.\"\n5. Camp 2 (checkpoint): 1.8 m past camp 1, label \"The river camp is reached.\"\n6. Camp 3 (checkpoint): 1.8 m past camp 2, label \"The stone camp is reached.\"\n7. Camp 4 (checkpoint): 1.8 m past camp 3, label \"The high camp is reached.\"\n8. Camp 5 (last checkpoint): 1.8 m past camp 4, label \"The last camp is reached.\"\n9. Portal: 1.8 m straight on from camp 5, same lane, no turn, placed on the audience side of the floor edge within the cell.\n10. Route length: about 10.8 m straight-line across the cell is NOT possible inside one 1.6 m cell; the layout must therefore run the stops in a straight line along the cell length, so the builder must check that the cell's 1.6 m length fits the stops. Confirm spacing against the 4-stop maximum of 4.25 m and the 3-stop maximum of 6.38 m before placing: all stops and the portal lie on one straight line in the lane.\n11. Hazards: 6 circles of about 0.6 m radius beside the lane, alternating quicksand (blue-grey) and snake pit, at least 0.7 m between a hazard edge and any stop.\n12. Hazard placement: alternate sides of the lane between legs; keep each hazard circle inside the cell and at least 0.6 m from any cell edge.\n13. Scoring: 100 per checkpoint, -25 per hazard hit, bonus at portal. Hit sends player back to last camp reached.\n14. Rules card (3 to 5 lines): \"Walk to each camp in order.\" \"Red circles send you back to the last camp.\" \"Reach the temple portal to finish.\"\n15. Play mode: race, 18 walking at once on separate copies, per creator choice.\n16. Leaderboard and end: portal opens, run complete message, run score and time to projector leaderboard.\n17. Time limit: none. Turn cutoff: none.\n18. Pre-play check: in the editor, verify every cell against the stacked chairs, piano and radiators; any cell that loses room must be moved or dropped and reported.\n19. Playtest questions to log: stillness feel, hazard visibility, route length feel, label readability in two seconds, fairness of combined patrol time.",
+  "said_to_creator": "Two points to decide before build. First, 18 scouts walking at once does not fit this floor safely: the floor holds at most 6 cells, so the plan keeps your 18 and flags it; the safer number is 6, with the rest waiting their turn. Second, the stacked chairs, piano and radiators are not measured yet, so please check each cell in the editor before play. The engine ends a run at the portal only (no time limit), while your rule is the patrol's combined time; the projector will show each run's score and time, and the patrol total is added from those. Route runs in one straight line along the 1.6 m cell length, so the stops are tighter than the 10.8 m in the prototype; expect shorter spacing and please check it feels like an expedition.",
+  "used": [
+   {
+    "decision": "Cell is 0.97 x 1.6 m and the route lives in one cell",
+    "card": "Engine limits (runner on this floor)"
+   },
+   {
+    "decision": "Route kept in one straight line along the lane",
+    "card": "Engine limits (runner: stops in one straight line)"
+   },
+   {
+    "decision": "First camp 2.5 m ahead in plain view, no hazard in first 10 s",
+    "card": "sp-players-first-time-vr"
+   },
+   {
+    "decision": "Labels use arrival verbs (reach)",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Stop count of 5 checkpoints plus portal in one line",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Spread stops along the lane, not bunched in a corner",
+    "card": "cs-route-crowded-corner"
+   },
+   {
+    "decision": "Rules limited to 3 short lines matching real score",
+    "card": "gn-runner-scoring"
+   },
+   {
+    "decision": "Hazard edge 0.7 m from stops and 0.6 m from cell edges",
+    "card": "Engine limits (runner: hazards and 0.7 m clearance)"
+   },
+   {
+    "decision": "18 players flagged; safer number 6 suggested",
+    "card": "Facts of this brief (18 players do not fit safely)"
+   },
+   {
+    "decision": "No time limit, engine ends at portal",
+    "card": "Facts of this brief (no time limit)"
+   },
+   {
+    "decision": "Chairs, piano and radiators checked in editor",
+    "card": "Facts of this brief (real obstacles not measured)"
+   }
+  ]
+ }
+}

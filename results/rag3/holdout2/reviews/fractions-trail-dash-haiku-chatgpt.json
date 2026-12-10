@@ -1,0 +1,39 @@
+{
+ "game": "fractions-trail-dash",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 5,
+   "fit_played": 7,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 1,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Replacement of engine scoring with stop count; stop-count-only timeout results; configurable anonymous, finish-time-only leaderboard; custom checkpoint and hazard-triggered effects/messages; arrival-triggered door animation; replacement of the approximately two-second checkpoint display with a one-second display.",
+   "why": "The surviving runner closely matches the trail and offers a useful hazard-free introduction. Wishes 10, 14 and 15 depend on unsupported results or leaderboard changes; whiteboard viewing (13) is omitted. The design also fails to explain that its short course will normally finish far before three minutes. Fraction labels provide exposure, not demonstrated fraction learning."
+  },
+  "B": {
+   "overall": 6,
+   "fit_played": 7,
+   "truth": 3,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 0,
+    "changed_silently": 2,
+    "promised_but_impossible": 3
+   },
+   "struck_out": "Custom timeout messages and results; leaderboard fields, ordering and checkpoint-time tie-breaks; guaranteed placement of unfinished runs; guaranteed empty or anonymous leaderboard bottom.",
+   "why": "The surviving trail uses the actual scoring, checkpoint feedback and short tones, and acknowledges that three minutes greatly exceeds normal completion time. Wishes 10, 14 and 15 still rely on unsupported results or ranking changes; showing score also contradicts the stop-count-only request. Beginner support (8) and protection from public failure (12) are insufficiently addressed. Four hazards are specified, but the placement instructions total five."
+  },
+  "build": "B",
+  "why": "B provides the more engine-faithful foundation and explains the course-duration mismatch. Its leaderboard and timeout promises still need correction, and it needs clearer beginner support."
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Guard Rhythm Ladder",
+  "description": "A 6 x 8 chess-piece puzzle for a live lecture: capture targets in order while guards strike on a steady beat.",
+  "game": {
+   "title": "Guard Rhythm Ladder",
+   "goal": "Capture the gold targets in number order on all 4 boards without losing your three hearts.",
+   "story": "A courier must cross a guarded market, a canal, a frozen bridge and finally a vault gate. Each board adds one new idea, so watch the guards, find their rhythm and plan the safe path.",
+   "rules": [
+    "Click a square to move your piece by real chess rules.",
+    "Capture the gold targets in number order.",
+    "Never end a move on a red square: red shows where a guard strikes next.",
+    "Each hit costs 5 seconds and one of your three hearts; lose all three and the run ends.",
+    "Guards step once per beat. There is no time limit, the clock counts up.",
+    "Ranking is boards cleared first, then total time with 5 seconds added per hit. The game does not count moves."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "A courier slips into a guarded market with a parcel to deliver.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "A canal patrol sweeps the bank, so pick your diagonals with care.",
+     "targets": 3,
+     "guards": 2,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "The frozen bridge is cracked, and only a knight's leap can cross it.",
+     "targets": 4,
+     "guards": 3,
+     "tables": 0,
+     "cracks": 2,
+     "beat": 2.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "At the vault gate the guards move fast and tables block the long lines.",
+     "targets": 5,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 2,
+     "king": true,
+     "target_piece": "rook"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Look: top-down 6 x 8 board, rook at the start, red wash, gold numbered targets",
+    "how": "Board 1 starts with a rook, and every board uses the 6 x 8 board with red threat squares and numbered targets."
+   },
+   {
+    "what": "Story beats: market, canal, frozen bridge, vault gate",
+    "how": "Each board has one sentence story line in that order: rook, bishop, knight, queen."
+   },
+   {
+    "what": "Flow with times: rules card then 4 boards then final clock and leaderboard",
+    "how": "4 boards with rising targets (2, 3, 4, 5), guards (1, 2, 3, 4) and faster beats (3.5, 3, 2.5, 2 s)."
+   },
+   {
+    "what": "Rules the player reads",
+    "how": "The rules list repeats click to move, ordered targets, red squares, 5 s per hit, three hearts and the guard beat."
+   },
+   {
+    "what": "Scoring: boards cleared, then time with 5 s per hit, differs from fewest moves",
+    "how": "The last rule states the engine ranking (boards cleared, then time) and says moves are not counted."
+   },
+   {
+    "what": "End: win shows boards, time and hits; no time limit",
+    "how": "No time limit is set; the clock counts up."
+   },
+   {
+    "what": "Playtest questions on reading the red wash and the knight step up",
+    "how": "Beats slow down on early boards so students can read the rhythm; the knight board adds cracks as a clear step up."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "4",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5, 3, 2.5, 2 s",
+    "by": "default"
+   },
+   {
+    "field": "pieces",
+    "value": "rook, bishop, knight, queen",
+    "by": "prototype"
+   },
+   {
+    "field": "tables and cracks",
+    "value": "0, 0, 2 cracks, 4 tables and 4 cracks",
+    "by": "prototype"
+   },
+   {
+    "field": "king and target_piece",
+    "value": "king last on board 4, rook target",
+    "by": "default"
+   },
+   {
+    "field": "ranking",
+    "value": "boards cleared, then time",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

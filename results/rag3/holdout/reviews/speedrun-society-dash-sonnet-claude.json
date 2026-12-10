@@ -1,0 +1,39 @@
+{
+ "game": "speedrun-society-dash",
+ "designer": "sonnet",
+ "w": "claude",
+ "arm": {
+  "A": "none",
+  "B": "base"
+ },
+ "r": {
+  "A": {
+   "overall": 4,
+   "fit_played": 4,
+   "truth": 5,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Run speed of 5 m/s (fixed at 2.4 m/s). Leg lengths of 25 to 67.5 m and total times of 75 to 120 s (legs are at most 9 m and the route at most 99 m). Hazard radius 0.8 to 2.0 m (about 0.8 m). Player collision radius and exact rim rule. On-screen timer with two decimals, CLEAN/NOT CLEAN finish screen, instant restart key and camera framing of both paths, none of which the engine offers. Leaderboard ranked by clean time (it ranks by score). Shortcut savings of 3.5 to 5.5 s per leg, which depend on impossible leg lengths.",
+   "why": "The core idea fits: ordered checkpoints, a safe line and a tight line, and a portal. But the numeric plan rests on speeds, distances and timings the engine cannot produce. It hedges on hundredths and clean filtering in its notes to the creator, yet the build plan still asserts a two-decimal timer, a clean-time leaderboard and per-leg savings that cannot exist at real scale. Once those are struck, what remains is a generic runner with an untuned layout."
+  },
+  "B": {
+   "overall": 8,
+   "fit_played": 8,
+   "truth": 9,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 2,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Very little. Gap widths down to 0.5 m may not be passable with a real player body, which the design flags for playtest. Whether the time bonus separates close clean runs is unknown and also flagged.",
+   "why": "It uses the real numbers: 2.4 m/s, legs of 7 to 9 m, a 90 m route, 0.8 m hazards and a clean run of about 38 s. It gives a concrete hazard layout with tight gaps and wider ways round that build to a final gauntlet. It states plainly that the leaderboard goes by score, that hundredths cannot be promised, and that marshals with recordings decide the fastest clean time. It correctly rules out battle and tactics because both need the mouse, and it plans the heats and stream."
+  },
+  "build": "B",
+  "why": "B is buildable as written and honest about scoring and timing precision. A's course depends on speeds and leg lengths the engine cannot produce."
+ }
+}

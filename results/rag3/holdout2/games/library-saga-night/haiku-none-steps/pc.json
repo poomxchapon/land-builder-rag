@@ -1,0 +1,199 @@
+{
+ "step": "pc_battle",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "The Ruin Duel",
+  "description": "A chaptered sword story through dusk-lit ruins, ending with a stone guardian, played in turns at the library teen evening.",
+  "game": {
+   "title": "The Ruin Duel",
+   "goal": "Clear every chapter of the ruins and defeat the Stone Sentinel.",
+   "story": "At the edge of a fallen city, a lone hero steps through a broken gate into ancient ruins. Glowing runes guard old carvings, and stone-bound foes wake as the hero goes deeper. At the heart of the ruins, a silent guardian waits for the one who dares to wake it.",
+   "rules": [
+    "Move with the keyboard and strike with your sword. Hit three times in a row for a combo, and dash to dodge.",
+    "Watch the red warning rings on the floor and step out of them before they land.",
+    "Defeated foes sometimes drop a golden shard. Pick it up to hit harder for a few seconds.",
+    "Each chapter has a glowing blue rune ring. Stand inside it to slowly mend your wounds.",
+    "If you lose all your health, the game ends. Your score comes from foes beaten and chapters cleared. Swap players only at chapter breaks."
+   ]
+  },
+  "config": {
+   "theme": "dark",
+   "scene": "keep",
+   "light": "dusk",
+   "hero": {
+    "look": "knight",
+    "body": "#8a9aa8",
+    "cape": "#7a2e3a"
+   },
+   "speed": 1,
+   "boss": {
+    "name": "The Stone Sentinel",
+    "intro": "The ground shakes as the ancient guardian opens its glowing eyes."
+   },
+   "chapters": [
+    {
+     "title": "The Fallen Gate",
+     "line": "The hero slips through the broken gate. Something stirs in the rubble.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "swarm",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "clear"
+     }
+    },
+    {
+     "title": "The Carved Halls",
+     "line": "Old carvings glow faintly. Stone guards stand in the way.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      }
+     ],
+     "goal": {
+      "type": "collect",
+      "n": 4,
+      "text": "Gather the rune stones",
+      "color": "#7fd6ff",
+      "shape": "gem"
+     }
+    },
+    {
+     "title": "The Whispering Court",
+     "line": "Archers watch from the broken walls. Hold the altar and the secret is yours.",
+     "foes": [
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "archer",
+       "n": 2
+      },
+      {
+       "kind": "bomber",
+       "n": 2
+      }
+     ],
+     "rain": true,
+     "goal": {
+      "type": "capture",
+      "seconds": 20,
+      "text": "Hold the altar"
+     }
+    },
+    {
+     "title": "The Heart of the Ruins",
+     "line": "The last flame still burns. Guard it as the ruins wake.",
+     "foes": [
+      {
+       "kind": "grunt",
+       "n": 3
+      },
+      {
+       "kind": "shield",
+       "n": 2
+      },
+      {
+       "kind": "beast",
+       "n": 1
+      }
+     ],
+     "goal": {
+      "type": "defend",
+      "seconds": 40,
+      "text": "Guard the ancient flame"
+     }
+    }
+   ],
+   "script": "var ward = null;\nvar acc = 0;\nvar inside = false;\ngame.on(\"start\", function () {\n  game.vars.shards = 0;\n});\ngame.on(\"chapter\", function (i) {\n  if (ward) {\n    try { game.remove(ward); } catch (e) {}\n    ward = null;\n  }\n  inside = false;\n  acc = 0;\n  if (i < game.state.chapters - 1) {\n    ward = game.zone({ x: game.rand(-4, 4), z: game.rand(-4, 0), r: 1.8, tag: \"ward\", color: \"#7fd6ff\" });\n    game.say(\"Glowing rune\", \"Stand in the blue ring to mend your wounds.\");\n  }\n});\ngame.on(\"enter\", function (e) {\n  if (e.tag === \"ward\") { inside = true; }\n});\ngame.on(\"leave\", function (e) {\n  if (e.tag === \"ward\") { inside = false; }\n});\ngame.on(\"tick\", function (dt) {\n  if (inside) {\n    acc += dt;\n    if (acc >= 1) {\n      acc = 0;\n      game.heal(1);\n    }\n  }\n});\ngame.on(\"kill\", function (e) {\n  if (game.rand(0, 1) < 0.3) {\n    game.item({ x: e.x, z: e.z, tag: \"shard\", color: \"#ffcc55\", shape: \"gem\" });\n  }\n});\ngame.on(\"pickup\", function (e) {\n  if (e.tag === \"shard\") {\n    game.vars.shards += 1;\n    game.power(1.5, 8);\n    game.score(25);\n    game.fx(e.x, e.z, \"#ffcc55\");\n  }\n});"
+  },
+  "art_change": "Dusk ruins use the dark theme and keep scene, the closest match to moss, arches and glowing runes. Hero and foes keep the engine's own looks.",
+  "followed": [
+   {
+    "what": "Look: stone ruins at dusk, glowing runes, one sword hero and one guardian boss",
+    "how": "Dark theme, keep scene, dusk light, knight hero, blue rune rings, and the Stone Sentinel as the final boss."
+   },
+   {
+    "what": "Story beats: gate, deeper carvings, guardian wakes, ruins go quiet",
+    "how": "Four chapters follow these beats in order, and the boss intro line wakes the guardian."
+   },
+   {
+    "what": "Flow: four short self-contained chapters, keyboard passes at chapter breaks",
+    "how": "There are 4 chapters with no time limit, so nobody is cut off mid-chapter. Swapping happens between chapters. The last chapter leads straight into the boss."
+   },
+   {
+    "what": "Rules: block, dodge, telegraphed attacks",
+    "how": "The engine has no block button. Dodging is done with the dash and by stepping out of the red warning rings, and the rules say exactly that."
+   },
+   {
+    "what": "Losing all health restarts the chapter",
+    "how": "Not what the engine does. The game ends when the hero falls, and the rules say so plainly."
+   },
+   {
+    "what": "Scoring: points for kills, clean blocks, dodges, chapter bonus",
+    "how": "The engine scores enemies defeated and chapters cleared, plus 25 per golden shard from the script. Block and dodge points are not available."
+   },
+   {
+    "what": "Guardian has a short readable three-attack pattern",
+    "how": "The battle boss uses its own fixed moves, so the exact pattern is the engine's."
+   },
+   {
+    "what": "Ending: victory sequence and final score on the wall",
+    "how": "The engine posts the result when the boss falls. Per-chapter best times are not shown."
+   }
+  ],
+  "sources": [
+   {
+    "field": "theme and scene",
+    "value": "dark, keep, dusk",
+    "by": "prototype"
+   },
+   {
+    "field": "chapters",
+    "value": "4 chapters then the boss",
+    "by": "prototype"
+   },
+   {
+    "field": "timeLimit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "goals",
+    "value": "clear, collect, capture, defend",
+    "by": "default"
+   },
+   {
+    "field": "script rule",
+    "value": "rune ring heals, shards boost sword",
+    "by": "default"
+   },
+   {
+    "field": "block and restart rules",
+    "value": "engine rules replace them",
+    "by": "engine"
+   },
+   {
+    "field": "boss",
+    "value": "The Stone Sentinel",
+    "by": "prototype"
+   }
+  ]
+ },
+ "plan_units": 4,
+ "config_units": 4
+}

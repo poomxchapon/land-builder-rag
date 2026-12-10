@@ -1,0 +1,39 @@
+{
+ "game": "science-centre-heist",
+ "designer": "haiku",
+ "w": "chatgpt",
+ "arm": {
+  "A": "base",
+  "B": "none"
+ },
+ "r": {
+  "A": {
+   "overall": 6,
+   "fit_played": 8,
+   "truth": 3,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 1,
+    "changed_silently": 1,
+    "promised_but_impossible": 2
+   },
+   "struck_out": "Runner's enforced 480-second deadline; unsupported staff Stop behaviour that posts partial results, applies an extra ranking rule, presents a story alarm and resets the board.",
+   "why": "The surviving three-board knight challenge closely matches the central pitch, with valid guard beats, ordered captures, hearts and time penalties. It explains the missing eight-minute limit, but replaces it with unsupported stopping and reset behaviour. The badge is silently omitted. Daily best-run selection and foyer display are stated but their implementation is unspecified."
+  },
+  "B": {
+   "overall": 2,
+   "fit_played": 4,
+   "truth": 1,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 0,
+    "changed_silently": 0,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Enforced eight-minute timer and timeout reset; voice and scripted alarm sequences; automatic badge award; fixed far-corner key and single-target boards; mandatory one-move-per-beat movement; between-beat immunity and catch-to-start rules; free planning time; move-based scoring. Unspecified accelerating guard beats cannot be accepted without values within 3–3.5 seconds.",
+   "why": "Knight movement and ticking guards survive, but much of the described play depends on invented mechanics. The plan replaces ordered captures, hearts and hit penalties with incompatible rules and scoring. It promises the requested timed ending, alarm, reset and badge without a supported implementation. Daily best-run selection and foyer display are also unspecified."
+  },
+  "build": "A",
+  "why": "A supplies a substantially executable tactics challenge and acknowledges the timer limitation. Its end-of-session promises and missing badge still need correction."
+ }
+}

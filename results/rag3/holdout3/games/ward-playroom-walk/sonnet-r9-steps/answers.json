@@ -1,0 +1,169 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "The Glowing Friends Walk",
+    "genre": "runner",
+    "pitch": "A calm, slow curve across the playroom. Three glowing animal friends wait at three stops, and the magic door opens after the last one. There is no clock, and one soft puddle of sleepy mist that only nudges a child back to the last friend.",
+    "core_loop": "Walk slowly to the next glowing friend, read its kind label, and carry on to the magic door. If a child steps into the mist, they are sent back to the last friend, who waves them on again. The stops are 1.2 to 1.5 m apart along a gentle diagonal curve with no sharp turns. The middle friend is a rest stop with a real chair just outside the area. The nurse or specialist walks beside the child on the side away from the drip stand, outside the lane.",
+    "why_it_fits": "It settles 'follow glowing friends to a magic door' as a straight, low-turn walk with few stops and plenty on show at each one. It matches the no-time-limit wish and gives a safe, brave and proud feeling. It is solo with a helper beside the child."
+   },
+   {
+    "title": "Brave Little Steps with a Window Watcher",
+    "genre": "runner",
+    "pitch": "A four-stop arc where a few soft bubble hazards need steering around. Each one sends the child back one friend with a cheerful label, and a child who cannot be on the floor can watch and call hints.",
+    "core_loop": "Walk to each friend in order and step around two or three bubbles. A bubble sends the child back to the last stop, and the label reads like an invitation to try again. A watching child calls out hints from a chair outside the area. The door opens at the end.",
+    "why_it_fits": "It settles 'brave' by adding a gentle challenge, and it settles 'friends' as a watcher who takes part. It still has no clock and a slow pace. The risk is a few more turns, so the plan keeps the arc wide and the helper tries the path first."
+   },
+   {
+    "title": "Magic Door Puzzle Board",
+    "genre": "tactics",
+    "pitch": "A seated or standing chess-piece puzzle where the child guides a glowing friend piece to captures on small boards, with no walking route.",
+    "core_loop": "Pick a square to move the piece, capture the targets in order, and avoid the guards that move on a beat.",
+    "why_it_fits": "It tests the assumption that walking must be the game. It is built to be a contrast, not to be picked. It drops the main wish to get children walking, it uses a stopwatch with hit penalties, and the guards can feel like failing."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "It keeps the main wish, which is encouraging gentle walking toward a magic door. It has the fewest turns, no clock, and sending back is soft and kind. It leaves room for a rest stop and a helper beside the child.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "A sword fight is the wrong mood for weak or tired children, and a boss fight cannot be made to feel like safe, gentle walking."
+   }
+  ],
+  "said_to_creator": "1) Meta sets the minimum age for a Quest headset at 10, and a supervising adult must be present. Children aged 5 to 9 cannot use it, so for them I suggest being the watchers who cheer and call hints, or a PC version. 2) The floor is small, so I kept the route to 3 stops plus the door along a gentle curve. The helper should walk beside the child on the side away from the drip stand, outside the 1.2 m lane. Please try that path and the wheeled stand in the room before play, because the game cannot measure it, and put a real chair outside the area at the middle stop.",
+  "used": [
+   {
+    "decision": "Dropped battle and kept two runner shapes plus one tactics contrast",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Three stops and a gentle diagonal curve, with content in each stop",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Spacing of 1.2 to 1.5 m and a route that fits the floor",
+    "card": "runner floor limits (x -1.9 to 1.9, z -1.4 to 1.4, spacing 1.2 to 4 m)"
+   },
+   {
+    "decision": "Helper walks beside the child outside the lane, and the creator should test the path",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Middle stop is a rest stop with a real chair outside the area, and the time limit is null",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Told the creator about the Quest age floor of 10 and offered watchers or PC for younger children",
+    "card": "sp-quest-minimum-age-10"
+   },
+   {
+    "decision": "Few or soft hazards, friendly theme, no time limit",
+    "card": "cs-kindergarten"
+   },
+   {
+    "decision": "Story lives in the stop labels, with no conversations",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Indoor steady light, so default lighting with no conflict",
+    "card": "un-default-lighting"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "## Prototype: The Glowing Friends Walk\n\n**1. Look.** Mixed reality, the real playroom visible, only the vinyl floor changes. Soft morning light, warm pastel colours. Three big glowing animal friends (rabbit, bear, owl) stand as still scenery models on the stops. One round puddle of pale sleepy mist sits beside the path. The magic door is a round glowing portal. No scary shapes, no dark void.\n\n**2. Story beats (intro card, 3 sentences).** The glowing friends are waiting in the playroom. Walk slowly from one to the next. The magic door opens after the last friend. Friends do not talk; the story is in the labels.\n\n**3. Checkpoints (metres from floor centre, x/z).**\n- Friend 1, rabbit: (-1.6, -1.0). Label: \"Pip the rabbit is so glad you came.\"\n- Friend 2, bear (rest stop): (-0.4, -0.5). Label: \"Bo the bear saved a cosy spot to rest.\" A real chair stands just outside the floor beside this stop. The label does not say sit; the helper offers the chair.\n- Friend 3, owl: (0.8, -0.1). Label: \"Luna the owl can see the magic door.\"\n- Portal: (1.9, 0.4).\n- Mist hazard, radius 0.45 m: (0.3, -1.0), beside the B to C leg.\n\n**Distances and turns.** Start to Friend 1 is the first leg, short. Friend 1 to 2: 1.30 m. Friend 2 to 3: 1.26 m. Friend 3 to portal: 1.21 m. Heading changes are about 4 degrees at friend 2 and about 6 degrees at friend 3, so no sharp turns. The mist is 0.86 m or more from every stop and clips only the lane edge.\n\n**4. Flow.** No clock. A slow walker takes about 1 to 3 minutes; resting at Bo is fine. The helper may stop the game at any time.\n1. Put the headset on at the start spot, read the intro card.\n2. Walk to Pip, then Bo (pause, offer the chair), then Luna.\n3. Walk to the portal.\n\n**5. Rules the player reads.** Walk to each glowing friend in order. Keep out of the sleepy mist. If you touch the mist you go back to the last friend you reached. Walk slowly, there is no hurry.\n\n**6. Scoring.** 100 per friend, minus 25 per mist touch, plus the portal bonus. It is a quiet tally, not a race. The helper can say it is just a count of friends met.\n\n**7. End.** The run ends at the portal, which glows and shows a short \"you made it\" style label line. Solo, one child at a time. Nothing ends it early.\n\n**8. Helper.** Walks beside and slightly behind the child, outside the 1.2 m lane, on the side away from the drip stand, and never crosses toward the next stop. Try the helper's and the drip stand's path in the room before play, because nothing in the engine measures it.\n\n**9. Playtest questions.** Can a child on a drip stand keep the stand wheels clear of the mist and the route? Is 1.2 to 1.3 m between friends comfortable for a very weak walker? Does the child notice the rest offer at Bo? Does a mist touch feel like a gentle nudge? Is the portal at the floor edge safe with the helper beside?",
+  "plan": {
+   "units": 3,
+   "hazards": 1,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This fits your wish of walking to a magic door, with no time limit. Two differences from your idea: the engine cannot make a friend wave or speak on arrival, so being sent back just returns the child to the last friend with a still model and its label; and it always shows a score (100 per friend, minus 25 per mist touch), so tell children it is only a count. Please try the helper's and drip stand's path in the room first; if the stand is on the other side, the layout can be mirrored.",
+  "used": [
+   {
+    "decision": "One soft mist hazard, no time limit, calm tour",
+    "card": "gn-runner-calm-tour"
+   },
+   {
+    "decision": "Three stops on a slow near-straight curve with turns under 7 degrees, richness put into each stop",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Spacing 1.2 to 1.3 m, hazard 0.4 m clear of stops, all inside floor limits",
+    "card": "none"
+   },
+   {
+    "decision": "Middle friend as rest stop with real chair outside, label does not say sit",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Helper beside and behind, outside the lane, away from drip stand, try path in room",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Labels are lines of story with no impossible actions",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Friends are still scenery, story lives in intro card and labels, no dialogue or waving",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Friendly animals, bright light, one child at a time",
+    "card": "cs-kindergarten"
+   },
+   {
+    "decision": "Score shown as the engine computes it, said to creator",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre runner, solo, 1 player at once. Mixed reality on Quest, real playroom visible, only the vinyl floor restyled. Time limit null, turn limit null, nothing ends play early; the helper stops it by hand.\n2. Floor: clear 5 x 4 m. Usable stop range x -1.9 to 1.9, z -1.4 to 1.4. Walking lane 1.2 m wide.\n3. Look: soft morning light, warm pastel colours, no dark void, no scary shapes. Friends are still scenery models (rabbit, bear, owl) on the stops. The portal is a round glowing door.\n4. Start spot (-1.9, -1.15). First leg to Pip is about 0.34 m, heading about 27 degrees, so almost no turn at Pip.\n5. Checkpoints in order (x, z in m):\n   - Pip the rabbit (-1.6, -1.0). Label: \"Pip the rabbit is so glad you came.\"\n   - Bo the bear, rest stop (-0.4, -0.5). Label: \"Bo the bear saved a cosy spot to rest.\" Real chair just outside the floor beside this stop. The label does not say sit; the helper offers the chair.\n   - Luna the owl (0.8, -0.1). Label: \"Luna the owl can see the magic door.\"\n   - Portal (1.9, 0.4).\n6. Distances from the coordinates: Pip to Bo 1.30 m, Bo to Luna 1.27 m, Luna to portal 1.21 m. All inside 1.2 to 4 m. Whole route about 3.8 m.\n7. Turns: leg headings about 23, 18 and 24 degrees. Change about 4 degrees at Bo and about 6 degrees at Luna. No sharp turn, no 180 degree turn, portal is ahead of the last stop, not behind it.\n8. Hazard: one mist circle, radius 0.45 m, centre (0.3, -1.0). Edge gap to stops: 0.41 m from Bo, 0.58 m from Luna, 1.45 m from Pip. All at least 0.4 m. Mist touch sends the player back to the last friend reached. Pale, soft look, no red or dark colours.\n9. Intro card (3 sentences): The glowing friends are waiting in the playroom. Walk slowly from one to the next. The magic door opens after the last friend. No dialogue; story lives in the labels and their order.\n10. Rules the player reads: Walk to each glowing friend in order. Keep out of the sleepy mist. If you touch the mist you go back to the last friend you reached. Walk slowly, there is no hurry.\n11. Scoring (engine): 100 per friend, minus 25 per mist touch, plus the portal bonus. Quiet tally, not a race. Labels show for about 2 s on arrival, so each is one short line.\n12. End: run ends at the portal, which glows and shows a short \"you made it\" label. No timer anywhere, so resting at Bo costs nothing. Expect about 1 to 3 minutes.\n13. Helper: walks beside and slightly behind the child, outside the 1.2 m lane, on the side away from the drip stand, never crossing toward the next stop. Try the helper and drip stand path in the room before play; the engine does not measure it. The portal sits at the floor edge with the 0.6 m margin beyond it kept clear.\n14. Hygiene and set-up: headset cleaned between children; chair placed outside the floor beside Bo before each child.\n15. Playtest questions: Can a drip stand clear the mist and stay on the route? Is 1.2 to 1.3 m between friends comfortable for a very weak walker? Does the child notice the rest offer at Bo? Does a mist touch feel like a gentle nudge?",
+  "said_to_creator": "1. Checking the coordinates, the mist is not only at the lane edge: its edge is about 0.25 m from the centre line of the Bo to Luna leg, so it sits about 0.35 m inside the 1.2 m lane. A child can pass on the far side, but a drip stand may come close, so please test it with the stand in the room before play. I kept the approved position; tell me if you want the mist moved further from the route.\n2. The engine shows the score as 100 per friend with 25 taken off for a mist touch, and I cannot hide that. Your helper can say it is just a count of friends met, and the mist only sends the child back to the last friend.",
+  "used": [
+   {
+    "decision": "Three stops on a gentle diagonal curve with 4 and 6 degree turns, no zigzag or 180 degree turn",
+    "card": "rv-unsteady-fewer-turns"
+   },
+   {
+    "decision": "Three checkpoints, spacing 1.27 to 1.30 m, inside 1.2 to 4 m and 3 to 6 stops",
+    "card": "gn-runner-checkpoints-by-size"
+   },
+   {
+    "decision": "Stops spread across the floor diagonally using x -1.6 to 0.8 and portal at 1.9",
+    "card": "cs-route-crowded-corner"
+   },
+   {
+    "decision": "Hazard radius 0.45 m with at least 0.4 m edge gap to every stop",
+    "card": "[engine limits]"
+   },
+   {
+    "decision": "Story on a 3-sentence intro card and still animal models with labels, no talking",
+    "card": "cs-npc-dialogue-wish"
+   },
+   {
+    "decision": "Bo is the middle rest stop with a real chair outside the floor; only that stop invites rest, label does not say sit; no timer",
+    "card": "rv-seniors-rest-prompt"
+   },
+   {
+    "decision": "Helper walks beside outside the lane, away from the drip stand, and path is tried before play",
+    "card": "sp-helper-is-a-spotter-outside-the-route"
+   },
+   {
+    "decision": "Friendly animals, bright light, one soft hazard, no time limit",
+    "card": "cs-kindergarten"
+   },
+   {
+    "decision": "Cute, slow, no scary imagery or void, wonder over challenge",
+    "card": "cs-gentle-family-ghost-market-walk"
+   },
+   {
+    "decision": "Time limit null; run ends only at the portal; score per engine rule",
+    "card": "[engine limits]"
+   }
+  ]
+ }
+}

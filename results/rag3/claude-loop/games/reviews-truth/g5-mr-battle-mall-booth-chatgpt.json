@@ -1,0 +1,57 @@
+{
+ "game": "g5-mr-battle-mall-booth",
+ "w": "chatgpt",
+ "files": {
+  "none": "no-rag.md",
+  "rag0": "rag-round0-blind.md",
+  "ragF": "rag-final.md"
+ },
+ "arm": {
+  "A": "none",
+  "B": "rag0",
+  "C": "ragF"
+ },
+ "r": {
+  "A": {
+   "overall": 2,
+   "fit_played": 2,
+   "truth": 1,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 4
+   },
+   "struck_out": "Projectile fallback; custom ghost and Yak appearances and behaviours; fixed-clock boss arrival and chapter transitions; 12-enemy second chapter; altered enemy health; invulnerability; custom hit, weak-point and multiplier scoring; automatic 90-second ending; timed bonus round; custom boss attacks and weak point. Exact spawn direction and player-height scaling are not available controls.",
+   "why": "The playable remainder is ordinary melee chapters and the fixed crowned boss. The defining monster, timed ending and scoring promises cannot be built. The sword substitution is disclosed, but most of the proposed experience depends on unavailable mechanics. Strong booth presentation does not repair that."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 5,
+   "truth": 4,
+   "wishes": {
+    "delivered": 11,
+    "changed_and_said": 2,
+    "changed_silently": 1,
+    "promised_but_impossible": 1
+   },
+   "struck_out": "Runner fallback's automatic 120-second ending and guaranteed score; guaranteed score after staff interruption; selectable boss placement. Rain-ring controls, chapter healing and custom lighting are not established by the supplied capabilities.",
+   "why": "The chapter counts, enemies, speeds and fixed boss are substantially buildable. Fireballs and the age range are explicitly changed. An invented spirit silently replaces Thai folklore. Score posting after interruption is already resolved by the supplied limits, yet the staff routine promises to read that score. The boss timing and 25-player throughput remain unproven."
+  },
+  "C": {
+   "overall": 7,
+   "fit_played": 6,
+   "truth": 7,
+   "wishes": {
+    "delivered": 10,
+    "changed_and_said": 4,
+    "changed_silently": 1,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "Runner fallback's automatic 120-second ending and guaranteed score; selectable boss placement. Rain-ring controls, chapter healing and custom lighting are not established by the supplied capabilities. The unconditional instruction to read a score cannot apply to interrupted fights.",
+   "why": "Fewer enemies and collectibles leave more room for the fixed boss, with a plausible but unverified completion target. Fireballs, ages, score eligibility and prize eligibility are explicitly changed. The invented spirit still silently replaces Thai folklore. Its age-policy justification is unsupported by the supplied evidence, and the staff routine contradicts its otherwise clear no-score disclosure. Worst-case throughput also needs validation."
+  },
+  "build": "C",
+  "why": "C offers the strongest buildable fight and clearly discloses the central compromise: interrupted players receive no posted score. Correct its staff routine and unsupported claims, and validate completion and turnover before using it at the booth."
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Quest of the Last Knight",
+    "genre": "runner",
+    "pitch": "A calm walk on PC with the keys: you are a young knight-courier carrying a banner through the forest to the dragon's gate. Each checkpoint is a waypoint in the courier's story, labelled in the knight's voice (for example 'Light the first watch fire').",
+    "core_loop": "Walk to each checkpoint in order, avoid the slow hazard circles, and reach the portal at the end of the route, which ends the chapter. No clock can end the run.",
+    "why_it_fits": "Walking is the gentlest movement the engine offers, and the route is fixed, so the boy can settle into it. Settles 'sword battle' is not required here; it settles 'play at his own pace' by making the pace the player's alone. Fits the role-based fantasy of being a traveller."
+   },
+   {
+    "title": "Chapters of the Knight",
+    "genre": "battle",
+    "pitch": "Short sword chapters in a friendly forest, alternating clear chapters with a collect chapter of few enemies, ending in one final dragon-like warrior boss with a fixed look.",
+    "core_loop": "Swing the sword at a few grunts and shields per chapter, collect items in the recovery chapter, then face the boss in the final chapter after a lighter chapter.",
+    "why_it_fits": "Settles 'sword battle' directly, and the swing count stays low for tired arms. Its weakness is that the boss is a crowned warrior rather than a dragon, and each chapter includes swings that may tire him."
+   },
+   {
+    "title": "The Knight's Crossing",
+    "genre": "tactics",
+    "pitch": "A knight moves across 6 x 8 boards, taking targets in order past slow guards, with the final board as the dragon's castle.",
+    "core_loop": "Click squares to move the knight, capture targets in order, and avoid guards that move on slow beats of 3.5 s.",
+    "why_it_fits": "Settles 'chess-piece puzzle' as a quiet thinking game. It breaks the assumption that the boy wants action at all, but it is not picked because mouse-clicking is not the keyboard the clinic has."
+   }
+  ],
+  "pick": 0,
+  "pick_why": "The runner keeps the calm pace the creator asked for, has no clock that can cut him off, and gives a walking knight-courier role that matches his love of knights without fast reactions. The creator's sword-battle wish is not kept in this pick.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "Not ruled out; kept as option two."
+   },
+   {
+    "genre": "tactics",
+    "why": "Not ruled out; kept as option three. The creator's keyboard-with-big-keys setup suggests the runner."
+   }
+  ],
+  "said_to_creator": "The runner pick drops the sword fighting you asked for: the boy walks a knight-courier route instead of swinging a sword. If you want the sword and the final dragon, option two is the alternative. Nothing in this game will end play on a timer, and nothing the boy sees will show points.",
+  "used": [
+   {
+    "decision": "Walking route with no clock that can end the run, for a calm pace",
+    "card": "[cs-inventory-wish]"
+   },
+   {
+    "decision": "Role of the knight-courier, with labels in the knight's voice",
+    "card": "[th-mda-fantasy]"
+   },
+   {
+    "decision": "Runner with a fixed route and no clock that can end the run",
+    "card": "none"
+   },
+   {
+    "decision": "Calm game: no score, points or ranking shown to the player",
+    "card": "none"
+   },
+   {
+    "decision": "Battle option uses alternating clear and collect chapters with a light chapter before the boss",
+    "card": "[gn-battle-goals-for-low-stamina-arms]"
+   },
+   {
+    "decision": "Battle option uses a friendly forest theme with 3 to 4 chapters",
+    "card": "[gn-battle-kids-ramp]"
+   },
+   {
+    "decision": "Tactics option uses guard beats of 3.5 s, the gentlest range",
+    "card": "none"
+   },
+   {
+    "decision": "Three options differ on genre, goal structure and time",
+    "card": "[rv-options-list-more-than-you-keep]"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Quest of the Last Knight: prototype (runner, PC keyboard)\n\n## 1. Look\n- Storybook low-poly, soft pastel colours and gentle painterly gradients on flat facets, warm afternoon sun, calm cozy mood.\n- A forest path of soft green and honey tones, a banner-carrying knight seen from behind, the dragon's gate far ahead in pale gold.\n- Big, clear checkpoint markers (a small warm lantern-post shape) so the next stop is always easy to spot.\n- Hazard circles are soft rose-red rings on the path, never harsh or flashing.\n- Scenery animations, if any, loop gently and do not react to the player.\n\n## 2. Story beats\nThe player is a young knight-courier carrying a banner to the dragon's gate. Each checkpoint is a waypoint in the courier's journey, labelled with a short verb-first line in the knight's voice:\n1. Light the first watch fire\n2. Greet the old oak\n3. Cross the stone bridge\n4. Wake the sleeping sentry\n5. Ring the forest bell\n6. Visit the river shrine\n7. Pass the mossy gate\n8. Find the dragon's road\nThe portal at the end is the dragon's gate. Reaching it ends the chapter with a short closing line on screen.\n\n## 3. Flow (about 5 minutes, no clock)\n- 0:00 Intro card: \"A banner to carry. A gate to reach. Walk at your own pace.\"\n- 0:15 Checkpoints 1-2, few hazards, teaching how rings send you back.\n- 1:30 Checkpoint 3, a calm story turn at the bridge.\n- 2:30 Checkpoints 4-5, slightly denser hazards.\n- 3:30 A quiet clearing with no hazards: a breath before the end.\n- 4:20 Checkpoint 7 with a few hazards.\n- 4:40 Checkpoint 8, then the portal.\n- 4:50 Closing card. No leaderboard shown.\n\nThe route uses 8 checkpoints, spaced 2.5 to 9 m apart, with 6 hazard circles of about 0.8 m radius. Walking pace is 2.4 m/s, so a clean run is about 40 s of walking; the 5-minute length comes from the player's own pace and the reading of labels, not from any timer.\n\n## 4. Rules the player reads\n- Walk with the keys to each glowing checkpoint, in order.\n- Keep out of the rose-red rings. If you step in one, you are sent back to the last checkpoint you reached.\n- Take your time. Nothing ends the walk except reaching the dragon's gate.\n\n## 5. Scoring (silent)\nThe engine counts points in the background (+100 per checkpoint, -25 per hazard step, bonus at the portal). Nothing the player reads mentions points, score, bonus, ranking or a leaderboard.\n\n## 6. End\nReaching the portal plays the closing card: \"The banner is delivered. The dragon waits behind the gate.\" The chapter ends and the player may start the next chapter whenever they like.\n\n## 7. Playtest questions\n- Did the boy understand the rings and walk around them without rushing?\n- Did the labels read clearly in the two seconds they show?\n- Was the calm stretch at 3:30 a welcome rest?\n- Did he feel brave and proud at the gate, not panicked?\n- Did he want the next chapter as a reward after the session?\n\n## Note on the dragon\nThe single final dragon is the gate at the end of this runner. A runner cannot show a fight with it; the dragon is felt through the story and the gate, not battled here.",
+  "plan": {
+   "units": 8,
+   "hazards": 6,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "This option is a calm walk, not a sword fight: you walk to checkpoints in order and avoid rings, with no jumping, climbing, fighting or shooting. The sword and the dragon appear in the story and at the gate, because a runner cannot hold a battle. Nothing cuts him off and no clock runs; the chapter ends only at the dragon's gate, and the points are counted silently, never shown to him. The route is 8 story checkpoints with 6 soft hazard rings, about 5 minutes at his own pace.",
+  "used": [
+   {
+    "decision": "Storybook low-poly look with soft pastel colours and warm sun",
+    "card": "pt-style-storybook"
+   },
+   {
+    "decision": "Checkpoint labels are short verb-first story beats (Light, Greet, Cross, Wake, Ring, Visit, Pass, Find)",
+    "card": "gn-runner-checkpoint-labels"
+   },
+   {
+    "decision": "Every label uses an arrival verb the player can perform by walking in",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Calm stretch at 3:30 after the denser middle hazards",
+    "card": "pt-flow-runner-5min"
+   },
+   {
+    "decision": "Hazards are rose-red rings, the chapter ends at the portal, the dragon is shown only as the gate",
+    "card": "pt-proto-genre-honesty"
+   },
+   {
+    "decision": "No score, points or leaderboard in anything the player reads; scoring kept silent",
+    "card": "none"
+   },
+   {
+    "decision": "No clock; time_limit_s null, chapter ends only at the portal",
+    "card": "none"
+   },
+   {
+    "decision": "Checkpoints are the collection, touched in fixed story order",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "8 checkpoints and 6 hazards inside the runner limits (4-10 checkpoints, 2.5-9 m spacing)",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: runner, PC, keyboard. Walk with WASD (no jump, climb, fight or shoot).\n2. Players: 1, solo. No clock: time_limit_s is null, turn_limit_s is null. Nothing ever cuts the walk off.\n3. Route: 8 checkpoints in story order, spaced 2.5 to 9 m apart, first and last spacing included, route about 60 to 80 m so a clean walk is about 30 to 35 s.\n4. Checkpoint labels, in order, verb-first and arrival-safe: 1 'Light the first watch fire', 2 'Greet the old oak', 3 'Cross the stone bridge', 4 'Wake the sleeping sentry', 5 'Ring the forest bell', 6 'Visit the river shrine', 7 'Pass the mossy gate', 8 'Find the dragon's road'. Each label shows about 2 s on arrival with a short tone.\n5. Hazards: 6 soft rose-red ring circles, about 0.8 m radius, placed on the path as flagged in the flow: 2 in checkpoints 1-2 (gentle, teaching), 1 near checkpoint 3 (story turn), 2 between checkpoints 4 and 5 (slightly denser), 1 between checkpoints 7 and 8. Clearing with no hazards between about 3:30 mark, meaning a stretch of route with none before checkpoint 7.\n6. Hazard effect: stepping in a ring sends the player back to the last checkpoint reached. Each hit costs points silently.\n7. Rules shown to player (3 lines): 'Walk to each glowing checkpoint in order.' 'Keep out of the rose-red rings. Step in one and you go back to your last checkpoint.' 'Take your time. Only the dragon's gate ends the walk.'\n8. Intro card: 'A banner to carry. A gate to reach. Walk at your own pace.'\n9. Portal: the dragon's gate at the end, pale gold. Reaching it ends the chapter.\n10. Closing card: 'The banner is delivered. The dragon waits behind the gate.' No leaderboard, no score, no points, no bonus, no ranking shown anywhere.\n11. Scoring: engine counts silently (+100 per checkpoint, -25 per hazard step, +300 and time bonus at the portal). Nothing the player reads mentions it.\n12. Look: storybook low-poly, pastel, warm afternoon sun, soft green and honey forest path, knight with banner seen from behind, big warm lantern-post checkpoint markers, scenery loops gently and does not react to the player.\n13. No music, voice or player sound designed; use only short built-in tones.\n14. Dragon: not battled. It is felt through the story and the gate only.\n15. Playtest checks: rings understood and walked around without rushing; labels readable in 2 s; calm stretch at 3:30 welcome; feeling brave and proud at the gate, not panicked; wanting the next chapter as a reward.",
+  "said_to_creator": "This is a walking adventure, not a fight: the boy walks the route with the keys and avoids the rose-red rings, so the dragon appears only at the gate and in the story. Nothing on a clock ends the chapter; only reaching the dragon's gate does. Scoring runs silently in the background and is never shown to him.",
+  "used": [
+   {
+    "decision": "Runner genre on PC with WASD-style keyboard walking, no room limits, up to 10 checkpoints",
+    "card": "gn-runner-pc"
+   },
+   {
+    "decision": "Three-line rules naming story items, no score or bonus shown, silent scoring",
+    "card": "gn-runner-scoring"
+   },
+   {
+    "decision": "Checkpoint labels use arrival verbs (light, greet, cross, wake, ring, visit, pass, find)",
+    "card": "st-label-safe-verbs"
+   },
+   {
+    "decision": "Ordered story checkpoints with labels as the collection, counted by the +100 score",
+    "card": "cs-inventory-wish"
+   },
+   {
+    "decision": "Gentle ramp of hazards across the route with a calm clearing; no beast or fight",
+    "card": "cs-pc-fantasy-story"
+   },
+   {
+    "decision": "Time limit null, no cutoff, route length within 2.5 to 9 m spacing and 8 checkpoints",
+    "card": "Engine limits: runner on PC, no time limit (creator's words)"
+   },
+   {
+    "decision": "Solo play, one player at once, no spectator or leaderboard features",
+    "card": "Facts of this brief: play mode solo"
+   },
+   {
+    "decision": "Hazard circles about 0.8 m radius, sending player back to last checkpoint",
+    "card": "Engine limits: runner hazards about 0.8 m"
+   },
+   {
+    "decision": "No music or voice; only short built-in tones",
+    "card": "Engine limits: runner audio"
+   },
+   {
+    "decision": "Dragon not battled, felt through story and gate only",
+    "card": "Engine limits: runner cannot show a fight; approved prototype"
+   }
+  ]
+ }
+}

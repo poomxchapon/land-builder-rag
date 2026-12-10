@@ -1,0 +1,165 @@
+{
+ "step": "pc_tactics",
+ "attempts": 1,
+ "problems": [],
+ "built": true,
+ "result": {
+  "name": "Chess Trails: Theo's Piece Walk",
+  "description": "A calm six-board chess-piece puzzle walk with no clock, easing from no guards to a few slow ones.",
+  "game": {
+   "title": "Chess Trails",
+   "goal": "Visit the orange numbered squares in order on each board, then move on to the next board.",
+   "story": "You are one small piece on a quiet journey across six boards. A cart, a monk, a hero and a frog each have their own way of moving. Gather the lanterns in order, slip past the sleepy night watch, and take all the time you like.",
+   "rules": [
+    "Green rings show where your piece can go.",
+    "Orange numbers must be visited in order: 1, then 2, then the rest.",
+    "Red squares are watched right now, so do not stop on them.",
+    "Light orange squares are where the watch will step next, so plan ahead.",
+    "The watch steps slowly and never speeds up.",
+    "Take as long as you like. Nothing ends the game but you."
+   ]
+  },
+  "config": {
+   "boards": [
+    {
+     "piece": "rook",
+     "story": "As the cart, roll straight along the halls and gather the lanterns in order.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "rook",
+     "story": "The cart rolls on, and the night watch wakes.",
+     "targets": 2,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "As the monk, slip along the diagonal halls.",
+     "targets": 2,
+     "guards": 0,
+     "tables": 0,
+     "cracks": 0,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "bishop",
+     "story": "The monk glides past the watch.",
+     "targets": 3,
+     "guards": 1,
+     "tables": 0,
+     "cracks": 1,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "queen",
+     "story": "As the hero, move freely in every direction.",
+     "targets": 4,
+     "guards": 2,
+     "tables": 2,
+     "cracks": 2,
+     "beat": 3.5,
+     "target_piece": "pawn"
+    },
+    {
+     "piece": "knight",
+     "story": "As the frog, leap over the hall stones.",
+     "targets": 6,
+     "guards": 4,
+     "tables": 4,
+     "cracks": 4,
+     "beat": 3.5,
+     "king": false,
+     "target_piece": "pawn"
+    }
+   ]
+  },
+  "followed": [
+   {
+    "what": "Board 1 is a guard-free rehearsal with 2 targets",
+    "how": "Board 1 is the rook with 0 guards and 2 targets, so it teaches the move and the capture order."
+   },
+   {
+    "what": "Six boards, rook, bishop, queen, knight",
+    "how": "The plan has 6 boards: rook twice, bishop twice, queen, then knight last as the hardest piece."
+   },
+   {
+    "what": "Guards rise slowly to a maximum of 4",
+    "how": "Guards go 0, 1, 0, 1, 2, 4 across the boards, with the most only on board 6."
+   },
+   {
+    "what": "Guards step every 3.5 seconds and never speed up",
+    "how": "Every board uses the slowest beat, 3.5 s."
+   },
+   {
+    "what": "No clock, nothing cuts Theo off",
+    "how": "No time limit is set. The engine counts hits and time silently, and nothing the player reads mentions a clock."
+   },
+   {
+    "what": "Calm game with no score, ranking or leaderboard shown",
+    "how": "The goal, rules and story say nothing about points or ranking."
+   },
+   {
+    "what": "Three hearts, with a heart lost on a red square",
+    "how": "Not promised. The engine only adds 5 s to its silent count per hit, so the rules just say not to stop on red squares. Hearts may need a separate change."
+   },
+   {
+    "what": "Colour floors: green, orange numbers, red, light orange",
+    "how": "The four colour rules are written in plain words with no chess terms."
+   },
+   {
+    "what": "Story line per board naming the piece role once",
+    "how": "Each board has one story line naming the cart, monk, hero or frog."
+   }
+  ],
+  "sources": [
+   {
+    "field": "boards",
+    "value": "6",
+    "by": "prototype"
+   },
+   {
+    "field": "beat",
+    "value": "3.5 s on every board",
+    "by": "prototype"
+   },
+   {
+    "field": "time limit",
+    "value": "none",
+    "by": "creator"
+   },
+   {
+    "field": "guards, tables and cracks per board",
+    "value": "0 to 4, slow ramp",
+    "by": "prototype"
+   },
+   {
+    "field": "target_piece",
+    "value": "pawn on every board",
+    "by": "default"
+   },
+   {
+    "field": "king",
+    "value": "false",
+    "by": "default"
+   },
+   {
+    "field": "hearts",
+    "value": "not built, engine counts hits silently",
+    "by": "engine"
+   }
+  ]
+ },
+ "plan_units": 6,
+ "config_units": 6
+}

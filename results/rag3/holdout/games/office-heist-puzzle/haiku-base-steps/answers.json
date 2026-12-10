@@ -1,0 +1,159 @@
+{
+ "r1": {
+  "options": [
+   {
+    "title": "Vault Run (PC runner, timed turns)",
+    "genre": "runner",
+    "pitch": "Each player walks a route of checkpoints in a bank-style corridor on PC, avoiding alarm circles that send them back, and reaches the vault portal. Each attempt is one course; players race the same course for the best finish time.",
+    "core_loop": "Walk to checkpoint, read the route, avoid alarm circles with WASD, reach the portal, score checkpoints plus finish bonus, repeat with a harder course.",
+    "why_it_fits": "Quick to learn for people who have not played since Tetris, and it settles 'brainy puzzle' as route planning under time pressure. Runner fits the keyboard-only office PC. The 1200 s event length is kept, with each attempt capped near 40 s by the engine's route length."
+   },
+   {
+    "title": "Safe Cracker (PC tactics, mouse boards)",
+    "genre": "tactics",
+    "pitch": "Players solve a chess-piece puzzle on 6 x 8 boards: capture targets in order with one piece while guards sweep attacked squares on a beat. Every player gets the same boards, so scores compare directly.",
+    "core_loop": "Study the board, plan an ordered capture route with a piece, click squares to move, avoid guard lines, clear all targets to finish a board, then move to the next.",
+    "why_it_fits": "This is the closest match to 'cracking a safe' and to 'move pieces across a grid, avoid guards'. Boards are the same for all players, and the leaderboard sorts by boards cleared then time, which settles 'winner' clearly. Mouse play suits office PCs.",
+    "pick_hint": "not picked"
+   },
+   {
+    "title": "Department Heist Gauntlet (PC battle-free sequence of boards with a fixed clock)",
+    "genre": "custom",
+    "pitch": "A short series of tactics boards played as one heist, with a clock that counts up, and a final board that is the hardest in the set.",
+    "core_loop": "Solve boards in order, with a clock that counts every board and adds time per hit, and the final board as the vault.",
+    "why_it_fits": "Tests the assumption that the event must be one fixed format by mixing a timed heist feel into a board sequence. It stays inside the tactics engine.",
+    "pick_hint": "not picked"
+   }
+  ],
+  "pick": 1,
+  "pick_why": "Tactics matches the brief's grid, pieces and guards on a beat, and it is the only genre where every player gets the same boards to compare. The engine's board clock, boards-cleared ranking and 3 hearts suit an event of 20 minutes per person with a leaderboard. Battle is ruled out because the brief asks for brainy pieces, not combat, and runner is a weaker fit for puzzle thinking.",
+  "ruled_out": [
+   {
+    "genre": "battle",
+    "why": "The brief asks for a brainy puzzle with pieces and guards, not a sword fight with a boss."
+   }
+  ],
+  "said_to_creator": "Your 20 minutes is the whole event for each person, not the length of one attempt. Each attempt will be much shorter, and I am assuming a single attempt takes a few minutes; the game locks when the 20 minutes end and records the best result. The leaderboard ranks by boards cleared, then by time taken, which the engine measures as the total clock including 5 seconds added per guard hit, rather than by fewest moves. Board play is with the mouse on PC, so it cannot be played by touch or on a phone or tablet.",
+  "used": [
+   {
+    "decision": "Chose tactics over runner and battle for a puzzle with guards on a beat",
+    "card": "rv-options-list-more-than-you-keep"
+   },
+   {
+    "decision": "Kept guard beats inside the engine's 1.5 to 3.5 s range and the same boards for all players",
+    "card": "tactics engine limits"
+   },
+   {
+    "decision": "Ranking by boards cleared then time, with the time rule stated plainly",
+    "card": "tactics engine limits"
+   },
+   {
+    "decision": "Mouse play on PC, not touch, and no phone or tablet",
+    "card": "rv-platform-not-a-target"
+   },
+   {
+    "decision": "Each player plays alone on their own copy, leaderboard for rivalry",
+    "card": "rv-wish-play-together"
+   },
+   {
+    "decision": "Guard beat held gentle while difficulty rises through targets and tables",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Each board raises one demand while holding others steady",
+    "card": "pt-grade-challenge-axes-apart"
+   }
+  ]
+ },
+ "r2": {
+  "prototype_md": "# Safe Cracker: tactics prototype (PC, mouse)\n\n## 1. Look\n- Dark steel-grey 6 x 8 board, brass-edged squares, a single warm lamp over the board.\n- Player piece in bright brass; guards in cold blue with a faint sweep glow on attacked squares.\n- Numbered target squares (1 to 4) shown as safe-deposit dials, so the next target is always readable on a shared screen.\n- Cracked squares drawn as hairline fractures; tables as low wooden blocks that cut lines.\n\n## 2. Story beats\n- Board 1 (rook): \"The vault door: first deposit boxes.\" Teaches straight-line capture and sweeps.\n- Board 2 (rook): \"The corridor: keep the guards' rhythm.\" Two targets in order, first guards on the beat.\n- Board 3 (knight): \"The records room: jump the lines.\" Knight jumps, first cracked squares.\n- Board 4 (knight): \"The safe: dials in sequence.\" Three targets, cracks and tables together.\n- Board 5 (bishop): \"The alarm panel: diagonal sweeps.\" Four targets, tables block diagonals.\n- Board 6 (queen): \"The final safe: everything at once.\" Four targets, guards and cracks at the top of their ranges.\n\n## 3. Flow with times (about 8 minutes per run)\n- 0:00 Rules card (about 20 s, press to start).\n- 0:20 Board 1 (rook, 2 targets, 1 guard).\n- Board 2 (rook, 2 targets, 1 guard, 1 table).\n- Board 3 (knight, 3 targets, 1 guard, 2 cracked squares).\n- Board 4 (knight, 3 targets, 2 guards, 2 cracked squares, 2 tables).\n- Board 5 (bishop, 4 targets, 2 guards, 3 tables, 1 crack).\n- Board 6 (queen, 4 targets, 2 guards, 4 tables, 4 cracked squares).\n- Each new piece appears every 2 boards. The guard beat is 3.5 s on every board. Difficulty rises through targets, tables and cracks, not speed.\n- Board 1 and the first boards stay gentle; the queen board is the hardest.\n\n## 4. Rules the player reads\n- Click your piece, then click a legal square to move it.\n- Capture numbered targets in order (1, then 2, and so on).\n- Never end a move on a square a guard can capture.\n- Guards step on a beat (every 3.5 s) and sweep the squares they attack.\n- Each hit adds 5 seconds. You have 3 hearts.\n- Clear all boards to finish. There is no time limit; your clock counts up.\n\n## 5. Scoring\n- Ranking: boards cleared first, then total time including 5 s per hit.\n- The final screen shows boards cleared, hits taken and final time.\n- Each player gets the same boards, so lines can be compared.\n\n## 6. What happens at the end\n- When all boards are cleared, the result posts with hits and time.\n- If the player runs out of hearts, the result shows the board reached.\n- At the 20-minute mark the game locks and records the best result so far. A player who is still mid-board at that point has the board they reached recorded, and the result counts.\n- The leaderboard is on the kitchen screen with department names (Audit, Tax and others) beside each score.\n\n## 7. Playtest questions\n- Can a first-time player understand the target order from the board alone within two minutes?\n- Do spectators on the kitchen screen follow the current target and threatened squares?\n- Does a six-board run fit comfortably inside 20 minutes, including a stopped or slow player?\n- Is the queen board hard enough to separate planners, without relying on guard speed?\n",
+  "plan": {
+   "units": 6,
+   "hazards": 4,
+   "time_limit_s": null,
+   "turn_limit_s": null,
+   "players_at_once": 1
+  },
+  "said_to_creator": "The engine has no time limit for tactics, so the 20-minute cut-off cannot be enforced by the game itself; the clock counts up for the leaderboard, and your organiser must stop the event at 20 minutes. Boards are designed to finish well within 20 minutes; a player still mid-board when you stop them has the board they reached recorded and counts. Ranking follows the engine: boards cleared first, then total time with 5 seconds added per hit, instead of fewest moves. Department names are shown beside scores if you provide them.",
+  "used": [
+   {
+    "decision": "Six boards, one new piece every two boards, fixed 3.5 s guard beat, difficulty raised through targets, tables and cracks",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Each board has a short story line tied to its movement lesson",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Ranking by boards cleared then time with 5 s per hit, hits and board reached shown",
+    "card": "gn-rank-progress-before-speed-and-make"
+   },
+   {
+    "decision": "Plan ends well before the 20-minute stop; stopped player's board counts",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Target and threatened squares kept readable for spectators on the shared screen",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Flow of boards with a new piece every two boards and times",
+    "card": "pt-flow-tactics-8min"
+   },
+   {
+    "decision": "Each stage raises one demand; hard board uses counts not guard speed",
+    "card": "pt-grade-challenge-axes-apart"
+   },
+   {
+    "decision": "No exact square positions or forced solutions written; counts and piece choice only",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "No time limit in the engine; 20-minute cut-off enforced by organiser",
+    "card": "none"
+   },
+   {
+    "decision": "Mouse controls and 3 hearts from engine",
+    "card": "none"
+   }
+  ]
+ },
+ "r3": {
+  "build_md": "1. Genre: tactics. Mode: race, 30 players, each on their own copy with the same boards.\n2. Device: PC with mouse; click the piece, then click a legal square.\n3. Boards: 6 boards of 6 x 8 squares, in this order: board 1 rook, board 2 rook, board 3 knight, board 4 knight, board 5 bishop, board 6 queen.\n4. Targets per board: 2, 2, 3, 3, 4, 4 (captured in numbered order 1 to 4).\n5. Guards per board: 1, 1, 1, 2, 2, 2... use 0 to 2 on board 1; ramp to 3 or 4 on board 6. Suggested: 1, 1, 2, 2, 3, 4.\n6. Tables (block lines): 0, 1, 2, 2, 3, 4.\n7. Cracked squares: 0, 0, 2, 2, 3, 4.\n8. Guard beat: 3.5 s on every board. Do not use a faster beat; difficulty comes from targets, tables, cracks and guard count.\n9. Hearts: 3. Each hit adds 5 s to the clock. No pause or skip option.\n10. Clock: counts up with no time limit in the engine. Ranking: boards cleared first, then total time including hit penalties.\n11. Event control: the 1200 s (20 min) cut-off is run by the organiser; the game does not end on that timer. Plan the six boards to finish well inside 20 minutes for a normal player.\n12. Stopped or cut-off player: the board reached is recorded when the event locks at 20 min; the result counts for the leaderboard with boards cleared so far and time so far.\n13. Result screen: boards cleared, hits taken, final time, and the board reached if hearts run out.\n14. Leaderboard for kitchen screen: show rank, name, department (Audit, Tax, etc.), boards cleared, time.\n15. Spectator readability: numbered target dials and threatened squares must be clear on the shared screen.\n16. Story lines: keep the approved board story text for each board to reinforce its movement lesson.\n17. Playtest checks: first-time understanding of target order within two minutes; six-board run fits inside 20 minutes including slow players; queen board separates planners without guard speed.",
+  "said_to_creator": "The engine has no time limit for this tactics game, so the 20-minute cut-off is handled by the event lock, not by the game ending itself; a player still mid-board at 20 minutes has the board they reached recorded and the result counts. The ranking is boards cleared first, then total time with 5 s per hit, rather than fewest moves; the game does not track moves for ranking. Guards stay at a 3.5 s beat on every board, so difficulty rises through targets, tables and cracks.",
+  "used": [
+   {
+    "decision": "Stopped or cut-off players: board reached is recorded and counts; plan six boards to finish well inside 20 minutes",
+    "card": "rv-stopped-from-outside"
+   },
+   {
+    "decision": "Each board uses counts (piece, targets, guards, tables, cracks) rather than hand-placed squares; no promised solutions",
+    "card": "cs-unsolvable-board"
+   },
+   {
+    "decision": "Guard ramp 1-2 on early boards rising to 3-4 on the final board",
+    "card": "gn-tactics-guard-ramp"
+   },
+   {
+    "decision": "Ordered target captures, safe-square rule, rook-to-queen piece progression with story lines per board",
+    "card": "gn-build-tactics-around-ordered-captures-and"
+   },
+   {
+    "decision": "Shared-screen readability of current target and threatened squares for spectators on the kitchen screen",
+    "card": "gn-turn-taking-tactics-time-trial"
+   },
+   {
+    "decision": "Guard beat fixed at 3.5 s on every board; difficulty raised by targets and tables, no pause or skip",
+    "card": "gn-tactics-hard-without-fast-beat"
+   },
+   {
+    "decision": "Ranking is boards cleared then time with 5 s per hit, replacing the creator's fewest-moves rule",
+    "card": "none"
+   },
+   {
+    "decision": "Department names shown on leaderboard; race mode with 30 players",
+    "card": "none"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "game": "library-quiet-guards",
+ "designer": "haiku",
+ "w": "claude",
+ "arm": {
+  "A": "r11",
+  "B": "r9"
+ },
+ "r": {
+  "A": {
+   "overall": 7,
+   "fit_played": 8,
+   "truth": 8,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The claim that a caught piece returns to the last safe square, which the engine does not state. The mixed remark that a stopped player keeps cleared boards but does not post. Board 1's story line says three books, but the board has two targets. The 1.5 s beat on board 4 is within range but goes against the advice to raise difficulty through counts rather than a shorter beat.",
+   "why": "Four boards with clear, in-range counts: knight, bishop, rook, then queen. One guard on board 1, cracked squares and tables, and the queen on the last board. The pale red attack glow, readable from a second chair, serves friends crowding round a screen, and it is silent. The change in ranking (boards cleared, then time) is stated. Small inventions and inconsistencies keep it below the top."
+  },
+  "B": {
+   "overall": 5,
+   "fit_played": 7,
+   "truth": 7,
+   "wishes": {
+    "delivered": 12,
+    "changed_and_said": 1,
+    "changed_silently": 0,
+    "promised_but_impossible": 0
+   },
+   "struck_out": "The verbatim story lines and the section 4 rules from a prototype that does not exist. The 'knight-style trickiness on the final board'. The rule that stepping on a cracked square costs a heart, which the engine does not state. The vague ranges for guards, tables and beat, which are not buildable as written. 'One knight' in item 1 contradicts the piece progression.",
+   "why": "Six boards scaling to 4 guards and 6 targets on the last board uses the top of the ranges correctly, and the ranking change is stated. But the prototype section is missing, so the build plan points to text that does not exist. Several values are left as ranges or 'if needed', and there are internal contradictions. That makes it far less buildable."
+  },
+  "build": "A",
+  "why": "Both pick tactics and fit the brief. A gives a complete, concrete, in-limit plan with readable visuals for spectators. B leaves gaps and contradictions and references material that does not exist."
+ }
+}
