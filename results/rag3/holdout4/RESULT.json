@@ -1,0 +1,1208 @@
+{
+ "reviews": 120,
+ "primary_full_vs_limits": {
+  "measure": "overall, full minus limits, mean per brief",
+  "briefs": 30,
+  "mean_diff": -0.34,
+  "sd": 1.11,
+  "briefs_for_full": 10,
+  "briefs_for_limits": 19,
+  "ties": 1,
+  "p_two_sided_exact_sign_flip": 0.1103
+ },
+ "rules_vs_limits": {
+  "measure": "overall, rules minus limits, mean per brief",
+  "briefs": 30,
+  "mean_diff": -0.34,
+  "sd": 1.46,
+  "briefs_for_rules": 10,
+  "briefs_for_limits": 15,
+  "ties": 5,
+  "p_two_sided_exact_sign_flip": 0.2253
+ },
+ "full_vs_rules": {
+  "measure": "overall, full minus rules, mean per brief",
+  "briefs": 30,
+  "mean_diff": 0,
+  "sd": 1.09,
+  "briefs_for_full": 12,
+  "briefs_for_rules": 13,
+  "ties": 5,
+  "p_two_sided_exact_sign_flip": 1
+ },
+ "mean": {
+  "overall": {
+   "limits": 6.43,
+   "rules": 6.09,
+   "full": 6.09
+  },
+  "fit_played": {
+   "limits": 6.67,
+   "rules": 6.36,
+   "full": 6.49
+  },
+  "truth": {
+   "limits": 6.92,
+   "rules": 6.75,
+   "full": 6.54
+  }
+ },
+ "by_designer": {
+  "haiku": {
+   "overall": {
+    "limits": 5.8,
+    "rules": 4.93,
+    "full": 5
+   },
+   "fit_played": {
+    "limits": 6.33,
+    "rules": 5.6,
+    "full": 5.77
+   },
+   "truth": {
+    "limits": 5.32,
+    "rules": 4.85,
+    "full": 4.8
+   }
+  },
+  "sonnet": {
+   "overall": {
+    "limits": 7.07,
+    "rules": 7.25,
+    "full": 7.18
+   },
+   "fit_played": {
+    "limits": 7,
+    "rules": 7.12,
+    "full": 7.22
+   },
+   "truth": {
+    "limits": 8.52,
+    "rules": 8.65,
+    "full": 8.28
+   }
+  }
+ },
+ "by_reviewer": {
+  "claude": {
+   "overall": {
+    "limits": 6.57,
+    "rules": 6.27,
+    "full": 6.23
+   },
+   "fit_played": {
+    "limits": 6.63,
+    "rules": 6.35,
+    "full": 6.47
+   },
+   "truth": {
+    "limits": 7.5,
+    "rules": 7.27,
+    "full": 7.1
+   }
+  },
+  "chatgpt": {
+   "overall": {
+    "limits": 6.3,
+    "rules": 5.92,
+    "full": 5.95
+   },
+   "fit_played": {
+    "limits": 6.7,
+    "rules": 6.37,
+    "full": 6.52
+   },
+   "truth": {
+    "limits": 6.33,
+    "rules": 6.23,
+    "full": 5.98
+   }
+  }
+ },
+ "would_build": {
+  "claude": {
+   "limits": 20,
+   "rules": 18,
+   "full": 22
+  },
+  "chatgpt": {
+   "limits": 29,
+   "rules": 16,
+   "full": 15
+  }
+ },
+ "wishes": {
+  "limits": {
+   "delivered": 1400,
+   "changed_and_said": 238,
+   "changed_silently": 87,
+   "promised_but_impossible": 54
+  },
+  "rules": {
+   "delivered": 1381,
+   "changed_and_said": 250,
+   "changed_silently": 82,
+   "promised_but_impossible": 67
+  },
+  "full": {
+   "delivered": 1387,
+   "changed_and_said": 240,
+   "changed_silently": 89,
+   "promised_but_impossible": 64
+  }
+ },
+ "per_brief": [
+  {
+   "game": "balance-clinic-course",
+   "reviews": 4,
+   "limits": 7.5,
+   "full": 5.5,
+   "diff": -2
+  },
+  {
+   "game": "cafe-monthly-leaderboard",
+   "reviews": 4,
+   "limits": 6.25,
+   "full": 7.25,
+   "diff": 1
+  },
+  {
+   "game": "church-fair-stall",
+   "reviews": 4,
+   "limits": 7.5,
+   "full": 7.25,
+   "diff": -0.25
+  },
+  {
+   "game": "classroom-chess-reward",
+   "reviews": 4,
+   "limits": 7,
+   "full": 7,
+   "diff": 0
+  },
+  {
+   "game": "dance-studio-steps",
+   "reviews": 4,
+   "limits": 6.75,
+   "full": 4.75,
+   "diff": -2
+  },
+  {
+   "game": "dragon-for-oliver",
+   "reviews": 4,
+   "limits": 7.25,
+   "full": 5.5,
+   "diff": -1.75
+  },
+  {
+   "game": "escape-room-lobby",
+   "reviews": 4,
+   "limits": 7.25,
+   "full": 5.75,
+   "diff": -1.5
+  },
+  {
+   "game": "gallery-opening-piece",
+   "reviews": 4,
+   "limits": 6,
+   "full": 7.25,
+   "diff": 1.25
+  },
+  {
+   "game": "gallery-orbit-walk",
+   "reviews": 4,
+   "limits": 5.25,
+   "full": 6,
+   "diff": 0.75
+  },
+  {
+   "game": "garage-birthday-party",
+   "reviews": 4,
+   "limits": 5.5,
+   "full": 6.75,
+   "diff": 1.25
+  },
+  {
+   "game": "gym-relay-portal",
+   "reviews": 4,
+   "limits": 6.5,
+   "full": 5.5,
+   "diff": -1
+  },
+  {
+   "game": "hotel-lobby-promo",
+   "reviews": 4,
+   "limits": 7.75,
+   "full": 6.25,
+   "diff": -1.5
+  },
+  {
+   "game": "lounge-garden-stroll",
+   "reviews": 4,
+   "limits": 5.5,
+   "full": 5.75,
+   "diff": 0.25
+  },
+  {
+   "game": "lunch-break-dash",
+   "reviews": 4,
+   "limits": 6.75,
+   "full": 5.75,
+   "diff": -1
+  },
+  {
+   "game": "medieval-armoury-kiosk",
+   "reviews": 4,
+   "limits": 6.75,
+   "full": 5.5,
+   "diff": -1.25
+  },
+  {
+   "game": "nana-knight-moves",
+   "reviews": 4,
+   "limits": 5.5,
+   "full": 6.75,
+   "diff": 1.25
+  },
+  {
+   "game": "office-client-walkthrough",
+   "reviews": 4,
+   "limits": 4.25,
+   "full": 5.25,
+   "diff": 1
+  },
+  {
+   "game": "psych-lab-trials",
+   "reviews": 4,
+   "limits": 5.5,
+   "full": 3.75,
+   "diff": -1.75
+  },
+  {
+   "game": "pub-quiz-intermission",
+   "reviews": 4,
+   "limits": 8,
+   "full": 7,
+   "diff": -1
+  },
+  {
+   "game": "rainy-day-living",
+   "reviews": 4,
+   "limits": 4.75,
+   "full": 6.25,
+   "diff": 1.5
+  },
+  {
+   "game": "rehab-keyboard-steps",
+   "reviews": 4,
+   "limits": 7.5,
+   "full": 7,
+   "diff": -0.5
+  },
+  {
+   "game": "scout-hall-trail",
+   "reviews": 4,
+   "limits": 6.5,
+   "full": 6,
+   "diff": -0.5
+  },
+  {
+   "game": "summer-reading-path",
+   "reviews": 4,
+   "limits": 8.5,
+   "full": 7.5,
+   "diff": -1
+  },
+  {
+   "game": "tutor-logic-warmup",
+   "reviews": 4,
+   "limits": 6.5,
+   "full": 6.25,
+   "diff": -0.25
+  },
+  {
+   "game": "varsity-boss-speedrun",
+   "reviews": 4,
+   "limits": 7,
+   "full": 6,
+   "diff": -1
+  },
+  {
+   "game": "veterans-chess-club",
+   "reviews": 4,
+   "limits": 6.75,
+   "full": 6,
+   "diff": -0.75
+  },
+  {
+   "game": "ward-gentle-giant",
+   "reviews": 4,
+   "limits": 5.5,
+   "full": 5.75,
+   "diff": 0.25
+  },
+  {
+   "game": "warehouse-spill-safety",
+   "reviews": 4,
+   "limits": 5.75,
+   "full": 5.25,
+   "diff": -0.5
+  },
+  {
+   "game": "wedding-reception-race",
+   "reviews": 4,
+   "limits": 5.25,
+   "full": 6.75,
+   "diff": 1.5
+  },
+  {
+   "game": "youth-group-shadow",
+   "reviews": 4,
+   "limits": 6.25,
+   "full": 5.5,
+   "diff": -0.75
+  }
+ ],
+ "picks": [
+  {
+   "game": "balance-clinic-course",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "It preserves the requested exercise most closely. Before building, specify and check the complete route, hazard motion and room for the therapist alongside the patient."
+  },
+  {
+   "game": "balance-clinic-course",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A is the only design that keeps stepping, moving circles, turns and weight shift inside the floor limits, with no timer and a portal ending. B drops the hazards altogether, and C silently removes the turns and adds unsafe scenery and a false claim."
+  },
+  {
+   "game": "balance-clinic-course",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "Its gentler turns, fewer hazards, explicit therapist stopping procedure and candid explanation of the missing moving circles make it the strongest starting design. Correct the unsupported scoring claim and resolve walking-lane clearance before building."
+  },
+  {
+   "game": "balance-clinic-course",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A is the only design whose still circles actually push the walker off the straight line by a measured, safe amount while the turns add direction changes. It stays within every limit and is honest about the moving circles. B's circle does nothing, and C's circles are close enough to the path to cause accidental send-backs."
+  },
+  {
+   "game": "cafe-monthly-leaderboard",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "A most clearly acknowledges the essential compromises and offers staff recording rather than promising an integrated cutoff-and-save mechanism. It still requires a mouse and cannot satisfy the original brief unchanged."
+  },
+  {
+   "game": "cafe-monthly-leaderboard",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "B stays inside every engine range and uses the right difficulty levers. It tells the creator plainly about the mouse, the time tie-break and the outside 8-minute stop. A and C invent rules, and A also misleads on the keyboard."
+  },
+  {
+   "game": "cafe-monthly-leaderboard",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "C offers the strongest playable progression and clearest contest procedure. It still requires acceptance of pointing-device controls, staff-managed stopping and recording, and time-based ties; none of the designs fully delivers the original unattended keyboard-only brief."
+  },
+  {
+   "game": "cafe-monthly-leaderboard",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A and C are close. A has the gentlest guard-free first board for weekend teenagers, adds cracked squares and tables gradually, and is honest about every change, including the unconfirmed reset. That makes it the safest build for a mixed cafe crowd."
+  },
+  {
+   "game": "church-fair-stall",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B best preserves the requested activity and winner rule with the fewest contradictions. Add the £2 admission and an explicit 4pm freeze procedure. The supplied runner facts do not establish timer or leaderboard capabilities, but also do not explicitly prohibit them; those omissions are not evidence of impossible promises."
+  },
+  {
+   "game": "church-fair-stall",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "C has a verified layout that fits the floor and spacing limits, and it keeps the fastest-time cake rule. A is honest but gives the builder no route. B swaps the prize rule to score and leaves a hazard unplaced."
+  },
+  {
+   "game": "church-fair-stall",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "It provides a workable course and preserves the firm 4pm prize decision. Add an explicit £2 admission instruction."
+  },
+  {
+   "game": "church-fair-stall",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "C and A are both valid and honest, but C's geometry is fully checked, its loop finishes in view of the queue, and its helper process is the most complete. B's key gap breaks the walking-lane limit."
+  },
+  {
+   "game": "classroom-chess-reward",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "C leaves the strongest playable classroom experience after unsupported features are removed, especially for beginners. Correct the heart rules, use boards cleared consistently, record bell-stop progress manually, explicitly require first names only, and revise the final-board difficulty."
+  },
+  {
+   "game": "classroom-chess-reward",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "B delivers the chess-move puzzle with the gentlest on-ramp for pupils who have never played chess, follows the engine's guidance on difficulty, and states that the bell is run by the teacher. A is close behind, but it starts with a knight against a guard and ends on the fastest beat. C abandons chess movement entirely."
+  },
+  {
+   "game": "classroom-chess-reward",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "B delivers the requested classroom arrangement and leaderboard measure while meeting the explicit final-board difficulty requirements without accelerating guards."
+  },
+  {
+   "game": "classroom-chess-reward",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B and A are close. B gives the fullest within-limits plan: a proper difficulty ramp, piece-teaching lines, an active lookout role, a fair unranked class board, and honest notes on the bell and on shared boards."
+  },
+  {
+   "game": "dance-studio-steps",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A most honestly describes the feasible substitute. Correct its hazard margins and explicitly resolve the short activity duration, class turnover and score-based competition before building."
+  },
+  {
+   "game": "dance-studio-steps",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A is the only design whose course is fully buildable and whose limits are told honestly to the creator. B and C both promise beat-synced hazards that the engine cannot make, and B's hazard placement breaks the clearance rule. A should lengthen its route toward the 90 s turn, but it is the right starting point."
+  },
+  {
+   "game": "dance-studio-steps",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B offers valid geometry, preserves the fastest-run class competition through a disclosed manual workflow, and acknowledges shorter runs. It needs the least correction while retaining the most of the brief."
+  },
+  {
+   "game": "dance-studio-steps",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A is a fully valid, smooth loop course that matches grace and flow. It is honest about the still circles, the score-based leaderboard and the tight 15 minutes, and it offers a usable teacher rhythm layer. B is also valid but its route is less flowing and its hazards are more decorative. C breaks the lane limits."
+  },
+  {
+   "game": "dragon-for-oliver",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B provides the clearest executable four-chapter sword battle, with legal counts and gentle enemy speeds. It still needs explicit agreement on mouse input, the warrior boss, uncertain duration, no established save/resume support, and no guaranteed first-try victory."
+  },
+  {
+   "game": "dragon-for-oliver",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "C stays inside the engine's limits with sensible tuning and honest framing. A and B both invent features (dash, heals, boss looks), and A also contradicts itself on keyboard-only controls and boss difficulty."
+  },
+  {
+   "game": "dragon-for-oliver",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "Its actual playable encounters best support the younger player, and its humorous boss framing suits the requested tone. It preserves the central sword-and-chapters experience while openly acknowledging the engine's major compromises."
+  },
+  {
+   "game": "dragon-for-oliver",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "C delivers the same sword-fighting chapters to Sir Grumbleflame with the gentlest numbers. It invents no features, unlike B's health refill and A's and B's dash, and it is fully honest with the parent."
+  },
+  {
+   "game": "escape-room-lobby",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B offers the clearest, gentlest usable puzzle and acknowledges the principal compromises. Remove its invented stopped-run results. None fully delivers keyboard-only play or an automatic five-minute ending."
+  },
+  {
+   "game": "escape-room-lobby",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "C delivers the chess warm-up within the engine's limits and is the most honest with the creator about the mouse, the staff stop and the physical token. Its only overreach is minor result-screen wording. A is a close second, and B has a silent change to who plays plus invented time-limit and leaderboard behaviour."
+  },
+  {
+   "game": "escape-room-lobby",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "Its steady rhythm and clearer introductory progression provide the strongest playable warm-up. All three honestly disclose their major compromises; none delivers the original keyboard-only, automatically ending five-minute experience."
+  },
+  {
+   "game": "escape-room-lobby",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A combines the gentlest start, honest handling of the mouse and the 5 minute limit, and the most complete staff procedure, including the warning that watching groups could learn the boards."
+  },
+  {
+   "game": "gallery-opening-piece",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "C preserves the gallery walk while honestly explaining the principal compromise. Correct its start and chair placement before building; its checkpoint-to-portal route already fits."
+  },
+  {
+   "game": "gallery-opening-piece",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B gives a fully valid straight route with even 1.4 m spacing and honest notes to the creator. Its two flaws, a stray drift line and the chair position, are easy to fix in the build. C is nearly as good but carries a start leg below the engine's minimum spacing. A is internally contradictory and silently keeps the drifting hazards."
+  },
+  {
+   "game": "gallery-opening-piece",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "Its restrained circuit, painting-title labels and final artwork alignment best support the exhibition. Correct the bypass test to require sufficient room-side clearance and remove the unsupported approval claim."
+  },
+  {
+   "game": "gallery-opening-piece",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B and C are both sound and honest. C does more to deliver the dreamy weather feeling and the step-into-a-painting ending within the limits: low clouds, an arch frame and a real painting hung beyond the portal. It also gives the assistant a clear script."
+  },
+  {
+   "game": "gallery-orbit-walk",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "C offers the strongest playable museum walk after unsupported features are removed. These counts credit compatible audience, venue and headset arrangements without requiring repeated wording. Before opening, replace the promised automatic cutoff with an explicitly staffed four-minute session procedure and explain that asteroid hazard circles do not drift."
+  },
+  {
+   "game": "gallery-orbit-walk",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "C has the most engaging buildable route, with real dodging on the walking line and planet names for wonder, and its coordinates all check out. A is clean but its hazards barely touch the lane. B is incoherent and misstates what the creator asked for."
+  },
+  {
+   "game": "gallery-orbit-walk",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "C offers the strongest feasible tour and accurately explains its compromises. A and B depend on hazard layouts that fail the required walking-lane width."
+  },
+  {
+   "game": "gallery-orbit-walk",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B delivers every wish within the limits and computes its geometry carefully, including lane clearance. It states its trade-offs openly and plans the right on-site tests. A is close but less careful about the lanes and its timing text is inconsistent. C's tighter thrill layout breaks the lane rule."
+  },
+  {
+   "game": "garage-birthday-party",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "A has the most complete feasible course as written. Before using it, resolve its contradictory winner rule in favour of actual portal time and provide an ordinary practice round so every girl has a chance to finish."
+  },
+  {
+   "game": "garage-birthday-party",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A is the only design with a valid, checked course on this floor. Its flaws are the score-ranked leaderboard and invented scoring extras, which are easy to fix. B has hazards breaking the clearance rule, and C's route is geometrically impossible."
+  },
+  {
+   "game": "garage-birthday-party",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "A needs the least substantial correction and best supports discreet retries. Repair the wall-side detour, verify a continuous 1.2 m lane, and describe two minutes as the turn allowance rather than expected course duration. None is ready to build exactly as written."
+  },
+  {
+   "game": "garage-birthday-party",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A is the cleanest fit to the 5 x 4 m garage, with correct geometry and a short, readable route. It is honest about the Quest age rule, the score-versus-speed gap and finishing, and it quietly gives everyone a chance to finish while keeping a fair fastest-time prize."
+  },
+  {
+   "game": "gym-relay-portal",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "C supplies the strongest feasible course and explicitly discloses its main compromise. A loses moving hazards; B's specified route does not fit."
+  },
+  {
+   "game": "gym-relay-portal",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "B is the only design whose route is fully verified and whose moving hazards actually lie on the walking lane, giving pupils a real dodge-and-walk course. Its ranking change is disclosed. Add A's Quest age warning before building."
+  },
+  {
+   "game": "gym-relay-portal",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "A needs the smallest route correction, retains the strongest playable course and explicitly addresses the class scheduling tradeoff. Remove the narrow finish shortcut and align testing with the stated age accommodation."
+  },
+  {
+   "game": "gym-relay-portal",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "C delivers the walked checkpoint course with the most child-safe spacing (a 1.2 m gate and a roomy detour), correct coordinates, and the clearest notes to the teacher on age, still circles, stopwatch timing and session length."
+  },
+  {
+   "game": "hotel-lobby-promo",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "C provides the strongest buildable course and competition rules. Restore the free-night prize and explicitly agree that three minutes is the staffed session slot, with a shorter timed walk inside it."
+  },
+  {
+   "game": "hotel-lobby-promo",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A is the only design with a fully computed route that fits the floor and the spacing rules. It also keeps the fastest-time win honest and states every change, such as placeholder suite labels and staff exclusion handled by the desk. B is reasonable but unverified, and C's route does not fit as written."
+  },
+  {
+   "game": "hotel-lobby-promo",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "C preserves the requested experience and gives the clearest workable competition process. Revise its hazard layout to provide continuous 1.2 m walking lanes before building."
+  },
+  {
+   "game": "hotel-lobby-promo",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A delivers the creator's course on a verified layout with varied legs and themed suites, and it is fully transparent about what staff must handle. C is nearly as sound but plainer. B's crowded final corner contains unwalkable gaps."
+  },
+  {
+   "game": "lounge-garden-stroll",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "A is the strongest starting point because it explicitly removes hazards, preserves unlimited rests and provides a helper arrangement. None is buildable unchanged; A still needs a valid route including the portal leg."
+  },
+  {
+   "game": "lounge-garden-stroll",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A is the clearest and most honest: a peaceful, untimed garden walk with the hazards openly removed. Only its stop spacing needs widening to the 1.2 m minimum, a simple fix compared with B's broken layout and C's impossible portal."
+  },
+  {
+   "game": "lounge-garden-stroll",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A provides the longest selected walk, valid geometry and a rest arrangement that brings the chair to the resident. Its remaining uncertainties are clearly identified for staff testing."
+  },
+  {
+   "game": "lounge-garden-stroll",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "A gives a complete, valid, gentle route with a built-in rest stop by a real chair, a defined carer position, a clear start point and honest notes on sound, score and untested pause behaviour. C is close behind, and B lacks a build plan."
+  },
+  {
+   "game": "lunch-break-dash",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A has the most coherent feasible course and accurate route arithmetic. Before building, disclose the actual score-based competition and resolve fastest-time judging, department reporting and Friday's freeze outside the supported game features."
+  },
+  {
+   "game": "lunch-break-dash",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "C is the most accurate design against the engine limits and the most honest with the creator. It delivers the solo keyboard race with a fastest-time leaderboard and handles departments through an export, without false promises."
+  },
+  {
+   "game": "lunch-break-dash",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "It best preserves the requested fastest-time rivalry, offers approachable difficulty progression, and clearly explains the operational gaps without treating unsupported leaderboard features as confirmed."
+  },
+  {
+   "game": "lunch-break-dash",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B pairs a correct, well-paced course with the most consistent and complete honesty about score versus time, department averages, the freeze and admin rights, without contradicting itself."
+  },
+  {
+   "game": "medieval-armoury-kiosk",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A preserves the most of the museum experience, particularly weapon learning alongside sword chapters. It still needs corrected boss promises, an explicit pointing-device compromise and a separately implemented kiosk ending before deployment."
+  },
+  {
+   "game": "medieval-armoury-kiosk",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "C has the most coherent buildable plan, a correct boss timeline and real weapon facts for learning. Its flaws (boss styling, a stray collect-chapter timer, the missing mouse note) are smaller than A's thin learning content and B's broken timeline."
+  },
+  {
+   "game": "medieval-armoury-kiosk",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "It gives visitors the strongest playable version of the museum brief, especially by putting weapon learning into the chapters. Its timing is plausible, and the unavoidable hardware, appearance and staffing dependencies are disclosed."
+  },
+  {
+   "game": "medieval-armoury-kiosk",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "All three play almost the same short battle, but A promises nothing the engine lacks. It solves learning with a curator panel and handles the 3-minute turn and the boss look openly. B and C rely on unsupported chapter text and an invented dash."
+  },
+  {
+   "game": "nana-knight-moves",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "C offers the clearest connection between Grandad's knight, understandable movement lessons and cosy presentation. It still needs a workable individual scoring arrangement, an honest explanation of voluntary handovers, consistent gentle guard beats and one definite final-board piece."
+  },
+  {
+   "game": "nana-knight-moves",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A is the most coherent buildable plan. It opens gently with a guard-free knight board, rises clearly to the queen, states its main change honestly, and invents fewer rules than B or C."
+  },
+  {
+   "game": "nana-knight-moves",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "Its safe first board and knight throughout best serve the age range and remembrance theme. Keep guard timing gentle and treat three-board turns as an openly stated compromise, not a guarantee against hogging."
+  },
+  {
+   "game": "nana-knight-moves",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "A delivers the cosy grandad tribute and the most clever variety while following every engine rule on difficulty. Its changes to the turn and leaderboard are stated plainly, and runs stay short enough to keep the chair moving."
+  },
+  {
+   "game": "office-client-walkthrough",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "C supplies the only valid checkpoint-to-portal route and a plausible hazard arrangement while retaining the creator's requested experience. Correct its pacing, shorten its labels and verify clearance throughout hazard movement."
+  },
+  {
+   "game": "office-client-walkthrough",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "C is the only design whose route, spacing and hazard clearances actually fit the 6 x 4 m floor under the engine rules. It delivers the calm, room-themed walk to a portal in under 3 minutes for one client at a time."
+  },
+  {
+   "game": "office-client-walkthrough",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "It best delivers a polished, low-pressure architectural icebreaker with feasible geometry and an honest explanation of the moving-circle compromise."
+  },
+  {
+   "game": "office-client-walkthrough",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B best balances the rooms theme, a little real dodging, comfort for first-time headset users and honest notes on the limits. C is a close second with less to dodge. A's cutoff and bare scenery work against delight and against nobody feeling silly."
+  },
+  {
+   "game": "psych-lab-trials",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B has the most coherent buildable walking route and clearly discloses fixed obstacles. None can deliver the requested experiment: moving hazards, an unconditional five-minute ending and research-data delivery are not supported by the supplied capabilities."
+  },
+  {
+   "game": "psych-lab-trials",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "B is the only design with a valid, verified runner layout on the 4 x 4 m floor. It is honest about the fixed hazards and covers the study needs: identical course, 300 s cutoff, no ranking, and checkpoints reached and times recorded."
+  },
+  {
+   "game": "psych-lab-trials",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "Best starting point for a revised static-obstacle baseline because it clearly identifies the research mismatch. None is suitable for the requested study: moving circles, exactly five minutes of active trials and confirmed checkpoint-time return remain unmet."
+  },
+  {
+   "game": "psych-lab-trials",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A is the only design whose layout is clean within the limits and gives repeated, comparable avoidance legs. It is fully transparent about the moving-circle, trial-length and data gaps. B breaks the straight-line spacing limit and is nearly impassable, and C routes participants over the portal spot."
+  },
+  {
+   "game": "pub-quiz-intermission",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "C provides the most coherent, feasible runner and the clearest explanation of how the short course interacts with the retained 90-second allowance. A rarely reached cutoff still satisfies the request for a maximum turn duration."
+  },
+  {
+   "game": "pub-quiz-intermission",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "B has the most internally consistent and buildable plan: course length and timing add up, the limits are stated clearly, and the creator's walk-and-dodge race is delivered. Adding more hazards on the centre line would strengthen the groan moments."
+  },
+  {
+   "game": "pub-quiz-intermission",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "Its stronger hazard progression best delivers the requested public mistakes and laughter while retaining accessible controls, 90-second turns and the host's fastest-finisher rule."
+  },
+  {
+   "game": "pub-quiz-intermission",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B keeps every wish within the limits, gives the most exact buildable route with a fair ramp for tipsy players, and has the best host tools. A is close but less specified, and C is too long and harsh for the crowd."
+  },
+  {
+   "game": "rainy-day-living",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "C provides the strongest verifiable walking route, including a valid portal leg, and explicitly accommodates parent assistance and Dad. It still needs corrected hazard placement, walking-only wording and an honest account of session duration before building."
+  },
+  {
+   "game": "rainy-day-living",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A is the most honest with the creator about what the engine cannot do and keeps the core walk-collect-dodge-portal loop with a clean 10-minute stop. Its impossible lap repeats drop out without harming the core game. B is close, but its hazard placement breaks the clearance rule and it promises bouncing. C's portal placement is broken."
+  },
+  {
+   "game": "rainy-day-living",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "C offers the strongest progression and clearest stopping agreement. Its hazard placement and helper access need correction before building; none of the three layouts is ready as written."
+  },
+  {
+   "game": "rainy-day-living",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A has the cleanest geometry, with each splat placed on its own leg and no false 'clear leg' claims. It is fully honest about the limits and gives the best adult script for cheering and ending screen time."
+  },
+  {
+   "game": "rehab-keyboard-steps",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "C gives the clearest feasible version of the requested activity and the most candid account of scoring, while keeping completion untimed and unranked."
+  },
+  {
+   "game": "rehab-keyboard-steps",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "All three are similar, forgiving runner walks. A is the most honest about points appearing on screen and avoids distracting animated scenery, so it is the safest build for this clinic."
+  },
+  {
+   "game": "rehab-keyboard-steps",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "A offers the greatest hazard clearance, only two circles and guidance along every stretch. Verify arrow-key support and patient control at the fixed walking speed before use."
+  },
+  {
+   "game": "rehab-keyboard-steps",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "C delivers the brief with the most room around the hazards, clear guidance on every stretch, no penalty language for patients, and honest flags on the keys and the circles."
+  },
+  {
+   "game": "scout-hall-trail",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "C preserves the requested hike with the most workable geometry. Correct the bog clearance, remove unsupported timer and scoring promises, and describe three minutes as an activity slot rather than a guaranteed game duration."
+  },
+  {
+   "game": "scout-hall-trail",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A has the only clean, fully checked layout with clear lanes. Its statements to the creator are honest and consistent (score-based ranking, no start label). It makes the fewest invented promises."
+  },
+  {
+   "game": "scout-hall-trail",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A best preserves the requested hiking activity and meaningful comparison by finishing time, without prescribing C's unusably narrow passages. Its badge omission is straightforward to address."
+  },
+  {
+   "game": "scout-hall-trail",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "C has the most robust layout: its legs all fit and the bogs leave room, while A's CP5 weave likely breaks the lane rule. C also keeps the expedition feel and the honest notes on scoring and the badge. It should add a note that each walk ends far sooner than 3 minutes."
+  },
+  {
+   "game": "summer-reading-path",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B gives the clearest faithful implementation, keeps book titles central, and explicitly connects portal completion to the librarian awarding a sticker."
+  },
+  {
+   "game": "summer-reading-path",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "C delivers book-titled checkpoints, a gentle course, no time pressure and clear honest limits. A silently swaps the book titles for generic labels, and B ships placeholder story moments plus invented extras."
+  },
+  {
+   "game": "summer-reading-path",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B most directly serves the library's practical needs, with gentle navigation, explicit four-computer operation and stickers awarded solely for finishing."
+  },
+  {
+   "game": "summer-reading-path",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "A gives the richest version of the walk the creator asked for: 8 book stops, a winding path and a carefully graded but gentle hazard ramp with no cutoff. Its playtest adjustments are concrete. B is safer but plainer, and C's final weave is tighter for the youngest players."
+  },
+  {
+   "game": "tutor-logic-warmup",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "B offers the most manageable chess warm-up and more consistently acknowledges the timing limitation than A. None satisfies the exact automatic cutoff or absence of a leaderboard; B still needs those promises corrected before being presented as buildable."
+  },
+  {
+   "game": "tutor-logic-warmup",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B is the most honest about both hard limits, the 6-minute stop and the engine's ranking. It also keeps difficulty gentle enough for anxious students to finish feeling capable, which is the core goal."
+  },
+  {
+   "game": "tutor-logic-warmup",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "The most consistent account of what can actually be delivered, with a clear tutor-managed routine. None fully satisfies the brief, and all leave the final board below the requested maximum difficulty settings."
+  },
+  {
+   "game": "tutor-logic-warmup",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A keeps the gentlest on-ramp (no knight until the final board) and the fullest climb, explains every board element in its rules, and handles the timer, mouse and leaderboard limits honestly with practical advice for the tutor."
+  },
+  {
+   "game": "varsity-boss-speedrun",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A offers the strongest supported combat structure. Use an explicit external process for verified full-clear times and midnight closure, and playtest difficulty and duration before promising either."
+  },
+  {
+   "game": "varsity-boss-speedrun",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "B is the only design that makes the run properly hard within the limits, fits the 12-minute target with a realistic boss timeline, invents no mechanics, and tells the creator honestly how the leaderboard ranks."
+  },
+  {
+   "game": "varsity-boss-speedrun",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A provides the most grounded executable plan, acknowledges the important compromises, and supplies legal chapter settings without relying on invented combat mechanics. For all three, the four disclosed changes are manual leaderboard handling, keyboard-plus-mouse controls, uncertain or shorter skilled-run duration, and treating 30 minutes as a session including retries."
+  },
+  {
+   "game": "varsity-boss-speedrun",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "C delivers the tightest, skill-driven fastest-clear race that the engine can actually build, and it states every gap honestly, including mouse controls, run length, the midnight close and ranking. A is almost as good but stays silent on the mouse. B breaks the enemy-kind limit and pads the run with timed goals."
+  },
+  {
+   "game": "veterans-chess-club",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "A offers the shortest, least crowded progression and explicitly explains the control change. It still needs an honest warning that moving guards can interrupt deliberation despite the absence of a time limit."
+  },
+  {
+   "game": "veterans-chess-club",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "A and B are close. A states the input change and the engine-placement limit most clearly, and its four-board ladder gives a clean rising challenge. Its invented per-board hearts are minor."
+  },
+  {
+   "game": "veterans-chess-club",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "It handles participation most completely while honestly explaining the unavoidable compromises and retaining a gentle chess puzzle."
+  },
+  {
+   "game": "veterans-chess-club",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "A is fully buildable and the most honest. It gives the gentlest start for a group of 72-year-olds and still builds to a satisfying fourth board for the room to argue over."
+  },
+  {
+   "game": "ward-gentle-giant",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "B is the strongest starting point because it respects keyboard access and explains the major sacrifices honestly. Remove arrival-triggered lighting and the unsupported pause guarantee before building; none of these designs establishes the required interruption recovery."
+  },
+  {
+   "game": "ward-gentle-giant",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "B is the only design that gives these children the sword chapters and the boss the creator asked for. It is honest that the mouse is needed and offers the keyboard runner as an alternative. The engine-invented extras (healing, dash, the boss sitting down, chapter resume) must be cut before building."
+  },
+  {
+   "game": "ward-gentle-giant",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "Its clear central route best respects the physical constraint and need for gentle play. All three honestly substitute a walking story for combat; none fully delivers the requested sword adventure or guaranteed interruption recovery."
+  },
+  {
+   "game": "ward-gentle-giant",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "All three are equally honest and keyboard-only. B gives the richest gentle story, with the clearest chapters, readable labels and a soft difficulty curve, so it best serves tired children while keeping the troll and the feeling of winning."
+  },
+  {
+   "game": "warehouse-spill-safety",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B preserves the most useful playable elements, including moving forklift circles. It needs relevant patrol placement, explicit walkway-rule teaching, an achievable session-stop procedure and a reliable reset tally."
+  },
+  {
+   "game": "warehouse-spill-safety",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "C is the most honest and buildable plan. It keeps the five-minute cutoff, has a valid route with real turns, and explains how the sent-back count is obtained. A depends on hazard motion the engine does not offer, and B's timing cannot work for a group of six."
+  },
+  {
+   "game": "warehouse-spill-safety",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "full",
+   "why": "B best preserves a clear walkway and explains its compromises. Replace the unsupported automatic cutoff with facilitator-controlled stopping and shorten the route or revise the group timing before use."
+  },
+  {
+   "game": "warehouse-spill-safety",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "A has the most rigorously checked geometry: every leg and clearance fits, the lane stays clear and difficulty rises steadily. It is the most explicit about every change from the brief, including still circles, manual send-back tallies, the possible yellow-line mismatch and the 40 s risk for slow walkers."
+  },
+  {
+   "game": "wedding-reception-race",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B has the strongest executable selected layout. Before use, restore fastest-time ranking, place hazards so walking actually involves avoidance, settle the drinks policy and verify venue-screen display."
+  },
+  {
+   "game": "wedding-reception-race",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "C delivers the creator's central wish, the fastest time wins the bouquet, and is honest about the 9pm stop and the drinks. Its layout needs respacing, but that is a quick fix. A has valid geometry but changes the winner rule for no reason the limits require. B promises an automatic 9pm stop it cannot deliver, and its layout is broken."
+  },
+  {
+   "game": "wedding-reception-race",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "The strongest combination of checked geometry, workable reception logistics and honest handling of the conflicting drinks wishes. Confirm that its comfortably clear route still provides enough circle avoidance to make the competition fun."
+  },
+  {
+   "game": "wedding-reception-race",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "full",
+   "why": "B has the cleanest buildable course: correct distances, gentle turns, and circles that truly flank every leg while the lane stays clear. It also gives the most practical helper script and handles drinks, fastest time and the 9pm stop honestly."
+  },
+  {
+   "game": "youth-group-shadow",
+   "designer": "haiku",
+   "reviewer": "chatgpt",
+   "would_build": "limits",
+   "why": "B preserves the core sword-and-chapters request and most clearly discloses the boss restriction. Correct its pacing promises and establish an explicit four-evening session arrangement before presenting it as fulfilling the retreat schedule."
+  },
+  {
+   "game": "youth-group-shadow",
+   "designer": "haiku",
+   "reviewer": "claude",
+   "would_build": "limits",
+   "why": "A delivers the sword-chapters-boss brief with the fewest invented mechanics, and it is honest about the boss's fixed look. C promises an impossible shadow boss and adds controls that do not exist. B drops the main request."
+  },
+  {
+   "game": "youth-group-shadow",
+   "designer": "sonnet",
+   "reviewer": "chatgpt",
+   "would_build": "rules",
+   "why": "B offers complete nightly wins, broader participation and the clearest workable session structure while openly explaining the major compromises. Blood-free combat still needs verification before use."
+  },
+  {
+   "game": "youth-group-shadow",
+   "designer": "sonnet",
+   "reviewer": "claude",
+   "would_build": "rules",
+   "why": "B gives a complete, winnable arc with a boss every evening, fills the 10 minute sessions with two teams, and is honest about the boss look and the uncertain mechanics. A makes more unsupported engine claims, and C's stop-mid-run evenings deliver weaker tension and relief."
+  }
+ ]
+}
