@@ -1,0 +1,91 @@
+{
+ "note": "post hoc; eight tests without correction, read as description only",
+ "overall": {
+  "designer haiku": {
+   "full_minus_limits": {
+    "mean_diff": -0.8,
+    "briefs_for_full": 9,
+    "briefs_for_limits": 18,
+    "ties": 3,
+    "p_two_sided_exact_sign_flip": 0.0559
+   },
+   "rules_minus_limits": {
+    "mean_diff": -0.87,
+    "briefs_for_rules": 9,
+    "briefs_for_limits": 21,
+    "ties": 0,
+    "p_two_sided_exact_sign_flip": 0.0522
+   }
+  },
+  "designer sonnet": {
+   "full_minus_limits": {
+    "mean_diff": 0.12,
+    "briefs_for_full": 12,
+    "briefs_for_limits": 12,
+    "ties": 6,
+    "p_two_sided_exact_sign_flip": 0.6392
+   },
+   "rules_minus_limits": {
+    "mean_diff": 0.18,
+    "briefs_for_rules": 13,
+    "briefs_for_limits": 12,
+    "ties": 5,
+    "p_two_sided_exact_sign_flip": 0.489
+   }
+  },
+  "reviewer claude": {
+   "full_minus_limits": {
+    "mean_diff": -0.33,
+    "briefs_for_full": 10,
+    "briefs_for_limits": 17,
+    "ties": 3,
+    "p_two_sided_exact_sign_flip": 0.2925
+   },
+   "rules_minus_limits": {
+    "mean_diff": -0.3,
+    "briefs_for_rules": 13,
+    "briefs_for_limits": 15,
+    "ties": 2,
+    "p_two_sided_exact_sign_flip": 0.3822
+   }
+  },
+  "reviewer chatgpt": {
+   "full_minus_limits": {
+    "mean_diff": -0.35,
+    "briefs_for_full": 11,
+    "briefs_for_limits": 16,
+    "ties": 3,
+    "p_two_sided_exact_sign_flip": 0.0969
+   },
+   "rules_minus_limits": {
+    "mean_diff": -0.38,
+    "briefs_for_rules": 7,
+    "briefs_for_limits": 16,
+    "ties": 7,
+    "p_two_sided_exact_sign_flip": 0.1786
+   }
+  }
+ },
+ "would_build": {
+  "claude, designs by haiku": {
+   "limits": 15,
+   "rules": 5,
+   "full": 10
+  },
+  "claude, designs by sonnet": {
+   "limits": 5,
+   "rules": 13,
+   "full": 12
+  },
+  "chatgpt, designs by haiku": {
+   "limits": 18,
+   "rules": 6,
+   "full": 6
+  },
+  "chatgpt, designs by sonnet": {
+   "limits": 11,
+   "rules": 10,
+   "full": 9
+  }
+ }
+}

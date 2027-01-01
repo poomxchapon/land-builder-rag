@@ -1,0 +1,805 @@
+{
+ "written_by": "claude-opus-5-5, one call, tools off, at 2026-12-10T12:21:27.293Z",
+ "briefs": [
+  {
+   "id": "classroom-chess-reward",
+   "pitch": "I teach a Year 6 class of 28 and want a little game with chess pieces they can play on the classroom PC as a Friday reward. They should have to think about how a knight or a rook moves to get past some guards. Nothing violent please, the head is strict about that.",
+   "interview": [
+    {
+     "q": "Which device will this be played on?",
+     "a": "The one PC at the back of my classroom, with a normal keyboard and mouse."
+    },
+    {
+     "q": "Who will be playing?",
+     "a": "Ten and eleven year olds, mixed ability, a few have never played chess. They come up in pairs but only one touches the mouse."
+    },
+    {
+     "q": "How long should a go last, and what happens when time is up?",
+     "a": "Each pair gets 10 minutes, then the bell on my desk rings and the next pair comes up. Whatever level they reached is written on the board."
+    },
+    {
+     "q": "What should it feel like?",
+     "a": "Clever and a bit sneaky, like they outsmarted the guards. Not scary."
+    },
+    {
+     "q": "How is a winner decided, if at all?",
+     "a": "I'd love a class leaderboard of the highest level reached, but nobody should feel stupid, so first names only."
+    }
+   ]
+  },
+  {
+   "id": "cafe-monthly-leaderboard",
+   "pitch": "I run a board game cafe called The Rolling Pawn and want a chess-style puzzle on a PC by the counter. Customers waiting for a table could have a go and get on a leaderboard. Top score each month wins a free hot chocolate.",
+   "interview": [
+    {
+     "q": "What device is this for?",
+     "a": "A Windows PC on a stand next to the till, keyboard only because people steal mice."
+    },
+    {
+     "q": "Who are the players?",
+     "a": "Mostly adults 20 to 40, some very good at chess, plus teenagers on weekends. One person at a time."
+    },
+    {
+     "q": "How long should a session be?",
+     "a": "Waits are around 8 minutes, so a run should end by itself after 8 minutes with the score saved."
+    },
+    {
+     "q": "What mood are you after?",
+     "a": "Smug satisfaction, the feeling of solving a tricky chess problem with a coffee in hand."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Leaderboard by levels cleared, ties broken by fewest moves. I reset it on the 1st of every month."
+    }
+   ]
+  },
+  {
+   "id": "dragon-for-oliver",
+   "pitch": "My son Oliver turns 9 next month and he is obsessed with knights and dragons. I want a sword fighting game where he goes through a few chapters and fights a big dragon at the end. He plays on our family laptop.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "Our family laptop, he uses the keyboard because the trackpad annoys him."
+    },
+    {
+     "q": "Who will play?",
+     "a": "Mostly Oliver, but his little sister Mia (6) will want a turn too, so it should not be impossible."
+    },
+    {
+     "q": "How many chapters and how long?",
+     "a": "Maybe 4 chapters, about 20 minutes total. He can stop and come back after dinner."
+    },
+    {
+     "q": "Any special wishes for the boss?",
+     "a": "Could the dragon be called Sir Grumbleflame? And I would honestly like it to be beatable on the first try for Mia."
+    },
+    {
+     "q": "What should it feel like?",
+     "a": "Brave and heroic, with the dragon being big and loud but not nightmare material."
+    }
+   ]
+  },
+  {
+   "id": "veterans-chess-club",
+   "pitch": "Our chess club meets Tuesday mornings at the community centre, average age about 72. We'd like a puzzle game with chess pieces on a small board where guards move in step, to show at the start of the meeting. Large clear pieces please, several of us have cataracts.",
+   "interview": [
+    {
+     "q": "Which device will run it?",
+     "a": "The centre's PC plugged into the big wall TV, with a keyboard on the table."
+    },
+    {
+     "q": "Who plays and how?",
+     "a": "Members take turns at the keyboard while the rest of us shout advice. Around 12 people on a good week."
+    },
+    {
+     "q": "How long should each turn be?",
+     "a": "No timer please. Some of us take five minutes over one move and that is the joy of it."
+    },
+    {
+     "q": "What feelings do you want?",
+     "a": "Calm concentration and the friendly arguing we already do over the boards."
+    },
+    {
+     "q": "How would a winner be decided?",
+     "a": "We don't really need one, but a list of who solved which board would be nice for the newsletter."
+    }
+   ]
+  },
+  {
+   "id": "lunch-break-dash",
+   "pitch": "I'm in HR at a logistics company of about 150 staff and want a quick game for a team-building week. People would run a course on their own PC, dodging stuff and hitting checkpoints, and race each other on a leaderboard. Departments competing would be great.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "Everyone's work laptop, keyboard only, no installs that need admin rights if possible."
+    },
+    {
+     "q": "Who are the players?",
+     "a": "Office staff from 19 to 64, from gamers to people who never play anything. Each plays alone on their own copy."
+    },
+    {
+     "q": "How long should it take?",
+     "a": "One run should be under 3 minutes so it fits in a coffee break. The week ends Friday at 4pm and the board freezes then."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Fastest single time wins, and I'd also like a department average, though I know that might be more than the game can do."
+    },
+    {
+     "q": "What mood?",
+     "a": "Friendly rivalry, a bit of trash talk in Teams, nothing too stressful."
+    }
+   ]
+  },
+  {
+   "id": "summer-reading-path",
+   "pitch": "I'm a children's librarian planning our summer reading challenge. I'd like a short game on the library computers where you walk past checkpoints, each one named after a book on our list, and reach a magic portal at the end. Kids who finish get a sticker.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "The four public PCs in the kids' corner, keyboard controls."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Ages 7 to 11, one child per computer, usually with a parent hovering."
+    },
+    {
+     "q": "How long should a go be?",
+     "a": "Sessions on the PCs are booked in 20 minute slots, so the game must be finishable well inside that."
+    },
+    {
+     "q": "What should it feel like?",
+     "a": "Like stepping into a storybook, adventurous and a little magical."
+    },
+    {
+     "q": "What happens when they hit a hazard?",
+     "a": "Going back to the last checkpoint is fine, but please don't make it so hard that they cry at the desk."
+    }
+   ]
+  },
+  {
+   "id": "youth-group-shadow",
+   "pitch": "I lead a church youth group of teenagers and want a sword game in chapters for our autumn retreat. The final boss would be the Shadow of Doubt, as a theme for our talks. Each chapter could match one evening session.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "My gaming PC hooked up to a projector in the retreat lodge."
+    },
+    {
+     "q": "Who plays?",
+     "a": "About 15 teens aged 13 to 17. One plays while the others watch and cheer, then we swap."
+    },
+    {
+     "q": "How long per chapter?",
+     "a": "Roughly 10 minutes per chapter, one chapter per evening over 4 nights."
+    },
+    {
+     "q": "What feelings are you aiming for?",
+     "a": "Tension and then relief when they win, something we can talk about afterwards."
+    },
+    {
+     "q": "Anything awkward we should know?",
+     "a": "Some parents are nervous about violence, so no blood at all, and the boss should look like shadow rather than a person."
+    }
+   ]
+  },
+  {
+   "id": "rehab-keyboard-steps",
+   "pitch": "I'm an occupational therapist working with stroke patients on hand coordination. I'd like a simple game on a PC where they move along a path past checkpoints using the arrow keys and avoid a few circles. It needs to be very forgiving.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "A clinic PC with a large-key keyboard."
+    },
+    {
+     "q": "Who will play?",
+     "a": "Adults 45 to 85 recovering from stroke, one at a time with me sitting beside them."
+    },
+    {
+     "q": "How long should it run?",
+     "a": "Nothing should cut them off. If a patient takes 15 minutes to reach the portal, that is a success."
+    },
+    {
+     "q": "What should hazards do?",
+     "a": "Sending them back to the last checkpoint is okay, but there should be very few and they should be big and slow."
+    },
+    {
+     "q": "What feeling matters most?",
+     "a": "Encouragement and a clear sense of progress, never frustration."
+    },
+    {
+     "q": "Do you need scores?",
+     "a": "No leaderboard, patients must not compare. I just want to see if they got to the end."
+    }
+   ]
+  },
+  {
+   "id": "nana-knight-moves",
+   "pitch": "I'm a grandmother of five and I want something on my computer the grandchildren can play when they visit on Sundays. Chess pieces that sneak past guards sounds right, my late husband taught them all chess.",
+   "interview": [
+    {
+     "q": "Which device is it for?",
+     "a": "My desktop in the spare room, keyboard and mouse."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Grandchildren from 8 to 15. They fight over the chair so they take turns."
+    },
+    {
+     "q": "How long should each turn be?",
+     "a": "Each child gets one board then hands over, otherwise the eldest hogs it all afternoon."
+    },
+    {
+     "q": "What feeling do you want?",
+     "a": "Cosy and clever, and I'd like them to remember their grandad when they move the knight."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "A little leaderboard on my computer of who solved the most boards. I will pretend not to look."
+    }
+   ]
+  },
+  {
+   "id": "varsity-boss-speedrun",
+   "pitch": "Our university esports society wants a sword fighting game with chapters and a tough final boss for a speedrun night. Members race on their own copies and post times to a leaderboard. It should be properly hard.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "Members' own PCs and the 20 machines in the campus games lab, keyboard controls."
+    },
+    {
+     "q": "Who are the players?",
+     "a": "Students 18 to 25, mostly experienced gamers, around 40 people entering."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Fastest full clear from chapter one to boss kill, leaderboard closes at midnight on event night."
+    },
+    {
+     "q": "How long should a run take?",
+     "a": "A good run should be about 12 minutes, a first try maybe 30."
+    },
+    {
+     "q": "What mood?",
+     "a": "Sweaty hands, close calls, people screaming at the boss in the lab."
+    }
+   ]
+  },
+  {
+   "id": "escape-room-lobby",
+   "pitch": "I own an escape room business and groups often arrive early. I want a short chess-piece puzzle on a lobby PC to warm them up, with guards moving in rhythm. If they solve it they get a small hint token for their room.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "A PC on a high table in our lobby, keyboard only."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Groups of 2 to 6 adults, one person at the keys while the group argues."
+    },
+    {
+     "q": "How long should it last?",
+     "a": "Hard stop at 5 minutes, because their room booking starts and they must go in."
+    },
+    {
+     "q": "What happens when time is up?",
+     "a": "The game just ends and shows whether they cleared it, so my staff can see if they earned the token."
+    },
+    {
+     "q": "What feelings?",
+     "a": "Teamwork and a buzz of urgency to get them in the mood."
+    }
+   ]
+  },
+  {
+   "id": "medieval-armoury-kiosk",
+   "pitch": "We are a small museum of medieval arms and armour and want a sword game for a touchscreen-free kiosk in the armoury gallery. Visitors fight through short chapters to a knight boss, learning about real weapons along the way.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "A PC inside a kiosk cabinet with a sturdy arcade-style keyboard panel."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Families and school groups, ages 7 to adult. One at a time, others watch over their shoulder."
+    },
+    {
+     "q": "How long should a visit to the kiosk be?",
+     "a": "Three minutes maximum, then it ends politely so the queue moves."
+    },
+    {
+     "q": "What should it feel like?",
+     "a": "Historic and impressive, a bit of awe at the armour, but not gory."
+    },
+    {
+     "q": "Any special wish?",
+     "a": "Our director wants the boss to look like our prize 15th century suit of armour, item 2214 in the catalogue."
+    }
+   ]
+  },
+  {
+   "id": "tutor-logic-warmup",
+   "pitch": "I'm a private maths tutor and want a chess puzzle my students do at the start of each online lesson to wake their brains up. They'd play on their own computer while I watch on screen share.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "Each student's own PC or laptop at home, keyboard controls."
+    },
+    {
+     "q": "Who are the students?",
+     "a": "Ages 12 to 16, preparing for exams, mixed confidence. Always one student per lesson."
+    },
+    {
+     "q": "How long should the warm-up be?",
+     "a": "Exactly 6 minutes, then it should stop so we start the real lesson on time."
+    },
+    {
+     "q": "What feeling?",
+     "a": "That good click when a plan works, so they start the lesson feeling capable."
+    },
+    {
+     "q": "Who watches?",
+     "a": "Just me via screen share. No leaderboard, some students are anxious about comparison."
+    }
+   ]
+  },
+  {
+   "id": "pub-quiz-intermission",
+   "pitch": "I host a pub quiz every Thursday and want a silly game for the break. One person from each team walks a character past checkpoints, dodging circles, to a portal while the pub watches on the TV. Fastest team gets a bonus point.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "A laptop behind the bar connected to the pub TV, keyboard controls."
+    },
+    {
+     "q": "Who plays?",
+     "a": "One adult from each of around 8 teams, some have had a few pints."
+    },
+    {
+     "q": "How long does each team get?",
+     "a": "90 seconds each, and if they haven't reached the portal it stops and we measure how far they got."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Fastest to the portal wins the bonus point, or furthest checkpoint if nobody finishes."
+    },
+    {
+     "q": "What mood?",
+     "a": "Loud, laughing, the whole pub groaning when someone gets sent back."
+    }
+   ]
+  },
+  {
+   "id": "ward-gentle-giant",
+   "pitch": "I'm a play specialist on a children's hospital ward. Kids stuck in bed would love a sword adventure with chapters and a big boss at the end, played on a laptop on their bed table. It must be gentle.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "A ward laptop on a wheeled bed table, keyboard only because of IV lines in hands."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Children 6 to 14, often tired or in pain. One child at a time, siblings sometimes watch."
+    },
+    {
+     "q": "How should time work?",
+     "a": "Nothing should ever time them out. Nurses interrupt for medicine and they must pick up where they left off."
+    },
+    {
+     "q": "What should the boss be like?",
+     "a": "A big friendly-looking troll who is beaten but not killed, our families are very sensitive."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Strong and in control, which they rarely feel in hospital."
+    }
+   ]
+  },
+  {
+   "id": "lounge-garden-stroll",
+   "pitch": "I'm the activities coordinator at Willow Court care home. I'd like residents to put on a headset and take a gentle walk around our lounge, visiting stops along a path like a garden tour and ending at a glowing gate. It's for getting them moving.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "A Quest headset we already own, using the passthrough so they can see the real room."
+    },
+    {
+     "q": "What is the space and floor?",
+     "a": "Our lounge, the cleared area is 5 by 4 metres, carpeted, with chairs moved to the walls."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Residents aged 75 to 96, some with walking frames, always with a carer walking beside them."
+    },
+    {
+     "q": "How long should it be?",
+     "a": "Nothing should cut them off. If someone needs to sit down halfway, the game should just wait."
+    },
+    {
+     "q": "What should hazard circles do?",
+     "a": "Very few and slow, and sending them back must be gentle, a soft sound not an alarm."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Peaceful, like a walk in a garden on a sunny day."
+    }
+   ]
+  },
+  {
+   "id": "gym-relay-portal",
+   "pitch": "I'm a PE teacher at a primary school and want my pupils to walk a course in the sports hall with the headset on, hitting checkpoints and dodging moving circles to a portal. Classes would take turns while the rest cheer from the benches.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "One Quest headset in mixed reality."
+    },
+    {
+     "q": "Where will it be played?",
+     "a": "Our sports hall, a marked area of 10 by 8 metres on the wooden floor."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Ages 8 to 11, about 30 per class, one at a time."
+    },
+    {
+     "q": "How long does each child get?",
+     "a": "Two minutes each, then the headset comes off whether they finished or not, otherwise we never get through the class."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Fastest time to the portal on a class leaderboard, with a house point for the top three."
+    }
+   ]
+  },
+  {
+   "id": "gallery-orbit-walk",
+   "pitch": "We run a science museum and want visitors to walk a route around our space gallery in a headset, passing checkpoints named after planets and dodging drifting asteroid circles until they reach a wormhole. It's for a new exhibition opening.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "Two Quest headsets in mixed reality, used one at a time with a staff member."
+    },
+    {
+     "q": "What floor space do you have?",
+     "a": "A roped-off zone of 6 by 6 metres on polished concrete."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Families with children 8 and up, plus teenagers on school trips."
+    },
+    {
+     "q": "How long per visitor?",
+     "a": "Four minutes per person, then it ends so our queue keeps moving on busy weekends."
+    },
+    {
+     "q": "What feelings?",
+     "a": "Wonder and a little thrill of danger, like floating through space."
+    }
+   ]
+  },
+  {
+   "id": "balance-clinic-course",
+   "pitch": "I'm a physiotherapist and want a walking course in our clinic room for balance rehab. Patients step between checkpoints and avoid circles that move, which makes them turn and shift weight. Reaching the portal ends the exercise.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "A Quest headset in passthrough mixed reality."
+    },
+    {
+     "q": "What is the floor like?",
+     "a": "Treatment room with a clear area of 4 by 3 metres, rubber matting."
+    },
+    {
+     "q": "Who are the patients?",
+     "a": "Adults 30 to 80 after knee surgery or falls, one at a time, me always within arm's reach."
+    },
+    {
+     "q": "How long should it run?",
+     "a": "No timer. Each patient goes at their own pace, the session is over when they reach the portal or I say stop."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Confidence. They should forget they are being careful."
+    }
+   ]
+  },
+  {
+   "id": "wedding-reception-race",
+   "pitch": "I'm planning a wedding and the couple want a fun headset game during the reception. Guests walk a course on the dance floor before the band starts, dodging circles, and the fastest wins the bride's bouquet. The bride also asked if guests can play with a drink in hand.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "A Quest headset the groom's brother owns, mixed reality so guests see the room."
+    },
+    {
+     "q": "What space is it?",
+     "a": "The dance floor, 7 by 5 metres, parquet, cleared before the band sets up."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Adults 18 to 80, around 40 guests may queue, one at a time."
+    },
+    {
+     "q": "When does it stop?",
+     "a": "Everything must stop at 9pm sharp when the first dance starts, whoever is mid-run."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Fastest time on a leaderboard shown on the venue screen. Honestly I'd prefer no drinks on the floor but the bride insists."
+    }
+   ]
+  },
+  {
+   "id": "scout-hall-trail",
+   "pitch": "I'm a Scout leader and want a trail game in our hut where Scouts walk in a headset from checkpoint to checkpoint like a hike, avoiding circles that are like bogs, and finish at a portal. Could count towards a badge activity.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "One Quest headset in mixed reality."
+    },
+    {
+     "q": "What floor do you have?",
+     "a": "Our scout hall, 8 by 6 metres of open wooden floor."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Scouts aged 10 to 14, about 20 of them, taking turns while the others work on knots."
+    },
+    {
+     "q": "How long per Scout?",
+     "a": "About 3 minutes each, and it should end on its own so I'm not wrestling the headset off them."
+    },
+    {
+     "q": "What feelings?",
+     "a": "Adventurous, like an outdoor expedition, with patrol pride when they post a good time."
+    }
+   ]
+  },
+  {
+   "id": "office-client-walkthrough",
+   "pitch": "We are a small architecture firm and want a playful headset demo for clients visiting our studio. They walk through checkpoints laid out like rooms in a building and dodge moving circles to reach a portal. It shows we're forward thinking.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "A Quest 3 in mixed reality."
+    },
+    {
+     "q": "Where will it be played?",
+     "a": "An open area in our studio, 6 by 4 metres of low-pile carpet."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Clients, mostly 35 to 65, often never worn a headset. One at a time while colleagues watch."
+    },
+    {
+     "q": "How long should it take?",
+     "a": "Under 3 minutes, it's an icebreaker before meetings, not the meeting."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Impressed and slightly delighted, nobody should feel silly."
+    }
+   ]
+  },
+  {
+   "id": "rainy-day-living",
+   "pitch": "I'm a mum with a very energetic 6 year old and it rains constantly here. I'd love a game where he walks around our living room in the headset, collecting stops along a path and avoiding bouncing circles, until he finds a portal. Short, safe and silly.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "My Quest headset in mixed reality, I know he is young so I supervise."
+    },
+    {
+     "q": "How big is the space?",
+     "a": "The living room after pushing the sofa back is about 3.5 by 3 metres, rug on wood floor."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Leo, 6, and sometimes his dad wants a go after bedtime."
+    },
+    {
+     "q": "How long should it last?",
+     "a": "Ten minutes total and then it should stop, I don't want screen time fights."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Giggly and bouncy, a bit of pretend danger with lots of cheering."
+    }
+   ]
+  },
+  {
+   "id": "dance-studio-steps",
+   "pitch": "I run a dance studio and want a headset game where students step through checkpoints on our studio floor and avoid circles that move to a beat. It's for warming up before class and getting them to move with rhythm.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "A Quest headset in mixed reality."
+    },
+    {
+     "q": "What floor space?",
+     "a": "Our main studio, 9 by 7 metres, sprung dance floor with mirrors on one wall."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Students from 12 to 50, mostly intermediate dancers. One at a time, about 10 per class."
+    },
+    {
+     "q": "How long each?",
+     "a": "About 90 seconds each so the whole class gets a go in the 15 minute warm-up."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "A leaderboard of fastest runs per class that I show on the studio screen."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Grace and flow, light on their feet."
+    }
+   ]
+  },
+  {
+   "id": "church-fair-stall",
+   "pitch": "Our church summer fair wants a headset stall in the hall. People pay 2 pounds to walk a course of checkpoints, avoiding circles, and reach a portal. The fastest of the day gets a homemade cake.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "A Quest headset lent by a parishioner, mixed reality."
+    },
+    {
+     "q": "Where and how big?",
+     "a": "The church hall, we can tape off 12 by 10 metres of lino floor."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Anyone at the fair, from 8 year olds to the vicar. One at a time."
+    },
+    {
+     "q": "How long per person?",
+     "a": "Two and a half minutes each, then it ends, and the fair closes at 4pm so the leaderboard freezes then."
+    },
+    {
+     "q": "How is the winner decided?",
+     "a": "Fastest time on the board at 4pm wins the Victoria sponge."
+    }
+   ]
+  },
+  {
+   "id": "warehouse-spill-safety",
+   "pitch": "I'm the health and safety manager at a distribution warehouse. I want new starters to walk a route in a headset through checkpoints like loading bays, avoiding moving circles that stand for forklifts and spills. It should reinforce our walkway rules.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "Two Quest headsets in mixed reality in our training area."
+    },
+    {
+     "q": "What floor space?",
+     "a": "A cleared training bay of 15 by 10 metres, smooth concrete with yellow lines."
+    },
+    {
+     "q": "Who plays?",
+     "a": "New starters aged 18 to 60, groups of 6 per induction, one at a time."
+    },
+    {
+     "q": "How long should it run?",
+     "a": "Five minutes max, then it stops and we discuss how many times they got sent back."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Alert and a little uneasy, like the real floor during a busy shift."
+    },
+    {
+     "q": "Who watches?",
+     "a": "The rest of the induction group watches on a cast screen so they learn from each other's mistakes."
+    }
+   ]
+  },
+  {
+   "id": "garage-birthday-party",
+   "pitch": "My daughter is turning 10 and is having 8 friends over. I want a headset game in our cleared garage where each girl walks a course of checkpoints and dodges circles to reach a portal, with a party leaderboard. There's only one headset so they will have to share.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "My Quest headset in mixed reality."
+    },
+    {
+     "q": "How big is the garage floor?",
+     "a": "About 5 by 4 metres once the car is out, painted concrete."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Nine girls aged 9 and 10, taking turns while the rest eat pizza and watch the cast on the TV."
+    },
+    {
+     "q": "How long each?",
+     "a": "About 2 minutes each, the party is only two hours."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Fastest to the portal gets the biggest goody bag, but I'd quietly like everyone to finish at least once."
+    }
+   ]
+  },
+  {
+   "id": "gallery-opening-piece",
+   "pitch": "I'm an artist with a solo show opening and want a headset piece in the gallery. Visitors walk slowly between checkpoints that sit near my paintings, avoiding drifting circles, and end at a portal that feels like stepping into a painting.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "One Quest headset in mixed reality so they still see the paintings."
+    },
+    {
+     "q": "What floor space?",
+     "a": "The central gallery floor, 6 by 5 metres, pale oak boards."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Adult art-goers, mostly 25 to 70, one at a time with a gallery assistant."
+    },
+    {
+     "q": "How long should it take?",
+     "a": "No timer. People should linger as long as they like, but I accept the assistant will nudge them if a queue forms."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Dreamy and contemplative, the hazards more like weather than threats."
+    }
+   ]
+  },
+  {
+   "id": "psych-lab-trials",
+   "pitch": "I'm a postgraduate researcher in a psychology lab studying how people navigate when obstacles move. I'd like a headset task where participants walk past checkpoints and avoid moving circles toward a portal. It must be identical for every participant.",
+   "interview": [
+    {
+     "q": "Which device?",
+     "a": "A Quest headset in mixed reality in our lab."
+    },
+    {
+     "q": "What is the space?",
+     "a": "An empty lab room, 4 by 4 metres, vinyl floor."
+    },
+    {
+     "q": "Who are the participants?",
+     "a": "Adult volunteers 18 to 40, about 60 in total, one per session."
+    },
+    {
+     "q": "How long is a trial?",
+     "a": "Exactly 5 minutes, then it must end regardless of progress so our data is comparable."
+    },
+    {
+     "q": "Do you need a winner?",
+     "a": "No winner or leaderboard, that would bias results. I just need checkpoints reached and times sent back."
+    }
+   ]
+  },
+  {
+   "id": "hotel-lobby-promo",
+   "pitch": "I manage marketing for a boutique hotel and want a headset game in our lobby for a holiday weekend promotion. Guests walk a course of checkpoints decorated like our suites, avoid circles, and reach a portal. Best weekend time wins a free night.",
+   "interview": [
+    {
+     "q": "What device?",
+     "a": "A Quest headset in mixed reality, staffed at the concierge desk."
+    },
+    {
+     "q": "How big is the lobby space?",
+     "a": "We can clear 8 by 6 metres of marble floor in front of the fireplace."
+    },
+    {
+     "q": "Who plays?",
+     "a": "Hotel guests and walk-in visitors, adults and teens, one at a time."
+    },
+    {
+     "q": "How long per go?",
+     "a": "Three minutes each, and the competition closes Sunday at 6pm."
+    },
+    {
+     "q": "How is a winner decided?",
+     "a": "Fastest time on the leaderboard, shown on the lobby screen. Legal says staff and their families cannot win."
+    },
+    {
+     "q": "What feeling?",
+     "a": "Glamorous and festive, a bit of a treat."
+    }
+   ]
+  }
+ ]
+}

@@ -261,3 +261,10 @@ For a walking course, the designer is told which words of the brief have a ready
 Not built: a decision on games outside the engines (send only method cards, or say so and stop); repairs for the one unwinnable tactics board and for walking courses, which the build-and-play script does not cover.
 
 Checks: rules 59 passed, timing 38, the app's tests 53.
+
+### Fourth hold-out (10 Dec 2026): do the cards add anything beyond the limits and the brief's facts
+Protocol before any brief, 30 new briefs, the same two designers and two reviewers, three arms of the same base (round 12): **limits** (brief facts, engine limits, model library, no card), **rules** (plus rule-routed cards), **full** (plus cards by similarity search). Reviewed overall score 6.43 / 6.09 / 6.09. Primary comparison, full minus limits: -0.34 per brief (10 briefs for, 19 against), exact sign-flip p = 0.11: **no gain from the cards shown**, and no significant harm. Full minus rules: 0.00 (p = 1.00). Check by code: designs the engine cannot take 0 / 4 / 1 of 60, all five a stop or hazard too close to the room's edge. Post hoc only: the drop is in Haiku's designs (5.80 / 4.93 / 5.00), Sonnet's are level (7.07 / 7.25 / 7.18). Build and play was stopped by the machine after 20 of 59 games and is not reported as a result. Full result and limits: `../holdout4/RESULT.md`.
+
+**What follows, as fixed in the protocol:** the next work goes into the facts and limits and into the missing baseline (limits written into a plain prompt, without the tool), not into more cards. The cards are not deleted; the switch `--cards none|rules|all` stays in the block printer (app commit `d14c2c1`).
+
+**Also repaired (app commit `6144ddf`):** the tactics engine now checks every board with its guards in place; the exhaustive search finds 0 unwinnable boards of 14,000 (was 1).
